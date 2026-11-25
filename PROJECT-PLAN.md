@@ -60,7 +60,7 @@ The supplied navy-and-gold cross, world map, and open-Bible image is the source 
 ## Immediate next build slice
 
 - [x] Add a searchable reference landing page and six verse-linked editorial draft entries. Independent scholarly review remains open.
-- Establish a structured book-introduction schema and source register, then draft Genesis and John introductions as editorial examples.
+- [x] Add structured Genesis and John introduction drafts with passage links and online-only source citations. Independent editorial review remains open.
 - Create a map prototype using original/licensed base artwork and disclose uncertain locations.
 - Inventory Focus Word Wall controls and assets, then implement its offline KJV chapter reader and visual navigation in Scripture Atlas.
 - [x] Add measured offline file count/bytes and a retry control for interrupted downloads (service worker v8).
