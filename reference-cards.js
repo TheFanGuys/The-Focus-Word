@@ -1,28 +1,44 @@
 /* Shared offline reference lookup. Canonical KJV text is never modified. */
 window.ScriptureCards = (() => {
-  let entries = [], dialog, returnFocus, placesPromise, editorialPromise, bookText=new Map();
+  let entries = [], dialog, returnFocus, placesPromise, editorialPromise, dictionaryPromise, bookText=new Map();
   const books = new Map(), shards = new Map();
   const escape = s => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   async function load(){
-    const [response,glossary]=await Promise.all([fetch('reference/entries.json?v=27'),fetch('reference/glossary.json?v=27')]);
+    const [response,glossary]=await Promise.all([fetch('reference/entries.json?v=28'),fetch('reference/glossary.json?v=28')]);
     entries=[...(response.ok?await response.json():[]),...(glossary.ok?await glossary.json():[])];
     return entries;
   }
   async function loadBook(book){
-    if(!books.has(book))books.set(book,fetch(`reference/catalog/links-${String(book).padStart(2,'0')}.json?v=27`).then(r=>{if(!r.ok)throw Error('Name index unavailable');return r.json()}));
+    if(!books.has(book))books.set(book,fetch(`reference/catalog/links-${String(book).padStart(2,'0')}.json?v=28`).then(r=>{if(!r.ok)throw Error('Name index unavailable');return r.json()}));
     return books.get(book);
   }
   async function getEntry(id){
+    if(id.startsWith('dict-')){
+      const match=id.match(/^dict-(easton|smith)-([a-z])/);if(!match)return;
+      const name=match[1]+'-'+match[2];
+      if(!shards.has(name))shards.set(name,fetch(`reference/dictionaries/${name}.json?v=28`).then(r=>r.json()));
+      return (await shards.get(name))[id];
+    }
     if(!id.startsWith('step-'))return entries.find(e=>e.id===id);
     const index=await catalogIndex(); const meta=index.find(e=>e.id===id);if(!meta)return;
-    if(!shards.has(meta.letter))shards.set(meta.letter,fetch(`reference/catalog/${meta.letter}.json?v=27`).then(r=>r.json()));
+    if(!shards.has(meta.letter))shards.set(meta.letter,fetch(`reference/catalog/${meta.letter}.json?v=28`).then(r=>r.json()));
     return (await shards.get(meta.letter))[id];
   }
-  function atlasPlaces(){return placesPromise ||= fetch('data/atlas-places.json?v=27').then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[])}
+  function dictionaryIndex(){return dictionaryPromise ||= fetch('reference/dictionaries/index.json?v=28').then(r=>r.json())}
+  function atlasPlaces(){return placesPromise ||= fetch('data/atlas-places.json?v=28').then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[])}
   async function enriched(entry){
-    editorialPromise ||= fetch('reference/editorial.json?v=27').then(r=>r.json());
+    if(entry.id.startsWith('dict-'))return entry;
+    editorialPromise ||= fetch('reference/editorial.json?v=28').then(r=>r.json());
     const editorial=(await editorialPromise)[entry.id];
     entry=editorial?{...entry,...editorial,status:'Editorial draft · owner review pending'}:entry;
+    // A shared spelling can name several people or places. Never silently
+    // attach a historic article to one of those distinct identities.
+    const catalog=await catalogIndex();
+    const sameName=catalog.filter(e=>e.title.toLowerCase()===entry.title.toLowerCase());
+    if(sameName.length<=1){
+      const references=(await dictionaryIndex()).filter(e=>e.title.toLowerCase()===entry.title.toLowerCase());
+      entry={...entry,historical:(await Promise.all(references.slice(0,2).map(e=>getEntry(e.id)))).filter(Boolean)};
+    }
     if(entry.category!=='Place')return entry;
     const places=await atlasPlaces();
     // A name alone may denote multiple sites. Require an overlapping passage.
@@ -35,7 +51,7 @@ window.ScriptureCards = (() => {
   function reviewState(id){try{return JSON.parse(localStorage.getItem('sa-reference-review:'+id)||'null')}catch{return null}}
   function reviewControls(entry,container){if(!entry.id)return;const section=document.createElement('section');section.className='reference-review';const label=document.createElement('label');label.textContent='Your review note';const note=document.createElement('textarea');note.rows=2;note.placeholder='Record a correction or source to check';note.value=reviewState(entry.id)?.note||'';label.append(note);const button=document.createElement('button');button.type='button';button.className='secondary';button.textContent=reviewState(entry.id)?.checked?'✓ Reviewed on this device':'Mark reviewed';const save=()=>{const value={checked:true,note:note.value,updated:new Date().toISOString()};localStorage.setItem('sa-reference-review:'+entry.id,JSON.stringify(value));button.textContent='✓ Reviewed on this device';document.dispatchEvent(new Event('reference-review-saved'))};button.onclick=save;note.onchange=save;section.append(label,button);container.append(section)}
   let indexPromise;
-  function catalogIndex(){return indexPromise ||= fetch('reference/catalog/index.json?v=27').then(r=>r.json())}
+  function catalogIndex(){return indexPromise ||= fetch('reference/catalog/index.json?v=28').then(r=>r.json())}
   function matches(text,ref,offset=0){
     const found=[];
     for(const entry of entries){
@@ -61,8 +77,8 @@ window.ScriptureCards = (() => {
   async function readyBook(book){const data=await loadBook(book);bookData.set(book,data);return data}
   function linkNode(text,ref,makeLink,offset=0){const parts=[];let at=0;for(const m of matches(text,ref,offset)){parts.push(text.slice(at,m.start));parts.push(makeLink(text.slice(m.start,m.end),m.entry));at=m.end}parts.push(text.slice(at));return parts}
   function dialogShell(){if(!dialog){dialog=document.createElement('dialog');dialog.className='reference-dialog';dialog.addEventListener('close',()=>returnFocus?.focus());document.body.append(dialog)}dialog.replaceChildren();const close=document.createElement('button');close.type='button';close.textContent='Close';close.className='secondary';close.onclick=()=>dialog.close();dialog.append(close);return dialog}
-  async function fill(entry){const type=document.createElement('div');type.className='eyebrow';type.textContent=entry.category+(entry.status?' · '+entry.status:'');const title=document.createElement('h2');title.textContent=entry.title;const summary=document.createElement('p');summary.textContent=entry.placeContext||entry.summary;dialog.append(type,title,summary);if(entry.detail){const detail=document.createElement('p');detail.textContent=entry.detail;dialog.append(detail)}if(entry.modern){const location=document.createElement('p');location.textContent=`Proposed modern identification: ${entry.modern}. ${entry.placeUncertainty}`;dialog.append(location)}if(entry.id?.startsWith('step-')&&!entry.detail){const intro=document.createElement('p');intro.textContent='The full article for this distinct identity still needs review. The passage below shows what the KJV says about this name.';dialog.append(intro);const ref=entry.refs?.[0];if(ref){const quote=document.createElement('blockquote');quote.textContent=(await verse(ref))||'';dialog.append(quote)}}const more=document.createElement('a');more.href=`reference.html#${encodeURIComponent(entry.id)}`;more.textContent='Read more and see passages →';dialog.append(more);if(entry.atlasId){const p=document.createElement('p'),a=document.createElement('a');a.href=`atlas.html#${entry.atlasId}`;a.textContent='Explore in the atlas →';p.append(a);dialog.append(p)}reviewControls(entry,dialog)}
+  async function fill(entry){const type=document.createElement('div');type.className='eyebrow';type.textContent=entry.category+(entry.status?' · '+entry.status:'');const title=document.createElement('h2');title.textContent=entry.title;const summary=document.createElement('p');summary.textContent=entry.placeContext||entry.summary;dialog.append(type,title,summary);if(entry.detail){const detail=document.createElement('p');detail.textContent=entry.detail;dialog.append(detail)}if(entry.modern){const location=document.createElement('p');location.textContent=`Proposed modern identification: ${entry.modern}. ${entry.placeUncertainty}`;dialog.append(location)}if(entry.id?.startsWith('step-')&&!entry.detail&&!entry.historical?.length){const intro=document.createElement('p');intro.textContent='The full article for this distinct identity still needs review. The passage below shows what the KJV says about this name.';dialog.append(intro);const ref=entry.refs?.[0];if(ref){const quote=document.createElement('blockquote');quote.textContent=(await verse(ref))||'';dialog.append(quote)}}const historic=entry.historical?.[0]||(entry.article?entry:null);if(historic){const label=document.createElement('h3');label.textContent=`Historic dictionary · ${historic.subgroup}`;const excerpt=document.createElement('p');excerpt.textContent=historic.article.slice(0,480)+(historic.article.length>480?'…':'');const caveat=document.createElement('small');caveat.textContent='Historic source; dates, identifications, and interpretations require review.';dialog.append(label,excerpt,caveat)}const more=document.createElement('a');more.href=`reference.html#${encodeURIComponent(entry.id)}`;more.textContent='Read full entry and see passages →';dialog.append(more);if(entry.atlasId){const p=document.createElement('p'),a=document.createElement('a');a.href=`atlas.html#${entry.atlasId}`;a.textContent='Explore in the atlas →';p.append(a);dialog.append(p)}reviewControls(entry,dialog)}
   async function open(entry,trigger){returnFocus=trigger;dialogShell();const loading=document.createElement('p');loading.textContent='Opening local reference…';dialog.append(loading);if(!dialog.open)dialog.showModal();dialog.firstChild.focus();try{if(entry.choices?.length>1){loading.textContent='This name refers to several people or places in this verse. Choose an entry:';for(const id of entry.choices){const item=await getEntry(id);if(!item)continue;const button=document.createElement('button');button.type='button';button.className='secondary';button.textContent=`${item.title} — ${item.identity} (${item.category})`;button.onclick=async()=>{dialogShell();await fill(await enriched(item))};dialog.append(button)}}else{const item=entry.summary?entry:await getEntry(entry.id);dialogShell();await fill(await enriched(item||{title:'Reference unavailable',category:'Offline data',summary:'Finish the offline download and retry.',id:entry.id}))}}catch{loading.textContent='This entry is unavailable. Finish the offline download and try again.'}}
   function createLink(label,entry){const button=document.createElement('button');button.type='button';button.className='verse-term';button.textContent=label;button.setAttribute('aria-label',`${label}, reference explanation`);button.onclick=()=>open(entry,button);return button}
-  return {load,readyBook,catalogIndex,getEntry,enriched,reviewControls,matches,linkNode,createLink,open,get entries(){return entries}};
+  return {load,readyBook,catalogIndex,dictionaryIndex,getEntry,enriched,reviewControls,matches,linkNode,createLink,open,get entries(){return entries}};
 })();

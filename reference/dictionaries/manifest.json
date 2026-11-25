@@ -1,0 +1,328 @@
+{
+  "source": "neuu-org/bible-dictionary-dataset",
+  "commit": "b8e82aa7ca847f4d97fb432cd965e398a111333c",
+  "license": "CC BY 4.0",
+  "license_sha256": "bdef1cc111e716a6a9bdd5f738d20979c297787a597243f9ab543e92301c6125",
+  "underlying_editions": [
+    "Easton 1897",
+    "Smith 1863"
+  ],
+  "attribution": "Matthew George Easton; William Smith; NEUU, https://github.com/neuu-org/bible-dictionary-dataset",
+  "modifications": "Separated source records into local letter shards; retained plain text and source identity; retained source dataset 5,000-character article truncation; did not merge same-name people.",
+  "entries": 8449,
+  "bytes": 9836591,
+  "files": [
+    {
+      "path": "easton-a.json",
+      "sha256": "ae0f2f66461f2b9ee0576be6c63afcd60f2351480a0db65269a67225c12d71ed",
+      "bytes": 515205,
+      "source_sha256": "8c838b7604c0ce6ab9cd319ee196fb664e5da5ca3f570308f2f74f1297dce154"
+    },
+    {
+      "path": "easton-b.json",
+      "sha256": "8c38e9db2e717cbec0811ea282d0900de7f245b784b6e2dc02eb6fad70583ccb",
+      "bytes": 363065,
+      "source_sha256": "e0494ac9f50e77dd8b7a4a9f867c7b0e5bd10defc865e2a649436da2ffcf5d2a"
+    },
+    {
+      "path": "easton-c.json",
+      "sha256": "05028b085edbcb39cd6a425cd1f501eb22300ac9ac36c574bcbb54f5b8566847",
+      "bytes": 433541,
+      "source_sha256": "b68833dab89751d5be3faf48007f117af1ba1b6fc9eabcff2b7b99b7165c7c84"
+    },
+    {
+      "path": "easton-d.json",
+      "sha256": "9b4111c3abdaee146c9ad2731e242387cd988bc9063373dd09a2efbbdab28a42",
+      "bytes": 216261,
+      "source_sha256": "aad8571e25c1dde1ee894373f24a4a78d2cd8d4f4b524bdaf559905fc236c10f"
+    },
+    {
+      "path": "easton-e.json",
+      "sha256": "6ab667e84583f9ec035c469cdac5aa19471aaa538d1d6eb27f131f3471e2f0fb",
+      "bytes": 291648,
+      "source_sha256": "a5245cd770c136986930121e1801a31fed253c9f73ebc40b59576e707152fc8d"
+    },
+    {
+      "path": "easton-f.json",
+      "sha256": "709ee1831ab49df615535ac181e36615a6516b5554d5792eb14f7cffc7a7536d",
+      "bytes": 154129,
+      "source_sha256": "31dc8bb4cabff7c9179f3cda91c01c22a442e17fa9a1ef6ddaf6db6864f1a5b1"
+    },
+    {
+      "path": "easton-g.json",
+      "sha256": "4511fe21ae0117f78953eaadb2714a60c777c066d6081e9a56676d31a0f9827a",
+      "bytes": 231767,
+      "source_sha256": "66dbd26b4cbdc4a52370a0a1f34057dff6865f3ba18853969f2dc4192eb894e4"
+    },
+    {
+      "path": "easton-h.json",
+      "sha256": "d32a461f6940fa6ce43b0e6f491ee5d332ef87a30679e72416a5c18f7871b1f8",
+      "bytes": 344107,
+      "source_sha256": "44f5a93a73da85640f5a21bc10ae883f2957395125197d7ac74f8769a61f0a29"
+    },
+    {
+      "path": "easton-i.json",
+      "sha256": "954ecd5a1f35837ce24bd154f9b0779388a09979eeea9f4aad3a0fccb39a618b",
+      "bytes": 87263,
+      "source_sha256": "1df2e939661cade465d028a91f7ab7baa3e3b39a4f771b84ae919e94cc17f85d"
+    },
+    {
+      "path": "easton-j.json",
+      "sha256": "eaecbe5849cabdcfc2bc0179164d66d9a1662d817266c92d370ddc7fddf2a698",
+      "bytes": 332442,
+      "source_sha256": "e75a190aa4477771e02f03756a3106825dca0ad6e96fc2c787e072d4f176add3"
+    },
+    {
+      "path": "easton-k.json",
+      "sha256": "d7d652cb6a8f73f8fe8f8a37f7971d5b574ff90b1d47040236a2544392c1022b",
+      "bytes": 92213,
+      "source_sha256": "1e2bb7039bbb98abd415c5e84ba97d36345d8ccc67736e16f570e7dfcf94ecaf"
+    },
+    {
+      "path": "easton-l.json",
+      "sha256": "1946436f6f662ea29fbfcb35f35326bc1813218e230a660cae96e5643a56045d",
+      "bytes": 159184,
+      "source_sha256": "34d1bd87fd913b9a2151552941e7ae4145e769f81058e836e271164232943cf3"
+    },
+    {
+      "path": "easton-m.json",
+      "sha256": "4bd5992d3af27b2f5826455c83889c56abe37152cd017cc3a67eb5ce319e71bd",
+      "bytes": 381974,
+      "source_sha256": "019003b40d7b79e480e95082d4f8fe98f2d0ecde2a9d64442751183d94e93178"
+    },
+    {
+      "path": "easton-n.json",
+      "sha256": "7cca3af26206dabaad35000845b9b705742213537a184658685fd6d65f297ac4",
+      "bytes": 164599,
+      "source_sha256": "a270240e163643e995766f61db23eeebd4a610683b06a9dc8e9e0d67be952112"
+    },
+    {
+      "path": "easton-o.json",
+      "sha256": "5afb24f4f55cf5b4cd9e059fb41d029dd813aaa4bed9a24ac0ed912b866186fe",
+      "bytes": 76179,
+      "source_sha256": "c6965e9fa23e7c837959f15fbc862530a45a8c004afea0d0889c243b7ec71806"
+    },
+    {
+      "path": "easton-p.json",
+      "sha256": "726e89c5a33aec4afdb22bfa8d9049f7213cb4826c5f79e01aa9a042acde7e20",
+      "bytes": 316295,
+      "source_sha256": "66ac3340e5c95d41c75f75a16092cbe067c6596840ab893bee419fc9fc31941c"
+    },
+    {
+      "path": "easton-q.json",
+      "sha256": "301a8cd4124863c0099563ad7f59261ece9d6e28b5cd333eab84e6dc24c80b68",
+      "bytes": 13697,
+      "source_sha256": "5e7cc94712ee1c3aacbb3665ac34f9b386b807b44fe365326a96715728c78060"
+    },
+    {
+      "path": "easton-r.json",
+      "sha256": "f87b01723eea526a74e523fcb01ab4466c13f89fadde4c48184de4288dce149e",
+      "bytes": 165722,
+      "source_sha256": "4b3a8d593bbe7869f4124b5e23f9bfabca7d877262aa7dcc826f1f815d1a1177"
+    },
+    {
+      "path": "easton-s.json",
+      "sha256": "7b14270734c59f789079e11f25ea75513986c38eaf89657dda768f1691c14d82",
+      "bytes": 471027,
+      "source_sha256": "a6bba6315bf9f0336cb0fd262de8bbd0b9d9e31451bfbebe57d5c1237b759763"
+    },
+    {
+      "path": "easton-t.json",
+      "sha256": "449fa6fa4c268df3cea391d4abe01e1ededc0f01ce3f8ca23d39b78044228003",
+      "bytes": 244170,
+      "source_sha256": "5004c239df6e6f365cc87280ccecdb9727d50c093d0db9dbdd73ffaa635e52f6"
+    },
+    {
+      "path": "easton-u.json",
+      "sha256": "a211a47e808819ab69c296f92685192f85e1ea6eb1b1b443de5aaf46892c32dd",
+      "bytes": 27747,
+      "source_sha256": "3b5a7a3f6a0eece81a69220d3b63d0aebea9e2b3990152be797bef9b01f1486e"
+    },
+    {
+      "path": "easton-v.json",
+      "sha256": "30ea716e1f4363c4e10080c42fcf53be3b970f100072961cf53674edb5728055",
+      "bytes": 27055,
+      "source_sha256": "99c8bb186914a0fc6ece7f04836bca02b8c261ce0aaf321467917b138b4f37d6"
+    },
+    {
+      "path": "easton-w.json",
+      "sha256": "b000318f299a0f9c09acad46417197421e86dcb19b578c029744275e59863d20",
+      "bytes": 89017,
+      "source_sha256": "358850bdc0ed6874b53d514768b4eeef4cd89a4521852208e0aad02851596273"
+    },
+    {
+      "path": "easton-x.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "bytes": 2,
+      "source_sha256": null
+    },
+    {
+      "path": "easton-y.json",
+      "sha256": "c086bebd91a855f2621582db408cd87365b3b987d2ed01b79de16ebcb3e4bad0",
+      "bytes": 6199,
+      "source_sha256": "326187c93d050796b13ed9a24853a3981f0353d5aa05b50e91f257efbb1071bd"
+    },
+    {
+      "path": "easton-z.json",
+      "sha256": "a79cd2a2e954e6c6dea1e010e78cf8bb9d85c354099f302576f74ab5214edb03",
+      "bytes": 116425,
+      "source_sha256": "1369b744801ce6ca957f2a542f8f747ba0966616f2fb682a7264a0a47c08f50d"
+    },
+    {
+      "path": "smith-a.json",
+      "sha256": "b451385dd74f53eb5bcc4104a11a0aeb75eb4c753d46ca4e82237e8a75206191",
+      "bytes": 460974,
+      "source_sha256": "188581289a95c8886d5f4f77acb737dc54e6ddb9138a41947402863d30eba457"
+    },
+    {
+      "path": "smith-b.json",
+      "sha256": "c8da663b94793f4296dc72daebc316c01054053a24dcb74645c88c1574d7f830",
+      "bytes": 264692,
+      "source_sha256": "4a80089ae45e0adb06573b7d0a23942201b20de767099d7ab215ab38f94148ee"
+    },
+    {
+      "path": "smith-c.json",
+      "sha256": "670c9a270e429e7ec3dbe5f611103388307d926977c901cdb1ce4b42aec82f19",
+      "bytes": 260535,
+      "source_sha256": "9468a8faa8cf08086948719f990c3f730371e9b8a4a3b34d377e2988dcd6be0f"
+    },
+    {
+      "path": "smith-d.json",
+      "sha256": "84d805e8dc0af3f1c841122050036074a7aee855896c876a096c4a85a5544756",
+      "bytes": 116204,
+      "source_sha256": "d5b06c7ef58b37ee4309d8a464c12384db23a41947b16940ae7038252c218009"
+    },
+    {
+      "path": "smith-e.json",
+      "sha256": "aef78551d6a5fad455076803764531399f49e090e99d247b9a56d27ba898c617",
+      "bytes": 239742,
+      "source_sha256": "41e839270451daa2345173e86a91469b5bd6703e64be20a7a80c01ca0dcb78ad"
+    },
+    {
+      "path": "smith-f.json",
+      "sha256": "bf1c8ab3734217d4451167640c5ee0d49e93671001d00d753076098fe1d6a20e",
+      "bytes": 67767,
+      "source_sha256": "0f6553abee8f1cbd7805976a763f3940fe6418e3c2abf9176b2a0c479bdd60f1"
+    },
+    {
+      "path": "smith-g.json",
+      "sha256": "60553b096da361485cafdade455833bc8da5bde2c99be20681110fe8b208b704",
+      "bytes": 175884,
+      "source_sha256": "a50082f95f6f06ceab0bba88851fcdc1afaff984605e0ccedbb0d56afd97e959"
+    },
+    {
+      "path": "smith-h.json",
+      "sha256": "aedf8112672fe9cee989357570a341573b18b3aa7428479afaf4decf7e1e5c5b",
+      "bytes": 284909,
+      "source_sha256": "243ed5d4949166e4502feb50fb1656604d39318799abca30c06e1d1c2d3393cf"
+    },
+    {
+      "path": "smith-i.json",
+      "sha256": "d5fed89b29df7ac6dbe0efd32529e8374d914ebea5f1a3f792c02a5f60366dca",
+      "bytes": 98762,
+      "source_sha256": "a8573f3cc72ff0ef9f78a8431ea9722b5b0e68bb0a9aff9246d4990dbf49dc4c"
+    },
+    {
+      "path": "smith-j.json",
+      "sha256": "fd37c21828b94c56b96806cc571d41352a127121b5b4197296211632bf29fafb",
+      "bytes": 294541,
+      "source_sha256": "c7719c4448085fc0387487331114e11d1946f47a4b680ef87e16056bd2d24205"
+    },
+    {
+      "path": "smith-k.json",
+      "sha256": "8807ab6783541f8c1572bf6388ac238dd0dc8146a0b7846a1ed1df819ff1c22f",
+      "bytes": 74680,
+      "source_sha256": "bf4512f5e82510efb5ded3f6c5d6e2eaa0aaa1b920e8d379f606010533317ed7"
+    },
+    {
+      "path": "smith-l.json",
+      "sha256": "b568954916644d5700661d17c1bc4eccccec194dd5c78ce94fd498c4c554e3c3",
+      "bytes": 146357,
+      "source_sha256": "20424b7a08a549434b006b952b52033e673f44b25d874b21437bfee719e058a5"
+    },
+    {
+      "path": "smith-m.json",
+      "sha256": "3f34fb750138a5aba001c5f84e021bdcc1941193075ddef4de92263a74d7e55d",
+      "bytes": 351366,
+      "source_sha256": "fce083b77445fdc71eb633c3bc04c9cfb39c449a2433af77d3cdc9b8212f9b73"
+    },
+    {
+      "path": "smith-n.json",
+      "sha256": "50bd66c97193a6e897a01e7ad8d92db698a1d764dff3481f662010797035752f",
+      "bytes": 157331,
+      "source_sha256": "7a14cf5600fd2554ab4903ba335f8c6b8111228bba7ac57a4adedd64e7740264"
+    },
+    {
+      "path": "smith-o.json",
+      "sha256": "5c6a8f780f2f8be8d363a31b2723ae98316a5252000f82b0c3b6d63e7fecdb97",
+      "bytes": 64527,
+      "source_sha256": "d867ab6ecf75547746e80595ecf55c299f0f1fc8a75ae6cedda6c48b04f26da9"
+    },
+    {
+      "path": "smith-p.json",
+      "sha256": "54becd260eb30f419441abc4ca2ebda90099f5aa08799ced571bcdee57c4db94",
+      "bytes": 314921,
+      "source_sha256": "6d9f2e4f0740439fa80692fa6210e746c56838233ee77bc4c0be1fa5b3e7b739"
+    },
+    {
+      "path": "smith-q.json",
+      "sha256": "49d997c4a026d27525e4f7ab55462f3d4cfa4031df56c5b3ae0d4e7c487f8a29",
+      "bytes": 8256,
+      "source_sha256": "f1f5b7b971e131873a782035e5bf1fb666643aa7546feab761fc42f3f6c1af35"
+    },
+    {
+      "path": "smith-r.json",
+      "sha256": "7059af832426590489ced43361d5596f871dddc01b925764d289da36f7ff483c",
+      "bytes": 120343,
+      "source_sha256": "2f16c28a2c3ea43db430899ab6f340700857c4090e4679228c0238a71c559df6"
+    },
+    {
+      "path": "smith-s.json",
+      "sha256": "c42605c28425c65d9aaac7719e01bf551b216d3bdf1e05143b676d1f493c9475",
+      "bytes": 499906,
+      "source_sha256": "7a026e5cb63645671a8de8adc2cd5e3533c7f011bada459c5d8d477e302646b6"
+    },
+    {
+      "path": "smith-t.json",
+      "sha256": "2f68e07ffec140f6bd56189bb7572caaa87f1498762bd70426888cfe6c5bcca0",
+      "bytes": 256727,
+      "source_sha256": "34adde4e5470c59fd3e85f5ffe1b9474f5248ede5cd9a0bd7148cb5ecc64d070"
+    },
+    {
+      "path": "smith-u.json",
+      "sha256": "eeaf9cde8554afce57bd9492728be8b39b3174007702269bd573302f3d759536",
+      "bytes": 37951,
+      "source_sha256": "8a6b141cf4aab96d3f05aaa0918cefd895f18343cc8d19a52ef3ad3997953e24"
+    },
+    {
+      "path": "smith-v.json",
+      "sha256": "ba7cd3cc74e06e21680888105a5a2f7269a70fab4902ef5f03931e7dd6706b17",
+      "bytes": 25273,
+      "source_sha256": "91ce048d7cb1421ba160cfc10ced5d6ec31bc315d3d8d3ecfdcafe53badc1a31"
+    },
+    {
+      "path": "smith-w.json",
+      "sha256": "f3c4e8ae2111ecb34911398d0588100669d7ea318aa689876d0bf96daa6dc37e",
+      "bytes": 74753,
+      "source_sha256": "407118c2bc810a4cd5b171b897a538df5c64855c2feb1bb2209f17a84a92b625"
+    },
+    {
+      "path": "smith-x.json",
+      "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+      "bytes": 2,
+      "source_sha256": null
+    },
+    {
+      "path": "smith-y.json",
+      "sha256": "76e04b694f3655b66793311f860440de42dea754be831d07e0541e8393132442",
+      "bytes": 2640,
+      "source_sha256": "6e79bfbfb1d9725dab184d2c5b0012adcccaec94e873b9df714c61f62ac1be25"
+    },
+    {
+      "path": "smith-z.json",
+      "sha256": "db11da8a2cd79d3d59a16af31a1672a385b260c4c8a0ffeb9df62223f99ab56a",
+      "bytes": 116615,
+      "source_sha256": "6cc1f0c09d83edb3f44494c1594c8df140342a92aa848dbf67c122ff23c525e8"
+    }
+  ]
+}
