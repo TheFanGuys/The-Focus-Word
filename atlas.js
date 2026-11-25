@@ -16,7 +16,7 @@ function renderList(){const q=search.value.trim().toLowerCase();list.replaceChil
 function select(place,fly){showDetail(place);if(map&&fly)map.flyTo({center:[place.lon,place.lat],zoom:Math.max(map.getZoom(),place.name==='Mount Sinai'?8:10),pitch:65,bearing:-15,essential:true})}
 try{
  const response=await fetch('data/atlas-places.json');if(!response.ok)throw Error('Place data unavailable');places=(await response.json()).places;selected=places.find(p=>p.name==='Jerusalem')||places[0];search.addEventListener('input',renderList);showDetail(selected);
- if(!window.maplibregl||!maplibregl.supported())throw Error('This browser cannot display 3D WebGL terrain.');
+ if(!window.maplibregl)throw Error('Map engine unavailable.');
  map=new maplibregl.Map({container:'terrain-map',center:[35.2,31.6],zoom:7.2,pitch:55,bearing:-12,maxPitch:80,minZoom:4,maxZoom:14,attributionControl:false,style:{version:8,sources:{satellite:{type:'raster',tiles:['https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg'],tileSize:256,maxzoom:14,attribution:'EOxCloudless by EOX IT Services GmbH (modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0'},elevation:{type:'raster-dem',url:'https://tiles.mapterhorn.com/tilejson.json',encoding:'terrarium'}},layers:[{id:'satellite',type:'raster',source:'satellite'}],terrain:{source:'elevation',exaggeration:1.3}}});
  map.addControl(new maplibregl.NavigationControl({visualizePitch:true}), 'top-right');map.addControl(new maplibregl.ScaleControl({maxWidth:100,unit:'metric'}));
  map.on('load',()=>{status.textContent='Satellite terrain · drag to move · pinch to zoom · two fingers to tilt';});
