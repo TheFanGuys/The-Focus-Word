@@ -1,0 +1,6070 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
+<title>Scripture Atlas — Bible Wall</title>
+<style>
+  html, body { margin:0; padding:0; height:100%; background:#05040a; overflow:hidden; }
+  #root { width:100%; height:100vh; }
+  #msg { color:#cbb88a; font-family:-apple-system,Segoe UI,sans-serif; text-align:center;
+         padding:40px 24px; font-size:15px; line-height:1.5; }
+  * { -webkit-tap-highlight-color: transparent; }
+  #backBtn {
+    position: fixed; top: calc(env(safe-area-inset-top, 0px) + 12px); left: 14px; z-index: 9999;
+    width: 42px; height: 42px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    background: rgba(10,8,18,0.55); border: 1px solid rgba(212,184,120,0.55);
+    color: #f0dca2; font-size: 26px; line-height: 1; text-decoration: none;
+    backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.5);
+  }
+  #backBtn:active { background: rgba(30,24,46,0.8); }
+</style>
+</head>
+<body>
+<div id="root"><div id="msg">Loading the Wall\u2026</div></div>
+<a id="backBtn" href="index.html" aria-label="Back to Scripture Atlas">&#8249;</a><a href="wall-collection.html" style="position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 15px);z-index:9999;color:#f0dca2;background:#0a0818cc;padding:10px;border:1px solid #d4b87888;border-radius:6px;font:12px system-ui;text-decoration:none">My Wall collection</a>
+<div id="verTag" style="position:fixed;left:6px;bottom:5px;z-index:99999;font:600 10px system-ui;color:rgba(255,215,140,.55);letter-spacing:.5px;pointer-events:none">KJV · Wall</div>
+<script crossorigin src="vendor/react.production.min.js"></script>
+<script crossorigin src="vendor/react-dom.production.min.js"></script>
+<script>
+  function showErr(t){ var r=document.getElementById("root"); if(r) r.innerHTML='<div id="msg">'+t+'</div>'; }
+  window.addEventListener("error", function(e){ showErr("Something went wrong loading the Wall:<br><br>"+(e.message||e)); });
+  if(!window.React || !window.ReactDOM){ showErr("Couldn\u2019t load the Wall. Refresh or complete the offline download."); }
+  (function(){ var b=document.getElementById("backBtn");
+    if(window.self !== window.top){ if(b) b.style.display="none"; return; }
+    if(b) b.addEventListener("click", function(ev){ if(history.length>1){ ev.preventDefault(); history.back(); } }); })();
+</script>
+<script>
+const {
+  useState,
+  useRef,
+  useEffect,
+  useCallback
+} = React;
+
+/*
+  FocusWord Bible Wall — v2 (Architectural Wall)
+  ----------------------------------------------
+  This is ONE continuous wall, not separate cards. The whole surface is angled
+  in 3D and recedes to a vanishing point on the right. Books are mounted on it
+  in two rows: Old Testament on top, New Testament on the bottom.
+
+  Source of truth = the BIBLE_BOOKS list below (all 66 books). In a real project
+  this data would live in bibleBooks.json. Plaques are generated dynamically by
+  mapping over the array, never hardcoded one by one.
+
+  Controls: scroll wheel / swipe up-down / arrow keys to glide along the wall.
+  The whole wall slides; the focused column lights up and grows slightly but
+  stays mounted on the wall. Tap any plaque to glide to it.
+
+  Performance: only the wall's horizontal slide is animated each frame, written
+  straight to the DOM through a ref via requestAnimationFrame. React re-renders
+  only when the focused column changes.
+*/
+
+const BIBLE_BOOKS = [{
+  number: 1,
+  name: "Genesis",
+  chapters: 50,
+  memoryWord: "Beginnings",
+  testament: "OT",
+  category: "Law",
+  summary: "God creates the world and calls a family to bless all nations."
+}, {
+  number: 2,
+  name: "Exodus",
+  chapters: 40,
+  memoryWord: "Deliverance",
+  testament: "OT",
+  category: "Law",
+  summary: "God rescues Israel from Egypt and dwells among His people."
+}, {
+  number: 3,
+  name: "Leviticus",
+  chapters: 27,
+  memoryWord: "Holiness",
+  testament: "OT",
+  category: "Law",
+  summary: "Laws and offerings that teach Israel how to approach a holy God."
+}, {
+  number: 4,
+  name: "Numbers",
+  chapters: 36,
+  memoryWord: "Wandering",
+  testament: "OT",
+  category: "Law",
+  summary: "Israel journeys through the wilderness toward the promised land."
+}, {
+  number: 5,
+  name: "Deuteronomy",
+  chapters: 34,
+  memoryWord: "Obedience",
+  testament: "OT",
+  category: "Law",
+  summary: "Moses calls the new generation to remember and obey the covenant."
+}, {
+  number: 6,
+  name: "Joshua",
+  chapters: 24,
+  memoryWord: "Conquest",
+  testament: "OT",
+  category: "History",
+  summary: "Israel enters and takes possession of the promised land."
+}, {
+  number: 7,
+  name: "Judges",
+  chapters: 21,
+  memoryWord: "Cycles",
+  testament: "OT",
+  category: "History",
+  summary: "Israel repeats a cycle of sin, oppression, rescue, and rest."
+}, {
+  number: 8,
+  name: "Ruth",
+  chapters: 4,
+  memoryWord: "Redemption",
+  testament: "OT",
+  category: "History",
+  summary: "Loyalty and a kinsman-redeemer in the line leading to David."
+}, {
+  number: 9,
+  name: "1 Samuel",
+  chapters: 31,
+  memoryWord: "Kingship",
+  testament: "OT",
+  category: "History",
+  summary: "Israel asks for a king; Saul rises and David is anointed."
+}, {
+  number: 10,
+  name: "2 Samuel",
+  chapters: 24,
+  memoryWord: "David",
+  testament: "OT",
+  category: "History",
+  summary: "David's reign, his triumphs, his failures, and God's promise."
+}, {
+  number: 11,
+  name: "1 Kings",
+  chapters: 22,
+  memoryWord: "Division",
+  testament: "OT",
+  category: "History",
+  summary: "Solomon's temple, then the kingdom splits in two."
+}, {
+  number: 12,
+  name: "2 Kings",
+  chapters: 25,
+  memoryWord: "Exile",
+  testament: "OT",
+  category: "History",
+  summary: "Both kingdoms decline and fall into captivity."
+}, {
+  number: 13,
+  name: "1 Chronicles",
+  chapters: 29,
+  memoryWord: "Worship",
+  testament: "OT",
+  category: "History",
+  summary: "Israel's history retold with a focus on David and worship."
+}, {
+  number: 14,
+  name: "2 Chronicles",
+  chapters: 36,
+  memoryWord: "Temple",
+  testament: "OT",
+  category: "History",
+  summary: "The temple, the kings of Judah, and the call to seek God."
+}, {
+  number: 15,
+  name: "Ezra",
+  chapters: 10,
+  memoryWord: "Restoration",
+  testament: "OT",
+  category: "History",
+  summary: "Exiles return and rebuild the temple and their worship."
+}, {
+  number: 16,
+  name: "Nehemiah",
+  chapters: 13,
+  memoryWord: "Rebuilding",
+  testament: "OT",
+  category: "History",
+  summary: "The walls of Jerusalem and the people's faith are rebuilt."
+}, {
+  number: 17,
+  name: "Esther",
+  chapters: 10,
+  memoryWord: "Providence",
+  testament: "OT",
+  category: "History",
+  summary: "God quietly protects His people through a courageous queen."
+}, {
+  number: 18,
+  name: "Job",
+  chapters: 42,
+  memoryWord: "Suffering",
+  testament: "OT",
+  category: "Wisdom",
+  summary: "A righteous man wrestles with suffering and meets God."
+}, {
+  number: 19,
+  name: "Psalms",
+  chapters: 150,
+  memoryWord: "Praise",
+  testament: "OT",
+  category: "Wisdom",
+  summary: "Songs and prayers for every season of the human heart."
+}, {
+  number: 20,
+  name: "Proverbs",
+  chapters: 31,
+  memoryWord: "Wisdom",
+  testament: "OT",
+  category: "Wisdom",
+  summary: "Practical wisdom for living well in the fear of the Lord."
+}, {
+  number: 21,
+  name: "Ecclesiastes",
+  chapters: 12,
+  memoryWord: "Meaning",
+  testament: "OT",
+  category: "Wisdom",
+  summary: "A search for meaning that ends in fearing God."
+}, {
+  number: 22,
+  name: "Song of Solomon",
+  chapters: 8,
+  memoryWord: "Love",
+  testament: "OT",
+  category: "Wisdom",
+  summary: "A poem celebrating love and devotion between two people."
+}, {
+  number: 23,
+  name: "Isaiah",
+  chapters: 66,
+  memoryWord: "Salvation",
+  testament: "OT",
+  category: "Major Prophets",
+  summary: "Judgment and a promised Servant who brings salvation."
+}, {
+  number: 24,
+  name: "Jeremiah",
+  chapters: 52,
+  memoryWord: "Judgment",
+  testament: "OT",
+  category: "Major Prophets",
+  summary: "A weeping prophet warns of judgment and a new covenant."
+}, {
+  number: 25,
+  name: "Lamentations",
+  chapters: 5,
+  memoryWord: "Grief",
+  testament: "OT",
+  category: "Major Prophets",
+  summary: "Mourning over Jerusalem, anchored by God's faithfulness."
+}, {
+  number: 26,
+  name: "Ezekiel",
+  chapters: 48,
+  memoryWord: "Glory",
+  testament: "OT",
+  category: "Major Prophets",
+  summary: "Visions of God's glory, judgment, and a coming restoration."
+}, {
+  number: 27,
+  name: "Daniel",
+  chapters: 12,
+  memoryWord: "Sovereignty",
+  testament: "OT",
+  category: "Major Prophets",
+  summary: "Faithfulness in exile under a God who rules all kingdoms."
+}, {
+  number: 28,
+  name: "Hosea",
+  chapters: 14,
+  memoryWord: "Faithfulness",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "God's relentless love for an unfaithful people."
+}, {
+  number: 29,
+  name: "Joel",
+  chapters: 3,
+  memoryWord: "Restoration",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "A call to repent and a promise of God's Spirit poured out."
+}, {
+  number: 30,
+  name: "Amos",
+  chapters: 9,
+  memoryWord: "Justice",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "God demands justice, not empty religion."
+}, {
+  number: 31,
+  name: "Obadiah",
+  chapters: 1,
+  memoryWord: "Pride",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "A warning against pride and the certainty of God's justice."
+}, {
+  number: 32,
+  name: "Jonah",
+  chapters: 4,
+  memoryWord: "Mercy",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "A reluctant prophet learns the breadth of God's mercy."
+}, {
+  number: 33,
+  name: "Micah",
+  chapters: 7,
+  memoryWord: "Justice",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "Do justice, love mercy, walk humbly with God."
+}, {
+  number: 34,
+  name: "Nahum",
+  chapters: 3,
+  memoryWord: "Reckoning",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "God's judgment falls on a violent, oppressive empire."
+}, {
+  number: 35,
+  name: "Habakkuk",
+  chapters: 3,
+  memoryWord: "Faith",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "Honest questions answered by trusting God's timing."
+}, {
+  number: 36,
+  name: "Zephaniah",
+  chapters: 3,
+  memoryWord: "The Day",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "The day of the Lord brings judgment and joyful renewal."
+}, {
+  number: 37,
+  name: "Haggai",
+  chapters: 2,
+  memoryWord: "Priorities",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "A call to rebuild the temple and put God first."
+}, {
+  number: 38,
+  name: "Zechariah",
+  chapters: 14,
+  memoryWord: "Hope",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "Visions of restoration pointing to a coming King."
+}, {
+  number: 39,
+  name: "Malachi",
+  chapters: 4,
+  memoryWord: "Return",
+  testament: "OT",
+  category: "Minor Prophets",
+  summary: "A final call to return to God before the Messenger comes."
+}, {
+  number: 40,
+  name: "Matthew",
+  chapters: 28,
+  memoryWord: "Kingdom",
+  testament: "NT",
+  category: "Gospels",
+  summary: "Jesus the promised King and the kingdom of heaven."
+}, {
+  number: 41,
+  name: "Mark",
+  chapters: 16,
+  memoryWord: "Servant",
+  testament: "NT",
+  category: "Gospels",
+  summary: "Jesus the suffering Servant who acts with power."
+}, {
+  number: 42,
+  name: "Luke",
+  chapters: 24,
+  memoryWord: "Salvation",
+  testament: "NT",
+  category: "Gospels",
+  summary: "Jesus the Savior for the lost, the poor, and the outsider."
+}, {
+  number: 43,
+  name: "John",
+  chapters: 21,
+  memoryWord: "Light",
+  testament: "NT",
+  category: "Gospels",
+  summary: "Jesus the Son of God; believe and have life in His name."
+}, {
+  number: 44,
+  name: "Acts",
+  chapters: 28,
+  memoryWord: "Witness",
+  testament: "NT",
+  category: "History",
+  summary: "The Spirit empowers the church to take the gospel everywhere."
+}, {
+  number: 45,
+  name: "Romans",
+  chapters: 16,
+  memoryWord: "Grace",
+  testament: "NT",
+  category: "Epistles",
+  summary: "The gospel of righteousness by faith for all people."
+}, {
+  number: 46,
+  name: "1 Corinthians",
+  chapters: 16,
+  memoryWord: "Unity",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Correcting a divided church to live in love and order."
+}, {
+  number: 47,
+  name: "2 Corinthians",
+  chapters: 13,
+  memoryWord: "Comfort",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Strength in weakness and the ministry of reconciliation."
+}, {
+  number: 48,
+  name: "Galatians",
+  chapters: 6,
+  memoryWord: "Freedom",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Freedom in Christ, not slavery to the law."
+}, {
+  number: 49,
+  name: "Ephesians",
+  chapters: 6,
+  memoryWord: "Church",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Who we are in Christ and how His church lives it out."
+}, {
+  number: 50,
+  name: "Philippians",
+  chapters: 4,
+  memoryWord: "Joy",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Joy and contentment in Christ in every circumstance."
+}, {
+  number: 51,
+  name: "Colossians",
+  chapters: 4,
+  memoryWord: "Supremacy",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Christ is supreme over all things and enough for us."
+}, {
+  number: 52,
+  name: "1 Thessalonians",
+  chapters: 5,
+  memoryWord: "Hope",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Encouragement to live faithfully awaiting Christ's return."
+}, {
+  number: 53,
+  name: "2 Thessalonians",
+  chapters: 3,
+  memoryWord: "Steadfast",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Stand firm and keep working until the Lord returns."
+}, {
+  number: 54,
+  name: "1 Timothy",
+  chapters: 6,
+  memoryWord: "Leadership",
+  testament: "NT",
+  category: "Epistles",
+  summary: "How to lead and order the household of God."
+}, {
+  number: 55,
+  name: "2 Timothy",
+  chapters: 4,
+  memoryWord: "Endurance",
+  testament: "NT",
+  category: "Epistles",
+  summary: "A charge to guard the gospel and finish the race."
+}, {
+  number: 56,
+  name: "Titus",
+  chapters: 3,
+  memoryWord: "Integrity",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Sound teaching that produces godly living."
+}, {
+  number: 57,
+  name: "Philemon",
+  chapters: 1,
+  memoryWord: "Forgiveness",
+  testament: "NT",
+  category: "Epistles",
+  summary: "A personal plea for grace and reconciliation."
+}, {
+  number: 58,
+  name: "Hebrews",
+  chapters: 13,
+  memoryWord: "Better",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Christ is better; hold fast your confidence in Him."
+}, {
+  number: 59,
+  name: "James",
+  chapters: 5,
+  memoryWord: "Works",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Real faith shows itself in how we live."
+}, {
+  number: 60,
+  name: "1 Peter",
+  chapters: 5,
+  memoryWord: "Suffering",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Hope and holiness for believers facing hardship."
+}, {
+  number: 61,
+  name: "2 Peter",
+  chapters: 3,
+  memoryWord: "Truth",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Grow in grace and beware of false teaching."
+}, {
+  number: 62,
+  name: "1 John",
+  chapters: 5,
+  memoryWord: "Love",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Assurance of life through love, truth, and obedience."
+}, {
+  number: 63,
+  name: "2 John",
+  chapters: 1,
+  memoryWord: "Walk",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Walk in truth and love; guard against deceivers."
+}, {
+  number: 64,
+  name: "3 John",
+  chapters: 1,
+  memoryWord: "Hospitality",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Support those who serve the truth faithfully."
+}, {
+  number: 65,
+  name: "Jude",
+  chapters: 1,
+  memoryWord: "Contend",
+  testament: "NT",
+  category: "Epistles",
+  summary: "Contend for the faith against those who distort it."
+}, {
+  number: 66,
+  name: "Revelation",
+  chapters: 22,
+  memoryWord: "Victory",
+  testament: "NT",
+  category: "Prophecy",
+  summary: "Jesus wins; God makes all things new forever."
+}];
+
+// ---- tuning knobs (safe to tweak) --------------------------------------
+const COL_W = 348; // width of one column slot (px) — bigger now that it's one row
+const ROW_H = 410; // height of one plaque (px) — fills the full wall, top to bottom
+const ROW_GAP = 30; // (legacy) spacing used for molding/rail offsets
+const WALL_ANGLE = 22; // degrees the whole wall is rotated away — gentler so books read flat
+const PERSPECTIVE = 1150; // larger = flatter, less skew on the front plaques
+const FOCUS_INSET = 1.4; // how many columns of "already passed" books stay visible at front
+const DRAG_SENS = 0.018; // how directly the wall follows your finger while dragging
+const WHEEL_IMPULSE = 0.00075; // how much a mouse-wheel notch adds to the glide
+const FRICTION = 0.948; // glide decay per frame (closer to 1 = longer glide)
+const MAX_VEL = 0.85; // top speed cap (books per frame)
+const SNAP = 0.18; // how firmly it settles onto the nearest book
+const STOP_VEL = 0.022; // below this speed, it eases to a rest and snaps
+const LOAD_WINDOW = 7; // how many plaques each side of focus load their image up front
+// ------------------------------------------------------------------------
+
+const OT = BIBLE_BOOKS.filter(b => b.testament === "OT"); // 39
+const NT = BIBLE_BOOKS.filter(b => b.testament === "NT"); // 27
+const ALL = BIBLE_BOOKS; // all 66 in order, one row
+const NT_START = OT.length; // column where Matthew begins (39)
+const COLS = ALL.length; // 66
+const WALL_W = COLS * COL_W;
+const WALL_H = ROW_H; // single row now
+
+const accent = t => t === "OT" ? "#b07dff" : "#48b4ff";
+
+// Atmospheric hue per book category — drives the room's mood as you travel
+const categoryColor = cat => ({
+  "Law": "#d9a441",
+  "History": "#3fb6a8",
+  "Wisdom": "#5fc06b",
+  "Major Prophets": "#9b6cff",
+  "Minor Prophets": "#7a78ff",
+  "Gospels": "#f2c14e",
+  "Epistles": "#4a9bff",
+  "Prophecy": "#e0556b"
+})[cat] || "#8a7dff";
+
+// A unique engraved symbol for every book of the Bible
+// ---- Artwork system -----------------------------------------------------
+// Final images live in the /images folder, named  NN-slug.webp
+//   01-genesis.webp · 02-exodus.webp · 09-1-samuel.webp ·
+//   22-song-of-solomon.webp · 66-revelation.webp
+// Drop the files in and each card picks them up automatically — no code edits.
+const ART_BASE = "images/wall/placards/"; // path relative to index.html (GitHub Pages)
+const ART_EXT = "webp"; // images saved from Midjourney as JPG
+// While a card's image is missing, fall back to the approved illustrated scene.
+// Set this to false to fall back to a plain category-tinted panel instead.
+const USE_SCENE_FALLBACK = true;
+// Midjourney art is scene-only (cinematic poster, no text). The wall draws the gold
+// nameplate with the book name on every card — identical shape and perfect spelling.
+const IMAGE_HAS_OWN_TITLE = false;
+const slug = name => name.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/(^-|-$)/g, "");
+const artworkSrc = book => `${ART_BASE}${slug(book.name)}.${ART_EXT}`;
+
+// Try several likely filenames so the image loads regardless of how it was saved
+// (lowercase, Capitalized, spaces, .jpg/.jpeg/.png). First one that exists wins.
+function candidateSrcs(book) { return [`images/wall/placards/${slug(book.name)}.webp`]; }
+
+function ArtImg({
+  book,
+  onLoaded,
+  fade = true
+}) {
+  const cands = candidateSrcs(book);
+  const [i, setI] = useState(0);
+  const [ok, setOk] = useState(false);
+  if (i >= cands.length) return null; // all failed -> the scene behind it stays visible
+  return /*#__PURE__*/React.createElement("img", {
+    src: cands[i],
+    alt: book.name,
+    loading: "lazy",
+    decoding: "async",
+    onLoad: () => {
+      RESOLVED[book.number] = cands[i];
+      setOk(true);
+      if (onLoaded) onLoaded();
+    },
+    onError: () => {
+      setOk(false);
+      setI(i + 1);
+    },
+    style: {
+      position: "absolute",
+      inset: 0,
+      width: "100%",
+      height: "100%",
+      objectFit: "cover",
+      opacity: ok ? 1 : 0,
+      transition: fade ? "opacity 0.45s ease" : "none"
+    }
+  });
+}
+// -------------------------------------------------------------------------
+
+// Brief "the plaque turns to face you" moment, played right before the book card opens
+function FlattenFx({
+  book
+}) {
+  const [on, setOn] = useState(false);
+  useEffect(() => {
+    const r = requestAnimationFrame(() => setOn(true));
+    return () => cancelAnimationFrame(r);
+  }, []);
+  const src = RESOLVED[book.number] || candidateSrcs(book)[0];
+  const cat = categoryColor(book.category);
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "fixed",
+      inset: 0,
+      zIndex: 55,
+      pointerEvents: "none",
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      perspective: "1100px",
+      background: on ? "rgba(3,3,12,0.6)" : "rgba(3,3,12,0)",
+      transition: "background 0.28s ease"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "relative",
+      width: "min(70vw, 300px)",
+      aspectRatio: "6 / 7",
+      borderRadius: 6,
+      overflow: "hidden",
+      border: "1px solid rgba(214,184,112,0.85)",
+      background: `linear-gradient(160deg, ${cat}40, #0a0b14 72%)`,
+      boxShadow: `0 18px 60px -10px #000, 0 0 42px -6px ${cat}`,
+      transformOrigin: "center center",
+      transform: on ? "rotateY(0deg) scale(1)" : "rotateY(-38deg) scale(0.86)",
+      opacity: on ? 1 : 0,
+      transition: "transform 0.32s cubic-bezier(.2,.7,.2,1), opacity 0.2s ease"
+    }
+  }, /*#__PURE__*/React.createElement("img", {
+    src: src,
+    alt: book.name,
+    style: {
+      width: "100%",
+      height: "100%",
+      objectFit: "cover"
+    }
+  })));
+}
+const STARS = /*#__PURE__*/React.createElement("g", {
+  fill: "#fdf3c8"
+}, /*#__PURE__*/React.createElement("circle", {
+  cx: "10",
+  cy: "14",
+  r: "1"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "22",
+  cy: "8",
+  r: "0.7"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "34",
+  cy: "18",
+  r: "1.1"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "48",
+  cy: "9",
+  r: "0.8"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "62",
+  cy: "15",
+  r: "1"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "74",
+  cy: "8",
+  r: "0.7"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "86",
+  cy: "19",
+  r: "1.1"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "92",
+  cy: "33",
+  r: "0.8"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "16",
+  cy: "31",
+  r: "0.7"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "68",
+  cy: "27",
+  r: "0.9"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "40",
+  cy: "29",
+  r: "0.7"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "56",
+  cy: "24",
+  r: "0.8"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "30",
+  cy: "40",
+  r: "0.6"
+}), /*#__PURE__*/React.createElement("circle", {
+  cx: "80",
+  cy: "42",
+  r: "0.7"
+}));
+
+// Each book rendered as a small illustrated scene (sky + landscape + gilded subject)
+function BookScene({
+  number,
+  focused
+}) {
+  const gold = `url(#${focused ? "fwGoldBright" : "fwGold"})`;
+  const dk = "#0b0a12",
+    mid = "#191428",
+    ink = "#06050d";
+  let sky = "skyDeep",
+    s = null;
+  switch (number) {
+    case 1:
+      sky = "skyHoly";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("ellipse", {
+        cx: "50",
+        cy: "54",
+        rx: "36",
+        ry: "34",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 82 Q50 72 100 82 V116 H0 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "46",
+        y: "50",
+        width: "8",
+        height: "40",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "42",
+        r: "22",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 64 L40 54 M50 60 L60 50",
+        stroke: ink,
+        strokeWidth: "2"
+      }));
+      break;
+    case 2:
+      sky = "skyDawn";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+        d: "M0 26 C30 52 30 92 8 116 L0 116 Z",
+        fill: "url(#water)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M100 26 C70 52 70 92 92 116 L100 116 Z",
+        fill: "url(#water)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "40",
+        y: "34",
+        width: "20",
+        height: "82",
+        fill: "url(#glowWarm)",
+        opacity: "0.8"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M6 40 q12 6 16 18 M94 40 q-12 6 -16 18",
+        stroke: "#bfe6ee",
+        strokeWidth: "1.4",
+        fill: "none",
+        opacity: "0.7"
+      }));
+      break;
+    case 3:
+      sky = "skyDesert";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "84",
+        width: "100",
+        height: "32",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "50",
+        cy: "30",
+        rx: "15",
+        ry: "9",
+        fill: "#cfcad8",
+        opacity: "0.45"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "46",
+        r: "16",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M30 60 L50 46 L70 60 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "34",
+        y: "60",
+        width: "32",
+        height: "24",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "46",
+        y: "68",
+        width: "8",
+        height: "16",
+        fill: ink
+      }));
+      break;
+    case 4:
+      sky = "skyDesert";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "74",
+        cy: "28",
+        r: "11",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "74",
+        cy: "28",
+        r: "6",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 96 Q30 80 60 90 T100 86 V116 H0 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 104 Q40 92 100 100 V116 H0 Z",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("g", {
+        fill: ink
+      }, /*#__PURE__*/React.createElement("path", {
+        d: "M40 92 l2 -7 2 7 z"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M48 93 l2 -7 2 7 z"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M56 94 l2 -7 2 7 z"
+      })));
+      break;
+    case 5:
+      sky = "skyDawn";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "40",
+        r: "18",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 116 L40 56 L60 56 L100 116 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M44 40 a4 4 0 0 1 5 0 V58 H44 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M51 40 a4 4 0 0 1 5 0 V58 H51 Z",
+        fill: gold
+      }));
+      break;
+    case 6:
+      sky = "skyStorm";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "22",
+        cy: "30",
+        r: "13",
+        fill: "url(#glowGold)",
+        opacity: "0.8"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M22 30 L60 50 M22 30 L62 40 M22 30 L58 62",
+        stroke: gold,
+        strokeWidth: "1.6",
+        opacity: "0.7"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M18 86 Q50 60 82 86 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M30 80 L34 70 L40 78 L46 68 L52 78 L58 70 L62 80",
+        stroke: dk,
+        strokeWidth: "3",
+        fill: "none"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "86",
+        width: "100",
+        height: "30",
+        fill: dk
+      }));
+      break;
+    case 7:
+      sky = "skyStorm";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "76",
+        cy: "26",
+        r: "8",
+        fill: "#cdd6e0",
+        opacity: "0.5"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 84 Q50 74 100 84 V116 H0 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 30 L53 36 L51 78 L49 78 L47 36 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "40",
+        y: "44",
+        width: "20",
+        height: "3",
+        fill: gold
+      }));
+      break;
+    case 8:
+      sky = "skyGold";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "40",
+        r: "16",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "86",
+        width: "100",
+        height: "30",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("g", {
+        stroke: gold,
+        strokeWidth: "2.4"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "20",
+        y1: "100",
+        x2: "20",
+        y2: "78"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "30",
+        y1: "102",
+        x2: "30",
+        y2: "76"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "40",
+        y1: "100",
+        x2: "40",
+        y2: "78"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "62",
+        y1: "102",
+        x2: "62",
+        y2: "76"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "72",
+        y1: "100",
+        x2: "72",
+        y2: "78"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "82",
+        y1: "100",
+        x2: "82",
+        y2: "80"
+      })));
+      break;
+    case 9:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("path", {
+        d: "M14 24 C26 20 40 24 44 34 C36 40 22 38 16 32 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "42",
+        y: "34",
+        width: "3",
+        height: "36",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M44 92 a14 14 0 0 1 28 0 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "58",
+        cy: "66",
+        r: "7",
+        fill: ink
+      }));
+      break;
+    case 10:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M10 92 V84 h6 v8 M22 92 V80 h6 v12 M78 92 V82 h6 v10 M88 92 V86 h6 v6",
+        stroke: mid,
+        strokeWidth: "4"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "50",
+        r: "18",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M34 60 L34 44 L42 51 L50 38 L58 51 L66 44 L66 60 Z",
+        fill: gold
+      }));
+      break;
+    case 11:
+      sky = "skyHoly";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M26 44 L50 30 L74 44 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("g", {
+        fill: gold
+      }, /*#__PURE__*/React.createElement("rect", {
+        x: "30",
+        y: "44",
+        width: "5",
+        height: "42"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "47",
+        y: "44",
+        width: "6",
+        height: "42"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "65",
+        y: "44",
+        width: "5",
+        height: "42"
+      })), /*#__PURE__*/React.createElement("rect", {
+        x: "24",
+        y: "86",
+        width: "52",
+        height: "6",
+        fill: gold
+      }));
+      break;
+    case 12:
+      sky = "skyStorm";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "90",
+        width: "100",
+        height: "26",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M22 90 V50 L30 44 L38 50 V70 L34 66 V90 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M62 90 V70 L66 64 V46 L74 52 V90 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M48 38 L46 56 L52 50 L50 70",
+        stroke: gold,
+        strokeWidth: "2",
+        fill: "none",
+        opacity: "0.7"
+      }));
+      break;
+    case 13:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("rect", {
+        x: "16",
+        y: "34",
+        width: "68",
+        height: "14",
+        rx: "6",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "16",
+        y: "76",
+        width: "68",
+        height: "14",
+        rx: "6",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "22",
+        y: "48",
+        width: "56",
+        height: "28",
+        fill: "#efe6c8"
+      }), /*#__PURE__*/React.createElement("g", {
+        stroke: "#7a6a44",
+        strokeWidth: "2"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "30",
+        y1: "56",
+        x2: "70",
+        y2: "56"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "30",
+        y1: "62",
+        x2: "62",
+        y2: "62"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "30",
+        y1: "68",
+        x2: "66",
+        y2: "68"
+      })));
+      break;
+    case 14:
+      sky = "skyGold";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "90",
+        width: "100",
+        height: "26",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M28 64 a22 12 0 0 1 44 0 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "48",
+        y: "40",
+        width: "4",
+        height: "14",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "26",
+        y: "64",
+        width: "48",
+        height: "26",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "44",
+        y: "74",
+        width: "12",
+        height: "16",
+        fill: ink
+      }));
+      break;
+    case 15:
+      sky = "skyDawn";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "68",
+        cy: "36",
+        r: "14",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("g", {
+        stroke: gold,
+        strokeWidth: "3"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "24",
+        y1: "92",
+        x2: "24",
+        y2: "50"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "44",
+        y1: "92",
+        x2: "44",
+        y2: "46"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "24",
+        y1: "58",
+        x2: "44",
+        y2: "54"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "24",
+        y1: "70",
+        x2: "44",
+        y2: "66"
+      })), /*#__PURE__*/React.createElement("rect", {
+        x: "56",
+        y: "62",
+        width: "22",
+        height: "26",
+        fill: gold
+      }));
+      break;
+    case 16:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "88",
+        width: "100",
+        height: "28",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("g", {
+        fill: mid
+      }, /*#__PURE__*/React.createElement("rect", {
+        x: "16",
+        y: "64",
+        width: "14",
+        height: "10"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "32",
+        y: "64",
+        width: "14",
+        height: "10"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "24",
+        y: "74",
+        width: "14",
+        height: "10"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "40",
+        y: "74",
+        width: "14",
+        height: "10"
+      })), /*#__PURE__*/React.createElement("circle", {
+        cx: "74",
+        cy: "64",
+        r: "9",
+        fill: "url(#fire)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "72",
+        y: "64",
+        width: "4",
+        height: "24",
+        fill: gold
+      }));
+      break;
+    case 17:
+      sky = "skyDusk";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("g", {
+        fill: mid
+      }, /*#__PURE__*/React.createElement("rect", {
+        x: "14",
+        y: "48",
+        width: "6",
+        height: "44"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "30",
+        y: "48",
+        width: "6",
+        height: "44"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "64",
+        y: "48",
+        width: "6",
+        height: "44"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "80",
+        y: "48",
+        width: "6",
+        height: "44"
+      })), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "50",
+        r: "16",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "42",
+        y1: "70",
+        x2: "56",
+        y2: "40",
+        stroke: gold,
+        strokeWidth: "3"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "57",
+        cy: "37",
+        r: "4",
+        fill: gold
+      }));
+      break;
+    case 18:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("circle", {
+        cx: "72",
+        cy: "22",
+        r: "3",
+        fill: "#fff7d8"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "72",
+        cy: "22",
+        r: "8",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 98 Q50 90 100 98 V116 H0 Z",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "46",
+        cy: "92",
+        r: "4",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M42 96 h8 v8 h-8 z",
+        fill: mid
+      }));
+      break;
+    case 19:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "52",
+        r: "22",
+        fill: "url(#glowGold)",
+        opacity: "0.7"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M34 86 C28 62 38 38 56 38",
+        stroke: gold,
+        strokeWidth: "5",
+        fill: "none"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "56",
+        y1: "38",
+        x2: "56",
+        y2: "86",
+        stroke: gold,
+        strokeWidth: "5"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "30",
+        y1: "86",
+        x2: "62",
+        y2: "86",
+        stroke: gold,
+        strokeWidth: "5"
+      }), /*#__PURE__*/React.createElement("g", {
+        stroke: gold,
+        strokeWidth: "2"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "40",
+        y1: "48",
+        x2: "40",
+        y2: "84"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "46",
+        y1: "44",
+        x2: "46",
+        y2: "86"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "51",
+        y1: "42",
+        x2: "51",
+        y2: "86"
+      })));
+      break;
+    case 20:
+      sky = "skyDusk";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "90",
+        width: "100",
+        height: "26",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "48",
+        r: "18",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "47",
+        y: "62",
+        width: "6",
+        height: "28",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M40 62 q10 -12 20 0 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "52",
+        r: "5",
+        fill: "#fff3c0"
+      }));
+      break;
+    case 21:
+      sky = "skyGold";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "70",
+        r: "14",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M40 40 H60 L50 56 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M40 88 H60 L50 72 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "38",
+        y: "38",
+        width: "24",
+        height: "3",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "38",
+        y: "86",
+        width: "24",
+        height: "3",
+        fill: gold
+      }));
+      break;
+    case 22:
+      sky = "skyDusk";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "52",
+        r: "20",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 70 C40 60 42 44 50 50 C58 44 60 60 50 70 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "70",
+        x2: "50",
+        y2: "90",
+        stroke: gold,
+        strokeWidth: "3"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 80 q-7 -2 -9 -8 M50 84 q7 -2 9 -8",
+        stroke: gold,
+        strokeWidth: "2",
+        fill: "none"
+      }));
+      break;
+    case 23:
+      sky = "skyHoly";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("ellipse", {
+        cx: "50",
+        cy: "50",
+        rx: "30",
+        ry: "28",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "44",
+        y: "74",
+        width: "12",
+        height: "16",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "48",
+        y: "40",
+        width: "4",
+        height: "38",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 56 C40 56 36 48 38 42 C46 44 50 50 50 56 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 50 C60 50 64 42 62 36 C54 38 50 44 50 50 Z",
+        fill: gold
+      }));
+      break;
+    case 24:
+      sky = "skyDusk";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "90",
+        width: "100",
+        height: "26",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "50",
+        cy: "90",
+        rx: "26",
+        ry: "5",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M40 54 C40 48 60 48 60 54 L58 84 C58 88 42 88 42 84 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "44",
+        y: "48",
+        width: "12",
+        height: "6",
+        fill: gold
+      }));
+      break;
+    case 25:
+      sky = "skyStorm";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "80",
+        width: "100",
+        height: "36",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("g", {
+        fill: mid
+      }, /*#__PURE__*/React.createElement("rect", {
+        x: "14",
+        y: "58",
+        width: "10",
+        height: "22"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "28",
+        y: "50",
+        width: "8",
+        height: "30"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "60",
+        y: "56",
+        width: "10",
+        height: "24"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "74",
+        y: "62",
+        width: "8",
+        height: "18"
+      })), /*#__PURE__*/React.createElement("path", {
+        d: "M50 36 C46 46 49 52 52 52 C50 44 50 40 50 36 Z",
+        fill: gold
+      }));
+      break;
+    case 26:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "50",
+        r: "24",
+        fill: "url(#glowGold)",
+        opacity: "0.6"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "50",
+        r: "20",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "3"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "50",
+        r: "9",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "3"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 30 V70 M30 50 H70 M36 36 L64 64 M64 36 L36 64",
+        stroke: gold,
+        strokeWidth: "1.5"
+      }));
+      break;
+    case 27:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("path", {
+        d: "M22 92 V58 a28 28 0 0 1 56 0 V92 Z",
+        fill: ink
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "44",
+        y: "20",
+        width: "12",
+        height: "40",
+        fill: "url(#glowWarm)",
+        opacity: "0.8"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "50",
+        cy: "78",
+        rx: "16",
+        ry: "10",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "66",
+        r: "10",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("g", {
+        fill: ink
+      }, /*#__PURE__*/React.createElement("circle", {
+        cx: "46",
+        cy: "64",
+        r: "1.4"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "54",
+        cy: "64",
+        r: "1.4"
+      })));
+      break;
+    case 28:
+      sky = "skyDusk";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+        d: "M0 96 Q30 84 50 92 T100 88 V116 H0 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "104",
+        width: "100",
+        height: "12",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "48",
+        r: "16",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 66 C38 56 41 40 50 47 C59 40 62 56 50 66 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 47 l-3 6 5 4 -4 7",
+        stroke: ink,
+        strokeWidth: "1.6",
+        fill: "none"
+      }));
+      break;
+    case 29:
+      sky = "skyStorm";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "76",
+        cy: "26",
+        r: "9",
+        fill: "url(#fire)",
+        opacity: "0.7"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("g", {
+        fill: ink
+      }, /*#__PURE__*/React.createElement("ellipse", {
+        cx: "20",
+        cy: "40",
+        rx: "3",
+        ry: "2"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "34",
+        cy: "34",
+        rx: "3",
+        ry: "2"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "46",
+        cy: "46",
+        rx: "3",
+        ry: "2"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "58",
+        cy: "38",
+        rx: "3",
+        ry: "2"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "30",
+        cy: "54",
+        rx: "3",
+        ry: "2"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "50",
+        cy: "60",
+        rx: "3",
+        ry: "2"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "66",
+        cy: "52",
+        rx: "3",
+        ry: "2"
+      })));
+      break;
+    case 30:
+      sky = "skyDawn";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "58",
+        y: "20",
+        width: "34",
+        height: "70",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "90",
+        width: "100",
+        height: "26",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "28",
+        y: "22",
+        width: "30",
+        height: "3",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "42",
+        y1: "25",
+        x2: "42",
+        y2: "70",
+        stroke: gold,
+        strokeWidth: "2"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M42 70 l-4 8 8 0 z",
+        fill: gold
+      }));
+      break;
+    case 31:
+      sky = "skyStorm";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+        d: "M0 116 L24 40 L40 70 L58 30 L78 80 L100 50 V116 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "52",
+        y: "22",
+        width: "12",
+        height: "14",
+        fill: ink
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 8 v10 M46 14 l4 4 4 -4",
+        stroke: gold,
+        strokeWidth: "2",
+        fill: "none"
+      }));
+      break;
+    case 32:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "0",
+        width: "100",
+        height: "64",
+        fill: "url(#skyNight)"
+      }), STARS, /*#__PURE__*/React.createElement("circle", {
+        cx: "78",
+        cy: "20",
+        r: "7",
+        fill: "#fff3c8"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "62",
+        width: "100",
+        height: "54",
+        fill: "url(#water)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M16 78 C30 58 64 58 80 78 C66 92 34 92 16 78 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M80 78 L94 68 L94 88 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "32",
+        cy: "72",
+        r: "1.8",
+        fill: ink
+      }));
+      break;
+    case 33:
+      sky = "skyDawn";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "72",
+        cy: "40",
+        r: "13",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 116 L40 60 L48 60 L100 116 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 110 Q50 96 100 104 V116 H0 Z",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("g", {
+        fill: gold
+      }, /*#__PURE__*/React.createElement("ellipse", {
+        cx: "24",
+        cy: "100",
+        rx: "3",
+        ry: "5"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "36",
+        cy: "92",
+        rx: "3",
+        ry: "5"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "48",
+        cy: "84",
+        rx: "2.6",
+        ry: "4.4"
+      })));
+      break;
+    case 34:
+      sky = "skyStorm";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "78",
+        cy: "24",
+        r: "12",
+        fill: "url(#fire)",
+        opacity: "0.7"
+      }), /*#__PURE__*/React.createElement("g", {
+        fill: mid
+      }, /*#__PURE__*/React.createElement("rect", {
+        x: "20",
+        y: "54",
+        width: "10",
+        height: "30"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "34",
+        y: "48",
+        width: "8",
+        height: "36"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "60",
+        y: "56",
+        width: "10",
+        height: "28"
+      })), /*#__PURE__*/React.createElement("path", {
+        d: "M0 84 q12 -6 22 0 t22 0 t22 0 t22 0 V116 H0 Z",
+        fill: "url(#water)"
+      }));
+      break;
+    case 35:
+      sky = "skyDawn";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "74",
+        cy: "34",
+        r: "14",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 116 L18 70 L40 70 L40 116 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "20",
+        y: "44",
+        width: "16",
+        height: "28",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M20 44 v-4 h3 v3 h3 v-3 h3 v3 h3 v-3 h3 v4 z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "28",
+        cy: "38",
+        r: "2.4",
+        fill: ink
+      }));
+      break;
+    case 36:
+      sky = "skyGold";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "42",
+        r: "22",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "42",
+        r: "11",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("g", {
+        stroke: gold,
+        strokeWidth: "2"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "8",
+        x2: "50",
+        y2: "18"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "22",
+        y1: "20",
+        x2: "28",
+        y2: "28"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "78",
+        y1: "20",
+        x2: "72",
+        y2: "28"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "14",
+        y1: "42",
+        x2: "24",
+        y2: "42"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "86",
+        y1: "42",
+        x2: "76",
+        y2: "42"
+      })), /*#__PURE__*/React.createElement("g", {
+        fill: mid
+      }, /*#__PURE__*/React.createElement("rect", {
+        x: "20",
+        y: "86",
+        width: "12",
+        height: "14"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "44",
+        y: "82",
+        width: "12",
+        height: "18"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "68",
+        y: "86",
+        width: "12",
+        height: "14"
+      })), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "100",
+        width: "100",
+        height: "16",
+        fill: dk
+      }));
+      break;
+    case 37:
+      sky = "skyHoly";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "42",
+        r: "22",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M28 50 L50 36 L72 50 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("g", {
+        stroke: gold,
+        strokeWidth: "4"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "32",
+        y1: "50",
+        x2: "32",
+        y2: "90"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "50",
+        x2: "50",
+        y2: "90"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "68",
+        y1: "50",
+        x2: "68",
+        y2: "90"
+      })));
+      break;
+    case 38:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("g", {
+        fill: mid
+      }, /*#__PURE__*/React.createElement("path", {
+        d: "M16 90 C12 76 16 66 18 60 C18 80 16 86 16 90 Z"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M84 90 C88 76 84 66 82 60 C82 80 84 86 84 90 Z"
+      })), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "48",
+        r: "20",
+        fill: "url(#glowGold)",
+        opacity: "0.7"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "40",
+        x2: "50",
+        y2: "82",
+        stroke: gold,
+        strokeWidth: "4"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 70 C42 70 38 60 38 52 M50 70 C58 70 62 60 62 52 M50 66 C40 66 34 56 34 48 M50 66 C60 66 66 56 66 48",
+        stroke: gold,
+        strokeWidth: "3",
+        fill: "none"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "42",
+        y: "82",
+        width: "16",
+        height: "4",
+        fill: gold
+      }));
+      break;
+    case 39:
+      sky = "skyHoly";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+        d: "M0 64 Q50 56 100 64 V116 H0 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "62",
+        r: "14",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("g", {
+        stroke: gold,
+        strokeWidth: "2"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "36",
+        x2: "50",
+        y2: "46"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "26",
+        y1: "44",
+        x2: "33",
+        y2: "51"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "74",
+        y1: "44",
+        x2: "67",
+        y2: "51"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "18",
+        y1: "62",
+        x2: "30",
+        y2: "62"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "82",
+        y1: "62",
+        x2: "70",
+        y2: "62"
+      })));
+      break;
+    case 40:
+      sky = "skyHoly";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("ellipse", {
+        cx: "50",
+        cy: "48",
+        rx: "34",
+        ry: "30",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 92 Q50 82 100 92 V116 H0 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M28 64 L28 40 L40 51 L50 30 L60 51 L72 40 L72 64 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "28",
+        y: "64",
+        width: "44",
+        height: "6",
+        fill: gold
+      }));
+      break;
+    case 41:
+      sky = "skyGold";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "86",
+        width: "100",
+        height: "30",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M18 86 L40 80 L62 84 L82 78 V86 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M24 80 C24 64 40 60 50 64 C58 54 76 58 74 72 C82 76 78 86 68 84 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 64 C44 48 56 40 68 40 C64 52 64 60 56 66 Z",
+        fill: gold
+      }));
+      break;
+    case 42:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("path", {
+        d: "M50 14 l3 12 12 3 -12 3 -3 12 -3 -12 -12 -3 12 -3 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "29",
+        r: "13",
+        fill: "url(#glowGold)",
+        opacity: "0.7"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "90",
+        width: "100",
+        height: "26",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M30 90 L50 72 L70 90 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "42",
+        y: "80",
+        width: "16",
+        height: "10",
+        fill: ink
+      }));
+      break;
+    case 43:
+      sky = "skyDeep";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "72",
+        width: "100",
+        height: "44",
+        fill: "url(#water)"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "46",
+        r: "28",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "46",
+        r: "10",
+        fill: "#fff7d8"
+      }), /*#__PURE__*/React.createElement("g", {
+        stroke: gold,
+        strokeWidth: "2",
+        opacity: "0.8"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "6",
+        x2: "50",
+        y2: "20"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "72",
+        x2: "50",
+        y2: "86"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "14",
+        y1: "46",
+        x2: "28",
+        y2: "46"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "86",
+        y1: "46",
+        x2: "72",
+        y2: "46"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "24",
+        y1: "20",
+        x2: "33",
+        y2: "29"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "76",
+        y1: "20",
+        x2: "67",
+        y2: "29"
+      })));
+      break;
+    case 44:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("g", {
+        fill: ink
+      }, /*#__PURE__*/React.createElement("path", {
+        d: "M20 92 a5 7 0 0 1 10 0 z"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M44 92 a5 7 0 0 1 10 0 z"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M68 92 a5 7 0 0 1 10 0 z"
+      })), /*#__PURE__*/React.createElement("path", {
+        d: "M50 80 C40 70 44 52 50 42 C49 54 58 54 57 46 C66 54 64 70 50 80 Z",
+        fill: "url(#fire)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M28 84 C24 78 26 70 29 66 C28 72 33 72 32 68 C37 72 36 80 28 84 Z",
+        fill: "url(#fire)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M72 84 C68 78 70 70 73 66 C72 72 77 72 76 68 C81 72 80 80 72 84 Z",
+        fill: "url(#fire)"
+      }));
+      break;
+    case 45:
+      sky = "skyDawn";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M30 92 V52 a20 20 0 0 1 40 0 V92",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "5"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "40",
+        y: "60",
+        width: "20",
+        height: "40",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M44 116 L56 116 L60 100 L40 100 Z",
+        fill: mid
+      }));
+      break;
+    case 46:
+      sky = "skyDusk";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "86",
+        width: "100",
+        height: "30",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "50",
+        cy: "56",
+        rx: "24",
+        ry: "12",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M40 50 L60 50 L56 68 a6 6 0 0 1 -12 0 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "46",
+        y: "68",
+        width: "8",
+        height: "10",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "40",
+        y: "78",
+        width: "20",
+        height: "4",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "72",
+        cy: "74",
+        rx: "9",
+        ry: "5",
+        fill: gold
+      }));
+      break;
+    case 47:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "54",
+        r: "16",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M40 44 H60 L57 84 H43 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "42",
+        y: "38",
+        width: "16",
+        height: "6",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M48 50 L44 64 L52 60 L48 78",
+        stroke: "#fff3c0",
+        strokeWidth: "2.4",
+        fill: "none"
+      }));
+      break;
+    case 48:
+      sky = "skyDeep";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "50",
+        r: "26",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M30 38 a6 7 0 1 1 0 14",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "5"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M70 48 a6 7 0 1 1 0 14",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "5"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M40 46 a5 5 0 0 1 6 0",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "5"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M60 56 a5 5 0 0 1 -6 0",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "5"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "48",
+        y1: "60",
+        x2: "45",
+        y2: "68",
+        stroke: gold,
+        strokeWidth: "2"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "54",
+        y1: "60",
+        x2: "57",
+        y2: "68",
+        stroke: gold,
+        strokeWidth: "2"
+      }));
+      break;
+    case 49:
+      sky = "skyHoly";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("ellipse", {
+        cx: "50",
+        cy: "50",
+        rx: "28",
+        ry: "30",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "94",
+        width: "100",
+        height: "22",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 30 L66 36 V52 C66 66 58 76 50 80 C42 76 34 66 34 52 V36 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "40",
+        x2: "50",
+        y2: "72",
+        stroke: ink,
+        strokeWidth: "2.4"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "40",
+        y1: "52",
+        x2: "60",
+        y2: "52",
+        stroke: ink,
+        strokeWidth: "2.4"
+      }));
+      break;
+    case 50:
+      sky = "skyGold";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "40",
+        r: "20",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 92 Q30 72 50 84 T100 80 V116 H0 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "40",
+        r: "9",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M18 30 q5 -5 10 0 M72 34 q5 -5 10 0",
+        stroke: gold,
+        strokeWidth: "2",
+        fill: "none"
+      }));
+      break;
+    case 51:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("path", {
+        d: "M0 96 a60 60 0 0 1 100 0 V116 H0 Z",
+        fill: "url(#water)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 100 a60 56 0 0 1 100 0",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "1.5",
+        opacity: "0.6"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "44",
+        r: "16",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M36 50 L36 32 L43 38 L50 26 L57 38 L64 32 L64 50 Z",
+        fill: gold
+      }));
+      break;
+    case 52:
+      sky = "skyHoly";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("g", {
+        fill: "#cfcad8",
+        opacity: "0.5"
+      }, /*#__PURE__*/React.createElement("ellipse", {
+        cx: "32",
+        cy: "34",
+        rx: "16",
+        ry: "8"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "66",
+        cy: "40",
+        rx: "18",
+        ry: "9"
+      })), /*#__PURE__*/React.createElement("g", {
+        stroke: gold,
+        strokeWidth: "2",
+        opacity: "0.8"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "40",
+        y1: "50",
+        x2: "36",
+        y2: "80"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "50",
+        x2: "50",
+        y2: "82"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "60",
+        y1: "50",
+        x2: "64",
+        y2: "80"
+      })), /*#__PURE__*/React.createElement("path", {
+        d: "M34 56 L62 48 Q72 46 72 56 Q72 64 62 62 L34 62 Z",
+        fill: gold
+      }));
+      break;
+    case 53:
+      sky = "skyStorm";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("g", {
+        fill: mid
+      }, /*#__PURE__*/React.createElement("ellipse", {
+        cx: "34",
+        cy: "34",
+        rx: "18",
+        ry: "9"
+      }), /*#__PURE__*/React.createElement("ellipse", {
+        cx: "68",
+        cy: "40",
+        rx: "18",
+        ry: "9"
+      })), /*#__PURE__*/React.createElement("rect", {
+        x: "44",
+        y: "38",
+        width: "12",
+        height: "78",
+        fill: "url(#glowGold)",
+        opacity: "0.8"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M52 44 L46 62 L54 58 L48 80",
+        stroke: gold,
+        strokeWidth: "2.4",
+        fill: "none"
+      }));
+      break;
+    case 54:
+      sky = "skyDusk";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M44 92 V52 L56 44 L68 52 V92 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "52",
+        y: "68",
+        width: "8",
+        height: "24",
+        fill: ink
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M28 92 V46 a7 7 0 0 1 14 0",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "4"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "35",
+        cy: "44",
+        r: "4",
+        fill: "url(#glowWarm)"
+      }));
+      break;
+    case 55:
+      sky = "skyDawn";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "70",
+        cy: "38",
+        r: "16",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 116 L40 88 L60 88 L20 116 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M62 88 L82 116 L100 116 L80 88 Z",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M40 64 C32 58 32 46 40 40",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "4"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M56 64 C64 58 64 46 56 40",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "4"
+      }));
+      break;
+    case 56:
+      sky = "skyDusk";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "78",
+        width: "100",
+        height: "38",
+        fill: "url(#water)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M44 78 L42 38 L54 38 L52 78 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "40",
+        y: "30",
+        width: "16",
+        height: "10",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "48",
+        cy: "35",
+        r: "4",
+        fill: "#fff3c0"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M48 35 L84 24 M48 35 L86 40",
+        stroke: "url(#glowGold)",
+        strokeWidth: "3",
+        opacity: "0.7"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M30 78 L66 78 L60 88 L36 88 Z",
+        fill: mid
+      }));
+      break;
+    case 57:
+      sky = "skyDusk";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "40",
+        r: "16",
+        fill: "url(#glowWarm)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 56 C42 48 45 38 50 43 C55 38 58 48 50 56 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M30 70 C36 84 64 84 70 70",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "4"
+      }));
+      break;
+    case 58:
+      sky = "skyDeep";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "30",
+        width: "100",
+        height: "86",
+        fill: "url(#water)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "42",
+        y: "6",
+        width: "16",
+        height: "60",
+        fill: "url(#glowGold)",
+        opacity: "0.7"
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "34",
+        r: "5",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "4"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "38",
+        x2: "50",
+        y2: "86",
+        stroke: gold,
+        strokeWidth: "5"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "40",
+        y1: "48",
+        x2: "60",
+        y2: "48",
+        stroke: gold,
+        strokeWidth: "4"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M30 76 C30 86 40 90 50 90 C60 90 70 86 70 76",
+        fill: "none",
+        stroke: gold,
+        strokeWidth: "5"
+      }));
+      break;
+    case 59:
+      sky = "skyDawn";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "38",
+        r: "16",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "47",
+        y: "40",
+        width: "6",
+        height: "44",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "30",
+        y: "40",
+        width: "40",
+        height: "4",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M30 42 L24 56 H36 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M70 42 L64 56 H76 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "38",
+        y: "84",
+        width: "24",
+        height: "4",
+        fill: gold
+      }));
+      break;
+    case 60:
+      sky = "skyStorm";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "68",
+        width: "100",
+        height: "48",
+        fill: "url(#water)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 70 q10 -8 20 0 t20 0 t20 0 t20 0 t20 0",
+        fill: "none",
+        stroke: "#bfe6ee",
+        strokeWidth: "1.6",
+        opacity: "0.6"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M34 92 L40 60 L62 56 L72 84 L66 92 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M30 70 q6 -10 12 -4 M70 72 q-6 -10 -12 -4",
+        stroke: "#d8eef4",
+        strokeWidth: "2",
+        fill: "none",
+        opacity: "0.7"
+      }));
+      break;
+    case 61:
+      sky = "skyDawn";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+        d: "M0 116 L34 64 L52 90 L72 60 L100 116 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("circle", {
+        cx: "62",
+        cy: "34",
+        r: "10",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M62 22 l2.5 7 7.5 0 -6 4.5 2.3 7.5 -6.3 -4.6 -6.3 4.6 2.3 -7.5 -6 -4.5 7.5 0 Z",
+        fill: gold
+      }));
+      break;
+    case 62:
+      sky = "skyHoly";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "52",
+        r: "26",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 76 C30 58 35 36 50 48 C65 36 70 58 50 76 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("g", {
+        stroke: gold,
+        strokeWidth: "2",
+        opacity: "0.8"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "12",
+        x2: "50",
+        y2: "22"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "22",
+        y1: "26",
+        x2: "28",
+        y2: "33"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "78",
+        y1: "26",
+        x2: "72",
+        y2: "33"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "14",
+        y1: "52",
+        x2: "24",
+        y2: "52"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "86",
+        y1: "52",
+        x2: "76",
+        y2: "52"
+      })));
+      break;
+    case 63:
+      sky = "skyDusk";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+        d: "M0 116 L42 56 L58 56 L100 116 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "42",
+        y: "48",
+        width: "16",
+        height: "40",
+        fill: ink
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "46",
+        y: "48",
+        width: "8",
+        height: "40",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M0 110 Q50 98 100 106 V116 H0 Z",
+        fill: dk
+      }));
+      break;
+    case 64:
+      sky = "skyNight";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, STARS, /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M28 56 L50 38 L72 56 Z",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "32",
+        y: "56",
+        width: "36",
+        height: "36",
+        fill: mid
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "44",
+        y: "64",
+        width: "12",
+        height: "12",
+        fill: "url(#fire)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "60",
+        y: "64",
+        width: "8",
+        height: "10",
+        fill: "url(#fire)"
+      }));
+      break;
+    case 65:
+      sky = "skyStorm";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("path", {
+        d: "M44 38 L62 60 M64 38 L46 60",
+        stroke: gold,
+        strokeWidth: "3"
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M50 30 L66 35 V52 C66 64 58 72 50 76 C42 72 34 64 34 52 V35 Z",
+        fill: gold
+      }), /*#__PURE__*/React.createElement("path", {
+        d: "M70 14 L66 26 L72 24 L68 36",
+        stroke: "#cfe0ec",
+        strokeWidth: "2",
+        fill: "none",
+        opacity: "0.7"
+      }));
+      break;
+    case 66:
+      sky = "skyHoly";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("ellipse", {
+        cx: "50",
+        cy: "40",
+        rx: "40",
+        ry: "30",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("g", {
+        stroke: gold,
+        strokeWidth: "1.6",
+        opacity: "0.7"
+      }, /*#__PURE__*/React.createElement("line", {
+        x1: "50",
+        y1: "4",
+        x2: "50",
+        y2: "20"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "20",
+        y1: "14",
+        x2: "28",
+        y2: "26"
+      }), /*#__PURE__*/React.createElement("line", {
+        x1: "80",
+        y1: "14",
+        x2: "72",
+        y2: "26"
+      })), /*#__PURE__*/React.createElement("g", {
+        fill: gold
+      }, /*#__PURE__*/React.createElement("rect", {
+        x: "16",
+        y: "60",
+        width: "10",
+        height: "32"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "30",
+        y: "50",
+        width: "12",
+        height: "42"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "46",
+        y: "44",
+        width: "12",
+        height: "48"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "62",
+        y: "52",
+        width: "12",
+        height: "40"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "78",
+        y: "62",
+        width: "9",
+        height: "30"
+      })), /*#__PURE__*/React.createElement("g", {
+        fill: ink
+      }, /*#__PURE__*/React.createElement("rect", {
+        x: "34",
+        y: "74",
+        width: "4",
+        height: "18"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "50",
+        y: "70",
+        width: "4",
+        height: "22"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "66",
+        y: "76",
+        width: "4",
+        height: "16"
+      })), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }));
+      break;
+    default:
+      sky = "skyDeep";
+      s = /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("circle", {
+        cx: "50",
+        cy: "50",
+        r: "16",
+        fill: "url(#glowGold)"
+      }), /*#__PURE__*/React.createElement("rect", {
+        x: "0",
+        y: "92",
+        width: "100",
+        height: "24",
+        fill: dk
+      }));
+  }
+  return /*#__PURE__*/React.createElement("svg", {
+    viewBox: "0 0 100 116",
+    width: "100%",
+    height: "100%",
+    preserveAspectRatio: "xMidYMid slice",
+    style: {
+      display: "block"
+    }
+  }, /*#__PURE__*/React.createElement("rect", {
+    width: "100",
+    height: "116",
+    fill: `url(#${sky})`
+  }), s, /*#__PURE__*/React.createElement("rect", {
+    width: "100",
+    height: "116",
+    fill: "url(#fwVignette)"
+  }));
+}
+
+// Shared, defined once: skies, water, glows, metal gradients, vignette
+function EmblemDefs() {
+  const sky = (id, stops) => /*#__PURE__*/React.createElement("linearGradient", {
+    id: id,
+    x1: "0",
+    y1: "0",
+    x2: "0",
+    y2: "1"
+  }, stops.map((st, i) => /*#__PURE__*/React.createElement("stop", {
+    key: i,
+    offset: st[0],
+    stopColor: st[1]
+  })));
+  return /*#__PURE__*/React.createElement("svg", {
+    width: "0",
+    height: "0",
+    style: {
+      position: "absolute"
+    },
+    "aria-hidden": "true"
+  }, /*#__PURE__*/React.createElement("defs", null, sky("skyDeep", [["0%", "#1b2750"], ["100%", "#080b1a"]]), sky("skyNight", [["0%", "#2a1f5c"], ["60%", "#14112e"], ["100%", "#080718"]]), sky("skyGold", [["0%", "#f8dd95"], ["52%", "#c87b34"], ["100%", "#2a160e"]]), sky("skyDawn", [["0%", "#6a43b0"], ["58%", "#d98b4e"], ["100%", "#2a160e"]]), sky("skyDesert", [["0%", "#ecc079"], ["68%", "#b9692e"], ["100%", "#3a2012"]]), sky("skyStorm", [["0%", "#33414c"], ["100%", "#0a1015"]]), sky("skyHoly", [["0%", "#fff7da"], ["48%", "#f1c469"], ["100%", "#7c5320"]]), sky("skyDusk", [["0%", "#3a2c66"], ["60%", "#c76a5a"], ["100%", "#241130"]]), sky("water", [["0%", "#2f8f9e"], ["100%", "#0a242c"]]), /*#__PURE__*/React.createElement("radialGradient", {
+    id: "glowWarm",
+    cx: "0.5",
+    cy: "0.5",
+    r: "0.5"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: "0%",
+    stopColor: "rgba(255,228,158,0.85)"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "100%",
+    stopColor: "rgba(255,228,158,0)"
+  })), /*#__PURE__*/React.createElement("radialGradient", {
+    id: "glowGold",
+    cx: "0.5",
+    cy: "0.5",
+    r: "0.5"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: "0%",
+    stopColor: "#fff4c6"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "45%",
+    stopColor: "rgba(247,200,90,0.55)"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "100%",
+    stopColor: "rgba(247,200,90,0)"
+  })), /*#__PURE__*/React.createElement("radialGradient", {
+    id: "fire",
+    cx: "0.5",
+    cy: "0.6",
+    r: "0.55"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: "0%",
+    stopColor: "#ffe98a"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "50%",
+    stopColor: "#ff7a1e"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "100%",
+    stopColor: "rgba(255,80,10,0)"
+  })), /*#__PURE__*/React.createElement("radialGradient", {
+    id: "fwVignette",
+    cx: "0.5",
+    cy: "0.42",
+    r: "0.75"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: "55%",
+    stopColor: "rgba(0,0,0,0)"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "100%",
+    stopColor: "rgba(0,0,0,0.5)"
+  })), /*#__PURE__*/React.createElement("linearGradient", {
+    id: "fwGold",
+    x1: "0",
+    y1: "0",
+    x2: "0.45",
+    y2: "1"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: "0%",
+    stopColor: "#fff1c9"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "38%",
+    stopColor: "#e6c277"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "74%",
+    stopColor: "#b1843c"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "100%",
+    stopColor: "#6f5022"
+  })), /*#__PURE__*/React.createElement("linearGradient", {
+    id: "fwGoldBright",
+    x1: "0",
+    y1: "0",
+    x2: "0.45",
+    y2: "1"
+  }, /*#__PURE__*/React.createElement("stop", {
+    offset: "0%",
+    stopColor: "#fffbe9"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "44%",
+    stopColor: "#f7da8c"
+  }), /*#__PURE__*/React.createElement("stop", {
+    offset: "100%",
+    stopColor: "#cf9c46"
+  }))));
+}
+
+// ---- Sacred Wall "Bible Journey" panorama (one continuous background) ----
+// Genesis sits at the far left of the image, Revelation at the far right.
+// The panorama pans horizontally as you scroll the wall (gentle parallax).
+const PANO_SRC = "images/wall/environments/bible-journey-panorama.webp";
+const PANO_OPACITY = 0.92; // clearly visible, with a light scrim for plaque readability
+
+function Plaque({
+  book,
+  focused,
+  onClick,
+  reflection = false,
+  near = true
+}) {
+  const ac = accent(book.testament);
+  const cat = categoryColor(book.category);
+  const artH = Math.round((ROW_H - 14) * 0.72); // artwork ~72% of the plate
+  const [imgOk, setImgOk] = useState(false); // real image finished loading
+  const [imgDead, setImgDead] = useState(false); // no image present yet
+  return /*#__PURE__*/React.createElement("div", {
+    onClick: onClick,
+    style: {
+      width: COL_W - 14,
+      height: ROW_H - 14,
+      margin: 7,
+      position: "relative",
+      cursor: "pointer",
+      borderRadius: 4,
+      background: "linear-gradient(165deg,#15131f,#0a0910)",
+      border: `${focused ? 2.5 : 2}px solid ${focused ? "rgba(224,194,122,0.92)" : "rgba(192,172,122,0.34)"}`,
+      boxShadow: focused ? `0 0 0 1px rgba(214,184,112,0.7), 8px 13px 0 -1px rgba(10,8,16,0.97), 14px 21px 0 -3px rgba(6,5,12,0.9), 0 34px 50px -14px rgba(0,0,0,0.9), 0 0 36px -4px ${cat}, inset 0 2px 0 rgba(255,240,200,0.24), inset 0 -4px 7px rgba(0,0,0,0.55)` : `6px 10px 0 -1px rgba(10,8,16,0.95), 11px 17px 0 -3px rgba(6,5,12,0.86), 0 24px 34px -14px rgba(0,0,0,0.85), inset 0 0 22px -10px rgba(0,0,0,0.9), inset 0 2px 0 rgba(255,255,255,0.07), inset 0 -4px 7px rgba(0,0,0,0.5)`,
+      transform: focused ? "scale(1.05)" : "scale(1)",
+      transformOrigin: "center bottom",
+      transition: "transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease",
+      overflow: "hidden"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      inset: 6,
+      borderRadius: 2,
+      overflow: "hidden",
+      border: "1px solid rgba(0,0,0,0.5)",
+      background: "#0a0b14"
+    }
+  }, reflection ? /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      inset: 0,
+      background: `linear-gradient(160deg, ${cat}40, #0a0b14 72%)`
+    }
+  }) : /*#__PURE__*/React.createElement(React.Fragment, null, !imgOk && (USE_SCENE_FALLBACK ? /*#__PURE__*/React.createElement(BookScene, {
+    number: book.number,
+    focused: focused
+  }) : /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      inset: 0,
+      background: `linear-gradient(160deg, ${cat}33, #0a0b14 78%)`
+    }
+  })), near && /*#__PURE__*/React.createElement(ArtImg, {
+    book: book,
+    onLoaded: () => setImgOk(true)
+  }), !(IMAGE_HAS_OWN_TITLE && imgOk) && /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      left: 0,
+      right: 0,
+      bottom: 0,
+      height: "46%",
+      pointerEvents: "none",
+      background: "linear-gradient(180deg, rgba(8,7,14,0) 0%, rgba(8,7,14,0.35) 55%, rgba(5,4,10,0.7) 100%)"
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      left: "50%",
+      bottom: focused ? 13 : 10,
+      transform: "translateX(-50%)",
+      minWidth: "62%",
+      maxWidth: "90%",
+      padding: focused ? "6px 14px 5px" : "5px 11px 4px",
+      textAlign: "center",
+      pointerEvents: "none",
+      borderRadius: 7,
+      background: "linear-gradient(180deg, #f6e7bd 0%, #e7cf92 40%, #cba85d 100%)",
+      border: "1.5px solid #856526",
+      boxShadow: "0 2px 7px rgba(0,0,0,0.6), inset 0 1px 0 rgba(255,250,231,0.9), inset 0 0 0 1.5px rgba(255,247,222,0.45), inset 0 -1px 0 rgba(110,82,28,0.7)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontFamily: "Georgia,'Times New Roman',serif",
+      fontSize: focused ? 13.5 : 11.5,
+      fontWeight: 700,
+      letterSpacing: 1.1,
+      textTransform: "uppercase",
+      color: "#3b2b0c",
+      lineHeight: 1.05,
+      textShadow: "0 1px 0 rgba(255,250,235,0.55)"
+    }
+  }, book.name), /*#__PURE__*/React.createElement("div", {
+    style: {
+      marginTop: 1.5,
+      fontSize: 7,
+      fontWeight: 700,
+      letterSpacing: 1.8,
+      textTransform: "uppercase",
+      color: "#715318"
+    }
+  }, book.memoryWord))))), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      top: 9,
+      left: 10,
+      fontSize: 9,
+      letterSpacing: 1,
+      color: "rgba(255,240,205,0.92)",
+      fontFamily: "Georgia, serif",
+      textShadow: "0 1px 2px rgba(0,0,0,0.9)"
+    }
+  }, String(book.number).padStart(2, "0")), focused && !reflection && /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      top: 6,
+      left: 6,
+      right: 6,
+      height: (ROW_H - 14) * 0.4,
+      pointerEvents: "none",
+      borderRadius: 2,
+      background: "linear-gradient(180deg, rgba(255,240,200,0.12), transparent)"
+    }
+  }));
+}
+
+// One row of plaques (a horizontal shelf on the wall)
+function Shelf({
+  booksInRow,
+  top,
+  focusedCol,
+  onPick,
+  interactive
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      top,
+      left: 0,
+      width: WALL_W,
+      height: ROW_H
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      bottom: -ROW_GAP / 2,
+      left: 0,
+      width: WALL_W,
+      height: 2,
+      background: "linear-gradient(90deg, rgba(212,175,90,0.0), rgba(212,175,90,0.35), rgba(212,175,90,0.0))"
+    }
+  }), booksInRow.map((book, c) => book ? /*#__PURE__*/React.createElement("div", {
+    key: book.number,
+    style: {
+      position: "absolute",
+      left: c * COL_W,
+      top: 0,
+      width: COL_W,
+      height: ROW_H,
+      pointerEvents: interactive ? "auto" : "none"
+    }
+  }, /*#__PURE__*/React.createElement(Plaque, {
+    book: book,
+    focused: interactive && c === focusedCol,
+    near: focusedCol < 0 ? false : Math.abs(c - focusedCol) <= LOAD_WINDOW,
+    onClick: () => interactive && onPick(book, c),
+    reflection: !interactive
+  })) : null));
+}
+
+// A glowing pillar + overhead banner that marks where a Testament begins
+function SectionSign({
+  x,
+  label,
+  sub,
+  color
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      left: x,
+      top: 0,
+      width: 3,
+      height: ROW_H,
+      pointerEvents: "none",
+      zIndex: 6,
+      background: `linear-gradient(180deg, ${color}00, ${color}cc 16%, #fff 50%, ${color}cc 84%, ${color}00)`,
+      boxShadow: `0 0 22px 4px ${color}aa`
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      left: "50%",
+      top: -64,
+      transform: "translateX(-50%)",
+      whiteSpace: "nowrap",
+      padding: "9px 20px",
+      borderRadius: 9,
+      border: `1px solid ${color}`,
+      background: "linear-gradient(180deg, rgba(12,14,30,0.94), rgba(6,7,16,0.94))",
+      boxShadow: `0 0 26px ${color}88, inset 0 0 16px ${color}33`,
+      textAlign: "center"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      color: "#fff",
+      fontFamily: "Georgia, serif",
+      fontSize: 16,
+      letterSpacing: 4,
+      textShadow: `0 0 12px ${color}`
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      opacity: 0.85,
+      marginRight: 8
+    }
+  }, "\u2726"), label), /*#__PURE__*/React.createElement("div", {
+    style: {
+      color: color,
+      fontSize: 9.5,
+      letterSpacing: 2,
+      marginTop: 3,
+      opacity: 0.9
+    }
+  }, sub)));
+}
+const detailBackBtn = {
+  width: 40,
+  height: 40,
+  borderRadius: "50%",
+  flex: "0 0 auto",
+  background: "rgba(255,255,255,0.06)",
+  border: "1px solid rgba(212,184,120,0.5)",
+  color: "#f0dca2",
+  fontSize: 24,
+  lineHeight: 1,
+  cursor: "pointer",
+  display: "flex",
+  alignItems: "center",
+  justifyContent: "center"
+};
+function navStyle(disabled, ac) {
+  return {
+    flex: 1,
+    padding: "11px 0",
+    borderRadius: 9,
+    cursor: disabled ? "default" : "pointer",
+    background: "rgba(255,255,255,0.05)",
+    color: disabled ? "#6b6b78" : "#efe9da",
+    border: `1px solid ${ac}44`,
+    fontSize: 13,
+    fontWeight: 700,
+    opacity: disabled ? 0.4 : 1
+  };
+}
+
+// The book page: poster again + About + chapter list (and the reader)
+// ---- Visual Learning Maps ----
+const MAP_BASE = "images/wall/maps/";
+// Per book: a map image + clickable hotspots. x/y/w/h are PERCENTAGES of the image,
+// so they stay aligned on any screen. ch is [firstChapter, lastChapter].
+const BOOK_MAPS = {
+  "Leviticus": {
+    file: "leviticus",
+    hotspots: [{
+      x: 44.1,
+      y: 30.6,
+      w: 23.8,
+      h: 39.3,
+      label: "Tabernacle",
+      ch: [1, 27]
+    }, {
+      x: 5.3,
+      y: 7.3,
+      w: 15.6,
+      h: 26.6,
+      label: "Holy Fire",
+      ch: [1, 9]
+    }, {
+      x: 71.3,
+      y: 5.1,
+      w: 20.5,
+      h: 28.0,
+      label: "Priesthood",
+      ch: [8, 10]
+    }, {
+      x: 40.6,
+      y: 3.3,
+      w: 20.9,
+      h: 23.3,
+      label: "God\u2019s Presence",
+      ch: [16, 16]
+    }, {
+      x: 81.4,
+      y: 41.1,
+      w: 12.7,
+      h: 24.4,
+      label: "Lampstand",
+      ch: [24, 24]
+    }, {
+      x: 4.5,
+      y: 43.0,
+      w: 11.1,
+      h: 19.7,
+      label: "Worship",
+      ch: [1, 10]
+    }, {
+      x: 22.3,
+      y: 69.5,
+      w: 9.0,
+      h: 23.7,
+      label: "Purity",
+      ch: [11, 15]
+    }, {
+      x: 42.8,
+      y: 75.4,
+      w: 16.8,
+      h: 17.5,
+      label: "Sacrifices",
+      ch: [1, 7]
+    }, {
+      x: 83.8,
+      y: 75.0,
+      w: 8.8,
+      h: 17.5,
+      label: "Cleansing",
+      ch: [14, 15]
+    }]
+  },
+  "Exodus": {
+    file: "exodus",
+    hotspots: [{
+      x: 4,
+      y: 4,
+      w: 22,
+      h: 32,
+      label: "Pharaoh & the Plagues",
+      ch: [5, 11]
+    }, {
+      x: 0,
+      y: 40,
+      w: 26,
+      h: 30,
+      label: "Slavery in Egypt",
+      ch: [1, 2]
+    }, {
+      x: 2,
+      y: 60,
+      w: 22,
+      h: 38,
+      label: "The Burning Bush",
+      ch: [3, 4]
+    }, {
+      x: 28,
+      y: 80,
+      w: 18,
+      h: 18,
+      label: "Passover Lamb",
+      ch: [12, 12]
+    }, {
+      x: 42,
+      y: 50,
+      w: 22,
+      h: 46,
+      label: "Red Sea Crossing",
+      ch: [14, 15]
+    }, {
+      x: 38,
+      y: 0,
+      w: 26,
+      h: 32,
+      label: "Cloud, Fire & Wilderness",
+      ch: [13, 18]
+    }, {
+      x: 76,
+      y: 6,
+      w: 24,
+      h: 38,
+      label: "Mount Sinai",
+      ch: [19, 19]
+    }, {
+      x: 83,
+      y: 30,
+      w: 16,
+      h: 28,
+      label: "Ten Commandments",
+      ch: [20, 24]
+    }, {
+      x: 60,
+      y: 58,
+      w: 40,
+      h: 40,
+      label: "The Tabernacle",
+      ch: [25, 40]
+    }]
+  },
+  "Genesis": {
+    file: "genesis",
+    hotspots: [{
+      x: 6,
+      y: 6,
+      w: 20,
+      h: 22,
+      label: "In the Beginning",
+      ch: [1, 1]
+    }, {
+      x: 4,
+      y: 66,
+      w: 20,
+      h: 28,
+      label: "Creation of the Animals",
+      ch: [1, 2]
+    }, {
+      x: 38,
+      y: 32,
+      w: 22,
+      h: 40,
+      label: "Eden: Adam, Eve & the Fall",
+      ch: [2, 3]
+    }, {
+      x: 2,
+      y: 34,
+      w: 17,
+      h: 26,
+      label: "God\u2019s Promise to Abraham",
+      ch: [12, 22]
+    }, {
+      x: 72,
+      y: 6,
+      w: 24,
+      h: 26,
+      label: "Noah\u2019s Ark & the Flood",
+      ch: [6, 9]
+    }, {
+      x: 70,
+      y: 38,
+      w: 22,
+      h: 26,
+      label: "Jacob\u2019s Ladder",
+      ch: [28, 28]
+    }, {
+      x: 72,
+      y: 70,
+      w: 24,
+      h: 28,
+      label: "Joseph in Egypt",
+      ch: [37, 50]
+    }]
+  },
+  "Deuteronomy": {
+    file: "deuteronomy",
+    hotspots: [{
+      x: 8,
+      y: 8,
+      w: 17,
+      h: 22,
+      label: "The Ten Commandments",
+      ch: [5, 5]
+    }, {
+      x: 2,
+      y: 42,
+      w: 16,
+      h: 22,
+      label: "Moses Reviews the Journey",
+      ch: [1, 4]
+    }, {
+      x: 6,
+      y: 68,
+      w: 16,
+      h: 24,
+      label: "Remember & Obey",
+      ch: [8, 11]
+    }, {
+      x: 36,
+      y: 28,
+      w: 14,
+      h: 34,
+      label: "Moses Sees the Promised Land",
+      ch: [34, 34]
+    }, {
+      x: 70,
+      y: 8,
+      w: 18,
+      h: 24,
+      label: "Renew the Covenant",
+      ch: [29, 30]
+    }, {
+      x: 42,
+      y: 70,
+      w: 16,
+      h: 24,
+      label: "Choose Life, Teach Your Children",
+      ch: [6, 6]
+    }, {
+      x: 80,
+      y: 70,
+      w: 18,
+      h: 26,
+      label: "Blessings & Curses",
+      ch: [27, 28]
+    }, {
+      x: 80,
+      y: 38,
+      w: 18,
+      h: 24,
+      label: "The Song of Moses",
+      ch: [31, 33]
+    }]
+  },
+  "Joshua": {
+    file: "joshua",
+    hotspots: [{
+      x: 4,
+      y: 10,
+      w: 22,
+      h: 26,
+      label: "Crossing the Jordan",
+      ch: [3, 4]
+    }, {
+      x: 3,
+      y: 40,
+      w: 18,
+      h: 24,
+      label: "Memorial Stones",
+      ch: [4, 4]
+    }, {
+      x: 35,
+      y: 38,
+      w: 22,
+      h: 40,
+      label: "The Walls of Jericho",
+      ch: [6, 6]
+    }, {
+      x: 4,
+      y: 68,
+      w: 20,
+      h: 28,
+      label: "Covenant at Shechem",
+      ch: [24, 24]
+    }, {
+      x: 68,
+      y: 6,
+      w: 24,
+      h: 26,
+      label: "The Sun Stands Still",
+      ch: [10, 10]
+    }, {
+      x: 80,
+      y: 34,
+      w: 18,
+      h: 26,
+      label: "Conquest of Canaan",
+      ch: [10, 12]
+    }, {
+      x: 72,
+      y: 68,
+      w: 24,
+      h: 28,
+      label: "Dividing the Land",
+      ch: [13, 21]
+    }]
+  },
+  "Judges": {
+    file: "judges",
+    hotspots: [{
+      x: 41,
+      y: 28,
+      w: 18,
+      h: 34,
+      label: "The Cycle of the Judges",
+      ch: [2, 2]
+    }, {
+      x: 14,
+      y: 10,
+      w: 18,
+      h: 26,
+      label: "Deborah & Barak",
+      ch: [4, 5]
+    }, {
+      x: 9,
+      y: 42,
+      w: 18,
+      h: 26,
+      label: "A Deliverer Raised Up",
+      ch: [3, 3]
+    }, {
+      x: 9,
+      y: 66,
+      w: 20,
+      h: 30,
+      label: "Gideon\u2019s 300",
+      ch: [6, 8]
+    }, {
+      x: 42,
+      y: 70,
+      w: 14,
+      h: 26,
+      label: "Jephthah\u2019s Vow",
+      ch: [11, 11]
+    }, {
+      x: 70,
+      y: 66,
+      w: 22,
+      h: 30,
+      label: "Samson",
+      ch: [13, 16]
+    }, {
+      x: 73,
+      y: 8,
+      w: 22,
+      h: 28,
+      label: "Idolatry in the Land",
+      ch: [17, 18]
+    }, {
+      x: 80,
+      y: 40,
+      w: 18,
+      h: 24,
+      label: "Israel Cries to the Lord",
+      ch: [10, 10]
+    }]
+  },
+  "1 Samuel": {
+    file: "1-samuel",
+    hotspots: [{
+      x: 4,
+      y: 10,
+      w: 18,
+      h: 26,
+      label: "Samuel\u2019s Call",
+      ch: [1, 3]
+    }, {
+      x: 55,
+      y: 10,
+      w: 15,
+      h: 22,
+      label: "The Ark Captured",
+      ch: [4, 6]
+    }, {
+      x: 80,
+      y: 9,
+      w: 16,
+      h: 28,
+      label: "Saul, Israel\u2019s First King",
+      ch: [9, 15]
+    }, {
+      x: 33,
+      y: 25,
+      w: 16,
+      h: 24,
+      label: "Samuel Anoints the King",
+      ch: [16, 16]
+    }, {
+      x: 8,
+      y: 46,
+      w: 21,
+      h: 26,
+      label: "David & Jonathan",
+      ch: [18, 20]
+    }, {
+      x: 30,
+      y: 60,
+      w: 15,
+      h: 32,
+      label: "David Flees Saul",
+      ch: [19, 27]
+    }, {
+      x: 64,
+      y: 47,
+      w: 22,
+      h: 30,
+      label: "David & Goliath",
+      ch: [17, 17]
+    }]
+  },
+  "2 Samuel": {
+    file: "2-samuel",
+    hotspots: [{
+      x: 5,
+      y: 10,
+      w: 22,
+      h: 26,
+      label: "Jerusalem, the City of David",
+      ch: [5, 5]
+    }, {
+      x: 3,
+      y: 37,
+      w: 20,
+      h: 26,
+      label: "The Ark Comes to Jerusalem",
+      ch: [6, 6]
+    }, {
+      x: 4,
+      y: 68,
+      w: 20,
+      h: 28,
+      label: "David\u2019s Song of Praise",
+      ch: [22, 22]
+    }, {
+      x: 41,
+      y: 20,
+      w: 18,
+      h: 42,
+      label: "David Becomes King",
+      ch: [2, 5]
+    }, {
+      x: 72,
+      y: 6,
+      w: 24,
+      h: 26,
+      label: "Nathan Confronts David",
+      ch: [12, 12]
+    }, {
+      x: 80,
+      y: 34,
+      w: 18,
+      h: 26,
+      label: "David\u2019s Mighty Men",
+      ch: [21, 23]
+    }, {
+      x: 42,
+      y: 70,
+      w: 16,
+      h: 26,
+      label: "God\u2019s Covenant with David",
+      ch: [7, 7]
+    }, {
+      x: 72,
+      y: 68,
+      w: 24,
+      h: 28,
+      label: "Bathsheba & David\u2019s Sorrow",
+      ch: [11, 18]
+    }]
+  },
+  "Numbers": {
+    file: "numbers",
+    hotspots: [{
+      x: 2,
+      y: 40,
+      w: 26,
+      h: 34,
+      label: "The Camp & the Tribes",
+      ch: [1, 4]
+    }, {
+      x: 8,
+      y: 8,
+      w: 30,
+      h: 26,
+      label: "Cloud by Day, Fire by Night",
+      ch: [9, 10]
+    }, {
+      x: 44,
+      y: 42,
+      w: 18,
+      h: 40,
+      label: "Journey Through the Wilderness",
+      ch: [10, 12]
+    }, {
+      x: 72,
+      y: 8,
+      w: 24,
+      h: 22,
+      label: "A Land Flowing with Milk & Honey",
+      ch: [13, 13]
+    }, {
+      x: 76,
+      y: 26,
+      w: 22,
+      h: 20,
+      label: "The Twelve Spies",
+      ch: [13, 14]
+    }, {
+      x: 70,
+      y: 49,
+      w: 20,
+      h: 24,
+      label: "The Bronze Serpent",
+      ch: [21, 21]
+    }, {
+      x: 76,
+      y: 72,
+      w: 22,
+      h: 24,
+      label: "Rebellion in the Camp",
+      ch: [16, 17]
+    }]
+  },
+  "Ruth": {
+    file: "ruth",
+    hotspots: [{
+      x: 11,
+      y: 6,
+      w: 18,
+      h: 26,
+      label: "Naomi\u2019s Loss",
+      ch: [1, 1]
+    }, {
+      x: 3,
+      y: 34,
+      w: 18,
+      h: 24,
+      label: "Where You Go, I Will Go",
+      ch: [1, 1]
+    }, {
+      x: 36,
+      y: 38,
+      w: 20,
+      h: 42,
+      label: "Ruth Gleans in the Field",
+      ch: [2, 2]
+    }, {
+      x: 69,
+      y: 5,
+      w: 22,
+      h: 28,
+      label: "Boaz, the Landowner",
+      ch: [2, 3]
+    }, {
+      x: 76,
+      y: 42,
+      w: 22,
+      h: 24,
+      label: "The Kinsman-Redeemer",
+      ch: [4, 4]
+    }, {
+      x: 3,
+      y: 66,
+      w: 22,
+      h: 30,
+      label: "Ruth & Boaz Marry",
+      ch: [4, 4]
+    }, {
+      x: 72,
+      y: 68,
+      w: 24,
+      h: 28,
+      label: "The Line of King David",
+      ch: [4, 4]
+    }]
+  },
+  "1 Kings": {
+    file: "1-kings",
+    hotspots: [{
+      x: 3,
+      y: 5,
+      w: 22,
+      h: 26,
+      label: "Solomon\u2019s Wisdom",
+      ch: [3, 3]
+    }, {
+      x: 3,
+      y: 38,
+      w: 22,
+      h: 26,
+      label: "The Queen of Sheba",
+      ch: [10, 10]
+    }, {
+      x: 4,
+      y: 66,
+      w: 24,
+      h: 30,
+      label: "Solomon\u2019s Golden Reign",
+      ch: [4, 4]
+    }, {
+      x: 40,
+      y: 22,
+      w: 22,
+      h: 46,
+      label: "The Temple of the Lord",
+      ch: [6, 8]
+    }, {
+      x: 70,
+      y: 5,
+      w: 26,
+      h: 28,
+      label: "Building the Temple",
+      ch: [5, 6]
+    }, {
+      x: 72,
+      y: 32,
+      w: 24,
+      h: 28,
+      label: "Elijah & the Fire from Heaven",
+      ch: [18, 18]
+    }, {
+      x: 68,
+      y: 66,
+      w: 28,
+      h: 30,
+      label: "The Kingdom Divides",
+      ch: [12, 12]
+    }]
+  },
+  "2 Kings": {
+    file: "2-kings",
+    hotspots: [{
+      x: 4,
+      y: 4,
+      w: 28,
+      h: 28,
+      label: "Elijah Taken to Heaven",
+      ch: [2, 2]
+    }, {
+      x: 2,
+      y: 36,
+      w: 18,
+      h: 26,
+      label: "Elisha\u2019s Miracles",
+      ch: [3, 8]
+    }, {
+      x: 2,
+      y: 66,
+      w: 18,
+      h: 28,
+      label: "Naaman Healed",
+      ch: [5, 5]
+    }, {
+      x: 24,
+      y: 66,
+      w: 22,
+      h: 30,
+      label: "A Boy Raised to Life",
+      ch: [4, 4]
+    }, {
+      x: 38,
+      y: 18,
+      w: 26,
+      h: 46,
+      label: "Jerusalem Destroyed",
+      ch: [25, 25]
+    }, {
+      x: 72,
+      y: 4,
+      w: 26,
+      h: 26,
+      label: "The Kings of Israel & Judah",
+      ch: [9, 16]
+    }, {
+      x: 78,
+      y: 32,
+      w: 20,
+      h: 28,
+      label: "Assyria Conquers Israel",
+      ch: [17, 17]
+    }, {
+      x: 68,
+      y: 68,
+      w: 28,
+      h: 28,
+      label: "The Siege of Jerusalem",
+      ch: [24, 25]
+    }]
+  },
+  "1 Chronicles": {
+    file: "1-chronicles",
+    hotspots: [{
+      x: 3,
+      y: 5,
+      w: 22,
+      h: 26,
+      label: "David, the Chosen King",
+      ch: [11, 12]
+    }, {
+      x: 2,
+      y: 34,
+      w: 20,
+      h: 26,
+      label: "Musicians & Worship",
+      ch: [15, 16]
+    }, {
+      x: 2,
+      y: 66,
+      w: 22,
+      h: 30,
+      label: "The Tribes Gather",
+      ch: [27, 27]
+    }, {
+      x: 36,
+      y: 10,
+      w: 26,
+      h: 60,
+      label: "The Family Tree of Israel",
+      ch: [1, 9]
+    }, {
+      x: 74,
+      y: 5,
+      w: 24,
+      h: 26,
+      label: "The Ark Comes to Jerusalem",
+      ch: [15, 16]
+    }, {
+      x: 74,
+      y: 36,
+      w: 24,
+      h: 26,
+      label: "Preparing to Build the Temple",
+      ch: [22, 22]
+    }, {
+      x: 70,
+      y: 66,
+      w: 26,
+      h: 30,
+      label: "Giving for God\u2019s House",
+      ch: [29, 29]
+    }]
+  },
+  "2 Chronicles": {
+    file: "2-chronicles",
+    hotspots: [{
+      x: 2,
+      y: 4,
+      w: 28,
+      h: 26,
+      label: "Solomon Builds the Temple",
+      ch: [2, 4]
+    }, {
+      x: 2,
+      y: 34,
+      w: 22,
+      h: 26,
+      label: "Praise in the Temple",
+      ch: [5, 5]
+    }, {
+      x: 2,
+      y: 66,
+      w: 24,
+      h: 30,
+      label: "Reforms of the Good Kings",
+      ch: [29, 31]
+    }, {
+      x: 40,
+      y: 14,
+      w: 24,
+      h: 52,
+      label: "The Temple Dedicated",
+      ch: [5, 7]
+    }, {
+      x: 76,
+      y: 6,
+      w: 22,
+      h: 26,
+      label: "Idolatry & Wicked Kings",
+      ch: [33, 33]
+    }, {
+      x: 80,
+      y: 34,
+      w: 18,
+      h: 26,
+      label: "Jerusalem Falls",
+      ch: [36, 36]
+    }, {
+      x: 40,
+      y: 68,
+      w: 22,
+      h: 28,
+      label: "Peace Under Faithful Kings",
+      ch: [14, 15]
+    }, {
+      x: 72,
+      y: 66,
+      w: 24,
+      h: 30,
+      label: "Exile to Babylon",
+      ch: [36, 36]
+    }]
+  },
+  "Ezra": {
+    file: "ezra",
+    hotspots: [{
+      x: 4,
+      y: 8,
+      w: 24,
+      h: 28,
+      label: "The Exiles Return",
+      ch: [1, 2]
+    }, {
+      x: 2,
+      y: 68,
+      w: 18,
+      h: 28,
+      label: "The Temple Treasures Returned",
+      ch: [1, 1]
+    }, {
+      x: 4,
+      y: 40,
+      w: 26,
+      h: 26,
+      label: "Ezra Leads the People Home",
+      ch: [7, 8]
+    }, {
+      x: 34,
+      y: 12,
+      w: 30,
+      h: 46,
+      label: "Rebuilding the Temple",
+      ch: [3, 6]
+    }, {
+      x: 74,
+      y: 6,
+      w: 24,
+      h: 26,
+      label: "Ezra the Scribe",
+      ch: [7, 7]
+    }, {
+      x: 74,
+      y: 36,
+      w: 24,
+      h: 24,
+      label: "The Altar Rebuilt",
+      ch: [3, 3]
+    }, {
+      x: 66,
+      y: 66,
+      w: 30,
+      h: 30,
+      label: "Ezra Calls for Repentance",
+      ch: [9, 10]
+    }]
+  },
+  "Nehemiah": {
+    file: "nehemiah",
+    hotspots: [{
+      x: 2,
+      y: 28,
+      w: 18,
+      h: 40,
+      label: "Nehemiah\u2019s Burden",
+      ch: [1, 2]
+    }, {
+      x: 32,
+      y: 22,
+      w: 30,
+      h: 44,
+      label: "Rebuilding the Wall",
+      ch: [3, 4]
+    }, {
+      x: 76,
+      y: 6,
+      w: 22,
+      h: 26,
+      label: "Enemies & Opposition",
+      ch: [4, 6]
+    }, {
+      x: 40,
+      y: 4,
+      w: 24,
+      h: 16,
+      label: "The Wall Completed",
+      ch: [6, 7]
+    }, {
+      x: 38,
+      y: 66,
+      w: 24,
+      h: 30,
+      label: "Ezra Reads the Law",
+      ch: [8, 8]
+    }, {
+      x: 76,
+      y: 40,
+      w: 22,
+      h: 26,
+      label: "Confession & Covenant",
+      ch: [9, 10]
+    }]
+  },
+  "Esther": {
+    file: "esther",
+    hotspots: [{
+      x: 4,
+      y: 6,
+      w: 22,
+      h: 24,
+      label: "The Palace of Susa",
+      ch: [1, 1]
+    }, {
+      x: 70,
+      y: 5,
+      w: 16,
+      h: 22,
+      label: "Vashti Deposed, Esther Chosen",
+      ch: [1, 2]
+    }, {
+      x: 3,
+      y: 38,
+      w: 16,
+      h: 24,
+      label: "Mordecai",
+      ch: [2, 2]
+    }, {
+      x: 31,
+      y: 32,
+      w: 13,
+      h: 40,
+      label: "Esther Becomes Queen",
+      ch: [2, 2]
+    }, {
+      x: 80,
+      y: 10,
+      w: 18,
+      h: 24,
+      label: "Haman\u2019s Plot",
+      ch: [3, 3]
+    }, {
+      x: 3,
+      y: 68,
+      w: 18,
+      h: 28,
+      label: "For Such a Time as This",
+      ch: [4, 4]
+    }, {
+      x: 46,
+      y: 20,
+      w: 16,
+      h: 40,
+      label: "Esther Before the King",
+      ch: [5, 7]
+    }, {
+      x: 68,
+      y: 66,
+      w: 28,
+      h: 30,
+      label: "The Feast of Purim",
+      ch: [8, 9]
+    }]
+  }
+};
+function bookMap(book) {
+  return book && BOOK_MAPS[book.name] || null;
+}
+function chList(ch) {
+  const out = [];
+  for (let c = ch[0]; c <= ch[1]; c++) out.push(c);
+  return out;
+}
+function mapCandidates(file) { return [`images/wall/maps/${file.toLowerCase()}.webp`]; }
+
+// Full visual map: tap a glowing point -> floating card of that section's chapters
+// Full-screen pinch-to-zoom / drag viewer for any image
+function ZoomViewer({
+  src,
+  onClose
+}) {
+  const [t, setT] = useState({
+    s: 1,
+    x: 0,
+    y: 0
+  });
+  const g = useRef({});
+  const lastTap = useRef(0);
+  const dist = touches => Math.hypot(touches[0].clientX - touches[1].clientX, touches[0].clientY - touches[1].clientY);
+  const onStart = e => {
+    if (e.touches.length === 2) {
+      g.current = {
+        mode: "pinch",
+        d0: dist(e.touches),
+        s0: t.s
+      };
+    } else if (e.touches.length === 1) {
+      const now = Date.now();
+      if (now - lastTap.current < 280) {
+        setT(p => p.s > 1 ? {
+          s: 1,
+          x: 0,
+          y: 0
+        } : {
+          s: 2.5,
+          x: 0,
+          y: 0
+        });
+        lastTap.current = 0;
+        g.current = {};
+        return;
+      }
+      lastTap.current = now;
+      g.current = {
+        mode: "pan",
+        x0: e.touches[0].clientX,
+        y0: e.touches[0].clientY,
+        tx0: t.x,
+        ty0: t.y
+      };
+    }
+  };
+  const onMove = e => {
+    if (!g.current.mode) return;
+    e.preventDefault();
+    if (g.current.mode === "pinch" && e.touches.length === 2) {
+      const s = Math.max(1, Math.min(5, g.current.s0 * (dist(e.touches) / g.current.d0)));
+      setT(p => ({
+        ...p,
+        s
+      }));
+    } else if (g.current.mode === "pan" && e.touches.length === 1 && t.s > 1) {
+      setT(p => ({
+        ...p,
+        x: g.current.tx0 + (e.touches[0].clientX - g.current.x0),
+        y: g.current.ty0 + (e.touches[0].clientY - g.current.y0)
+      }));
+    }
+  };
+  const onEnd = e => {
+    g.current = {};
+    if (e.touches.length === 0) setT(p => p.s <= 1 ? {
+      s: 1,
+      x: 0,
+      y: 0
+    } : p);
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    onTouchStart: onStart,
+    onTouchMove: onMove,
+    onTouchEnd: onEnd,
+    style: {
+      position: "fixed",
+      inset: 0,
+      zIndex: 90,
+      background: "rgba(0,0,0,0.96)",
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      overflow: "hidden",
+      touchAction: "none"
+    }
+  }, /*#__PURE__*/React.createElement("img", {
+    src: src,
+    alt: "Full map",
+    draggable: false,
+    style: {
+      maxWidth: "100%",
+      maxHeight: "100%",
+      transform: `translate(${t.x}px, ${t.y}px) scale(${t.s})`,
+      transformOrigin: "center center",
+      transition: g.current.mode ? "none" : "transform .18s ease",
+      willChange: "transform",
+      userSelect: "none"
+    }
+  }), /*#__PURE__*/React.createElement("button", {
+    onClick: onClose,
+    "aria-label": "Close",
+    style: {
+      position: "fixed",
+      top: "calc(env(safe-area-inset-top,0px) + 10px)",
+      right: 14,
+      zIndex: 91,
+      width: 42,
+      height: 42,
+      borderRadius: "50%",
+      border: "1px solid rgba(255,255,255,0.4)",
+      background: "rgba(20,20,30,0.85)",
+      color: "#fff",
+      fontSize: 24,
+      cursor: "pointer"
+    }
+  }, "\xD7"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "fixed",
+      bottom: "calc(env(safe-area-inset-bottom,0px) + 14px)",
+      left: 0,
+      right: 0,
+      textAlign: "center",
+      color: "rgba(255,255,255,0.6)",
+      fontSize: 12,
+      pointerEvents: "none"
+    }
+  }, "Pinch to zoom \xB7 drag to move \xB7 double-tap to reset"));
+}
+function MapView({
+  book,
+  map,
+  ac,
+  onChapter,
+  onList
+}) {
+  const [spot, setSpot] = useState(null);
+  const [zoom, setZoom] = useState(false);
+  const [i, setI] = useState(0);
+  const [ok, setOk] = useState(false);
+  const cands = mapCandidates(map.file);
+  const src = i < cands.length ? cands[i] : null;
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      maxWidth: 860,
+      margin: "0 auto",
+      padding: "4px 12px 90px"
+    }
+  }, /*#__PURE__*/React.createElement("style", null, `@keyframes fwpulse{0%,100%{transform:translate(-50%,-50%) scale(1);opacity:.95}50%{transform:translate(-50%,-50%) scale(1.45);opacity:.55}}`), /*#__PURE__*/React.createElement("div", {
+    style: {
+      textAlign: "center",
+      margin: "2px 0 10px"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 26,
+      fontWeight: 800,
+      fontFamily: "Georgia, serif"
+    }
+  }, book.name), /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 12,
+      opacity: 0.6,
+      marginTop: 4
+    }
+  }, "Illustrated chapter guide · tap a point to explore")), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "relative",
+      width: "100%",
+      borderRadius: 12,
+      overflow: "hidden",
+      border: `1px solid ${ac}44`,
+      background: "#06060f",
+      boxShadow: "0 12px 44px rgba(0,0,0,0.6)"
+    }
+  }, src && /*#__PURE__*/React.createElement("img", {
+    src: src,
+    alt: `${book.name} map`,
+    onLoad: () => setOk(true),
+    onError: () => setI(i + 1),
+    style: {
+      display: "block",
+      width: "100%",
+      height: "auto",
+      opacity: ok ? 1 : 0,
+      transition: "opacity .4s ease"
+    }
+  }), !ok && src && /*#__PURE__*/React.createElement("div", {
+    style: {
+      padding: "70px 0",
+      textAlign: "center",
+      color: "#9a93b5",
+      fontSize: 13
+    }
+  }, "Loading map\u2026"), !ok && !src && /*#__PURE__*/React.createElement("div", {
+    style: {
+      padding: "50px 20px",
+      textAlign: "center",
+      color: "#c9a96a",
+      fontSize: 13,
+      lineHeight: 1.6
+    }
+  }, "Map image not found.", /*#__PURE__*/React.createElement("br", null), "Add it at ", /*#__PURE__*/React.createElement("b", null, MAP_BASE, map.file, ".PNG")), ok && map.hotspots.map((h, idx) => /*#__PURE__*/React.createElement("button", {
+    key: idx,
+    onClick: () => setSpot(h),
+    "aria-label": h.label,
+    style: {
+      position: "absolute",
+      left: `${h.x}%`,
+      top: `${h.y}%`,
+      width: `${h.w}%`,
+      height: `${h.h}%`,
+      background: "transparent",
+      border: 0,
+      padding: 0,
+      cursor: "pointer"
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      position: "absolute",
+      left: "50%",
+      top: "50%",
+      width: 14,
+      height: 14,
+      borderRadius: "50%",
+      background: "#ffe6a6",
+      boxShadow: `0 0 0 4px ${ac}33, 0 0 16px 4px ${ac}cc`,
+      animation: "fwpulse 1.9s ease-in-out infinite"
+    }
+  })))), /*#__PURE__*/React.createElement("div", {
+    style: {
+      textAlign: "center",
+      marginTop: 12
+    }
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: () => setZoom(true),
+    disabled: !ok,
+    style: {
+      ...navStyle(!ok, ac),
+      flex: "none",
+      display: "inline-block",
+      padding: "10px 18px"
+    }
+  }, "\uD83D\uDD0D Zoom the full map")), zoom && src && /*#__PURE__*/React.createElement(ZoomViewer, {
+    src: src,
+    onClose: () => setZoom(false)
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 11,
+      letterSpacing: 2,
+      opacity: 0.55,
+      textTransform: "uppercase",
+      margin: "22px 0 10px"
+    }
+  }, "All chapters \xB7 tap to read"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "grid",
+      gridTemplateColumns: "repeat(auto-fill, minmax(52px, 1fr))",
+      gap: 8
+    }
+  }, Array.from({
+    length: book.chapters || 1
+  }, (_, k) => k + 1).map(c => /*#__PURE__*/React.createElement("button", {
+    key: c,
+    onClick: () => {
+      window.scrollTo(0, 0);
+      onChapter(c);
+    },
+    style: {
+      padding: "12px 0",
+      borderRadius: 9,
+      cursor: "pointer",
+      background: "rgba(255,255,255,0.05)",
+      color: "#efe9da",
+      border: `1px solid ${ac}44`,
+      fontSize: 15,
+      fontWeight: 700
+    }
+  }, c))), /*#__PURE__*/React.createElement("div", {
+    style: {
+      background: "rgba(255,255,255,0.04)",
+      border: "1px solid rgba(255,255,255,0.08)",
+      borderRadius: 12,
+      padding: "14px 16px",
+      margin: "20px 0 4px",
+      lineHeight: 1.6,
+      fontSize: 15.5
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 11,
+      letterSpacing: 2,
+      opacity: 0.55,
+      textTransform: "uppercase",
+      marginBottom: 6
+    }
+  }, "About this book"), book.summary), /*#__PURE__*/React.createElement("div", {
+    style: {
+      textAlign: "center",
+      marginTop: 16
+    }
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: onList,
+    style: {
+      ...navStyle(false, ac),
+      flex: "none",
+      display: "inline-block",
+      padding: "11px 20px"
+    }
+  }, "View the book poster")), spot && /*#__PURE__*/React.createElement("div", {
+    onClick: () => setSpot(null),
+    style: {
+      position: "fixed",
+      inset: 0,
+      zIndex: 70,
+      background: "rgba(3,3,9,0.62)",
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      padding: 20
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    onClick: e => e.stopPropagation(),
+    style: {
+      width: "100%",
+      maxWidth: 360,
+      background: "linear-gradient(180deg, #16172f, #0c0c1c)",
+      border: `1px solid ${ac}66`,
+      borderRadius: 16,
+      padding: "16px 16px 18px",
+      boxShadow: "0 18px 55px rgba(0,0,0,0.7)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "flex",
+      justifyContent: "space-between",
+      alignItems: "center",
+      marginBottom: 12
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 18,
+      fontWeight: 800
+    }
+  }, spot.label), /*#__PURE__*/React.createElement("button", {
+    onClick: () => setSpot(null),
+    style: {
+      ...detailBackBtn,
+      width: 30,
+      height: 30,
+      fontSize: 20
+    },
+    "aria-label": "Close"
+  }, "\xD7")), /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 11,
+      letterSpacing: 2,
+      opacity: 0.55,
+      textTransform: "uppercase",
+      marginBottom: 9
+    }
+  }, "Chapters \xB7 tap to read"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "grid",
+      gridTemplateColumns: "repeat(auto-fill, minmax(52px, 1fr))",
+      gap: 8
+    }
+  }, chList(spot.ch).map(c => /*#__PURE__*/React.createElement("button", {
+    key: c,
+    onClick: () => {
+      setSpot(null);
+      onChapter(c);
+    },
+    style: {
+      padding: "12px 0",
+      borderRadius: 9,
+      cursor: "pointer",
+      background: "rgba(255,255,255,0.05)",
+      color: "#efe9da",
+      border: `1px solid ${ac}44`,
+      fontSize: 15,
+      fontWeight: 700
+    }
+  }, c))))));
+}
+function BookDetail({
+  book,
+  onClose
+}) {
+  const [chapter, setChapter] = useState(null);
+  const [imgOk, setImgOk] = useState(false);
+  const ac = accent(book.testament);
+  const n = book.chapters || 1;
+  const map = bookMap(book);
+  const [mode, setMode] = useState(map ? "map" : "list");
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "fixed",
+      inset: 0,
+      zIndex: 60,
+      overflowY: "scroll",
+      WebkitOverflowScrolling: "touch",
+      touchAction: "pan-y",
+      overscrollBehavior: "contain",
+      background: "radial-gradient(120% 100% at 50% 0%, #14163a 0%, #090a18 55%, #04050d 100%)",
+      color: "#ece9f5",
+      fontFamily: "'Trebuchet MS','Segoe UI',sans-serif"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "sticky",
+      top: 0,
+      zIndex: 5,
+      display: "flex",
+      alignItems: "center",
+      gap: 12,
+      padding: "calc(env(safe-area-inset-top,0px) + 10px) 14px 10px",
+      background: "linear-gradient(180deg, rgba(6,7,16,0.95), rgba(6,7,16,0))"
+    }
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: chapter ? () => setChapter(null) : onClose,
+    style: detailBackBtn,
+    "aria-label": "Back"
+  }, "\u2039"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 13,
+      letterSpacing: 2,
+      opacity: 0.7,
+      textTransform: "uppercase"
+    }
+  }, chapter ? `${book.name} ${chapter}` : "Back to the Wall")), chapter ? /*#__PURE__*/React.createElement(ChapterReader, {
+    book: book,
+    chapter: chapter,
+    total: n,
+    setChapter: setChapter,
+    ac: ac
+  }) : mode === "map" && map ? /*#__PURE__*/React.createElement(MapView, {
+    book: book,
+    map: map,
+    ac: ac,
+    onChapter: c => {
+      setChapter(c);
+      window.scrollTo(0, 0);
+    },
+    onList: () => setMode("list")
+  }) : /*#__PURE__*/React.createElement("div", {
+    style: {
+      maxWidth: 760,
+      margin: "0 auto",
+      padding: "4px 18px 70px"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "relative",
+      width: "100%",
+      maxWidth: 330,
+      margin: "6px auto 18px",
+      aspectRatio: "6 / 7",
+      borderRadius: 14,
+      overflow: "hidden",
+      border: `1px solid ${ac}55`,
+      boxShadow: "0 12px 44px rgba(0,0,0,0.6)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      inset: 0
+    }
+  }, /*#__PURE__*/React.createElement(BookScene, {
+    number: book.number,
+    focused: true
+  })), /*#__PURE__*/React.createElement(ArtImg, {
+    book: book,
+    onLoaded: () => setImgOk(true)
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      textAlign: "center",
+      marginBottom: 4
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 30,
+      fontWeight: 800,
+      letterSpacing: 1,
+      fontFamily: "Georgia, serif"
+    }
+  }, book.name), /*#__PURE__*/React.createElement("div", {
+    style: {
+      marginTop: 6,
+      color: ac,
+      fontSize: 12,
+      fontWeight: 700,
+      letterSpacing: 3,
+      textTransform: "uppercase"
+    }
+  }, book.testament === "OT" ? "Old Testament" : "New Testament", " \xB7 ", book.category)), map && /*#__PURE__*/React.createElement("div", {
+    style: {
+      textAlign: "center",
+      margin: "2px 0 8px"
+    }
+  }, /*#__PURE__*/React.createElement("button", {
+    onClick: () => setMode("map"),
+    style: {
+      ...navStyle(false, ac),
+      flex: "none",
+      display: "inline-block",
+      padding: "11px 20px"
+    }
+  }, "\u2726 Open the visual map")), /*#__PURE__*/React.createElement("div", {
+    style: {
+      background: "rgba(255,255,255,0.04)",
+      border: "1px solid rgba(255,255,255,0.08)",
+      borderRadius: 12,
+      padding: "14px 16px",
+      margin: "16px 0 22px",
+      lineHeight: 1.6,
+      fontSize: 15.5
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 11,
+      letterSpacing: 2,
+      opacity: 0.55,
+      textTransform: "uppercase",
+      marginBottom: 6
+    }
+  }, "About this book"), book.summary), /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 11,
+      letterSpacing: 2,
+      opacity: 0.55,
+      textTransform: "uppercase",
+      marginBottom: 10
+    }
+  }, "Chapters \xB7 tap to read"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "grid",
+      gridTemplateColumns: "repeat(auto-fill, minmax(52px, 1fr))",
+      gap: 8
+    }
+  }, Array.from({
+    length: n
+  }, (_, i) => i + 1).map(c => /*#__PURE__*/React.createElement("button", {
+    key: c,
+    onClick: () => {
+      setChapter(c);
+      window.scrollTo(0, 0);
+    },
+    style: {
+      padding: "12px 0",
+      borderRadius: 9,
+      cursor: "pointer",
+      background: "rgba(255,255,255,0.05)",
+      color: "#efe9da",
+      border: `1px solid ${ac}44`,
+      fontSize: 15,
+      fontWeight: 700
+    }
+  }, c)))));
+}
+
+// ---- Text highlighting (saved on the device, redrawn each visit) --------
+const HL_KEY = "scripture-atlas-wall-highlights-v1";
+function loadHLAll() {
+  try {
+    return JSON.parse(localStorage.getItem(HL_KEY) || "{}");
+  } catch (e) {
+    return {};
+  }
+}
+function saveHLAll(o) {
+  try {
+    localStorage.setItem(HL_KEY, JSON.stringify(o));
+  } catch (e) {}
+}
+const HL_COLORS = ["#f2c14e", "#48b4ff", "#b07dff", "#46c08a", "#ec6a86"];
+const cleanV = t => String(t).replace(/\s+/g, " ").trim();
+const EMBEDDED = true; const UNUSED_EMBEDDED = function () {
+  try {
+    return window.self !== window.top;
+  } catch (e) {
+    return true;
+  }
+}();
+function postToApp(target, text, ref) {
+  const entry = { text, ref, created: new Date().toISOString(), source: "Bible Wall · KJV" };
+  try {
+    if (target === "journal") {
+      const key = "scripture-atlas-v1";
+      const data = JSON.parse(localStorage.getItem(key) || "{}");
+      data.notes = data.notes || {};
+      const match = BIBLE_BOOKS.find(b => ref.startsWith(b.name + " "));
+      const chapter = Number(ref.slice((match?.name || "").length + 1).split(":")[0]);
+      const verse = Number(ref.split(":")[1]?.split("-")[0]) || 1;
+      const noteKey = `${match?.number || 1}.${chapter || 1}.${verse}`;
+      data.notes[noteKey] = (data.notes[noteKey] ? data.notes[noteKey] + "\n\n" : "") + `${ref} (KJV)\n${text}`;
+      localStorage.setItem(key, JSON.stringify(data));
+      alert("Saved to My notes. Open the referenced verse in Scripture Atlas to read it.");
+    } else {
+      const key = "scripture-atlas-wall-board-v1";
+      const board = JSON.parse(localStorage.getItem(key) || "[]");
+      board.push(entry);
+      localStorage.setItem(key, JSON.stringify(board));
+      alert("Saved to your Wall collection on this device.");
+    }
+  } catch { alert("Could not save. Check available browser storage and export your data."); }
+}
+
+// Loads the actual chapter text live (same source the app uses)
+function ChapterReader({
+  book,
+  chapter,
+  total,
+  setChapter,
+  ac
+}) {
+  const refKey = `${book.name} ${chapter}`;
+  const [st, setSt] = useState({
+    loading: true,
+    error: null,
+    data: null
+  });
+  const [hl, setHl] = useState([]);
+  const [barOpen, setBarOpen] = useState(false);
+  const pending = useRef([]);
+  const pendingText = useRef("");
+  const pendingRef = useRef("");
+  const [hlMenu, setHlMenu] = useState(null);
+  const boxRef = useRef(null);
+  useEffect(() => {
+    let alive = true;
+    setSt({
+      loading: true,
+      error: null,
+      data: null
+    });
+    setHl(loadHLAll()[refKey] || []);
+    fetch(`data/${String(book.number).padStart(2, "0")}.json`).then(r => {
+      if (!r.ok) throw new Error("KJV text is unavailable. Complete the offline download.");
+      return r.json();
+    }).then(chapters => {
+      const chapterVerses = chapters[chapter - 1];
+      if (!chapterVerses) throw new Error("KJV chapter missing.");
+      const d = { verses: chapterVerses.map((text, i) => ({ verse: i + 1, text })) };
+      if (alive) setSt({
+        loading: false,
+        error: null,
+        data: d
+      });
+    }).catch(e => {
+      if (alive) setSt({
+        loading: false,
+        error: e.message || "Load failed",
+        data: null
+      });
+    });
+    return () => {
+      alive = false;
+    };
+  }, [book, chapter]);
+  const persist = arr => {
+    const all = loadHLAll();
+    all[refKey] = arr;
+    saveHLAll(all);
+  };
+
+  // Watch text selection and work out which verses + characters are covered
+  useEffect(() => {
+    const onSel = () => {
+      const box = boxRef.current;
+      if (!box) {
+        setBarOpen(false);
+        return;
+      }
+      const sel = window.getSelection();
+      if (!sel || sel.isCollapsed || sel.rangeCount === 0) {
+        setBarOpen(false);
+        return;
+      }
+      const range = sel.getRangeAt(0);
+      if (!box.contains(range.commonAncestorContainer)) {
+        setBarOpen(false);
+        return;
+      }
+      const off = (el, node, o) => {
+        const r = document.createRange();
+        r.selectNodeContents(el);
+        r.setEnd(node, o);
+        return r.toString().length;
+      };
+      const out = [];
+      box.querySelectorAll("[data-v]").forEach(span => {
+        const sr = document.createRange();
+        sr.selectNodeContents(span);
+        const intersects = range.compareBoundaryPoints(Range.END_TO_START, sr) < 0 && range.compareBoundaryPoints(Range.START_TO_END, sr) > 0;
+        if (!intersects) return; // selection doesn't touch this verse
+        const len = span.textContent.length;
+        const s = range.compareBoundaryPoints(Range.START_TO_START, sr) <= 0 ? 0 : off(span, range.startContainer, range.startOffset);
+        const e = range.compareBoundaryPoints(Range.END_TO_END, sr) >= 0 ? len : off(span, range.endContainer, range.endOffset);
+        if (e > s) out.push({
+          v: +span.getAttribute("data-v"),
+          s,
+          e
+        });
+      });
+      pending.current = out;
+      if (out.length) {
+        pendingText.current = (window.getSelection() + "").replace(/\s+/g, " ").trim();
+        const vs = out.map(r => r.v);
+        const lo = Math.min.apply(null, vs),
+          hi = Math.max.apply(null, vs);
+        pendingRef.current = book.name + " " + chapter + ":" + (lo === hi ? lo : lo + "-" + hi);
+      }
+      setBarOpen(out.length > 0);
+    };
+    document.addEventListener("selectionchange", onSel);
+    return () => document.removeEventListener("selectionchange", onSel);
+  }, [st.data]);
+  const apply = color => {
+    const ranges = pending.current;
+    if (!ranges.length) return;
+    const id = "" + Date.now() + Math.floor(Math.random() * 1000);
+    const next = hl.concat(ranges.map(r => ({
+      v: r.v,
+      s: r.s,
+      e: r.e,
+      c: color,
+      id
+    })));
+    setHl(next);
+    persist(next);
+    const sel = window.getSelection();
+    if (sel) sel.removeAllRanges();
+    pending.current = [];
+    setBarOpen(false);
+  };
+  const removeId = id => {
+    const next = hl.filter(r => r.id !== id);
+    setHl(next);
+    persist(next);
+  };
+  const dismiss = () => {
+    const sel = window.getSelection();
+    if (sel) sel.removeAllRanges();
+    setBarOpen(false);
+  };
+  const sendSel = target => {
+    const text = (pendingText.current || "").trim();
+    if (!text) return;
+    postToApp(target, text, pendingRef.current);
+    const sel = window.getSelection();
+    if (sel) sel.removeAllRanges();
+    setBarOpen(false);
+  };
+  const openHl = id => {
+    const ranges = hl.filter(r => r.id === id);
+    const verses = st.data && st.data.verses || [];
+    const txt = ranges.map(r => {
+      const v = verses.find(x => x.verse === r.v);
+      const t = v ? cleanV(v.text) : "";
+      return t.slice(r.s, r.e);
+    }).join(" ").replace(/\s+/g, " ").trim();
+    const vs = ranges.map(r => r.v);
+    const lo = Math.min.apply(null, vs),
+      hi = Math.max.apply(null, vs);
+    setHlMenu({
+      id: id,
+      text: txt,
+      ref: book.name + " " + chapter + ":" + (lo === hi ? lo : lo + "-" + hi)
+    });
+  };
+  const sendHl = target => {
+    if (!hlMenu) return;
+    postToApp(target, hlMenu.text, hlMenu.ref);
+    setHlMenu(null);
+  };
+  const renderVerse = v => {
+    const text = cleanV(v.text);
+    const ranges = hl.filter(r => r.v === v.verse);
+    if (!ranges.length) return text;
+    const colorAt = new Array(text.length).fill(null);
+    ranges.forEach(r => {
+      const s = Math.max(0, r.s),
+        e = Math.min(text.length, r.e);
+      for (let i = s; i < e; i++) colorAt[i] = {
+        c: r.c,
+        id: r.id
+      };
+    });
+    const same = (a, b) => a && b ? a.id === b.id : a === b;
+    const segs = [];
+    let i = 0;
+    while (i < text.length) {
+      const cur = colorAt[i];
+      let j = i + 1;
+      while (j < text.length && same(colorAt[j], cur)) j++;
+      segs.push({
+        t: text.slice(i, j),
+        m: cur
+      });
+      i = j;
+    }
+    return segs.map((sg, k) => sg.m ? /*#__PURE__*/React.createElement("mark", {
+      key: k,
+      onClick: e => {
+        e.stopPropagation();
+        openHl(sg.m.id);
+      },
+      style: {
+        background: sg.m.c,
+        color: "#160f02",
+        borderRadius: 3,
+        padding: "0 1px",
+        cursor: "pointer",
+        WebkitBoxDecorationBreak: "clone",
+        boxDecorationBreak: "clone"
+      }
+    }, sg.t) : /*#__PURE__*/React.createElement(React.Fragment, {
+      key: k
+    }, sg.t));
+  };
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      maxWidth: 760,
+      margin: "0 auto",
+      padding: "4px 0 90px"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      textAlign: "center",
+      padding: "0 18px"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 26,
+      fontWeight: 800,
+      fontFamily: "Georgia, serif"
+    }
+  }, book.name, " ", chapter), /*#__PURE__*/React.createElement("a", { href: `index.html#${book.number}.${chapter}.1`, style: { display: "inline-block", marginTop: 9, color: "#f0dca2", fontSize: 13 } }, "Open in KJV reader"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 12,
+      opacity: 0.55,
+      marginTop: 4
+    }
+  }, "KING JAMES VERSION · Select words to highlight · tap a highlight to remove it")), /*#__PURE__*/React.createElement("div", {
+    ref: boxRef,
+    style: {
+      padding: "14px 20px 0",
+      lineHeight: 1.9,
+      fontSize: 17
+    }
+  }, st.loading && /*#__PURE__*/React.createElement("div", {
+    style: {
+      opacity: 0.6,
+      textAlign: "center",
+      padding: "30px 0"
+    }
+  }, "Loading\u2026"), st.error && /*#__PURE__*/React.createElement("div", {
+    style: {
+      color: "#e79",
+      textAlign: "center",
+      padding: "24px 0"
+    }
+  }, st.error, /*#__PURE__*/React.createElement("br", null), "Complete the offline download and try again."), st.data && st.data.verses && st.data.verses.map(v => /*#__PURE__*/React.createElement("span", {
+    key: v.verse
+  }, /*#__PURE__*/React.createElement("sup", {
+    style: {
+      color: ac,
+      fontWeight: 700,
+      fontSize: 11,
+      marginRight: 4
+    }
+  }, v.verse), /*#__PURE__*/React.createElement("span", {
+    className: "vt",
+    "data-v": v.verse
+  }, renderVerse(v)), " "))), /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "flex",
+      justifyContent: "space-between",
+      gap: 12,
+      maxWidth: 760,
+      margin: "26px auto 0",
+      padding: "0 18px"
+    }
+  }, /*#__PURE__*/React.createElement("button", {
+    disabled: chapter <= 1,
+    onClick: () => {
+      setChapter(chapter - 1);
+      window.scrollTo(0, 0);
+    },
+    style: navStyle(chapter <= 1, ac)
+  }, "\u2039 Prev"), /*#__PURE__*/React.createElement("button", {
+    onClick: () => setChapter(null),
+    style: navStyle(false, ac)
+  }, "All chapters"), /*#__PURE__*/React.createElement("button", {
+    disabled: chapter >= total,
+    onClick: () => {
+      setChapter(chapter + 1);
+      window.scrollTo(0, 0);
+    },
+    style: navStyle(chapter >= total, ac)
+  }, "Next \u203A")), hlMenu && /*#__PURE__*/React.createElement("div", {
+    onClick: () => setHlMenu(null),
+    style: {
+      position: "fixed",
+      inset: 0,
+      zIndex: 85,
+      background: "rgba(3,3,9,0.62)",
+      display: "flex",
+      alignItems: "flex-end"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    onClick: e => e.stopPropagation(),
+    style: {
+      width: "100%",
+      background: "linear-gradient(180deg,#16172f,#0c0c1c)",
+      borderTop: `1px solid ${ac}66`,
+      borderRadius: "16px 16px 0 0",
+      padding: "16px 16px calc(env(safe-area-inset-bottom,0px) + 16px)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 14,
+      color: "#d8d2ea",
+      lineHeight: 1.5,
+      marginBottom: 4
+    }
+  }, "\u201C", hlMenu.text, "\u201D"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      fontSize: 12,
+      color: ac,
+      marginBottom: 14
+    }
+  }, hlMenu.ref), EMBEDDED && /*#__PURE__*/React.createElement("button", {
+    onClick: () => sendHl("journal"),
+    style: {
+      display: "block",
+      width: "100%",
+      textAlign: "center",
+      padding: 13,
+      marginBottom: 10,
+      borderRadius: 10,
+      background: "rgba(255,255,255,0.05)",
+      border: `1px solid ${ac}55`,
+      color: "#efe9da",
+      fontSize: 15,
+      fontWeight: 700,
+      cursor: "pointer"
+    }
+  }, "\uD83D\uDCD6\xA0 Send to Journal"), EMBEDDED && /*#__PURE__*/React.createElement("button", {
+    onClick: () => sendHl("canvas"),
+    style: {
+      display: "block",
+      width: "100%",
+      textAlign: "center",
+      padding: 13,
+      marginBottom: 10,
+      borderRadius: 10,
+      background: "rgba(255,255,255,0.05)",
+      border: `1px solid ${ac}55`,
+      color: "#efe9da",
+      fontSize: 15,
+      fontWeight: 700,
+      cursor: "pointer"
+    }
+  }, "\uD83C\uDFA8\xA0 Send to Canvas"), /*#__PURE__*/React.createElement("button", {
+    onClick: () => {
+      removeId(hlMenu.id);
+      setHlMenu(null);
+    },
+    style: {
+      display: "block",
+      width: "100%",
+      textAlign: "center",
+      padding: 13,
+      marginBottom: 10,
+      borderRadius: 10,
+      background: "rgba(255,255,255,0.05)",
+      border: "1px solid rgba(224,96,126,0.5)",
+      color: "#e0607e",
+      fontSize: 15,
+      fontWeight: 700,
+      cursor: "pointer"
+    }
+  }, "Remove highlight"), /*#__PURE__*/React.createElement("button", {
+    onClick: () => setHlMenu(null),
+    style: {
+      display: "block",
+      width: "100%",
+      textAlign: "center",
+      padding: 13,
+      borderRadius: 10,
+      background: "transparent",
+      border: "1px solid rgba(255,255,255,0.15)",
+      color: "#9a93b5",
+      fontSize: 15,
+      fontWeight: 700,
+      cursor: "pointer"
+    }
+  }, "Cancel"))), barOpen && /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "fixed",
+      left: 0,
+      right: 0,
+      bottom: 0,
+      zIndex: 80,
+      background: "rgba(10,11,22,0.97)",
+      borderTop: "1px solid rgba(212,184,120,0.45)",
+      padding: "12px 16px calc(env(safe-area-inset-bottom,0px) + 12px)",
+      display: "flex",
+      alignItems: "center",
+      gap: 12,
+      justifyContent: "center",
+      flexWrap: "wrap"
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      fontSize: 13,
+      color: "#d8d2ea",
+      letterSpacing: 1
+    }
+  }, "Highlight"), HL_COLORS.map(c => /*#__PURE__*/React.createElement("div", {
+    key: c,
+    onMouseDown: e => {
+      e.preventDefault();
+      apply(c);
+    },
+    onTouchStart: e => {
+      e.preventDefault();
+      apply(c);
+    },
+    style: {
+      width: 34,
+      height: 34,
+      borderRadius: 9,
+      background: c,
+      cursor: "pointer",
+      border: "2px solid rgba(255,255,255,0.3)"
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    onClick: dismiss,
+    style: {
+      width: 34,
+      height: 34,
+      borderRadius: 9,
+      background: "rgba(255,255,255,0.08)",
+      border: "1px solid rgba(255,255,255,0.2)",
+      display: "flex",
+      alignItems: "center",
+      justifyContent: "center",
+      cursor: "pointer",
+      color: "#cfc9e0"
+    }
+  }, "\u2715"), EMBEDDED && /*#__PURE__*/React.createElement("div", {
+    style: {
+      width: "100%",
+      display: "flex",
+      gap: 10,
+      justifyContent: "center",
+      marginTop: 4
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    onMouseDown: e => {
+      e.preventDefault();
+      sendSel("journal");
+    },
+    onTouchStart: e => {
+      e.preventDefault();
+      sendSel("journal");
+    },
+    style: {
+      padding: "9px 16px",
+      borderRadius: 9,
+      cursor: "pointer",
+      fontSize: 13,
+      fontWeight: 700,
+      whiteSpace: "nowrap",
+      background: "rgba(255,255,255,0.08)",
+      border: "1px solid rgba(212,184,120,0.55)",
+      color: "#f0e6cf"
+    }
+  }, "\uD83D\uDCD6 To Journal"), /*#__PURE__*/React.createElement("div", {
+    onMouseDown: e => {
+      e.preventDefault();
+      sendSel("canvas");
+    },
+    onTouchStart: e => {
+      e.preventDefault();
+      sendSel("canvas");
+    },
+    style: {
+      padding: "9px 16px",
+      borderRadius: 9,
+      cursor: "pointer",
+      fontSize: 13,
+      fontWeight: 700,
+      whiteSpace: "nowrap",
+      background: "rgba(255,255,255,0.08)",
+      border: "1px solid rgba(212,184,120,0.55)",
+      color: "#f0e6cf"
+    }
+  }, "\uD83C\uDFA8 To Canvas"))));
+}
+function FocusWordBibleWall() {
+  const [focusedCol, setFocusedCol] = useState(0);
+  const [active, setActive] = useState(ALL[0]);
+  const [openBook, setOpenBook] = useState(null);
+  const [flat, setFlat] = useState(null);
+  const [query, setQuery] = useState("");
+  const [noHit, setNoHit] = useState(false);
+  const [sFocus, setSf] = useState(false);
+  useEffect(() => {
+    openRef.current = !!openBook;
+  }, [openBook]);
+  const pos = useRef(0); // current position (float book column)
+  const vel = useRef(0); // velocity in columns per frame
+  const dragging = useRef(false);
+  const dragMoved = useRef(false);
+  const snapTo = useRef(null); // target column to ease toward (taps / arrows)
+  const lastX = useRef(0);
+  const lastY = useRef(0);
+  const lastT = useRef(0);
+  const lastCol = useRef(0);
+  const pinned = useRef(false);
+  const openRef = useRef(false); // true while a book page is open (pause wall gestures)
+  const envRef = useRef(null); // background environment layer (parallax)
+  const mainRef = useRef(null);
+  const stripRef = useRef(null);
+  const reflRef = useRef(null);
+  const rafId = useRef(null);
+  const clamp = v => Math.max(0, Math.min(COLS - 1, v));
+  const clampV = v => Math.max(-MAX_VEL, Math.min(MAX_VEL, v));
+
+  // Type-to-find: smoothly scroll the wall to the matching book. Stays visual so
+  // the order is still being learned. Narrows as you add letters.
+  const runSearch = v => {
+    setQuery(v);
+    const q = v.trim().toLowerCase();
+    if (!q) {
+      setNoHit(false);
+      return;
+    }
+    const lc = s => s.toLowerCase();
+    const core = s => s.replace(/^[1-3]\s+/, "").toLowerCase();
+    let idx = ALL.findIndex(b => lc(b.name).startsWith(q));
+    if (idx < 0) idx = ALL.findIndex(b => core(b.name).startsWith(q));
+    if (idx < 0) idx = ALL.findIndex(b => lc(b.name).includes(q));
+    if (idx >= 0) {
+      setNoHit(false);
+      pinned.current = false;
+      vel.current = 0;
+      snapTo.current = clamp(idx);
+    } else {
+      setNoHit(true);
+    }
+  };
+
+  // Responsive: size the whole wall to fit the current screen
+  const [vp, setVp] = useState({
+    w: 1280,
+    h: 720
+  });
+  useEffect(() => {
+    const onResize = () => setVp({
+      w: window.innerWidth,
+      h: window.innerHeight
+    });
+    onResize();
+    window.addEventListener("resize", onResize);
+    window.addEventListener("orientationchange", onResize);
+    return () => {
+      window.removeEventListener("resize", onResize);
+      window.removeEventListener("orientationchange", onResize);
+    };
+  }, []);
+  const scale = Math.max(0.52, Math.min(1.2, Math.min(vp.w / 1040, vp.h / 700)));
+  const isNarrow = vp.w < 760;
+  useEffect(() => {
+    const im = new Image();
+    im.src = PANO_SRC;
+  }, []);
+  useEffect(() => {
+    const MAXC = COLS - 1;
+    const tick = () => {
+      let p = pos.current;
+      if (dragging.current) {
+        // finger drives position directly; velocity is tracked in the move handler
+      } else if (snapTo.current !== null) {
+        // ease toward a tapped/arrowed book
+        const d = snapTo.current - p;
+        p += d * SNAP;
+        if (Math.abs(d) < 0.002) {
+          p = snapTo.current;
+          snapTo.current = null;
+          vel.current = 0;
+        }
+      } else {
+        // free glide with friction
+        p += vel.current;
+        vel.current *= FRICTION;
+        // rubber-band at the ends
+        if (p < 0) {
+          p += (0 - p) * 0.18;
+          vel.current *= 0.6;
+        } else if (p > MAXC) {
+          p += (MAXC - p) * 0.18;
+          vel.current *= 0.6;
+        }
+        // when slow enough, settle onto the nearest book
+        if (Math.abs(vel.current) < STOP_VEL) {
+          vel.current = 0;
+          snapTo.current = clamp(Math.round(p));
+        }
+      }
+      pos.current = p;
+      const slide = -(p - FOCUS_INSET) * COL_W;
+      const t = `translateX(${slide}px)`;
+      if (stripRef.current) stripRef.current.style.transform = t;
+      if (reflRef.current) reflRef.current.style.transform = t;
+
+      // pan the panorama: Genesis at the left edge -> Revelation at the right edge.
+      // it spans all 66 books in one image, so it drifts much slower than the wall.
+      if (envRef.current) {
+        const frac = MAXC > 0 ? Math.max(0, Math.min(1, p / MAXC)) : 0;
+        envRef.current.style.backgroundPositionX = `${(frac * 100).toFixed(2)}%`;
+      }
+      const col = clamp(Math.round(p));
+      if (col !== lastCol.current) {
+        lastCol.current = col;
+        setFocusedCol(col);
+        if (!pinned.current) {
+          const b = ALL[col];
+          setActive(b);
+          if (b) console.log(`Focused Book: ${b.name}`);
+        }
+      }
+      rafId.current = requestAnimationFrame(tick);
+    };
+    rafId.current = requestAnimationFrame(tick);
+    return () => cancelAnimationFrame(rafId.current);
+  }, []);
+
+  // Robust input: native listeners (so we can capture the gesture and stop the
+  // page from stealing it) + respond to swipes in ANY direction (a horizontal
+  // wall invites sideways swipes), plus mouse-drag on desktop.
+  useEffect(() => {
+    const el = mainRef.current;
+    if (!el) return;
+    const begin = (x, y) => {
+      dragging.current = true;
+      dragMoved.current = false;
+      pinned.current = false;
+      snapTo.current = null;
+      vel.current = 0;
+      lastX.current = x;
+      lastY.current = y;
+      lastT.current = performance.now();
+    };
+    const move = (x, y) => {
+      if (!dragging.current) return;
+      const now = performance.now();
+      const dx = lastX.current - x;
+      const dy = lastY.current - y;
+      const raw = Math.abs(dx) >= Math.abs(dy) ? dx : dy; // dominant swipe axis
+      if (Math.abs(raw) > 3) dragMoved.current = true;
+      const dCols = raw * DRAG_SENS;
+      pos.current += dCols; // follow the finger
+      const dt = Math.max(8, now - lastT.current);
+      vel.current = clampV(vel.current * 0.35 + dCols * (16.7 / dt) * 0.65);
+      lastX.current = x;
+      lastY.current = y;
+      lastT.current = now;
+    };
+    const end = () => {
+      dragging.current = false;
+    };
+    const onWheel = e => {
+      if (openRef.current) return;
+      e.preventDefault();
+      pinned.current = false;
+      snapTo.current = null;
+      vel.current = clampV(vel.current + e.deltaY * WHEEL_IMPULSE);
+    };
+    const ts = e => {
+      if (openRef.current) return;
+      begin(e.touches[0].clientX, e.touches[0].clientY);
+    };
+    const tm = e => {
+      if (openRef.current) return;
+      e.preventDefault();
+      move(e.touches[0].clientX, e.touches[0].clientY);
+    };
+    const md = e => {
+      if (openRef.current) return;
+      begin(e.clientX, e.clientY);
+    };
+    const mm = e => {
+      if (openRef.current) return;
+      move(e.clientX, e.clientY);
+    };
+    el.addEventListener("wheel", onWheel, {
+      passive: false
+    });
+    el.addEventListener("touchstart", ts, {
+      passive: false
+    });
+    el.addEventListener("touchmove", tm, {
+      passive: false
+    });
+    el.addEventListener("touchend", end);
+    el.addEventListener("touchcancel", end);
+    el.addEventListener("mousedown", md);
+    window.addEventListener("mousemove", mm);
+    window.addEventListener("mouseup", end);
+    return () => {
+      el.removeEventListener("wheel", onWheel);
+      el.removeEventListener("touchstart", ts);
+      el.removeEventListener("touchmove", tm);
+      el.removeEventListener("touchend", end);
+      el.removeEventListener("touchcancel", end);
+      el.removeEventListener("mousedown", md);
+      window.removeEventListener("mousemove", mm);
+      window.removeEventListener("mouseup", end);
+    };
+  }, []);
+  useEffect(() => {
+    const onKey = e => {
+      if (openRef.current) return;
+      if (e.key === "ArrowRight" || e.key === "ArrowDown") {
+        pinned.current = false;
+        vel.current = 0;
+        snapTo.current = clamp(Math.round(pos.current) + 1);
+      }
+      if (e.key === "ArrowLeft" || e.key === "ArrowUp") {
+        pinned.current = false;
+        vel.current = 0;
+        snapTo.current = clamp(Math.round(pos.current) - 1);
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, []);
+
+  // Don't jump to a book if the press was actually a drag/swipe
+  const pick = (book, col) => {
+    if (dragMoved.current) return;
+    pinned.current = true;
+    vel.current = 0;
+    setActive(book);
+    snapTo.current = clamp(col);
+    setFlat(book); // start the flatten-to-face-you moment
+    setTimeout(() => setOpenBook(book), 300); // card slides in as it finishes
+    setTimeout(() => setFlat(null), 440); // remove the transient (now hidden by the card)
+  };
+  const ac = accent(active.testament);
+  const atmos = categoryColor(active.category); // room mood shifts with the focused book
+
+  const wallTransform = {
+    position: "absolute",
+    top: "50%",
+    left: isNarrow ? "4%" : "9%",
+    width: WALL_W,
+    height: WALL_H,
+    transformStyle: "preserve-3d",
+    transform: `translateY(-50%) scale(${scale}) rotateY(-${WALL_ANGLE}deg)`,
+    transformOrigin: "0% 50%"
+  };
+  return /*#__PURE__*/React.createElement(React.Fragment, null, /*#__PURE__*/React.createElement("main", {
+    ref: mainRef,
+    style: {
+      position: "fixed",
+      inset: 0,
+      overflow: "hidden",
+      cursor: "grab",
+      background: "radial-gradient(140% 120% at 80% 30%, #121a3d 0%, #070a18 55%, #02030a 100%)",
+      color: "#e8eaf6",
+      fontFamily: "'Trebuchet MS','Segoe UI',sans-serif",
+      userSelect: "none",
+      perspective: `${PERSPECTIVE}px`,
+      perspectiveOrigin: "50% 46%",
+      touchAction: "none"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    ref: envRef,
+    style: {
+      position: "absolute",
+      inset: 0,
+      zIndex: 1,
+      pointerEvents: "none",
+      backgroundImage: `url("${PANO_SRC}")`,
+      backgroundSize: "cover",
+      backgroundPosition: "0% center",
+      backgroundRepeat: "no-repeat",
+      opacity: PANO_OPACITY
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      inset: 0,
+      zIndex: 1,
+      pointerEvents: "none",
+      background: "rgba(3,3,10,0.18)"
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      inset: 0,
+      zIndex: 1,
+      pointerEvents: "none",
+      background: "radial-gradient(135% 115% at 50% 45%, transparent 50%, rgba(2,2,8,0.6) 100%)"
+    }
+  }), /*#__PURE__*/React.createElement(EmblemDefs, null), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      top: 20,
+      left: 0,
+      right: 0,
+      textAlign: "center",
+      fontSize: 12,
+      letterSpacing: 7,
+      opacity: 0.45,
+      zIndex: 6,
+      fontFamily: "Georgia, serif"
+    }
+  }, "T H E \xA0 S A C R E D \xA0 A R C H I V E"), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      inset: 0,
+      transformStyle: "preserve-3d",
+      zIndex: 4
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: wallTransform
+  }, /*#__PURE__*/React.createElement("div", {
+    ref: stripRef,
+    style: {
+      position: "absolute",
+      inset: 0,
+      willChange: "transform"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      top: -34,
+      left: -40,
+      width: WALL_W + 80,
+      height: WALL_H + 80,
+      background: "linear-gradient(180deg, rgba(30,34,60,0.35), rgba(8,9,20,0.55))",
+      borderTop: "2px solid rgba(212,175,90,0.25)",
+      borderBottom: "2px solid rgba(212,175,90,0.25)",
+      boxShadow: "0 34px 0 -6px rgba(6,6,14,0.78), 0 56px 74px -24px rgba(0,0,0,0.85), inset 0 2px 0 rgba(255,240,200,0.07)"
+    }
+  }), /*#__PURE__*/React.createElement(Shelf, {
+    booksInRow: ALL,
+    top: 0,
+    focusedCol: focusedCol,
+    onPick: pick,
+    interactive: true
+  }), /*#__PURE__*/React.createElement(SectionSign, {
+    x: 0,
+    label: "OLD TESTAMENT",
+    sub: "GENESIS \\u00b7 39 BOOKS",
+    color: "#b07dff"
+  }), /*#__PURE__*/React.createElement(SectionSign, {
+    x: NT_START * COL_W,
+    label: "NEW TESTAMENT",
+    sub: "MATTHEW \\u00b7 27 BOOKS",
+    color: "#48b4ff"
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      top: WALL_H + 14,
+      left: 0,
+      width: WALL_W,
+      height: WALL_H,
+      transform: "scaleY(-1)",
+      transformOrigin: "top",
+      opacity: 0.22,
+      WebkitMaskImage: "linear-gradient(to bottom, rgba(0,0,0,0.9), transparent 75%)",
+      maskImage: "linear-gradient(to bottom, rgba(0,0,0,0.9), transparent 75%)",
+      pointerEvents: "none"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    ref: reflRef,
+    style: {
+      position: "absolute",
+      inset: 0,
+      willChange: "transform"
+    }
+  }, /*#__PURE__*/React.createElement(Shelf, {
+    booksInRow: ALL,
+    top: 0,
+    focusedCol: -1,
+    onPick: () => {},
+    interactive: false
+  }))), [-30, WALL_H + 12].map((yy, i) => /*#__PURE__*/React.createElement("div", {
+    key: i,
+    style: {
+      position: "absolute",
+      left: -30,
+      width: WALL_W + 60,
+      top: yy,
+      height: i === 1 ? 1 : 2,
+      pointerEvents: "none",
+      background: `linear-gradient(90deg, rgba(196,168,104,0) 0%, ${atmos}cc 12%, rgba(255,245,220,0.9) 30%, ${atmos}88 70%, rgba(196,168,104,0) 100%)`,
+      boxShadow: `0 0 12px 1px ${atmos}aa`,
+      transition: "background 1.2s ease, box-shadow 1.2s ease"
+    }
+  })), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      left: 0,
+      width: WALL_W,
+      top: WALL_H + 13,
+      height: 6,
+      pointerEvents: "none",
+      background: `linear-gradient(90deg, transparent, ${atmos}55, transparent)`,
+      filter: "blur(3px)",
+      transition: "background 1.2s ease"
+    }
+  }))), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      inset: 0,
+      pointerEvents: "none",
+      zIndex: 2,
+      color: atmos,
+      opacity: 0.20,
+      transition: "color 1.3s ease",
+      background: "radial-gradient(65% 75% at 78% 40%, currentColor, transparent 62%)"
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      inset: 0,
+      pointerEvents: "none",
+      zIndex: 2,
+      color: atmos,
+      opacity: 0.08,
+      transition: "color 1.3s ease",
+      background: "linear-gradient(180deg, currentColor, transparent 45%)"
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      inset: 0,
+      pointerEvents: "none",
+      zIndex: 7,
+      background: "linear-gradient(100deg, rgba(2,3,10,0) 30%, rgba(2,3,10,0.25) 60%, rgba(2,3,10,0.85) 88%)"
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      left: 0,
+      right: 0,
+      bottom: 0,
+      height: "26%",
+      pointerEvents: "none",
+      zIndex: 7,
+      background: "linear-gradient(to top, rgba(2,3,10,0.9), transparent)"
+    }
+  }), /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "absolute",
+      right: 20,
+      bottom: 18,
+      fontSize: 11,
+      display: "flex",
+      flexDirection: "column",
+      gap: 6,
+      opacity: 0.75,
+      zIndex: 8
+    }
+  }, /*#__PURE__*/React.createElement(Legend, {
+    color: accent("OT"),
+    label: "OLD TESTAMENT \xB7 39 BOOKS"
+  }), /*#__PURE__*/React.createElement(Legend, {
+    color: accent("NT"),
+    label: "NEW TESTAMENT \xB7 27 BOOKS"
+  }))), !openBook && /*#__PURE__*/React.createElement("div", {
+    style: {
+      position: "fixed",
+      top: 44,
+      left: "50%",
+      transform: "translateX(-50%)",
+      zIndex: 9,
+      width: "min(360px, 86vw)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: 8,
+      padding: "9px 14px",
+      borderRadius: 999,
+      background: "rgba(10,12,26,0.72)",
+      backdropFilter: "blur(8px)",
+      WebkitBackdropFilter: "blur(8px)",
+      border: `1px solid ${noHit ? "rgba(224,96,126,0.7)" : sFocus ? "rgba(224,182,89,0.85)" : "rgba(212,175,90,0.38)"}`,
+      boxShadow: sFocus ? "0 0 0 3px rgba(224,182,89,0.12), 0 8px 26px rgba(0,0,0,0.5)" : "0 6px 20px rgba(0,0,0,0.45)",
+      transition: "border-color .2s ease, box-shadow .2s ease"
+    }
+  }, /*#__PURE__*/React.createElement("svg", {
+    width: "16",
+    height: "16",
+    viewBox: "0 0 24 24",
+    fill: "none",
+    style: {
+      flexShrink: 0,
+      opacity: 0.85
+    }
+  }, /*#__PURE__*/React.createElement("circle", {
+    cx: "11",
+    cy: "11",
+    r: "7",
+    stroke: "#e0b659",
+    strokeWidth: "2"
+  }), /*#__PURE__*/React.createElement("path", {
+    d: "M21 21l-4.3-4.3",
+    stroke: "#e0b659",
+    strokeWidth: "2",
+    strokeLinecap: "round"
+  })), /*#__PURE__*/React.createElement("input", {
+    value: query,
+    onChange: e => runSearch(e.target.value),
+    onFocus: () => setSf(true),
+    onBlur: () => setSf(false),
+    onKeyDown: e => {
+      if (e.key === "Enter") e.target.blur();
+    },
+    placeholder: "Search a book\\u2026",
+    style: {
+      flex: 1,
+      minWidth: 0,
+      background: "transparent",
+      border: "none",
+      outline: "none",
+      color: "#f3ecd8",
+      fontSize: 16,
+      fontFamily: "'Trebuchet MS','Segoe UI',sans-serif",
+      letterSpacing: 0.3
+    }
+  }), query && /*#__PURE__*/React.createElement("button", {
+    onClick: () => runSearch(""),
+    "aria-label": "Clear",
+    style: {
+      flexShrink: 0,
+      background: "transparent",
+      border: "none",
+      color: "#9aa0c0",
+      fontSize: 19,
+      lineHeight: 1,
+      cursor: "pointer",
+      padding: 0
+    }
+  }, "\xD7")), query && /*#__PURE__*/React.createElement("div", {
+    style: {
+      textAlign: "center",
+      marginTop: 6,
+      fontSize: 12,
+      letterSpacing: 1,
+      color: noHit ? "#e0607e" : "#d6c293",
+      textShadow: "0 1px 4px rgba(0,0,0,0.6)",
+      pointerEvents: "none"
+    }
+  }, noHit ? "No book matches \u2014 try another spelling" : active.name)), flat && /*#__PURE__*/React.createElement(FlattenFx, {
+    book: flat
+  }), openBook && /*#__PURE__*/React.createElement(BookDetail, {
+    book: openBook,
+    onClose: () => setOpenBook(null)
+  }));
+}
+function Tag({
+  label,
+  value,
+  color
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      flex: 1,
+      padding: "8px 5px",
+      borderRadius: 7,
+      textAlign: "center",
+      background: "rgba(255,255,255,0.04)",
+      border: "1px solid rgba(255,255,255,0.07)"
+    }
+  }, /*#__PURE__*/React.createElement("div", {
+    style: {
+      opacity: 0.5,
+      fontSize: 9,
+      letterSpacing: 1
+    }
+  }, label), /*#__PURE__*/React.createElement("div", {
+    style: {
+      color,
+      fontWeight: 700,
+      marginTop: 3,
+      fontSize: 12
+    }
+  }, value));
+}
+function Legend({
+  color,
+  label
+}) {
+  return /*#__PURE__*/React.createElement("div", {
+    style: {
+      display: "flex",
+      alignItems: "center",
+      gap: 8
+    }
+  }, /*#__PURE__*/React.createElement("span", {
+    style: {
+      width: 9,
+      height: 9,
+      borderRadius: "50%",
+      background: color
+    }
+  }), /*#__PURE__*/React.createElement("span", {
+    style: {
+      letterSpacing: 1
+    }
+  }, label));
+}
+try {
+  ReactDOM.createRoot(document.getElementById("root")).render(React.createElement(FocusWordBibleWall));
+} catch (e) {
+  showErr("Wall error:<br><br>" + (e && e.message ? e.message : e));
+}
+</script>
+</body>
+</html>
