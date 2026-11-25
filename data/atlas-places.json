@@ -3,7 +3,7 @@
   "source_commit": "7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f",
   "source_file": "data/ancient.jsonl",
   "license": "CC BY 4.0",
-  "modifications": "Selected nine entries and one preferred point per entry; omitted geometry, images, and other source fields.",
+  "modifications": "Selected nine entries and one preferred point per entry; omitted geometry, images, and other source fields. Added local passage-grounded context for the nine selected entries.",
   "places": [
     {
       "id": "a58735e",
@@ -13,7 +13,18 @@
       "lat": 32.5,
       "confidence_score": 1000,
       "alternatives": 0,
-      "ref": "44.10.1"
+      "ref": "44.10.1",
+      "context": "A Mediterranean port in Acts. Cornelius, a centurion living here, sent for Peter; the account follows Peter’s visit and the gathering at Cornelius’s house.",
+      "passages": [
+        {
+          "label": "Acts 10:1",
+          "ref": "44.10.1"
+        },
+        {
+          "label": "Acts 10:24",
+          "ref": "44.10.24"
+        }
+      ]
     },
     {
       "id": "af2161c",
@@ -23,7 +34,18 @@
       "lat": 32.881111,
       "confidence_score": 842,
       "alternatives": 1,
-      "ref": "40.4.13"
+      "ref": "40.4.13",
+      "context": "A Galilean lakeside town. Matthew says Jesus settled here after leaving Nazareth; the Gospel narratives place teaching and healing around this area.",
+      "passages": [
+        {
+          "label": "Matthew 4:13",
+          "ref": "40.4.13"
+        },
+        {
+          "label": "Mark 1:21",
+          "ref": "41.1.21"
+        }
+      ]
     },
     {
       "id": "a69c1d4",
@@ -33,7 +55,18 @@
       "lat": 33.511112,
       "confidence_score": 1000,
       "alternatives": 0,
-      "ref": "44.9.2"
+      "ref": "44.9.2",
+      "context": "A city northeast of the Sea of Galilee. Saul sought authority to arrest followers of Jesus there; Acts then describes his encounter on the road and his days with disciples in the city.",
+      "passages": [
+        {
+          "label": "Acts 9:2–19",
+          "ref": "44.9.2"
+        },
+        {
+          "label": "Acts 9:19",
+          "ref": "44.9.19"
+        }
+      ]
     },
     {
       "id": "a85151a",
@@ -43,7 +76,18 @@
       "lat": 31.525087,
       "confidence_score": 1000,
       "alternatives": 0,
-      "ref": "1.13.18"
+      "ref": "1.13.18",
+      "context": "A city in the hill country south of Jerusalem. Genesis places Abram near Mamre in Hebron, where he built an altar; later passages also connect the area with the ancestral family.",
+      "passages": [
+        {
+          "label": "Genesis 13:18",
+          "ref": "1.13.18"
+        },
+        {
+          "label": "Genesis 23:2",
+          "ref": "1.23.2"
+        }
+      ]
     },
     {
       "id": "a15257a",
@@ -53,7 +97,18 @@
       "lat": 31.776667,
       "confidence_score": 1000,
       "alternatives": 0,
-      "ref": "40.21.10"
+      "ref": "40.21.10",
+      "context": "A central city in the biblical narratives. Matthew recounts Jesus entering the city; Acts places the opening events of the early church there. The modern city contains many layers of later history.",
+      "passages": [
+        {
+          "label": "Matthew 21:10",
+          "ref": "40.21.10"
+        },
+        {
+          "label": "Acts 2:5",
+          "ref": "44.2.5"
+        }
+      ]
     },
     {
       "id": "ae023a9",
@@ -63,7 +118,18 @@
       "lat": 32.054481,
       "confidence_score": 1000,
       "alternatives": 0,
-      "ref": "44.9.36"
+      "ref": "44.9.36",
+      "context": "A Mediterranean coastal town, represented by modern Jaffa. Acts tells of Tabitha in Joppa and says Peter stayed there with Simon the tanner.",
+      "passages": [
+        {
+          "label": "Acts 9:36",
+          "ref": "44.9.36"
+        },
+        {
+          "label": "Acts 9:43",
+          "ref": "44.9.43"
+        }
+      ]
     },
     {
       "id": "abfba2a",
@@ -73,7 +139,18 @@
       "lat": 28.539722,
       "confidence_score": 465,
       "alternatives": 13,
-      "ref": "2.19.11"
+      "ref": "2.19.11",
+      "context": "Exodus places Israel’s camp before the mountain after leaving Egypt and describes the covenant scene there. Its precise modern identification is disputed; Jebel Musa is only one proposed location.",
+      "passages": [
+        {
+          "label": "Exodus 19:2",
+          "ref": "2.19.2"
+        },
+        {
+          "label": "Exodus 19:11",
+          "ref": "2.19.11"
+        }
+      ]
     },
     {
       "id": "af5884f",
@@ -83,7 +160,18 @@
       "lat": 32.70214,
       "confidence_score": 1000,
       "alternatives": 0,
-      "ref": "42.1.26"
+      "ref": "42.1.26",
+      "context": "The town where Luke says Jesus was brought up. Luke places his synagogue reading here; Matthew describes his departure from Nazareth for Capernaum.",
+      "passages": [
+        {
+          "label": "Luke 4:16",
+          "ref": "42.4.16"
+        },
+        {
+          "label": "Matthew 4:13",
+          "ref": "40.4.13"
+        }
+      ]
     },
     {
       "id": "adf74d4",
@@ -93,7 +181,18 @@
       "lat": 32.213611,
       "confidence_score": 1000,
       "alternatives": 0,
-      "ref": "1.33.18"
+      "ref": "1.33.18",
+      "context": "A site in the central highlands. Genesis places Jacob near Shechem after his journey from Padan-aram. The plotted point represents the Tell Balatah identification, not the full extent of an ancient city.",
+      "passages": [
+        {
+          "label": "Genesis 33:18",
+          "ref": "1.33.18"
+        },
+        {
+          "label": "Joshua 24:1",
+          "ref": "6.24.1"
+        }
+      ]
     }
   ]
 }
