@@ -643,6 +643,8 @@ const ART_EXT = "webp"; // images saved from Midjourney as JPG
 // While a card's image is missing, fall back to the approved illustrated scene.
 // Set this to false to fall back to a plain category-tinted panel instead.
 const USE_SCENE_FALLBACK = true;
+// Remember artwork that loaded so the opening animation uses the same image.
+const RESOLVED = Object.create(null);
 // Midjourney art is scene-only (cinematic poster, no text). The wall draws the gold
 // nameplate with the book name on every card — identical shape and perfect spelling.
 const IMAGE_HAS_OWN_TITLE = false;
