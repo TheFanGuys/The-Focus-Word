@@ -11,7 +11,7 @@ Run `python -m http.server 8000` in this directory and open `http://localhost:80
 - 66-book KJV text, short passage navigation, chapter mode, swipe, free/plan positions, basic full-text search, verse bookmarks and passage notes, JSON export/import.
 - Offline service worker precaches the complete text and basic app shell.
 - No reviewed explanations, encyclopedia, maps, timelines, book introductions, SEO chapter pages, reading plan schedule, or accessibility device testing yet.
-- Passage boundaries are currently fixed at five verses (adjustable to three or two), pending editorial section markers. The displayed KJV words are never replaced.
+- Passage boundaries are currently selectable at three, five, or eight verses, pending editorial section markers. The displayed KJV words are never replaced.
 - `data/provenance.json` records the source intermediary and source-origin claim. The primary eBible package has not been independently acquired and compared; text approval is pending.
 
 ## Source and integrity
@@ -22,4 +22,8 @@ The Archive item `aebhw25` is not included. See `sources.html` for editorial pol
 
 ## Release gates
 
-Original USFM hash and verse comparison; licensed and cited resource articles; actual iPhone Safari and screen-reader checks; offline completion signal and update behavior; map rights and coverage; SEO pages; final review and owner approval. Do not publish this prototype as an authoritative finished reference.
+Original USFM hash and verse comparison; licensed and cited resource articles; actual iPhone Safari and screen-reader checks; offline completion signal and further update behavior; map rights and coverage; SEO pages; final review and owner approval. Do not publish this prototype as an authoritative finished reference.
+
+## Revision 2
+
+Reference publication visual hierarchy; labeled 3/5/8 verse selector and separate text-size controls; chapter Previous/Next opens full adjacent chapter; iOS and PWA icon assets; service worker cache name bumped to `scripture-atlas-v2`. Increment the cache version with every future published update.
