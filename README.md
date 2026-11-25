@@ -41,3 +41,7 @@ Open `wall.html` from the primary navigation to browse all 66 books visually. It
 
 The Wall art was adapted from the owner's Focus Word repository. See `WALL-ASSET-INVENTORY.json` for source commit, source and transformed file hashes, and sizes. Third-party image provenance and iPhone/offline acceptance remain pending before release. The illustrated chapter maps organize scenes and chapters; do not treat them as verified geographic maps.
 
+
+## Offline reference catalog (revision 24)
+
+`tools/build_reference_index.py` extracts structured names, types and verse references from STEP Bible TIPNR at commit `5de0a47` under CC BY 4.0, and verifies that each linked surface form occurs in the bundled KJV verse. The output includes 3,483 distinct name records and 24,435 linked occurrences. The source’s AI descriptions are excluded. Original KJV English glossary drafts cover 53 older words. See `reference/catalog/manifest.json` for the source SHA-256 and counts. Attribution: Tyndale House Cambridge and STEPBible.org, https://github.com/STEPBible/STEPBible-Data . The name cards contain a first-verse quotation and passages, not completed encyclopedia articles.

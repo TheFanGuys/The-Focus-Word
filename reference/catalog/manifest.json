@@ -1,0 +1,13 @@
+{
+  "source_commit": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+  "source_sha256": "d595b9163d32a400bb0ef96b27a6de58335a63da840b82531fe9f5e1d16a318c",
+  "source_file": "TIPNR - Translators Individualised Proper Names with all References - STEPBible.org CC BY.txt",
+  "license": "CC BY 4.0",
+  "attribution": "Tyndale House Cambridge and STEPBible.org; https://github.com/STEPBible/STEPBible-Data",
+  "modifications": "Extracted structured names and original references; omitted all AI-generated descriptions; linked only exact KJV surface names in referenced verses.",
+  "entries": 3483,
+  "verses_with_names": 11642,
+  "linked_occurrences": 24435,
+  "ambiguous_occurrences": 94,
+  "unmatched_source_refs": 5885
+}

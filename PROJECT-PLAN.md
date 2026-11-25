@@ -4,6 +4,10 @@ Working title and draft icon. Iterative Scripture Atlas GitHub Pages updates are
 
 ## Current status
 
+### Reference expansion, revision 24
+
+The prior 17-entry reference desk was inadequate for the requested encyclopedia. A licensed STEP TIPNR derivative now adds **3,483 distinct indexed names** and **24,435 exact KJV surface occurrences in 11,642 verses**; 94 positions have multiple possible identities and must present a choice. A separate original 53-term KJV English glossary links common archaic forms. Together with the 17 previously drafted entries, the library lists 3,553 entries. The name data includes people, places and other named referents, but the shorter first-verse summaries are **not** full encyclopedic articles. STEP's AI-authored descriptions are deliberately excluded. The historical NEUU dictionary transcriptions are not bundled because CCEL's republication policy still needs clarification. The offline install must include 66 book link files, 26 letter files, the catalog index, and glossary; measure download bytes and test an actual iPhone. Next: build independently sourced full articles, grow the archaic and semantic lexicon, resolve unlinked name spellings, quantify coverage against every unique KJV token, and improve place identifications.
+
 - [x] Discovery: Christian deep study first; general readers second; neutral editorial voice; 66-book KJV; short passages; separate free and plan positions.
 - [x] Reader prototype: complete extracted KJV, navigation, local search, local notes/bookmarks and JSON backup; provisional offline cache.
 - [x] Visible book/chapter jump; revised reference-style visual direction; cross-and-research home-screen icon candidate.
