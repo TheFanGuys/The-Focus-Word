@@ -11,6 +11,7 @@
   "modifications": "Separated source records into local letter shards; retained plain text and source identity; retained source dataset 5,000-character article truncation; did not merge same-name people.",
   "entries": 8449,
   "bytes": 9836591,
+  "index_format": "26 separate letter indexes",
   "files": [
     {
       "path": "easton-a.json",
