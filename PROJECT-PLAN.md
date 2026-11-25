@@ -39,11 +39,28 @@ Working title and draft icon. Owner approval is required before any public relea
 
 The user supplied a broad collection of texts, manuscripts, archaeology, maps, lexicons, Second Temple sources, Talmud, Crusades, and modern Jewish/Zionism history resources. See `RESOURCE-REGISTER.md` for provisional placement and rights status. Prioritize STEP Bible data and OpenBible geocoding for vetted offline derivatives; keep museum/manuscript images and publisher articles as online links until explicit reuse rights are verified. Later-history topics belong in labeled annexes.
 
+## Focus Word Bible Wall migration — requested
+
+Bring the existing animated and interactive Bible Wall from `TheFanGuys/FocusWord` into Scripture Atlas as a first-class visual route, preserving its imagery and usable functions while making **every displayed biblical verse KJV**. Inspect the source `wall.html`, `FocusWordBibleWall.tsx`, and `images/wall/`; do not modify or replace the Focus Word site. The source currently uses React from an online CDN and fetches `bible-api.com` with `translation=web` in its chapter reader. Neither dependency satisfies the offline KJV requirement.
+
+- **Visual and asset inventory:** Preserve the continuous perspective wall, 39 Old Testament and 27 New Testament book plaques, cinematic book art, section environment/panorama images, and available illustrated book maps. Inventory exact files and eliminate duplicate copies and 1-byte placeholder files. Retain intended image crops, reflections, lighting, parallax, transitions, and responsive presentation. Record authorship, license, provenance, attribution, dimensions, and file sizes before bundling. The owner's Focus Word repository contains the art, but repository ownership alone does not establish rights to any third-party artwork inside it.
+- **Navigation and interactions:** Preserve inertial wheel/swipe/drag and arrow-key traversal, focused-book highlighting, book search/type-to-find, plaque selection, book detail screens, chapter list, illustrated map hotspots, map/list switch, image pinch/double-tap zoom and pan, back navigation, chapter-to-chapter navigation, and the existing text-selection highlight colors/actions where they can be adapted. Audit the source's exact controls against an acceptance checklist before declaring feature parity.
+- **KJV integration:** Use Scripture Atlas's bundled `data/books.json` and `data/01.json`–`data/66.json` as the single reading source for the Wall. Remove the WEB API fetch and any fallback that can show a non-KJV translation. Link Wall book/chapter/verse selections into the main reader's stable reference hash (`#book.chapter.verse`). Keep chapter text, selections, copied verses, saved highlights, and study actions in KJV. Verify references and text against the original KJV source during the edition audit; label existing edition conventions accurately.
+- **Personal data:** Map Wall highlights into a documented Scripture Atlas storage namespace with export/import coverage. Replace Focus Word's journal/canvas postMessage actions with working Scripture Atlas destinations or equivalent local actions, preserving the selected KJV text and reference. Do not silently discard an action that existed in the Wall.
+- **Offline and performance:** Bundle required runtime code locally or port the Wall to plain HTML/CSS/JS so it has no CDN requirement. Include essential artwork in a versioned offline download, display measured bytes and download progress, and provide an explicit optional download for large art/map sets if necessary. Test Safari touch gestures, scroll conflicts, memory, update behavior, reduced motion, keyboard access, VoiceOver names, image failure fallbacks, and airplane mode. Keep the Wall reachable from the app's primary navigation.
+- **Map accuracy:** Review each illustrated map and hotspot as artwork versus historical geography. Add dates, source references, uncertainty labels, and clear visual treatment for approximate or disputed locations before presenting a map as geographic fact. Retain decorative art when appropriate, but label it as illustrative.
+- **Acceptance:** Compare each Wall screen and interaction with Focus Word on iPhone Safari and desktop. Verify all 66 books, every accessible chapter, KJV-only displayed text, restored highlights, offline operation, and asset attribution. Submit for owner review before merging into the live site.
+
+## Site icon and thumbnail
+
+The supplied navy-and-gold cross, world map, and open-Bible image is the source artwork for `icons/icon-180.png`, `icon-192.png`, and `icon-512.png`; the current manifest and Apple touch icon point to those resized versions. Treat it as the provisional site thumbnail/Home Screen identity pending owner approval. Inspect legibility at small sizes, image cropping, background fill, and iPhone Safari installation before approving the final icon.
+
 ## Immediate next build slice
 
 - [x] Add a searchable reference landing page and six verse-linked editorial draft entries. Independent scholarly review remains open.
 - Establish a structured book-introduction schema and source register, then draft Genesis and John introductions as editorial examples.
 - Create a map prototype using original/licensed base artwork and disclose uncertain locations.
+- Inventory Focus Word Wall controls and assets, then implement its offline KJV chapter reader and visual navigation in Scripture Atlas.
 - Build a measurable offline install status and run actual iPhone Safari verification.
 
 ## Owner decisions still open
