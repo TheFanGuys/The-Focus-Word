@@ -25,5 +25,5 @@ try{
  select(selected,false);
  $('reset-map').onclick=()=>map.flyTo({center:[35.2,31.6],zoom:7.2,pitch:55,bearing:-12,essential:true});
  $('tilt-map').onclick=()=>map.easeTo({pitch:map.getPitch()>20?0:65,duration:500});
-}catch(error){status.textContent=error.message+' Place details and KJV links remain available below.';$('terrain-map').hidden=true;$('terrain-fallback').hidden=false;$('reset-map').hidden=true;$('tilt-map').hidden=true}
+}catch(error){status.textContent=/WebGL|context/i.test(String(error.message))?'3D terrain is unavailable in this browser. Showing the satellite region instead.':'3D terrain could not load. Showing the satellite region instead.';$('terrain-map').hidden=true;$('terrain-fallback').hidden=false;$('reset-map').hidden=true;$('tilt-map').hidden=true}
 })();
