@@ -27,3 +27,11 @@ Original USFM hash and verse comparison; licensed and cited resource articles; a
 ## Revision 2
 
 Reference publication visual hierarchy; labeled 3/5/8 verse selector and separate text-size controls; chapter Previous/Next opens full adjacent chapter; iOS and PWA icon assets; service worker cache name bumped to `scripture-atlas-v2`. Increment the cache version with every future published update.
+
+## Revision 3
+
+Visible book/chapter jump on the reading page, including iPhone width. The reference and atlas navigation labels indicate forthcoming sections until reviewed content is ready. Cache version `scripture-atlas-v3`.
+
+## Revision 4
+
+Proposed cross, open-book, and cartographic icon integrated in iOS/PWA icon sizes and masthead. Service worker cache name bumped to `scripture-atlas-v4`. See `PROJECT-PLAN.md` for the work remaining before release.
