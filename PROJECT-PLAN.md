@@ -59,8 +59,8 @@ The supplied navy-and-gold cross, world map, and open-Bible image is the source 
 
 ## Immediate next build slice
 
-- [x] Add a searchable reference landing page and six verse-linked editorial draft entries. Independent scholarly review remains open.
-- [x] Add structured Genesis and John introduction drafts with passage links and online-only source citations. Independent editorial review remains open.
+- [x] Add a searchable reference landing page and six verse-linked editorial draft entries. Expand coverage across the canon.
+- [x] Add structured Genesis and John introduction drafts with passage links and online-only source citations. Expand coverage across the canon.
 - [x] Add an offline coordinate atlas with nine licensed OpenBible.info place records, uncertainty labels, source revision, and no borrowed map imagery. Expand coverage and source detail.
 - Inventory Focus Word Wall controls and assets, then implement its offline KJV chapter reader and visual navigation in Scripture Atlas.
 - [x] Add measured offline file count/bytes and a retry control for interrupted downloads (service worker v8).

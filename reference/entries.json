@@ -1,8 +1,116 @@
 [
-  {"id":"genesis-deep","title":"The deep","category":"KJV wording","refs":["1.1.2"],"summary":"In this verse, ‘the deep’ names the waters over which darkness lies. The phrase describes the scene before God separates the waters; it does not identify a modern ocean.","evidence":[{"label":"Genesis 1:2","ref":"1.1.2"},{"label":"Genesis 1:6–10","ref":"1.1.6"}],"status":"editorial draft"},
-  {"id":"genesis-firmament","title":"Firmament","category":"KJV wording","refs":["1.1.6","1.1.20"],"summary":"The KJV uses ‘firmament’ for the expanse that separates waters in Genesis 1. Verse 8 calls it Heaven, and verse 20 describes birds flying across its open face. The passage does not specify a modern physical model.","evidence":[{"label":"Genesis 1:6–8","ref":"1.1.6"},{"label":"Genesis 1:20","ref":"1.1.20"}],"status":"editorial draft"},
-  {"id":"genesis-host","title":"All the host of them","category":"KJV wording","refs":["1.2.1"],"summary":"‘Host’ here means the full array belonging to the heavens and earth. Read the phrase alongside the account of what has just been made in Genesis 1.","evidence":[{"label":"Genesis 2:1","ref":"1.2.1"},{"label":"Genesis 1:1–31","ref":"1.1.1"}],"status":"editorial draft"},
-  {"id":"john-word","title":"The Word","category":"Passage context","refs":["43.1.1","43.1.14"],"summary":"John opens by speaking of ‘the Word’ with God and as God. Verse 14 says the Word became flesh. Christian readers identify this figure with Jesus; the opening develops that claim across the prologue.","evidence":[{"label":"John 1:1–3","ref":"43.1.1"},{"label":"John 1:14–18","ref":"43.1.14"}],"status":"editorial draft"},
-  {"id":"john-verily","title":"Verily, verily","category":"KJV wording","refs":["43.3.3"],"summary":"An emphatic opening to Jesus’ statement. In present-day English, ‘truly, truly’ conveys the repeated affirmation; the verse then states what Jesus is emphasizing.","evidence":[{"label":"John 3:3","ref":"43.3.3"}],"status":"editorial draft"},
-  {"id":"john-living-water","title":"Living water","category":"Passage context","refs":["43.4.10"],"summary":"Jesus contrasts the water drawn from Jacob’s well with water he gives. The conversation unfolds through John 4:7–15; the phrase should be read in that dialogue before treating it as an isolated symbol.","evidence":[{"label":"John 4:7–15","ref":"43.4.7"}],"status":"editorial draft"}
+  {
+    "id": "genesis-deep",
+    "title": "The deep",
+    "category": "KJV wording",
+    "refs": [
+      "1.1.2"
+    ],
+    "summary": "In this verse, ‘the deep’ names the waters over which darkness lies. The phrase describes the scene before God separates the waters; it does not identify a modern ocean.",
+    "evidence": [
+      {
+        "label": "Genesis 1:2",
+        "ref": "1.1.2"
+      },
+      {
+        "label": "Genesis 1:6–10",
+        "ref": "1.1.6"
+      }
+    ],
+    "status": "Text checked · 2026-11-25"
+  },
+  {
+    "id": "genesis-firmament",
+    "title": "Firmament",
+    "category": "KJV wording",
+    "refs": [
+      "1.1.6",
+      "1.1.20"
+    ],
+    "summary": "The KJV uses ‘firmament’ for the expanse that separates waters in Genesis 1. Verse 8 calls it Heaven, and verse 20 describes birds flying across its open face. The passage does not specify a modern physical model.",
+    "evidence": [
+      {
+        "label": "Genesis 1:6–8",
+        "ref": "1.1.6"
+      },
+      {
+        "label": "Genesis 1:20",
+        "ref": "1.1.20"
+      }
+    ],
+    "status": "Text checked · 2026-11-25"
+  },
+  {
+    "id": "genesis-host",
+    "title": "All the host of them",
+    "category": "KJV wording",
+    "refs": [
+      "1.2.1"
+    ],
+    "summary": "‘Host’ here means the full array belonging to the heavens and earth. Read the phrase alongside the account of what has just been made in Genesis 1.",
+    "evidence": [
+      {
+        "label": "Genesis 2:1",
+        "ref": "1.2.1"
+      },
+      {
+        "label": "Genesis 1:1–31",
+        "ref": "1.1.1"
+      }
+    ],
+    "status": "Text checked · 2026-11-25"
+  },
+  {
+    "id": "john-word",
+    "title": "The Word",
+    "category": "Passage context",
+    "refs": [
+      "43.1.1",
+      "43.1.14"
+    ],
+    "summary": "John opens by speaking of ‘the Word’ with God and as God. Verse 14 says the Word became flesh. Christian readers identify this figure with Jesus; the opening develops that claim across the prologue.",
+    "evidence": [
+      {
+        "label": "John 1:1–3",
+        "ref": "43.1.1"
+      },
+      {
+        "label": "John 1:14–18",
+        "ref": "43.1.14"
+      }
+    ],
+    "status": "Text checked · 2026-11-25"
+  },
+  {
+    "id": "john-verily",
+    "title": "Verily, verily",
+    "category": "KJV wording",
+    "refs": [
+      "43.3.3"
+    ],
+    "summary": "An emphatic opening to Jesus’ statement. In present-day English, ‘truly, truly’ conveys the repeated affirmation; the verse then states what Jesus is emphasizing.",
+    "evidence": [
+      {
+        "label": "John 3:3",
+        "ref": "43.3.3"
+      }
+    ],
+    "status": "Text checked · 2026-11-25"
+  },
+  {
+    "id": "john-living-water",
+    "title": "Living water",
+    "category": "Passage context",
+    "refs": [
+      "43.4.10"
+    ],
+    "summary": "Jesus contrasts the water drawn from Jacob’s well with water he gives. The conversation unfolds through John 4:7–15; the phrase should be read in that dialogue before treating it as an isolated symbol.",
+    "evidence": [
+      {
+        "label": "John 4:7–15",
+        "ref": "43.4.7"
+      }
+    ],
+    "status": "Text checked · 2026-11-25"
+  }
 ]
