@@ -1,6 +1,6 @@
 # Scripture Atlas — completion plan
 
-Working title and draft icon. Owner approval is required before any public release or replacement of FocusWord.
+Working title and draft icon. Iterative Scripture Atlas GitHub Pages updates are authorized. Do not replace FocusWord without separate approval or call the encyclopedia complete before coverage and testing are complete.
 
 ## Current status
 
@@ -33,7 +33,7 @@ Working title and draft icon. Owner approval is required before any public relea
 13. **Static SEO.** Generate crawlable book, chapter, and reviewed resource pages with canonical titles/descriptions and a sitemap. Keep local notes private and unindexed.
 14. **Performance and data.** Measure total offline bytes, cache strategy, search latency on older iPhones, update behavior, and storage backup/import across schema versions.
 15. **Release tests and evidence.** Automated KJV integrity and link checks; manual iPhone Safari and desktop navigation, airplane-mode install, VoiceOver and keyboard, restore from backup, search accuracy, map attribution, and citation audit. Document results and open issues.
-16. **Owner review.** Present release candidate, content coverage inventory, licensing register, size, test results, and remaining limitations. Publish to a new GitHub Pages destination only after explicit approval. Never replace FocusWord without separate approval.
+16. **Owner review.** Present release candidate, content coverage inventory, licensing register, size, test results, and remaining limitations. Continue authorized updates to the existing Scripture Atlas GitHub Pages site and verify each deployment. Never replace FocusWord without separate approval.
 
 ## Expanded research intake
 
@@ -43,7 +43,7 @@ The user supplied a broad collection of texts, manuscripts, archaeology, maps, l
 
 Bring the existing animated and interactive Bible Wall from `TheFanGuys/FocusWord` into Scripture Atlas as a first-class visual route, preserving its imagery and usable functions while making **every displayed biblical verse KJV**. Inspect the source `wall.html`, `FocusWordBibleWall.tsx`, and `images/wall/`; do not modify or replace the Focus Word site. The source currently uses React from an online CDN and fetches `bible-api.com` with `translation=web` in its chapter reader. Neither dependency satisfies the offline KJV requirement.
 
-Implementation in progress: `wall.html` now loads local React 18.3.1 and the local KJV chapter data. The app links to the Wall, and 96 Focus Word images have been resized into local WebP assets with original and transformed hashes in `WALL-ASSET-INVENTORY.json`. The chapter reader retains selection highlights and saves selections to local notes or a Wall collection; backups include both. Syntax, asset count, and verse mapping have been checked. Browser interaction, iPhone Safari, offline installation, image provenance, and independent editorial review are still open. This remains a draft and must not be merged as a release.
+Implementation in progress: `wall.html` now loads local React 18.3.1 and the local KJV chapter data. The app links to the Wall, and 96 Focus Word images have been resized into local WebP assets with original and transformed hashes in `WALL-ASSET-INVENTORY.json`. The chapter reader retains selection highlights and saves selections to local notes or a Wall collection; backups include both. Syntax, asset count, and verse mapping have been checked. Browser interaction, iPhone Safari, offline installation, image provenance, and independent editorial review are still open. The Wall is live as an iterative build; iPhone, offline, and feature-parity acceptance remain open.
 
 - **Visual and asset inventory:** Preserve the continuous perspective wall, 39 Old Testament and 27 New Testament book plaques, cinematic book art, section environment/panorama images, and available illustrated book maps. Inventory exact files and eliminate duplicate copies and 1-byte placeholder files. Retain intended image crops, reflections, lighting, parallax, transitions, and responsive presentation. Record authorship, license, provenance, attribution, dimensions, and file sizes before bundling. The owner's Focus Word repository contains the art, but repository ownership alone does not establish rights to any third-party artwork inside it.
 - **Navigation and interactions:** Preserve inertial wheel/swipe/drag and arrow-key traversal, focused-book highlighting, book search/type-to-find, plaque selection, book detail screens, chapter list, illustrated map hotspots, map/list switch, image pinch/double-tap zoom and pan, back navigation, chapter-to-chapter navigation, and the existing text-selection highlight colors/actions where they can be adapted. Audit the source's exact controls against an acceptance checklist before declaring feature parity.
@@ -51,7 +51,7 @@ Implementation in progress: `wall.html` now loads local React 18.3.1 and the loc
 - **Personal data:** Map Wall highlights into a documented Scripture Atlas storage namespace with export/import coverage. Replace Focus Word's journal/canvas postMessage actions with working Scripture Atlas destinations or equivalent local actions, preserving the selected KJV text and reference. Do not silently discard an action that existed in the Wall.
 - **Offline and performance:** Bundle required runtime code locally or port the Wall to plain HTML/CSS/JS so it has no CDN requirement. Include essential artwork in a versioned offline download, display measured bytes and download progress, and provide an explicit optional download for large art/map sets if necessary. Test Safari touch gestures, scroll conflicts, memory, update behavior, reduced motion, keyboard access, VoiceOver names, image failure fallbacks, and airplane mode. Keep the Wall reachable from the app's primary navigation.
 - **Map accuracy:** Review each illustrated map and hotspot as artwork versus historical geography. Add dates, source references, uncertainty labels, and clear visual treatment for approximate or disputed locations before presenting a map as geographic fact. Retain decorative art when appropriate, but label it as illustrative.
-- **Acceptance:** Compare each Wall screen and interaction with Focus Word on iPhone Safari and desktop. Verify all 66 books, every accessible chapter, KJV-only displayed text, restored highlights, offline operation, and asset attribution. Submit for owner review before merging into the live site.
+- **Acceptance:** Compare each Wall screen and interaction with Focus Word on iPhone Safari and desktop. Verify all 66 books, every accessible chapter, KJV-only displayed text, restored highlights, offline operation, and asset attribution. Document remaining gaps and obtain owner review before calling the Wall feature complete.
 
 ## Site icon and thumbnail
 
@@ -61,7 +61,8 @@ The supplied navy-and-gold cross, world map, and open-Bible image is the source 
 
 - [x] Add a searchable reference landing page and six verse-linked editorial draft entries. Expand coverage across the canon.
 - [x] Add structured Genesis and John introduction drafts with passage links and online-only source citations. Expand coverage across the canon.
-- [x] Add an offline coordinate atlas with nine licensed OpenBible.info place records, uncertainty labels, source revision, and no borrowed map imagery. Expand coverage and source detail.
+- [x] Replace the coordinate plot with a satellite and 3D terrain view, a labeled Street detail switch, and a satellite fallback. Add local Bible context and multiple KJV links for the initial nine places. Imagery and terrain tiles require internet; city-scale satellite detail is limited by the 10 m source resolution.
+- [ ] Expand place coverage beyond nine using attributed OpenBible.info or History Globe CC BY 4.0 data; add source-specific uncertainty and verse-to-place links. Test map tilt, zoom, layer switch, and responsiveness on an actual iPhone. Plan an offline geographic basemap rather than implying streamed tiles are cached.
 - Inventory Focus Word Wall controls and assets, then implement its offline KJV chapter reader and visual navigation in Scripture Atlas.
 - [x] Add measured offline file count/bytes and a retry control for interrupted downloads (service worker v8).
 - [ ] Verify fresh iPhone Safari download, airplane mode, update behavior, and large-art storage quota in person.

@@ -2,7 +2,7 @@
 
 ## Goal and release authority
 
-Build a credible, source-cited biblical reference work for Christian deep study and a general audience. Maintain a neutral editorial voice that distinguishes historical evidence, straightforward definitions, and differing Christian interpretations. Keep the complete, edition-verified KJV exact and separate from explanations. This is a static GitHub Pages app that works on iPhone Safari, desktop, and offline after installation; no account, paid service, or runtime API for core features. Do not replace FocusWord. The owner has authorized testing updates to Scripture Atlas on GitHub Pages in the session; do not call a prototype the reviewed final release without the owner's approval.
+Build a credible, source-cited biblical reference work for Christian deep study and a general audience. Maintain a neutral editorial voice that distinguishes historical evidence, straightforward definitions, and differing Christian interpretations. Keep the complete, edition-verified KJV exact and separate from explanations. This is a static GitHub Pages app that works on iPhone Safari, desktop, and offline after installation; no account, paid service, or runtime API for core features. Do not replace FocusWord. The owner has authorized iterative updates to the live Scripture Atlas GitHub Pages site. Commit and deploy working improvements, verify the Pages run and live behavior, and report actual coverage and limitations. Do not call the still-growing encyclopedia complete or replace FocusWord without separate approval.
 
 ## User-approved product choices
 
@@ -10,6 +10,9 @@ Build a credible, source-cited biblical reference work for Christian deep study 
 - Visible book and chapter selection; readable chapter mode; notes, highlights, bookmarks, and export/import.
 - Reference-style educational presentation. Working name Scripture Atlas and cross/open-book/research thumbnail remain provisional.
 - Bring FocusWord's animated interactive Bible Wall imagery and functions into this app while using locally bundled KJV verse text. Preserve FocusWord itself.
+- Atlas: show real geographic terrain as the primary online view, with pan, zoom, tilt, and selectable proposed biblical place markers. The current 2016 EOxCloudless satellite layer has about 10 m native resolution and becomes blurry when enlarged past its detail; provide a labeled Street detail layer for close modern-city inspection. Do not imply the imagery shows ancient streets or buildings.
+- Every place card needs useful locally stored context, multiple exact KJV passage links when supported, the proposed modern identification, uncertainty, and a source trail. Expand beyond the initial nine places using licensed OpenBible.info or History Globe data with exact attribution; keep disputed identifications and alternative sites visible.
+- Keep the satellite fallback when WebGL is unavailable. Satellite, street, and elevation tiles currently stream online; say so in the UI. The offline core must retain place cards and passage links. Test the 3D interaction, layer switch, labels, and performance on an actual iPhone Safari before claiming those interactions verified.
 
 ## Content intake
 
