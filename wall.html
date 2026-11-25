@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, maximum-scale=1" />
 <title>Scripture Atlas — Bible Wall</title>
 <style>
+  .verse-term{font:inherit;color:#f0dca2;background:transparent;border:0;border-bottom:1px dotted #f0dca2;padding:0;cursor:pointer}.reference-dialog{width:min(92vw,34rem);max-height:85vh;overflow:auto;border:1px solid #bca478;border-radius:12px;padding:1.5rem;background:#171c26;color:#f6edda;box-shadow:0 25px 90px #000}.reference-dialog::backdrop{background:#000b}.reference-dialog>button:first-child{float:right}.reference-dialog a{color:#f0dca2}
+
   html, body { margin:0; padding:0; height:100%; background:#05040a; overflow:hidden; }
   #root { width:100%; height:100vh; }
   #msg { color:#cbb88a; font-family:-apple-system,Segoe UI,sans-serif; text-align:center;
@@ -26,7 +28,7 @@
 <div id="root"><div id="msg">Loading the Wall\u2026</div></div>
 <a id="backBtn" href="index.html" aria-label="Back to Scripture Atlas">&#8249;</a><a href="wall-collection.html" style="position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 15px);z-index:9999;color:#f0dca2;background:#0a0818cc;padding:10px;border:1px solid #d4b87888;border-radius:6px;font:12px system-ui;text-decoration:none">My Wall collection</a>
 <div id="verTag" style="position:fixed;left:6px;bottom:5px;z-index:99999;font:600 10px system-ui;color:rgba(255,215,140,.55);letter-spacing:.5px;pointer-events:none">KJV · Wall · 9</div>
-<script crossorigin src="vendor/react.production.min.js"></script>
+<script src="reference-cards.js?v=23"></script><script crossorigin src="vendor/react.production.min.js"></script>
 <script crossorigin src="vendor/react-dom.production.min.js"></script>
 <script>
   function showErr(t){ var r=document.getElementById("root"); if(r){r.textContent='';var d=document.createElement('div');d.id='msg';d.innerHTML=t+'<br><br><a href="wall.html?rev=9" style="color:#f0dca2">Reload latest Wall</a>';r.appendChild(d);} }
@@ -4968,6 +4970,8 @@ function ChapterReader({
   const pendingRef = useRef("");
   const [hlMenu, setHlMenu] = useState(null);
   const boxRef = useRef(null);
+  const [, refreshCards] = useState(0);
+  useEffect(() => { const refresh=()=>refreshCards(n=>n+1);document.addEventListener('scripture-cards-ready',refresh);return()=>document.removeEventListener('scripture-cards-ready',refresh) }, []);
   useEffect(() => {
     let alive = true;
     setSt({
@@ -5118,7 +5122,11 @@ function ChapterReader({
   const renderVerse = v => {
     const text = cleanV(v.text);
     const ranges = hl.filter(r => r.v === v.verse);
-    if (!ranges.length) return text;
+    const ref = `${book.number}.${chapter}.${v.verse}`;
+    const linked = fragment => ScriptureCards.linkNode(fragment,ref,(label,entry) => React.createElement('button',{
+      type:'button',className:'verse-term',onClick:e=>{e.stopPropagation();ScriptureCards.open(entry,e.currentTarget)}
+    },label));
+    if (!ranges.length) return linked(text);
     const colorAt = new Array(text.length).fill(null);
     ranges.forEach(r => {
       const s = Math.max(0, r.s),
@@ -5158,7 +5166,7 @@ function ChapterReader({
       }
     }, sg.t) : /*#__PURE__*/React.createElement(React.Fragment, {
       key: k
-    }, sg.t));
+    }, ...linked(sg.t)));
   };
   return /*#__PURE__*/React.createElement("div", {
     style: {
@@ -6069,5 +6077,6 @@ try {
   showErr("Wall error:<br><br>" + (e && e.message ? e.message : e));
 }
 </script>
+<script>ScriptureCards.load().then(() => { document.dispatchEvent(new Event("scripture-cards-ready")); });</script>
 </body>
 </html>

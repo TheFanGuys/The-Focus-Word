@@ -38,7 +38,20 @@ This is an editorial intake list, not a statement that every linked work may be 
 - **Crusades**: place in a separately labeled Holy Land later-history annex, with date range and Christian, Muslim, Byzantine, and Jewish primary voices. Fordham and museum/academic references are useful links. Videos are optional online resources; a YouTube upload is not automatically an authorized copy of a documentary.
 - **Zionism and Jewish anti-Zionism**: a separately labeled modern-history research guide may present documented primary positions and scholarship from multiple perspectives. Do not put modern political arguments in biblical verse explanations or treat one author's view as a community's view. Check exact editions and rights before reproducing any anthology.
 
-## Editorial gates
+## Dictionary intake — checked 2026-11-25
+
+| Source | Decision for the offline encyclopedia | Editorial work |
+|---|---|---|
+| ISBE, James Orr edition (1915) | Candidate for local transcription after exact file and transcription rights audit. The later revised ISBE is a different work. | Historical scholarship: check geography, chronology, etymologies, and interpretation against newer research; preserve authorship and edition. |
+| StudyLight dictionary collection | Online research index, not a blanket local license. | Audit each named work and exact edition. Modern Holman and Baker entries require permission. |
+| The Historic Faith Bible Dictionary | Online comparison only. | Original summaries, audio, and editorial connections have no verified redistribution grant. |
+| Video Bible Dictionary | Online comparison only. | Claims of full person/place coverage need an actual coverage audit; no verified redistribution grant. |
+| Lexham Bible Dictionary (Logos) | Online reading/reference only; the free Logos listing does not grant republication. | Consult for current scholarship and write independently sourced, original summaries. |
+| NEUU `bible-dictionary-dataset` | Candidate ingestion source: repository identifies public-domain historical source editions and CC BY 4.0 for dataset and scripts. | Pin commit and file hashes; retain attribution, exact source and per-entry provenance; verify CCEL transcriptions and reference mapping before importing. Its README reports 20,900 entries across five dictionaries, while its repository tagline still reports an older 5,998 count. |
+| `jcuenod/awesome-bible-data` | Discovery list, not a licensed dictionary. | Follow each dataset to its actual files, license and attribution before use. |
+
+The first local cards are original summaries grounded in the cited KJV passages and nine previously registered OpenBible atlas locations. Their place identifications and article depth still require editorial review. No dictionary prose from the candidates above was copied into this release.
+
 
 1. Verify the destination and description; record last-checked date.
 2. Record exact version/file, rights, attribution, modifications, and size before bundling.

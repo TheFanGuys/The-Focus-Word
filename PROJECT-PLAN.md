@@ -59,6 +59,10 @@ The supplied navy-and-gold cross, world map, and open-Bible image is the source 
 
 ## Immediate next build slice
 
+### Reference cards, revision 23
+
+The reader and Wall now share a local, keyboard-accessible explanation dialog. Matching is scoped by exact verse reference, with aliases for variant KJV spellings; tapping a linked term opens a short card, then a full local reference entry or the atlas for places. Current coverage is **17 entries** (the previous six plus nine atlas places and two people). These are passage-grounded drafts, not comprehensive coverage or a scholarly sign-off. The Wall preserves existing highlight actions; matching inside a highlighted text segment is intentionally left to review. Next: pin and audit the 1915 ISBE transcription and NEUU dictionary dataset, build a normalized person/place/term index with source and identity disambiguation, audit every match across all 31,102 verses, and add cited long-form articles. Record measured indexed verse and entity coverage rather than claiming every occurrence from a title match.
+
 - [x] Add a searchable reference landing page and six verse-linked editorial draft entries. Expand coverage across the canon.
 - [x] Add structured Genesis and John introduction drafts with passage links and online-only source citations. Expand coverage across the canon.
 - [x] Replace the coordinate plot with a satellite and 3D terrain view, a labeled Street detail switch, and a satellite fallback. Add local Bible context and multiple KJV links for the initial nine places. Imagery and terrain tiles require internet; city-scale satellite detail is limited by the 10 m source resolution.

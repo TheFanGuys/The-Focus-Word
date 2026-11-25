@@ -112,5 +112,264 @@
       }
     ],
     "status": "Text checked · 2026-11-25"
+  },
+  {
+    "id": "place-a58735e",
+    "title": "Caesarea",
+    "category": "Place",
+    "refs": [
+      "44.10.1",
+      "44.10.24"
+    ],
+    "summary": "A Mediterranean port in Acts. Cornelius, a centurion living here, sent for Peter; the account follows Peter’s visit and the gathering at Cornelius’s house.",
+    "atlasId": "a58735e",
+    "evidence": [
+      {
+        "label": "Acts 10:1",
+        "ref": "44.10.1"
+      },
+      {
+        "label": "Acts 10:24",
+        "ref": "44.10.24"
+      }
+    ],
+    "status": "Passage-grounded draft · atlas identification needs review",
+    "aliases": [
+      "Cæsarea"
+    ]
+  },
+  {
+    "id": "place-af2161c",
+    "title": "Capernaum",
+    "category": "Place",
+    "refs": [
+      "40.4.13",
+      "41.1.21"
+    ],
+    "summary": "A Galilean lakeside town. Matthew says Jesus settled here after leaving Nazareth; the Gospel narratives place teaching and healing around this area.",
+    "atlasId": "af2161c",
+    "evidence": [
+      {
+        "label": "Matthew 4:13",
+        "ref": "40.4.13"
+      },
+      {
+        "label": "Mark 1:21",
+        "ref": "41.1.21"
+      }
+    ],
+    "status": "Passage-grounded draft · atlas identification needs review"
+  },
+  {
+    "id": "place-a69c1d4",
+    "title": "Damascus",
+    "category": "Place",
+    "refs": [
+      "44.9.2",
+      "44.9.19"
+    ],
+    "summary": "A city northeast of the Sea of Galilee. Saul sought authority to arrest followers of Jesus there; Acts then describes his encounter on the road and his days with disciples in the city.",
+    "atlasId": "a69c1d4",
+    "evidence": [
+      {
+        "label": "Acts 9:2–19",
+        "ref": "44.9.2"
+      },
+      {
+        "label": "Acts 9:19",
+        "ref": "44.9.19"
+      }
+    ],
+    "status": "Passage-grounded draft · atlas identification needs review"
+  },
+  {
+    "id": "place-a85151a",
+    "title": "Hebron",
+    "category": "Place",
+    "refs": [
+      "1.13.18",
+      "1.23.2"
+    ],
+    "summary": "A city in the hill country south of Jerusalem. Genesis places Abram near Mamre in Hebron, where he built an altar; later passages also connect the area with the ancestral family.",
+    "atlasId": "a85151a",
+    "evidence": [
+      {
+        "label": "Genesis 13:18",
+        "ref": "1.13.18"
+      },
+      {
+        "label": "Genesis 23:2",
+        "ref": "1.23.2"
+      }
+    ],
+    "status": "Passage-grounded draft · atlas identification needs review"
+  },
+  {
+    "id": "place-a15257a",
+    "title": "Jerusalem",
+    "category": "Place",
+    "refs": [
+      "40.21.10",
+      "44.2.5"
+    ],
+    "summary": "A central city in the biblical narratives. Matthew recounts Jesus entering the city; Acts places the opening events of the early church there. The modern city contains many layers of later history.",
+    "atlasId": "a15257a",
+    "evidence": [
+      {
+        "label": "Matthew 21:10",
+        "ref": "40.21.10"
+      },
+      {
+        "label": "Acts 2:5",
+        "ref": "44.2.5"
+      }
+    ],
+    "status": "Passage-grounded draft · atlas identification needs review"
+  },
+  {
+    "id": "place-ae023a9",
+    "title": "Joppa",
+    "category": "Place",
+    "refs": [
+      "44.9.36",
+      "44.9.43"
+    ],
+    "summary": "A Mediterranean coastal town, represented by modern Jaffa. Acts tells of Tabitha in Joppa and says Peter stayed there with Simon the tanner.",
+    "atlasId": "ae023a9",
+    "evidence": [
+      {
+        "label": "Acts 9:36",
+        "ref": "44.9.36"
+      },
+      {
+        "label": "Acts 9:43",
+        "ref": "44.9.43"
+      }
+    ],
+    "status": "Passage-grounded draft · atlas identification needs review"
+  },
+  {
+    "id": "place-abfba2a",
+    "title": "Mount Sinai",
+    "category": "Place",
+    "refs": [
+      "2.19.2",
+      "2.19.11"
+    ],
+    "summary": "Exodus places Israel’s camp before the mountain after leaving Egypt and describes the covenant scene there. Its precise modern identification is disputed; Jebel Musa is only one proposed location.",
+    "atlasId": "abfba2a",
+    "evidence": [
+      {
+        "label": "Exodus 19:2",
+        "ref": "2.19.2"
+      },
+      {
+        "label": "Exodus 19:11",
+        "ref": "2.19.11"
+      }
+    ],
+    "status": "Passage-grounded draft · atlas identification needs review",
+    "aliases": [
+      "Sinai"
+    ]
+  },
+  {
+    "id": "place-af5884f",
+    "title": "Nazareth",
+    "category": "Place",
+    "refs": [
+      "42.4.16",
+      "40.4.13"
+    ],
+    "summary": "The town where Luke says Jesus was brought up. Luke places his synagogue reading here; Matthew describes his departure from Nazareth for Capernaum.",
+    "atlasId": "af5884f",
+    "evidence": [
+      {
+        "label": "Luke 4:16",
+        "ref": "42.4.16"
+      },
+      {
+        "label": "Matthew 4:13",
+        "ref": "40.4.13"
+      }
+    ],
+    "status": "Passage-grounded draft · atlas identification needs review"
+  },
+  {
+    "id": "place-adf74d4",
+    "title": "Shechem",
+    "category": "Place",
+    "refs": [
+      "1.33.18",
+      "6.24.1"
+    ],
+    "summary": "A site in the central highlands. Genesis places Jacob near Shechem after his journey from Padan-aram. The plotted point represents the Tell Balatah identification, not the full extent of an ancient city.",
+    "atlasId": "adf74d4",
+    "evidence": [
+      {
+        "label": "Genesis 33:18",
+        "ref": "1.33.18"
+      },
+      {
+        "label": "Joshua 24:1",
+        "ref": "6.24.1"
+      }
+    ],
+    "status": "Passage-grounded draft · atlas identification needs review"
+  },
+  {
+    "id": "person-abraham",
+    "title": "Abram",
+    "aliases": [
+      "Abraham"
+    ],
+    "category": "Person",
+    "refs": [
+      "1.12.1",
+      "1.17.5",
+      "40.1.1"
+    ],
+    "summary": "Abram is called to leave his country in Genesis 12. In Genesis 17:5 God gives him the name Abraham. Matthew begins its genealogy by naming Jesus as a descendant of Abraham.",
+    "evidence": [
+      {
+        "label": "Genesis 12:1",
+        "ref": "1.12.1"
+      },
+      {
+        "label": "Genesis 17:5",
+        "ref": "1.17.5"
+      },
+      {
+        "label": "Matthew 1:1",
+        "ref": "40.1.1"
+      }
+    ],
+    "status": "Passage-grounded draft"
+  },
+  {
+    "id": "person-moses",
+    "title": "Moses",
+    "category": "Person",
+    "refs": [
+      "2.2.10",
+      "2.3.11",
+      "40.17.3"
+    ],
+    "summary": "Moses is drawn from the Nile as a child, commissioned to lead Israel out of Egypt, and appears with Elijah in the transfiguration account.",
+    "evidence": [
+      {
+        "label": "Exodus 2:10",
+        "ref": "2.2.10"
+      },
+      {
+        "label": "Exodus 3:11",
+        "ref": "2.3.11"
+      },
+      {
+        "label": "Matthew 17:3",
+        "ref": "40.17.3"
+      }
+    ],
+    "status": "Passage-grounded draft"
   }
 ]
