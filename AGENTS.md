@@ -1,0 +1,30 @@
+# Scripture Atlas project instructions
+
+## Goal and release authority
+
+Build a credible, source-cited biblical reference work for Christian deep study and a general audience. Maintain a neutral editorial voice that distinguishes historical evidence, straightforward definitions, and differing Christian interpretations. Keep the complete, edition-verified KJV exact and separate from explanations. This is a static GitHub Pages app that works on iPhone Safari, desktop, and offline after installation; no account, paid service, or runtime API for core features. Do not replace FocusWord. The owner has authorized testing updates to Scripture Atlas on GitHub Pages in the session; do not call a prototype the reviewed final release without the owner's approval.
+
+## User-approved product choices
+
+- Short passage reading with swipe and Next/Previous across chapters and books; separate free reading and reading-plan positions.
+- Visible book and chapter selection; readable chapter mode; notes, highlights, bookmarks, and export/import.
+- Reference-style educational presentation. Working name Scripture Atlas and cross/open-book/research thumbnail remain provisional.
+- Bring FocusWord's animated interactive Bible Wall imagery and functions into this app while using locally bundled KJV verse text. Preserve FocusWord itself.
+
+## Content intake
+
+Read `RESOURCE-REGISTER.md` before adding research sources. Its **Online** label means link and describe; **Candidate** requires exact-edition rights and editorial review before local use. Free viewing does not grant redistribution. Ancient authorship does not clear rights in modern translation, photographs, scans, maps, or transcription.
+
+- Prioritize STEP Bible data and OpenBible Geocoding for licensed offline derivatives, checking file headers, attribution, uncertainty, and image licenses individually. Do not publish STEP's AI-generated proper-noun descriptions as reviewed scholarship.
+- Keep academic Bible editions, Sefaria versions, manuscript archives, museum imagery, articles, and Sourcebooks online until edition-specific rights are verified. Sefaria licenses vary by version.
+- Record a separate entry for each exact Josephus, Philo, Strong, BDB, LSJ, Thayer, Jastrow, Talmud, and Pseudepigrapha edition or translation. Rodkinson's Talmud is incomplete and dated; later rabbinic texts do not automatically describe first-century practice.
+- Place Crusades in a dated later-history annex using Christian, Muslim, Byzantine, and Jewish primary voices. Place Zionism and Jewish anti-Zionism in a separately labeled modern-history guide with documented perspectives. Neither belongs as an unqualified explanation of biblical verses.
+
+## Editorial gates
+
+1. Verify destinations and descriptions; record last-checked date.
+2. Before bundling, record exact file/version, rights, attribution, modifications, and size.
+3. Separate direct evidence, later interpretation, and current debate. Label uncertain chronology and disputed geography.
+4. Keep essential resources offline and mark external links as online-only.
+5. Review generated prose and citations before presenting it as reference scholarship.
+6. Consult `PROJECT-PLAN.md` for incomplete work and `WALL-ASSET-INVENTORY.json` for copied Wall assets. Bump `sw.js` cache version for every asset or code deployment, then test offline updates.
