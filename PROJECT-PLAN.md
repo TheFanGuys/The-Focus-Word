@@ -63,7 +63,7 @@ The supplied navy-and-gold cross, world map, and open-Bible image is the source 
 - Establish a structured book-introduction schema and source register, then draft Genesis and John introductions as editorial examples.
 - Create a map prototype using original/licensed base artwork and disclose uncertain locations.
 - Inventory Focus Word Wall controls and assets, then implement its offline KJV chapter reader and visual navigation in Scripture Atlas.
-- Build a measurable offline install status and run actual iPhone Safari verification.
+- [x] Add measured offline file count/bytes and a retry control for interrupted downloads (service worker v8).\n- [ ] Verify fresh iPhone Safari download, airplane mode, update behavior, and large-art storage quota in person.
 
 ## Owner decisions still open
 
