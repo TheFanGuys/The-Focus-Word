@@ -27,3 +27,17 @@ Original USFM hash and verse comparison; licensed and cited resource articles; a
 ## Revision 2
 
 Reference publication visual hierarchy; labeled 3/5/8 verse selector and separate text-size controls; chapter Previous/Next opens full adjacent chapter; iOS and PWA icon assets; service worker cache name bumped to `scripture-atlas-v2`. Increment the cache version with every future published update.
+
+## Revision 3
+
+Visible book/chapter jump on the reading page, including iPhone width. The reference and atlas navigation labels indicate forthcoming sections until reviewed content is ready. Cache version `scripture-atlas-v3`.
+
+## Revision 4
+
+Proposed cross, open-book, and cartographic icon integrated in iOS/PWA icon sizes and masthead. Service worker cache name bumped to `scripture-atlas-v4`. See `PROJECT-PLAN.md` for the work remaining before release.
+# Visual Bible Wall (draft)
+
+Open `wall.html` from the primary navigation to browse all 66 books visually. Its chapter reader reads the bundled KJV data; React 18.3.1 and the 96 optimized book, scene, and illustrated chapter-map images are local. Wall highlights and selected passages are stored on this device and included when exporting a backup from the main reader. `wall-collection.html` displays passages saved with the Wall's Canvas action.
+
+The Wall art was adapted from the owner's Focus Word repository. See `WALL-ASSET-INVENTORY.json` for source commit, source and transformed file hashes, and sizes. Third-party image provenance and iPhone/offline acceptance remain pending before release. The illustrated chapter maps organize scenes and chapters; do not treat them as verified geographic maps.
+

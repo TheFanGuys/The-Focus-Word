@@ -1,0 +1,871 @@
+{
+  "source_repository": "TheFanGuys/FocusWord",
+  "source_commit": "3cd8ab0de33dbe94ef79e9e2724ffc625c3da0b5",
+  "transformation": "EXIF transpose, RGB conversion, LANCZOS thumbnail <=1100 px placards / <=1600 px maps / <=1900 px scenes, WebP quality 78",
+  "files": [
+    {
+      "source": "images/wall/placards/1-chronicles.JPG",
+      "source_sha256": "2a85b995fadcccdd2ff4a84c26723a5e3196838df2ce187dc8338dcd1cc25f18",
+      "source_bytes": 350019,
+      "bundled": "images/wall/placards/1-chronicles.webp",
+      "bundled_sha256": "676bb15f500505d217f229a5c6d76f4c02a010c3fdec0857f1d92816984dfab0",
+      "bundled_bytes": 77074,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/1-corinthians.JPG",
+      "source_sha256": "0f17ad39d14e57d7673dc8c06d0fe8b986220c6d41bc7c7937510e1aa8a9fec1",
+      "source_bytes": 372485,
+      "bundled": "images/wall/placards/1-corinthians.webp",
+      "bundled_sha256": "72aae40a0915e44ebaa6a60927270fad0802af7b29adc4493c4196e119a9d2e6",
+      "bundled_bytes": 78156,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/1-john.JPG",
+      "source_sha256": "2ee3bf11140bdb44b26ab6cec9dbcd4afa187de4d6a780e300a1dae2def64a5e",
+      "source_bytes": 332711,
+      "bundled": "images/wall/placards/1-john.webp",
+      "bundled_sha256": "667a3e312bb46fda5b1cf5e3b25137a8130a863ff473f16b831f07423956c4d7",
+      "bundled_bytes": 61746,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/1-kings.JPG",
+      "source_sha256": "7d50c973f362e9ed80f67c65ec1ccfb6d16a6a932baf34f9c16a902882d328f7",
+      "source_bytes": 439883,
+      "bundled": "images/wall/placards/1-kings.webp",
+      "bundled_sha256": "9f5263b151c58b6f5acaf99994be9e76a102bc04d9e1b2d3ec9e2907c751859a",
+      "bundled_bytes": 104944,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/1-peter.JPG",
+      "source_sha256": "96fd1f6d00a41fd0324628193a49f7c0c86d98e7c9dd5ddacb7dcf7addb96ebe",
+      "source_bytes": 424673,
+      "bundled": "images/wall/placards/1-peter.webp",
+      "bundled_sha256": "bb3997944fd8b828211c42ff2a406b4f8bc32b6a67e2cc2589e30a57085f69b0",
+      "bundled_bytes": 99890,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/1-samuel.JPG",
+      "source_sha256": "2b417b242d43d4feeaca062c12384569d10701354dae133b43a36eb1db2daeca",
+      "source_bytes": 323733,
+      "bundled": "images/wall/placards/1-samuel.webp",
+      "bundled_sha256": "ce01b6fa02c97f36f81c8d32c11ea7b2ec06fc4ce2ffab864236695953550322",
+      "bundled_bytes": 63416,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/1-thessalonians.JPG",
+      "source_sha256": "5a667861b17456878ec279b288558fbcdae3b68dd92932d2d0fbb148ca2638fb",
+      "source_bytes": 371575,
+      "bundled": "images/wall/placards/1-thessalonians.webp",
+      "bundled_sha256": "69c63cb2ede0aa5093b0801eda043a1c2d1dde35a0cde481edd147a86f90f3d8",
+      "bundled_bytes": 79754,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/1-timothy.JPG",
+      "source_sha256": "e1a3ca0ccedf1ba97a1403a5f9cbefae95d0896bd5ab6a17a6b80e01f9689c1a",
+      "source_bytes": 387099,
+      "bundled": "images/wall/placards/1-timothy.webp",
+      "bundled_sha256": "3254b60786793e5e2110549c80313149fcf81fe6403b48f6534519f7558f2e1f",
+      "bundled_bytes": 85980,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/2-chronicles.JPG",
+      "source_sha256": "42fe66c3983cc75e71fb39e4afc2795710fb36976c74e793c6eeb6fc04d76e60",
+      "source_bytes": 422217,
+      "bundled": "images/wall/placards/2-chronicles.webp",
+      "bundled_sha256": "0a514c0d4eb38c31cd9bf7f4f82b2575719979be3cf12a9efaa182fb9d3b5e56",
+      "bundled_bytes": 99218,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/2-corinthians.JPG",
+      "source_sha256": "365ecf54026227aac750fb02a83a9a940e060d347c7713d56532247887887220",
+      "source_bytes": 318255,
+      "bundled": "images/wall/placards/2-corinthians.webp",
+      "bundled_sha256": "a74b89b9a528e3ec394447d2ee82329ef9a07c71c4ffc64ed3507c6a59cce29d",
+      "bundled_bytes": 57432,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/2-john.JPG",
+      "source_sha256": "7e8512196cb67f193bae72df5f3b01b6dbc63ad409f31d626f3801d25fb08b61",
+      "source_bytes": 376018,
+      "bundled": "images/wall/placards/2-john.webp",
+      "bundled_sha256": "58216654b76be2b8e53b8e16622f1002099faa3f40d35e961dd75c505c70fa1a",
+      "bundled_bytes": 82510,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/2-kings.JPG",
+      "source_sha256": "c9261b0ea01dca34e71cca5a5a3275c3ceb8e6e1fd90b6564bab8fffd6c205ba",
+      "source_bytes": 373497,
+      "bundled": "images/wall/placards/2-kings.webp",
+      "bundled_sha256": "e8b70a6d3d67a88d7436cd686f8c9456825b9eb4f408636a4f5cedd6a47c0db4",
+      "bundled_bytes": 79430,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/2-peter.JPG",
+      "source_sha256": "d9397b78a5879a1d281484443d376e0d62ad33801e982fb6f543868c961dcf65",
+      "source_bytes": 368469,
+      "bundled": "images/wall/placards/2-peter.webp",
+      "bundled_sha256": "63ee5a4a67a1b7aff9f5dbd60cd689f25f92b8684687b1f9e188c3c9fe006448",
+      "bundled_bytes": 73288,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/2-samuel.JPG",
+      "source_sha256": "51cd5ac01df12c2e20e0d60e1268287b066ff940921b66751e38a0549b50c074",
+      "source_bytes": 383469,
+      "bundled": "images/wall/placards/2-samuel.webp",
+      "bundled_sha256": "d373ca10423c52896afa9b9469c7182df4cf40a96d48665776df1eb981f88375",
+      "bundled_bytes": 85754,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/2-thessalonians.JPG",
+      "source_sha256": "1c3732c52ccd5487f0f9289d837f8de8c5ed0dec22e6b07920c4dd82be1f5973",
+      "source_bytes": 336406,
+      "bundled": "images/wall/placards/2-thessalonians.webp",
+      "bundled_sha256": "a2a0070c9649e337bc5295e0e012bc8bb2cc2fffd26269ee0a695ce73fac098c",
+      "bundled_bytes": 70568,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/2-timothy.JPG",
+      "source_sha256": "45a0720cd4ccf1384074dc277d85b0de2b5a052e74c4d2459975626d6acd3000",
+      "source_bytes": 547824,
+      "bundled": "images/wall/placards/2-timothy.webp",
+      "bundled_sha256": "e49641aa7c6f1807805806d66089500f627513faacb6c58b6e7c6644e5933501",
+      "bundled_bytes": 150912,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/3-john.JPG",
+      "source_sha256": "9e32f4964cc2b8de56fd9206cc496cfe7ddf568b623637fa4849060145029b87",
+      "source_bytes": 465927,
+      "bundled": "images/wall/placards/3-john.webp",
+      "bundled_sha256": "468e63f0e9e5c226f64d47d47b72010f434b02e784af67712fc837d8ab39013a",
+      "bundled_bytes": 108646,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/acts.JPG",
+      "source_sha256": "bc00aee3b011399fbf33a19cc66f3c33355bd81918205e6613d61ecf0db06f3d",
+      "source_bytes": 316898,
+      "bundled": "images/wall/placards/acts.webp",
+      "bundled_sha256": "2f0a5a21f805edb40a96c810410c49eed0e7df9b2b21504ea57f036a217364f8",
+      "bundled_bytes": 57022,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/amos.JPG",
+      "source_sha256": "be1ff33316262a6332abd16cae6ee9c6b74aed7860abdc27e3a1bb76cb0b2be8",
+      "source_bytes": 378442,
+      "bundled": "images/wall/placards/amos.webp",
+      "bundled_sha256": "88a3a1e9fbfc409f4131a9098c3ed90370db749e9f74948f6f0139af9ad780b3",
+      "bundled_bytes": 82198,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/colossians.JPG",
+      "source_sha256": "d1cf580e7ddd282d77ae5e1c1be8e0c8393b53703c19c5da3ad9a6435a741026",
+      "source_bytes": 344153,
+      "bundled": "images/wall/placards/colossians.webp",
+      "bundled_sha256": "b464ffbdcdcbe761adfc8f6824df52077867aa424f92416c830928083e53242d",
+      "bundled_bytes": 71024,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/daniel.JPG",
+      "source_sha256": "9bdfe81dca1a85fb5b390884b58a201b767013596f8a9682a67a0edce1d89eae",
+      "source_bytes": 403032,
+      "bundled": "images/wall/placards/daniel.webp",
+      "bundled_sha256": "2d722ae5ff10b29eb6fced2ec2d480b2518ff5dae788e174c089de751cdb57c0",
+      "bundled_bytes": 87366,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/deuteronomy.JPG",
+      "source_sha256": "05f4d429cb3e63a21d70c4c518965d590ec52078c155dddce609eef264616ca5",
+      "source_bytes": 352929,
+      "bundled": "images/wall/placards/deuteronomy.webp",
+      "bundled_sha256": "af1cf2f6d6207f39d69412c290c6d30ac5af3bee833a32edb4a0f3d9e4eaddf7",
+      "bundled_bytes": 71404,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/ecclesiastes.JPG",
+      "source_sha256": "7c02efd27de83c6fafcccc4ab4424f685362b78726fa3976c10b9822606e7320",
+      "source_bytes": 386033,
+      "bundled": "images/wall/placards/ecclesiastes.webp",
+      "bundled_sha256": "8ab481f923adb62be68479dc9894a49115fd613278033960c99a55fea543f516",
+      "bundled_bytes": 85464,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/ephesians.JPG",
+      "source_sha256": "4c615119f43e69cf2a7297e703447221ccfb8f97c2180255f02b735c2f2da184",
+      "source_bytes": 300492,
+      "bundled": "images/wall/placards/ephesians.webp",
+      "bundled_sha256": "fe625a58d4a64499e5742f7154efa3b735280f2b10434fddb832cb6995f8cf66",
+      "bundled_bytes": 56380,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/esther.JPG",
+      "source_sha256": "4a38211f3080ab44ee45b1670d8c64f5122f139575259f54365949913edc1b55",
+      "source_bytes": 402553,
+      "bundled": "images/wall/placards/esther.webp",
+      "bundled_sha256": "21ae61ec604075bd35fafaeb8daf3aa6c4b95a06a5ea77537adef3bb069abf18",
+      "bundled_bytes": 85914,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/exodus.JPG",
+      "source_sha256": "186ec8a8d25fc1bfee79ec314d37e6e80c8529e201c7978eba58a0465b2edb09",
+      "source_bytes": 410416,
+      "bundled": "images/wall/placards/exodus.webp",
+      "bundled_sha256": "c71a8da51429d0962410eecd9694ee9a838e8f06b1fbb5b24c6492b356c15fd9",
+      "bundled_bytes": 92008,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/ezekiel.JPG",
+      "source_sha256": "5dd740e162e75a66298f8ac3c52d2863947a94a8454f1eba0c68309e2e3f5a3c",
+      "source_bytes": 394694,
+      "bundled": "images/wall/placards/ezekiel.webp",
+      "bundled_sha256": "2105407194f809640245b80394e64167343ebb3de31c6e8000dd9005d1192009",
+      "bundled_bytes": 93436,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/ezra.JPG",
+      "source_sha256": "7607c347a12801e945d2d228236736ecbe0dc00a65722da02da05e87ddaf5ce4",
+      "source_bytes": 396859,
+      "bundled": "images/wall/placards/ezra.webp",
+      "bundled_sha256": "a98ef2d05aa071432cfc0f3161718eed90e99aa631639bc857ae87dbc4ce142e",
+      "bundled_bytes": 89406,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/galatians.JPG",
+      "source_sha256": "4171027b25749241111c2b8c2878fc7c4a55b2192358948f77b371c5f1d50f25",
+      "source_bytes": 298402,
+      "bundled": "images/wall/placards/galatians.webp",
+      "bundled_sha256": "4167fd417eb244f69d564269fcec5c80ee162813d0030c943d83d48aba41f2b4",
+      "bundled_bytes": 55516,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/genesis.JPG",
+      "source_sha256": "905f9980707c058dccae086da5c0a0dcbf13e6840122ce6921811ab727cbdb17",
+      "source_bytes": 425675,
+      "bundled": "images/wall/placards/genesis.webp",
+      "bundled_sha256": "8e5f3a31a13e67b4b0deb90d61741a785d0ab903305093bfb750e285b03add58",
+      "bundled_bytes": 96118,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/habakkuk.JPG",
+      "source_sha256": "1f811e23da06f059b87549709ebf27201dd5250f5c8b4e4fe4cacf926996202d",
+      "source_bytes": 355069,
+      "bundled": "images/wall/placards/habakkuk.webp",
+      "bundled_sha256": "c00fb9c74274d55e937db5a2aa6565d25f15571ed3b02cc6e602332bb26eb22f",
+      "bundled_bytes": 68326,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/haggai.JPG",
+      "source_sha256": "429b930959e02b251bbb8cdfc7efd9f043db679d304d20af7c42f012a53c43be",
+      "source_bytes": 361864,
+      "bundled": "images/wall/placards/haggai.webp",
+      "bundled_sha256": "ebe16ce87bd9db4a94e4b75e90e230abd5d8d3e8b83d879513fece09a3def9f2",
+      "bundled_bytes": 75980,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/hebrews.JPG",
+      "source_sha256": "b8757a778c0d183302e41bf2e857ce65e1d8d3a1810007f6f8aa6af324c138b1",
+      "source_bytes": 356917,
+      "bundled": "images/wall/placards/hebrews.webp",
+      "bundled_sha256": "393e12791edcff234624cba777632040334836350d0ee3ea862e0f2effb7af1a",
+      "bundled_bytes": 69062,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/hosea.JPG",
+      "source_sha256": "f1a09e5c4b09a35545b0fdad7bcfda671fde8f78dc140d8939441284562a77a3",
+      "source_bytes": 382645,
+      "bundled": "images/wall/placards/hosea.webp",
+      "bundled_sha256": "d5dd6e251a968de633f0bd444ecf2fb19aead8bac5a1c14daccc8c82d4cef8e9",
+      "bundled_bytes": 82450,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/isaiah.JPG",
+      "source_sha256": "294903acdaba66020072676de823954f93460ddebc8f3a2545663de6c1b3d7b2",
+      "source_bytes": 340751,
+      "bundled": "images/wall/placards/isaiah.webp",
+      "bundled_sha256": "4397d2b04eb1919d52f36e947da8927fa9de232460d198725a60f27c28d13960",
+      "bundled_bytes": 63174,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/james.JPG",
+      "source_sha256": "47ea236158a2e9aac39ecd79b0760050d417f1cc0a72b5aee4c137bdc0d0c354",
+      "source_bytes": 362381,
+      "bundled": "images/wall/placards/james.webp",
+      "bundled_sha256": "fedd0d53e61932abaa8dbf6e283e0403a0cc9c41ffd6e58d139410e22eae2400",
+      "bundled_bytes": 74356,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/jeremiah.JPG",
+      "source_sha256": "f2c3c41ff38443c84393566f6331cbc1ac6db5694fc1aa3c6f82b7653649739b",
+      "source_bytes": 318597,
+      "bundled": "images/wall/placards/jeremiah.webp",
+      "bundled_sha256": "9c233e8e22293d47e68d5869d5aa591b4787d70fa55a623e6f9f2df896f7a92d",
+      "bundled_bytes": 59194,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/job.JPG",
+      "source_sha256": "bc3cda30bfc934f8313b89f8e74f9a3c0a0210b62ec3c124940112b384c565bb",
+      "source_bytes": 340858,
+      "bundled": "images/wall/placards/job.webp",
+      "bundled_sha256": "b35193118c8887369ed110fecb31205d619900bf690547b91bab53415201e172",
+      "bundled_bytes": 63822,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/joel.JPG",
+      "source_sha256": "f188b7e9f36a75f8f2639eaf4860bce704979e5b5567901235893ed660d73ea7",
+      "source_bytes": 364620,
+      "bundled": "images/wall/placards/joel.webp",
+      "bundled_sha256": "edd36bba7999a8e57b45189aac6a949a0b53f4f31429f6a6805ce0f4634c590c",
+      "bundled_bytes": 78918,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/john.JPG",
+      "source_sha256": "6f584c8c51457c7e06f23e1d78d89a59d4270b4771a8c0530003adadca48b62f",
+      "source_bytes": 348929,
+      "bundled": "images/wall/placards/john.webp",
+      "bundled_sha256": "a3df9c87381ca89d271554b500a57e16a16fa6176a1b5c0f58c27ad54efe8cf4",
+      "bundled_bytes": 69298,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/jonah.JPG",
+      "source_sha256": "9fba4e85e2b52a5d3393400a6a295db103a633dbc69e361bbf5855a7c43bec85",
+      "source_bytes": 397465,
+      "bundled": "images/wall/placards/jonah.webp",
+      "bundled_sha256": "46661e2728487128975f0841e69019d6a92b5e9aa2d1504a5db18e855decfc4f",
+      "bundled_bytes": 86376,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/joshua.JPG",
+      "source_sha256": "da1edabfdd0f35dbdb3a955885e60886ffabfe9ba298bca0395970a3504c45a9",
+      "source_bytes": 430700,
+      "bundled": "images/wall/placards/joshua.webp",
+      "bundled_sha256": "0a58487175e72930da2e5f64ab809bdb91d5907b154de6a59dfe2504dd478e5f",
+      "bundled_bytes": 101824,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/jude.JPG",
+      "source_sha256": "804a61c2c7feac8274fb615a69d4dc331d1c83191fb9a0abd82a9423efad59a1",
+      "source_bytes": 339153,
+      "bundled": "images/wall/placards/jude.webp",
+      "bundled_sha256": "75e47e516a69002ace668c41406eaf6d4ab6c7ebcfd25455725648e0289e9460",
+      "bundled_bytes": 67852,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/judges.JPG",
+      "source_sha256": "79ce9bcbf1b07d9329f6da8e2fb4b98e8ce23fb4ad70bf81b8fdcd1b4c2ff4e8",
+      "source_bytes": 265875,
+      "bundled": "images/wall/placards/judges.webp",
+      "bundled_sha256": "36d5fb275f391ab48d1f2b159fa2bb30a6fd530ee1de12803fce47b52aa13151",
+      "bundled_bytes": 46076,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/lamentations.JPG",
+      "source_sha256": "341ce5b6fc590029aa0bd10ce5fc7f273e933ff584ca292c73933b540a0804af",
+      "source_bytes": 391911,
+      "bundled": "images/wall/placards/lamentations.webp",
+      "bundled_sha256": "07e0344d658490cfaef6ee351e7f9d67f8ec6169448c940219d6586fa9af4b4a",
+      "bundled_bytes": 84136,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/leviticus.JPG",
+      "source_sha256": "ef7c8a8795d0e9ada95f42864b1d921f8f9f321626a7bbe15a5115bd9071e19b",
+      "source_bytes": 372609,
+      "bundled": "images/wall/placards/leviticus.webp",
+      "bundled_sha256": "9ce7f8ddb85d6baee5638c17335f8ca40c0febf6a000816244cdbec1dec4e345",
+      "bundled_bytes": 77924,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/luke.JPG",
+      "source_sha256": "a4a0b0d2f66a998790e1c2ce2c3dd9f34ed883a52855136664b2c6526dbfb817",
+      "source_bytes": 414317,
+      "bundled": "images/wall/placards/luke.webp",
+      "bundled_sha256": "5a40e6e3c6ef61559bb6a63e61e4c32856dc45c6e40b68c1197826a19dbcd793",
+      "bundled_bytes": 98828,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/malachi.JPG",
+      "source_sha256": "0d507cb5c278567ba5f0257c3ceb9bf1757679ee30f15a5798191652dade4cf6",
+      "source_bytes": 334759,
+      "bundled": "images/wall/placards/malachi.webp",
+      "bundled_sha256": "bc098fe76264edd660e0638d89eca3e3f148bd20adc002e5b96dbd9923c4efa9",
+      "bundled_bytes": 62082,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/mark.JPG",
+      "source_sha256": "6df5dbe67148869b47aae0640d94c251e8b0eac00226a3801b1a57789eb01cac",
+      "source_bytes": 437270,
+      "bundled": "images/wall/placards/mark.webp",
+      "bundled_sha256": "7ccba5a142f0f465088ae2c0233dece98d8f18448c4e250855684b4ca7c807ea",
+      "bundled_bytes": 100546,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/matthew.JPG",
+      "source_sha256": "139310c0328fd0c64651fadf65e17d2106a32cb6d34543ac38f60986ab07ae5e",
+      "source_bytes": 422349,
+      "bundled": "images/wall/placards/matthew.webp",
+      "bundled_sha256": "70727b4473f4162862bc448f4394cab24b350cc19028a97a3e813e22439fa177",
+      "bundled_bytes": 98612,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/micah.JPG",
+      "source_sha256": "47762f7ca41f5b6495a5c332bb0e6e3b83ca3d0ed26220729eeaf3e8953a6516",
+      "source_bytes": 426979,
+      "bundled": "images/wall/placards/micah.webp",
+      "bundled_sha256": "be6a775ed3395a33ad14cd86a6a8f2f423abf35664f5d62625598cd10c780a06",
+      "bundled_bytes": 101712,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/nahum.JPG",
+      "source_sha256": "bdaaa5e8d1f7a8f70989588e85b291a17095a0c367e51e74fc0624c223202e27",
+      "source_bytes": 457572,
+      "bundled": "images/wall/placards/nahum.webp",
+      "bundled_sha256": "c10a0a2b63ffb3d6e0f5f9285f9fdd33db6d8cc26a6db9f01a268e0d3a97579c",
+      "bundled_bytes": 115334,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/nehemiah.JPG",
+      "source_sha256": "d29c719eb73706092ffa8c5a57792442bafab93cbe17555226445fb983e77ec5",
+      "source_bytes": 440444,
+      "bundled": "images/wall/placards/nehemiah.webp",
+      "bundled_sha256": "b25a0e89abdaaa95160133e5be22e0b7721bd9f5b198161ce8538a97edcbad0b",
+      "bundled_bytes": 102732,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/numbers.JPG",
+      "source_sha256": "7035fbe41ddfc69178bf09f587ffaac9580a35aa2035ed446b3634630c765577",
+      "source_bytes": 368410,
+      "bundled": "images/wall/placards/numbers.webp",
+      "bundled_sha256": "c6ef5e535d3801e43fe9d19530a2b11da644dc0acdd86cf2f95b4535feb37921",
+      "bundled_bytes": 74702,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/obadiah.JPG",
+      "source_sha256": "1ae934f62ca02cada5867e7e295b0f5bcdb1d6f4d1184ff6afd0412abda2108e",
+      "source_bytes": 371635,
+      "bundled": "images/wall/placards/obadiah.webp",
+      "bundled_sha256": "65fee5c7814c3b15badca2743859e434949577902f47fd0ecf5d4b7550bf9fc4",
+      "bundled_bytes": 77746,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/philemon.JPG",
+      "source_sha256": "a2b7607c7c94a231f1a54e76e8660badf28e2f9be61db9e57f3f203691bf647d",
+      "source_bytes": 305418,
+      "bundled": "images/wall/placards/philemon.webp",
+      "bundled_sha256": "871c248a4578be43fa175b69cef81525d5b8879c77b0f6ef365e8946deb967b3",
+      "bundled_bytes": 52818,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/philippians.JPG",
+      "source_sha256": "31ba0b3a4ca85725b8e0df21efdb2aef89e44d79dfb0b324efec4886f9fc4580",
+      "source_bytes": 369689,
+      "bundled": "images/wall/placards/philippians.webp",
+      "bundled_sha256": "a42eb3d766068c8228098d1303552685eef038b9aa568e230023d2a20428d55d",
+      "bundled_bytes": 73888,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/proverbs.JPG",
+      "source_sha256": "112e86838da2f369b0aa389f1c6864feb132fb8e74c3dd7ddca95ddb193038ae",
+      "source_bytes": 368528,
+      "bundled": "images/wall/placards/proverbs.webp",
+      "bundled_sha256": "daad1faab37eaeadb12a92ab9dddfa97e64ca4315f048d3d733f8aa66fe0a8d3",
+      "bundled_bytes": 83000,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/psalms.JPG",
+      "source_sha256": "d1a8f1fe42f28d90796ed92b72e920f182f31ce24dfedbd0e32453d2a7fb70de",
+      "source_bytes": 369915,
+      "bundled": "images/wall/placards/psalms.webp",
+      "bundled_sha256": "9893091bac0d31eb05aeef917049f55b3cb14adefce079c524349b546121f112",
+      "bundled_bytes": 79578,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/revelation.JPG",
+      "source_sha256": "437617c248735dadcb6e6e4181be4750df952f8c7ae01b3c86821fbde8270cfd",
+      "source_bytes": 341530,
+      "bundled": "images/wall/placards/revelation.webp",
+      "bundled_sha256": "a485957700752cd12b602368a8155a8239b41ff306387128b9164567736d5f2f",
+      "bundled_bytes": 65546,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/romans.JPG",
+      "source_sha256": "40e22a66624e6eb6f0cf2f758badc0de00615a90bb166851b3f38220dc0de13c",
+      "source_bytes": 365366,
+      "bundled": "images/wall/placards/romans.webp",
+      "bundled_sha256": "967ed27d039568907d65848d5097a4e4e3c2e3a4b19aa548411ee04a2a49f76c",
+      "bundled_bytes": 72466,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/ruth.JPG",
+      "source_sha256": "2ca14611c6c16c5973fe05f21c890528a4ffa6279f6e3d1aa951b4dd26056437",
+      "source_bytes": 395306,
+      "bundled": "images/wall/placards/ruth.webp",
+      "bundled_sha256": "928b599710e89bb3cfd1b89e62a9ce47df148fed4ae615318453b38b0ff1e5e9",
+      "bundled_bytes": 91056,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/song-of-solomon.JPG",
+      "source_sha256": "da66c5b9cad2e3f2b730e683d05ed9b8b6ccc3154c7013d51d0208452a2709ae",
+      "source_bytes": 474518,
+      "bundled": "images/wall/placards/song-of-solomon.webp",
+      "bundled_sha256": "b2c376ee2582ed33da1718e5dec7b5cddfb2a595cf649813d4991d30f987b495",
+      "bundled_bytes": 118576,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/titus.JPG",
+      "source_sha256": "ae275f2bc150be98b1da483a3d5badb879883c1e67270a6b83a703e1d176d44b",
+      "source_bytes": 361319,
+      "bundled": "images/wall/placards/titus.webp",
+      "bundled_sha256": "f12889a8e62bb2d5a8b8af5158abb4342b5535cd8801ae8edb106af34dcbb336",
+      "bundled_bytes": 74722,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/zechariah.JPG",
+      "source_sha256": "9b56248d0203c914b446c0848a3756a6ffe98f3d290eceed87f664dc0864e548",
+      "source_bytes": 346755,
+      "bundled": "images/wall/placards/zechariah.webp",
+      "bundled_sha256": "5f6ddbda83c61e1ed7585c672237d3c942b6b4a19d953833aecf1435fb55db2b",
+      "bundled_bytes": 68488,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/placards/zephaniah.JPG",
+      "source_sha256": "dbd592a8811e55a646b108c04ef559364b0f1ef2ed9ff77c8cb563fc2cbb5b12",
+      "source_bytes": 345564,
+      "bundled": "images/wall/placards/zephaniah.webp",
+      "bundled_sha256": "6eaf0682e9b578bd96dddf22aa6c27ec8fd5b19efd755d02c08bbbe30f3c0981",
+      "bundled_bytes": 67136,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/acts.JPG",
+      "source_sha256": "f17ad9aa22c99d1e2bec7a68bf7fc55025af3ccb88a5689004c3edcfe5fb7e2a",
+      "source_bytes": 373718,
+      "bundled": "images/wall/environments/acts.webp",
+      "bundled_sha256": "b79bcd799f9b536fedf97c25f753beef02da06f9a4573ba7a3446e15cae581d9",
+      "bundled_bytes": 100486,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/bible-journey-panorama.JPG",
+      "source_sha256": "de5abc9299b02172e420337ed931bba2231bcb392e5b69dd2560e2edfa0c2046",
+      "source_bytes": 472648,
+      "bundled": "images/wall/environments/bible-journey-panorama.webp",
+      "bundled_sha256": "15a1247b630e490f8c59dd53612d5c99337237b26dd05eb9fdc563b4bc097026",
+      "bundled_bytes": 143526,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/general_epistles.JPG",
+      "source_sha256": "3fbb9a41388eaf4014470211a9553d7896afe9774691a5287752231bfa243112",
+      "source_bytes": 370042,
+      "bundled": "images/wall/environments/general_epistles.webp",
+      "bundled_sha256": "16ddea91a60c63cb40758d148e33506a94a558fb9e0c8983f60faebd10854255",
+      "bundled_bytes": 97004,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/gospels.JPG",
+      "source_sha256": "3b8d95a0ed906e39103a1ed434b4cef1fe22e4826f59ce893cf0b4f9a397e662",
+      "source_bytes": 391837,
+      "bundled": "images/wall/environments/gospels.webp",
+      "bundled_sha256": "9877e67b94614f625ea3c0a0a5ccd627f53e7d0abd2f39696b3b67bab5daa80e",
+      "bundled_bytes": 120456,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/hebrews.JPG",
+      "source_sha256": "95598571da7ac0a70c48f57bf90a8cf6f1830d1e4abe987721b7e4eec83c4ffa",
+      "source_bytes": 368311,
+      "bundled": "images/wall/environments/hebrews.webp",
+      "bundled_sha256": "89953a95cd2f13a5e06733c144f626d73913194687a036923ed973ed76c499e1",
+      "bundled_bytes": 99006,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/history.JPG",
+      "source_sha256": "a59ba3039c6fd82baecd001d1d2bbfaaf6f0e9d28922afa4ae00e8b64770f2f6",
+      "source_bytes": 467016,
+      "bundled": "images/wall/environments/history.webp",
+      "bundled_sha256": "991a6c0a3abe735595e423220557f8ce9ec4c56e9556ea75b4d6ff4641775044",
+      "bundled_bytes": 142772,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/law.JPG",
+      "source_sha256": "75cd9eb434a032e92da8c37528ab89e9ac157f64eab404d24e0c4d1783ff111c",
+      "source_bytes": 435313,
+      "bundled": "images/wall/environments/law.webp",
+      "bundled_sha256": "16a7f307b782eb95f09bbe88d207bc454f1ea706d4b9f51669227dd14adef68f",
+      "bundled_bytes": 128236,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/major_prophets.JPG",
+      "source_sha256": "46c5092b94e68dcb14fc513ac6a06b87a03163ad6a8fd6a9939b34e63c0b6494",
+      "source_bytes": 343564,
+      "bundled": "images/wall/environments/major_prophets.webp",
+      "bundled_sha256": "20046a22a82cc0fad75f10cd9204686127d55de863311abce63d8475cce47822",
+      "bundled_bytes": 87776,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/minor_prophets.JPG",
+      "source_sha256": "9a9a1e48399c5f05554e4fa5263fde8503778d69ee52d48afd0dedca64da6800",
+      "source_bytes": 407018,
+      "bundled": "images/wall/environments/minor_prophets.webp",
+      "bundled_sha256": "273eb169ebcb6d93ad9e85ac690a4499b8a2f5eb7a786b829540962e894de083",
+      "bundled_bytes": 117626,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/pastoral_letters.JPG",
+      "source_sha256": "659351a952b09b9f6dab663a196b43ca0f47c9d8dccf0ead66d35b5a95b47c13",
+      "source_bytes": 411311,
+      "bundled": "images/wall/environments/pastoral_letters.webp",
+      "bundled_sha256": "5e7d628dd02c192899f2ed5d2a97673194f720a5ffb181bf3cbae4df1fdff5e6",
+      "bundled_bytes": 123860,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/pauline_letters.JPG",
+      "source_sha256": "2af4b1e48bcdf2fcdf19d859d338a06dd8e6f30ea95b9bf57a00cffbcc3d7c86",
+      "source_bytes": 449592,
+      "bundled": "images/wall/environments/pauline_letters.webp",
+      "bundled_sha256": "fc63a36f2766900252baa4f7df0c156c799c2798ebf1857987949425cfcb9d23",
+      "bundled_bytes": 133818,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/revelation.JPG",
+      "source_sha256": "aa7c578dfb83c031ab77795abdba445741704dde82e4dfc745087ac413923266",
+      "source_bytes": 393982,
+      "bundled": "images/wall/environments/revelation.webp",
+      "bundled_sha256": "aa7c9282d65e009315f256ca599b57d3e8a3650f0e87dda109bb0db6986d7c9f",
+      "bundled_bytes": 110698,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/environments/wisdom.JPG",
+      "source_sha256": "ead15b9185495180e78b225050762d1b7ff7158aed7470dd5773647294089d5f",
+      "source_bytes": 471230,
+      "bundled": "images/wall/environments/wisdom.webp",
+      "bundled_sha256": "c5cfb32731d8538480b2be014df246bf9fd35ef2e37e61bbc4bfb9aa3dc0f2be",
+      "bundled_bytes": 148022,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/1-chronicles.PNG",
+      "source_sha256": "c464844343c9fc7f3229934914e040d7adfe9f188d58e8797bdfa4f24f8794ea",
+      "source_bytes": 2996024,
+      "bundled": "images/wall/maps/1-chronicles.webp",
+      "bundled_sha256": "a45ee6744edb875f6792ccb639ccb35e1909701ee0693cd20f5098cc22138e23",
+      "bundled_bytes": 274722,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/1-kings.PNG",
+      "source_sha256": "1810f9bd70b4cc2b6018a5892d8a74ce1088640d1faa19f5a2806acd3fb17afe",
+      "source_bytes": 2935520,
+      "bundled": "images/wall/maps/1-kings.webp",
+      "bundled_sha256": "f8469a836b7532f0699c8f2cab228deeb99a08209edb83412d91318b7bcd93d4",
+      "bundled_bytes": 257746,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/1-samuel.PNG",
+      "source_sha256": "e330c4e9e7e172133d70544753f24552d83dba152fcca0a60396832af3592d71",
+      "source_bytes": 2644907,
+      "bundled": "images/wall/maps/1-samuel.webp",
+      "bundled_sha256": "8a2d68f4e154733a55c19b77d77070b542e1b6d49f6e4349f374423fb6ef3e5a",
+      "bundled_bytes": 190394,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/2-chronicles.PNG",
+      "source_sha256": "55dd697bd5c79e7c5411352781cb63ac9bc70b703cee3163b9cff0d9f95b5007",
+      "source_bytes": 2855895,
+      "bundled": "images/wall/maps/2-chronicles.webp",
+      "bundled_sha256": "06b4ad2b201c8b40b00f8ccd9de6a3d4fee7becd46393db58a792fdff23057d2",
+      "bundled_bytes": 232934,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/2-kings.PNG",
+      "source_sha256": "319cb75e5f06c5610c95524ca502f8f447a037f39f93fbec4e63ad7597e2386b",
+      "source_bytes": 2840078,
+      "bundled": "images/wall/maps/2-kings.webp",
+      "bundled_sha256": "c5eaf479d3d2a1e89a0d83aec977ea0e4018002db6f2f2c9abe218b1041efbec",
+      "bundled_bytes": 225864,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/2-samuel.PNG",
+      "source_sha256": "dbf020fc50365c5bb051de5dec1cb299c9817adeb06c467a7bb53fc83c5efdc7",
+      "source_bytes": 2807898,
+      "bundled": "images/wall/maps/2-samuel.webp",
+      "bundled_sha256": "4a7b033859847e696ef0dac2784833a6275c9b1cc9015d197414b48827b43d42",
+      "bundled_bytes": 224378,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/deuteronomy.PNG",
+      "source_sha256": "ed068198837e30a61c0bd2abc271553d7263749a6c3e60dd8845b505aec7c27e",
+      "source_bytes": 2874414,
+      "bundled": "images/wall/maps/deuteronomy.webp",
+      "bundled_sha256": "b647bc3c5e01ac9d470f5abeee9c2bcda164dfbbc9334a3719d8c3613003ea82",
+      "bundled_bytes": 227762,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/esther.PNG",
+      "source_sha256": "d50c2154a81d69c78367329ef314fb0388f19d4d5124e9a85a553122340c1d4c",
+      "source_bytes": 2870431,
+      "bundled": "images/wall/maps/esther.webp",
+      "bundled_sha256": "aecf79094358af9c51ad4c33a983659761e0fcb50e64d25074f2aed27ac17848",
+      "bundled_bytes": 259764,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/exodus.PNG",
+      "source_sha256": "ca6d697fad1eef86a6e59818cdb034e00a19cc453c9132df004afe459722203d",
+      "source_bytes": 3005800,
+      "bundled": "images/wall/maps/exodus.webp",
+      "bundled_sha256": "250fec1dde4f7ee2cb68966ee7bf552337965e518a16f2d5d3237f3d411ac6d0",
+      "bundled_bytes": 267494,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/ezra.PNG",
+      "source_sha256": "385d4e3e597d92d083f1e172462b89e01e512f93daace7b74cd5829a5274361f",
+      "source_bytes": 2960009,
+      "bundled": "images/wall/maps/ezra.webp",
+      "bundled_sha256": "e9c53e6fcec8fb221103e2fed55f9b7f4b3402bcbf74e4cbab35f5d8da469722",
+      "bundled_bytes": 254102,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/genesis.PNG",
+      "source_sha256": "ebee5194c2350040e91399a0d7354f0d49ce8990f5ad07a26007ac2abdcd6325",
+      "source_bytes": 3233194,
+      "bundled": "images/wall/maps/genesis.webp",
+      "bundled_sha256": "938d466f2afb80ada50be0a6c78574f0abdc044bf305d724f6c8b693aef86c02",
+      "bundled_bytes": 333700,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/joshua.PNG",
+      "source_sha256": "f14d35a7dde16ea5ac60049762706a672f595ab5a2b953bed1bbd7a737dfc179",
+      "source_bytes": 2908520,
+      "bundled": "images/wall/maps/joshua.webp",
+      "bundled_sha256": "88fa4e78c7f5197e659774f8fb604058124b3819c8ad3c22171da90ac8487000",
+      "bundled_bytes": 254206,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/judges.PNG",
+      "source_sha256": "d6212b730cca550bcd6467b1e0f0cad2b0006d58e8e00f4598638699655e2db7",
+      "source_bytes": 2589246,
+      "bundled": "images/wall/maps/judges.webp",
+      "bundled_sha256": "87aa518acf11ac83001803f4786c48bb698458ab2d69f29ed4d74d6d4bb6fe5c",
+      "bundled_bytes": 148034,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/leviticus.PNG",
+      "source_sha256": "a2ef6a71542b26cce39dc0acbed27c40c6905c87ff973c46a50866db370ef1d8",
+      "source_bytes": 2784745,
+      "bundled": "images/wall/maps/leviticus.webp",
+      "bundled_sha256": "7b0b62cf3688d056afe39633b8d892bc8dcedb81028b411616b6583f8e6275d5",
+      "bundled_bytes": 228478,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/nehemiah.PNG",
+      "source_sha256": "0ca44bee48401734cd33dfce35d45f1a0cfd8cc06dc3332bd5e4c9e5ff780676",
+      "source_bytes": 2817032,
+      "bundled": "images/wall/maps/nehemiah.webp",
+      "bundled_sha256": "c73236aa2f1196a854a23f8b6d1d365a4e32c47624b45d6e6df6c9c8e965a23f",
+      "bundled_bytes": 221242,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/numbers.PNG",
+      "source_sha256": "133350abfea37b500ce5a381fc31b6336650e91d5c9c8ce99a56df9e4dbc674e",
+      "source_bytes": 2822493,
+      "bundled": "images/wall/maps/numbers.webp",
+      "bundled_sha256": "b0e176fdb8f6857cf531c7ae51f09bbabddbaf03cc8608b6c13216007f82963e",
+      "bundled_bytes": 232608,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    },
+    {
+      "source": "images/wall/maps/ruth.PNG",
+      "source_sha256": "dcc0d5d3285f2ad1b32305b746ea21636494768c66102be1417401a6f3c790a4",
+      "source_bytes": 2852407,
+      "bundled": "images/wall/maps/ruth.webp",
+      "bundled_sha256": "41949116ad28a4b4e60ae2838f617b975b9deef3b45c385dccea918d29e2d2ae",
+      "bundled_bytes": 239338,
+      "rights": "Owner-supplied FocusWord repository asset; third-party provenance pending review"
+    }
+  ]
+}
