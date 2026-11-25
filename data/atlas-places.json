@@ -1,0 +1,99 @@
+{
+  "source": "OpenBible.info Bible Geocoding Data",
+  "source_commit": "7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f",
+  "source_file": "data/ancient.jsonl",
+  "license": "CC BY 4.0",
+  "modifications": "Selected nine entries and one preferred point per entry; omitted geometry, images, and other source fields.",
+  "places": [
+    {
+      "id": "a58735e",
+      "name": "Caesarea",
+      "modern": "Caesarea Maritima",
+      "lon": 34.891667,
+      "lat": 32.5,
+      "confidence_score": 1000,
+      "alternatives": 0,
+      "ref": "44.10.1"
+    },
+    {
+      "id": "af2161c",
+      "name": "Capernaum",
+      "modern": "Tell Hum",
+      "lon": 35.575,
+      "lat": 32.881111,
+      "confidence_score": 842,
+      "alternatives": 1,
+      "ref": "40.4.13"
+    },
+    {
+      "id": "a69c1d4",
+      "name": "Damascus",
+      "modern": "Damascus",
+      "lon": 36.30639,
+      "lat": 33.511112,
+      "confidence_score": 1000,
+      "alternatives": 0,
+      "ref": "44.9.2"
+    },
+    {
+      "id": "a85151a",
+      "name": "Hebron",
+      "modern": "Tel Rumeida",
+      "lon": 35.10222,
+      "lat": 31.525087,
+      "confidence_score": 1000,
+      "alternatives": 0,
+      "ref": "1.13.18"
+    },
+    {
+      "id": "a15257a",
+      "name": "Jerusalem",
+      "modern": "Jerusalem",
+      "lon": 35.234167,
+      "lat": 31.776667,
+      "confidence_score": 1000,
+      "alternatives": 0,
+      "ref": "40.21.10"
+    },
+    {
+      "id": "ae023a9",
+      "name": "Joppa",
+      "modern": "Jaffa",
+      "lon": 34.753039,
+      "lat": 32.054481,
+      "confidence_score": 1000,
+      "alternatives": 0,
+      "ref": "44.9.36"
+    },
+    {
+      "id": "abfba2a",
+      "name": "Mount Sinai",
+      "modern": "Jebel Musa",
+      "lon": 33.973333,
+      "lat": 28.539722,
+      "confidence_score": 465,
+      "alternatives": 13,
+      "ref": "2.19.11"
+    },
+    {
+      "id": "af5884f",
+      "name": "Nazareth",
+      "modern": "Nazareth",
+      "lon": 35.29769,
+      "lat": 32.70214,
+      "confidence_score": 1000,
+      "alternatives": 0,
+      "ref": "42.1.26"
+    },
+    {
+      "id": "adf74d4",
+      "name": "Shechem",
+      "modern": "Tell Balatah",
+      "lon": 35.281944,
+      "lat": 32.213611,
+      "confidence_score": 1000,
+      "alternatives": 0,
+      "ref": "1.33.18"
+    }
+  ]
+}

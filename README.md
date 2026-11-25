@@ -4,15 +4,15 @@ Static GitHub Pages prototype. No account, backend, build step, or runtime API.
 
 ## Review locally
 
-Run `python -m http.server 8000` in this directory and open `http://localhost:8000/`. Service workers require localhost or HTTPS. In Safari, visit the site online and wait for the initial offline download to finish before trying airplane mode. The offline download UI and completion indicator are still to be built.
+Run `python -m http.server 8000` in this directory and open `http://localhost:8000/`. Service workers require localhost or HTTPS. In Safari, visit the site online and wait for the initial offline download to finish before trying airplane mode. Use Menu → Offline download for progress and retry.
 
 ## Scope of this prototype
 
 - 66-book KJV text, short passage navigation, chapter mode, swipe, free/plan positions, basic full-text search, verse bookmarks and passage notes, JSON export/import.
 - Offline service worker precaches the complete text and basic app shell.
-- No reviewed explanations, encyclopedia, maps, timelines, book introductions, SEO chapter pages, reading plan schedule, or accessibility device testing yet.
+- The app includes initial verse explanations, two detailed book introductions, and a nine-place coordinate atlas. Larger encyclopedia coverage, timelines, and device accessibility testing remain in progress.
 - Passage boundaries are currently selectable at three, five, or eight verses, pending editorial section markers. The displayed KJV words are never replaced.
-- `data/provenance.json` records the source intermediary and source-origin claim. The primary eBible package has not been independently acquired and compared; text approval is pending.
+- `data/provenance.json` records the source intermediary and source-origin claim. The current original eBible USFM archive was independently compared with all 31,102 bundled verses. See KJV-COLLATION.md for the exact hash and formatting limits.
 
 ## Source and integrity
 
@@ -22,7 +22,7 @@ The Archive item `aebhw25` is not included. See `sources.html` for editorial pol
 
 ## Release gates
 
-Original USFM hash and verse comparison; licensed and cited resource articles; actual iPhone Safari and screen-reader checks; offline completion signal and further update behavior; map rights and coverage; SEO pages; final review and owner approval. Do not publish this prototype as an authoritative finished reference.
+Source wording collation is complete. Remaining: full reference coverage, actual iPhone Safari offline and screen-reader checks, image provenance, atlas expansion, and SEO pages. Do not publish this prototype as an authoritative finished reference.
 
 ## Revision 2
 

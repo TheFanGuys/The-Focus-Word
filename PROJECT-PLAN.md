@@ -12,7 +12,7 @@ Working title and draft icon. Owner approval is required before any public relea
 
 ## P0 — trustworthy foundation (release blockers)
 
-1. **KJV edition audit.** Acquire the original eBible `eng-kjv2006` USFM package, verify the recorded SHA-256, independently parse it, compare all 31,102 verses byte-for-byte with the extracted data, and record intentional differences in punctuation, italics, headings, and supplied words. Keep the source archive and conversion script provenance. The existing count check is insufficient.
+1. **KJV edition audit.** [x] Independently compared all 31,102 verses to the current eBible USFM archive. See `KJV-COLLATION.md` for the exact archive hash, eight normalized spaces, and omitted USFM apparatus. Restore supplied-word italics in a future formatting pass.
 2. **Reader reliability.** Replace fixed-length groups with reviewed section boundaries where useful while retaining 3/5/8 verse preference; test cross-chapter/book transitions, exact progress persistence, bookmarks and notes after updates. Ensure chapter mode always begins at verse one.
 3. **Offline install.** Show download progress, completion, measured bytes, errors, and a retry control. Test a fresh iPhone Safari install in airplane mode, upgrades, quota limits, and interrupted downloads. Keep offline assets and runtime requests under explicit versions; bump service worker cache on every release.
 4. **Editorial and rights register.** Record source, edition, license, attribution, URL, revision date, and reviewer for each bundled text, map, image, font, dictionary, and article. No borrowed reference content without reuse rights.
@@ -61,7 +61,7 @@ The supplied navy-and-gold cross, world map, and open-Bible image is the source 
 
 - [x] Add a searchable reference landing page and six verse-linked editorial draft entries. Independent scholarly review remains open.
 - [x] Add structured Genesis and John introduction drafts with passage links and online-only source citations. Independent editorial review remains open.
-- Create a map prototype using original/licensed base artwork and disclose uncertain locations.
+- [x] Add an offline coordinate atlas with nine licensed OpenBible.info place records, uncertainty labels, source revision, and no borrowed map imagery. Expand coverage and source detail.
 - Inventory Focus Word Wall controls and assets, then implement its offline KJV chapter reader and visual navigation in Scripture Atlas.
 - [x] Add measured offline file count/bytes and a retry control for interrupted downloads (service worker v8).
 - [ ] Verify fresh iPhone Safari download, airplane mode, update behavior, and large-art storage quota in person.
