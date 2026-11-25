@@ -65,6 +65,1769 @@
     "checked": "2026-11-25"
   },
   {
+    "id": "exodus",
+    "book": 2,
+    "title": "Exodus",
+    "genre": "Torah narrative and instruction",
+    "overview": "Moses confronts Pharaoh, but the book does not end at the sea: it ends with the cloud filling the tabernacle. Watch how deliverance leads to worship and covenant.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–18: slavery, plagues, sea and wilderness. 19–24: covenant at Sinai. 25–40: tabernacle, golden calf and renewed presence.",
+        "refs": [
+          {
+            "label": "Exodus 1:1",
+            "ref": "2.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Egypt and Sinai; precise route and the date of the exodus remain disputed.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Exodus 12:1–28. How does the Passover shape Israel’s memory of rescue?",
+        "refs": [
+          {
+            "label": "Exodus 12:1–28",
+            "ref": "2.12.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Exodus (KJV), local text",
+        "kind": "local",
+        "url": "./#2.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "leviticus",
+    "book": 3,
+    "title": "Leviticus",
+    "genre": "Torah narrative and instruction",
+    "overview": "The narrative pauses at Sinai to ask how a holy God can dwell among Israel. Notice the difference between ritual impurity and moral wrong; both matter but are not identical.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–7: offerings. 8–10: priests. 11–16: purity and atonement. 17–27: holy living.",
+        "refs": [
+          {
+            "label": "Leviticus 1:1",
+            "ref": "3.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Israel camped at Sinai; priestly instruction is framed within the wilderness journey.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Leviticus 16:1–34. Why is atonement at the center of this book?",
+        "refs": [
+          {
+            "label": "Leviticus 16:1–34",
+            "ref": "3.16.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Leviticus (KJV), local text",
+        "kind": "local",
+        "url": "./#3.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "numbers",
+    "book": 4,
+    "title": "Numbers",
+    "genre": "Torah narrative and instruction",
+    "overview": "Two censuses frame a generation’s failure and a new generation’s future. Follow the recurring gap between a promised destination and the people’s fear of reaching it.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–10: preparing to leave Sinai. 11–21: rebellion in the wilderness. 22–25: Balaam. 26–36: a new generation.",
+        "refs": [
+          {
+            "label": "Numbers 1:1",
+            "ref": "4.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Sinai, wilderness routes and plains of Moab; many stops cannot be fixed confidently on a modern map.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Numbers 13:1–14:45. What turns exploration into rebellion?",
+        "refs": [
+          {
+            "label": "Numbers 13:1–14:45",
+            "ref": "4.13.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Numbers (KJV), local text",
+        "kind": "local",
+        "url": "./#4.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "deuteronomy",
+    "book": 5,
+    "title": "Deuteronomy",
+    "genre": "Torah narrative and instruction",
+    "overview": "Listen for Moses’s repeated call to remember. The book addresses a people on the edge of the land and ties love of God to justice, worship and daily practice.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–4: recalling the journey. 5–26: covenant instruction. 27–30: blessing, curse and choice. 31–34: succession and death.",
+        "refs": [
+          {
+            "label": "Deuteronomy 1:1",
+            "ref": "5.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Speeches are set east of the Jordan; the formation of Deuteronomy is a major scholarly debate.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Deuteronomy 6:4–9. What does wholehearted love require in ordinary life?",
+        "refs": [
+          {
+            "label": "Deuteronomy 6:4–9",
+            "ref": "5.6.4"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Deuteronomy (KJV), local text",
+        "kind": "local",
+        "url": "./#5.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "joshua",
+    "book": 6,
+    "title": "Joshua",
+    "genre": "Historical narrative",
+    "overview": "The land is given and yet remains to be possessed. Read the conquest accounts alongside later passages that describe unfinished settlement; note the moral difficulty of warfare language.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–12: entry and battles. 13–21: land divisions. 22–24: covenant renewal.",
+        "refs": [
+          {
+            "label": "Joshua 1:1",
+            "ref": "6.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Canaan and the Jordan valley; archaeological and historical interpretations of conquest differ.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Joshua 24:1–28. Why does the story finish with a choice of allegiance?",
+        "refs": [
+          {
+            "label": "Joshua 24:1–28",
+            "ref": "6.24.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Joshua (KJV), local text",
+        "kind": "local",
+        "url": "./#6.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "judges",
+    "book": 7,
+    "title": "Judges",
+    "genre": "Historical narrative",
+    "overview": "The familiar cycle of oppression and rescue grows darker, not brighter. The final refrain about everyone doing what was right in their own eyes asks what leadership and covenant loyalty require.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: unfinished settlement. 3–16: judges and cycles. 17–21: social collapse.",
+        "refs": [
+          {
+            "label": "Judges 1:1",
+            "ref": "7.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Tribal Israel before the monarchy; individual judges’ dates are uncertain.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Judges 2:11–23. Does rescue change the people’s behavior?",
+        "refs": [
+          {
+            "label": "Judges 2:11–23",
+            "ref": "7.2.11"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Judges (KJV), local text",
+        "kind": "local",
+        "url": "./#7.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "ruth",
+    "book": 8,
+    "title": "Ruth",
+    "genre": "Historical narrative",
+    "overview": "A small story of hunger, migration and loyalty leads to David’s family line. Pay attention to how Ruth and Boaz use Israel’s provision for vulnerable people.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: loss and return. 2: gleaning. 3: a risky request. 4: redemption and genealogy.",
+        "refs": [
+          {
+            "label": "Ruth 1:1",
+            "ref": "8.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Set in the days of the judges, around Bethlehem; composition may be later than the narrated events.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Ruth 2:1–23. What makes ordinary kindness consequential here?",
+        "refs": [
+          {
+            "label": "Ruth 2:1–23",
+            "ref": "8.2.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ruth (KJV), local text",
+        "kind": "local",
+        "url": "./#8.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "1-samuel",
+    "book": 9,
+    "title": "1 Samuel",
+    "genre": "Historical narrative",
+    "overview": "The demand for a king is both granted and questioned. Notice how appearances mislead and how kingship is judged by listening to God, not military stature.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–7: Samuel. 8–15: Saul. 16–31: David’s rise and Saul’s fall.",
+        "refs": [
+          {
+            "label": "1 Samuel 1:1",
+            "ref": "9.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Transition from tribal confederation to monarchy; chronology is debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 1 Samuel 8:1–22. What does Israel gain and risk by asking for a king?",
+        "refs": [
+          {
+            "label": "1 Samuel 8:1–22",
+            "ref": "9.8.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "1 Samuel (KJV), local text",
+        "kind": "local",
+        "url": "./#9.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "2-samuel",
+    "book": 10,
+    "title": "2 Samuel",
+    "genre": "Historical narrative",
+    "overview": "God’s promise to David in chapter 7 sits beside David’s grievous wrongdoing in chapter 11. The book refuses to erase the harm done by a celebrated king.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–10: David’s consolidation. 11–20: abuse, family violence and rebellion. 21–24: concluding accounts.",
+        "refs": [
+          {
+            "label": "2 Samuel 1:1",
+            "ref": "10.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Jerusalem and the united monarchy; accounts invite comparison with Chronicles.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 2 Samuel 7:1–17. How does the dynastic promise reshape the rest of the history?",
+        "refs": [
+          {
+            "label": "2 Samuel 7:1–17",
+            "ref": "10.7.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "2 Samuel (KJV), local text",
+        "kind": "local",
+        "url": "./#10.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "1-kings",
+    "book": 11,
+    "title": "1 Kings",
+    "genre": "Historical narrative",
+    "overview": "The splendor of Solomon’s temple gives way to a divided kingdom. Watch how each ruler’s worship and treatment of the covenant become part of the narrative’s judgment.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–11: Solomon and the temple. 12–16: division. 17–22: Elijah and northern kings.",
+        "refs": [
+          {
+            "label": "1 Kings 1:1",
+            "ref": "11.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Israel and Judah; regnal chronology is complex and often reconstructed.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 1 Kings 12:1–33. Which choices turn a succession crisis into a lasting division?",
+        "refs": [
+          {
+            "label": "1 Kings 12:1–33",
+            "ref": "11.12.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "1 Kings (KJV), local text",
+        "kind": "local",
+        "url": "./#11.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "2-kings",
+    "book": 12,
+    "title": "2 Kings",
+    "genre": "Historical narrative",
+    "overview": "Prophetic warnings meet imperial pressure. The narrative traces the fall of both kingdoms, then ends with a small sign that David’s line has not disappeared.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–17: northern kingdom through the fall of Samaria. 18–25: Judah through Jerusalem’s fall.",
+        "refs": [
+          {
+            "label": "2 Kings 1:1",
+            "ref": "12.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Assyrian and Babylonian expansion; compare biblical explanations with imperial records.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 2 Kings 17:1–23. How does the narrator explain Samaria’s fall?",
+        "refs": [
+          {
+            "label": "2 Kings 17:1–23",
+            "ref": "12.17.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "2 Kings (KJV), local text",
+        "kind": "local",
+        "url": "./#12.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "1-chronicles",
+    "book": 13,
+    "title": "1 Chronicles",
+    "genre": "Historical narrative",
+    "overview": "Genealogies connect a later community to earlier Israel. David is presented especially as the organizer of worship and preparations for a temple he will not build.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–9: genealogies. 10–29: David, Jerusalem and temple preparations.",
+        "refs": [
+          {
+            "label": "1 Chronicles 1:1",
+            "ref": "13.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Looks back on David from a later perspective, often associated with postexilic Judah.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 1 Chronicles 17:1–27. How does this retelling shape the promise to David?",
+        "refs": [
+          {
+            "label": "1 Chronicles 17:1–27",
+            "ref": "13.17.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "1 Chronicles (KJV), local text",
+        "kind": "local",
+        "url": "./#13.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "2-chronicles",
+    "book": 14,
+    "title": "2 Chronicles",
+    "genre": "Historical narrative",
+    "overview": "The story concentrates on Judah, the temple and the possibility of repentance. Compare its portraits of rulers with Kings to see the purposes of each retelling.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–9: Solomon. 10–28: Judah’s kings. 29–36: reforms, exile and return.",
+        "refs": [
+          {
+            "label": "2 Chronicles 1:1",
+            "ref": "14.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "From Solomon to the Persian decree; narrated era and final composition differ.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 2 Chronicles 7:11–22. What does the temple dedication demand of future generations?",
+        "refs": [
+          {
+            "label": "2 Chronicles 7:11–22",
+            "ref": "14.7.11"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "2 Chronicles (KJV), local text",
+        "kind": "local",
+        "url": "./#14.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "ezra",
+    "book": 15,
+    "title": "Ezra",
+    "genre": "Historical narrative",
+    "overview": "Return from exile proves less simple than going home. Temple reconstruction meets resistance, while Ezra’s response to marriage raises difficult questions about identity and exclusion.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–6: return and rebuilt temple. 7–10: Ezra, law and mixed marriages.",
+        "refs": [
+          {
+            "label": "Ezra 1:1",
+            "ref": "15.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Persian-period Judah; the sequence of Ezra and Nehemiah is debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Ezra 3:1–13. Why do joy and weeping accompany the same foundation?",
+        "refs": [
+          {
+            "label": "Ezra 3:1–13",
+            "ref": "15.3.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ezra (KJV), local text",
+        "kind": "local",
+        "url": "./#15.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "nehemiah",
+    "book": 16,
+    "title": "Nehemiah",
+    "genre": "Historical narrative",
+    "overview": "The rebuilt wall is only part of the story. Public reading of the law, economic injustice and unfinished reform show a community still learning how to live together.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–7: walls and opposition. 8–10: public reading and covenant. 11–13: repopulation and reforms.",
+        "refs": [
+          {
+            "label": "Nehemiah 1:1",
+            "ref": "16.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Persian-period Jerusalem; first-person memoir material is combined with other records.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Nehemiah 8:1–18. What changes when the law is read and explained publicly?",
+        "refs": [
+          {
+            "label": "Nehemiah 8:1–18",
+            "ref": "16.8.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nehemiah (KJV), local text",
+        "kind": "local",
+        "url": "./#16.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "esther",
+    "book": 17,
+    "title": "Esther",
+    "genre": "Historical narrative",
+    "overview": "God is never explicitly named in this Hebrew narrative. Watch how court banquets, hidden identity and reversals turn a threatened community’s fate.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: court and queen. 3–7: plot and reversal. 8–10: deliverance and Purim.",
+        "refs": [
+          {
+            "label": "Esther 1:1",
+            "ref": "17.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Set in the Persian court; historicity and literary shaping are discussed.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Esther 4:1–17. What does Esther risk by approaching the king?",
+        "refs": [
+          {
+            "label": "Esther 4:1–17",
+            "ref": "17.4.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Esther (KJV), local text",
+        "kind": "local",
+        "url": "./#17.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "job",
+    "book": 18,
+    "title": "Job",
+    "genre": "Poetry and wisdom",
+    "overview": "Job’s friends insist suffering must reveal guilt; Job resists their tidy answers. The divine speeches change the terms of the argument without supplying a simple cause for his losses.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: catastrophe. 3–31: debate. 32–37: Elihu. 38–42: divine speeches and ending.",
+        "refs": [
+          {
+            "label": "Job 1:1",
+            "ref": "18.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Wisdom literature with an intentionally unspecific setting; dating is uncertain.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Job 38:1–42:6. What does God answer, and what remains unanswered?",
+        "refs": [
+          {
+            "label": "Job 38:1–42:6",
+            "ref": "18.38.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Job (KJV), local text",
+        "kind": "local",
+        "url": "./#18.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "psalms",
+    "book": 19,
+    "title": "Psalms",
+    "genre": "Poetry and wisdom",
+    "overview": "This is an anthology, not one long poem. Move between lament, praise, kingship and trust; ask how a prayer can be faithful even when it is angry or frightened.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–41: book one. 42–72: book two. 73–89: book three. 90–106: book four. 107–150: book five.",
+        "refs": [
+          {
+            "label": "Psalms 1:1",
+            "ref": "19.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Composed and collected over many periods; individual headings require interpretation.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Psalms 1:1–2:12. Why might these two poems open the collection?",
+        "refs": [
+          {
+            "label": "Psalms 1:1–2:12",
+            "ref": "19.1.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Psalms (KJV), local text",
+        "kind": "local",
+        "url": "./#19.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "proverbs",
+    "book": 20,
+    "title": "Proverbs",
+    "genre": "Poetry and wisdom",
+    "overview": "Short sayings describe patterns of wise living, not guaranteed outcomes in every case. Read the speeches of Wisdom and Folly before treating isolated lines as universal promises.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–9: extended instruction. 10–29: sayings and collections. 30–31: Agur, Lemuel and the capable woman.",
+        "refs": [
+          {
+            "label": "Proverbs 1:1",
+            "ref": "20.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "A multi-collection wisdom book; headings attribute different sections to different figures.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Proverbs 8:1–36. What kind of life does personified Wisdom invite?",
+        "refs": [
+          {
+            "label": "Proverbs 8:1–36",
+            "ref": "20.8.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Proverbs (KJV), local text",
+        "kind": "local",
+        "url": "./#20.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "ecclesiastes",
+    "book": 21,
+    "title": "Ecclesiastes",
+    "genre": "Poetry and wisdom",
+    "overview": "“Vanity” in the KJV translates a word that can evoke breath or vapor. The Teacher tests work, pleasure and wisdom under the shadow of death; the book holds enjoyment and frustration together.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: the search. 3–6: time and limits. 7–11: wisdom amid uncertainty. 12: aging and conclusion.",
+        "refs": [
+          {
+            "label": "Ecclesiastes 1:1",
+            "ref": "21.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "The speaker is presented as a son of David; the identity and framing are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Ecclesiastes 3:1–22. How does mortality change the meaning of work and joy?",
+        "refs": [
+          {
+            "label": "Ecclesiastes 3:1–22",
+            "ref": "21.3.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ecclesiastes (KJV), local text",
+        "kind": "local",
+        "url": "./#21.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "song-of-solomon",
+    "book": 22,
+    "title": "Song of Solomon",
+    "genre": "Poetry and wisdom",
+    "overview": "A collection of love poetry speaks through alternating voices and vivid garden imagery. Traditions have also read it allegorically; begin by hearing its human speakers.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–3: desire and search. 4–5: praise and encounter. 6–8: longing and love’s force.",
+        "refs": [
+          {
+            "label": "Song of Solomon 1:1",
+            "ref": "22.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Poetic setting is elusive; Solomonic attribution and dramatic structure are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Song of Solomon 8:5–14. Why is love described as strong as death?",
+        "refs": [
+          {
+            "label": "Song of Solomon 8:5–14",
+            "ref": "22.8.5"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Song of Solomon (KJV), local text",
+        "kind": "local",
+        "url": "./#22.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "isaiah",
+    "book": 23,
+    "title": "Isaiah",
+    "genre": "Prophetic writing",
+    "overview": "The book moves from eighth-century Judah to visions of exile and restoration. Notice how holiness, justice, a remnant and hope for nations recur across its different horizons.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–39: judgment and hope. 40–55: comfort and servant poems. 56–66: restoration and renewed community.",
+        "refs": [
+          {
+            "label": "Isaiah 1:1",
+            "ref": "23.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Multiple historical horizons; scholars debate whether the book preserves several prophetic voices.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Isaiah 6:1–13. What does Isaiah’s vision say about speech and calling?",
+        "refs": [
+          {
+            "label": "Isaiah 6:1–13",
+            "ref": "23.6.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Isaiah (KJV), local text",
+        "kind": "local",
+        "url": "./#23.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "jeremiah",
+    "book": 24,
+    "title": "Jeremiah",
+    "genre": "Prophetic writing",
+    "overview": "Jeremiah speaks into Judah’s last decades before Babylon’s destruction. His own anguish and imprisonment make the cost of prophetic speech impossible to ignore.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–25: warnings. 26–45: conflict and Jerusalem’s fall. 46–51: nations. 52: historical appendix.",
+        "refs": [
+          {
+            "label": "Jeremiah 1:1",
+            "ref": "24.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Late monarchy and exile; Hebrew and Greek editions differ in length and arrangement.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Jeremiah 31:31–34. What is new about the promised covenant?",
+        "refs": [
+          {
+            "label": "Jeremiah 31:31–34",
+            "ref": "24.31.31"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jeremiah (KJV), local text",
+        "kind": "local",
+        "url": "./#24.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "lamentations",
+    "book": 25,
+    "title": "Lamentations",
+    "genre": "Prophetic writing",
+    "overview": "Five carefully shaped laments refuse to rush past Jerusalem’s destruction. Attend to the voices of the city, the witness and the survivors before looking for consolation.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: ruined city. 3: suffering and hope. 4–5: aftermath and appeal.",
+        "refs": [
+          {
+            "label": "Lamentations 1:1",
+            "ref": "25.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "After the Babylonian destruction of Jerusalem; traditional attribution to Jeremiah is unconfirmed.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Lamentations 3:19–33. How does hope appear without denying the disaster?",
+        "refs": [
+          {
+            "label": "Lamentations 3:19–33",
+            "ref": "25.3.19"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Lamentations (KJV), local text",
+        "kind": "local",
+        "url": "./#25.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "ezekiel",
+    "book": 26,
+    "title": "Ezekiel",
+    "genre": "Prophetic writing",
+    "overview": "A priest among exiles receives startling visions before and after Jerusalem falls. The departure and return of divine glory give the book one of its strongest movements.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–24: warnings against Jerusalem. 25–32: nations. 33–48: restoration and temple vision.",
+        "refs": [
+          {
+            "label": "Ezekiel 1:1",
+            "ref": "26.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Babylonian exile; many visions use symbolic imagery and should be read with their setting.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Ezekiel 37:1–14. What does the valley of dry bones promise to exiles?",
+        "refs": [
+          {
+            "label": "Ezekiel 37:1–14",
+            "ref": "26.37.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ezekiel (KJV), local text",
+        "kind": "local",
+        "url": "./#26.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "daniel",
+    "book": 27,
+    "title": "Daniel",
+    "genre": "Prophetic writing",
+    "overview": "Faithfulness under foreign rule appears first in stories of food, fire and lions, then in unsettling visions. Distinguish the stories’ setting from the debated date when the book reached its present form.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–6: court stories. 7–12: visions of empires and deliverance.",
+        "refs": [
+          {
+            "label": "Daniel 1:1",
+            "ref": "27.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Set in Babylonian and Persian courts; historical-critical dating differs from traditional views.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Daniel 7:1–28. How does the vision portray earthly empires?",
+        "refs": [
+          {
+            "label": "Daniel 7:1–28",
+            "ref": "27.7.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Daniel (KJV), local text",
+        "kind": "local",
+        "url": "./#27.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "hosea",
+    "book": 28,
+    "title": "Hosea",
+    "genre": "Prophetic writing",
+    "overview": "Family imagery makes Israel’s disloyalty painfully personal. Read the tenderness of chapter 11 alongside the severe judgments rather than flattening either voice.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–3: symbolic marriage. 4–10: covenant accusations. 11–14: divine grief and appeal.",
+        "refs": [
+          {
+            "label": "Hosea 1:1",
+            "ref": "28.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Eighth-century northern kingdom before Samaria fell; biographical details are sparse.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Hosea 11:1–11. How can judgment and compassion coexist?",
+        "refs": [
+          {
+            "label": "Hosea 11:1–11",
+            "ref": "28.11.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hosea (KJV), local text",
+        "kind": "local",
+        "url": "./#28.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "joel",
+    "book": 29,
+    "title": "Joel",
+    "genre": "Prophetic writing",
+    "overview": "A locust disaster becomes an occasion to summon the whole community to lament. The promise of poured-out spirit later becomes important in Acts 2.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: devastation. 2: day of the Lord and return. 3: judgment and restoration.",
+        "refs": [
+          {
+            "label": "Joel 1:1",
+            "ref": "29.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Judah; the book gives few chronological anchors and its date is debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Joel 2:12–32. What changes when the community returns to God?",
+        "refs": [
+          {
+            "label": "Joel 2:12–32",
+            "ref": "29.2.12"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Joel (KJV), local text",
+        "kind": "local",
+        "url": "./#29.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "amos",
+    "book": 30,
+    "title": "Amos",
+    "genre": "Prophetic writing",
+    "overview": "Amos condemns worship that coexists with exploitation. His words ask whether prosperity and religious ceremony can conceal violence against the poor.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: nations and Israel. 3–6: injustice. 7–9: visions and restoration.",
+        "refs": [
+          {
+            "label": "Amos 1:1",
+            "ref": "30.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Eighth-century northern Israel during relative prosperity.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Amos 5:18–24. What does justice demand of worship?",
+        "refs": [
+          {
+            "label": "Amos 5:18–24",
+            "ref": "30.5.18"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Amos (KJV), local text",
+        "kind": "local",
+        "url": "./#30.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "obadiah",
+    "book": 31,
+    "title": "Obadiah",
+    "genre": "Prophetic writing",
+    "overview": "The shortest Old Testament book turns on Edom’s conduct when Jerusalem suffered. The condemnation of a neighbor’s opportunism becomes a wider vision of reversal.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–14: Edom’s violence. 15–21: the day of the Lord.",
+        "refs": [
+          {
+            "label": "Obadiah 1:1",
+            "ref": "31.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Linked to violence against Jerusalem; the exact event and date are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Obadiah 1:10–21. Why is standing aside treated as guilt?",
+        "refs": [
+          {
+            "label": "Obadiah 1:10–21",
+            "ref": "31.1.10"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Obadiah (KJV), local text",
+        "kind": "local",
+        "url": "./#31.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "jonah",
+    "book": 32,
+    "title": "Jonah",
+    "genre": "Prophetic writing",
+    "overview": "The prophet’s anger, not the fish, is the final problem. The book ends with a question about mercy toward a feared enemy and even the city’s animals.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: flight. 2: prayer. 3: Nineveh responds. 4: the prophet resents mercy.",
+        "refs": [
+          {
+            "label": "Jonah 1:1",
+            "ref": "32.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Nineveh is an Assyrian city; the narrative’s literary form and composition are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Jonah 4:1–11. Why does Jonah object to the outcome he helped bring about?",
+        "refs": [
+          {
+            "label": "Jonah 4:1–11",
+            "ref": "32.4.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jonah (KJV), local text",
+        "kind": "local",
+        "url": "./#32.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "micah",
+    "book": 33,
+    "title": "Micah",
+    "genre": "Prophetic writing",
+    "overview": "Rulers and religious leaders come under scrutiny for exploiting their people. The book sets the promise of peace beside a blunt demand for justice and humility.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–3: judgment. 4–5: future hope. 6–7: covenant case and restoration.",
+        "refs": [
+          {
+            "label": "Micah 1:1",
+            "ref": "33.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Eighth-century Judah; sections may preserve material from more than one setting.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Micah 6:1–8. What does God ask in place of empty performance?",
+        "refs": [
+          {
+            "label": "Micah 6:1–8",
+            "ref": "33.6.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Micah (KJV), local text",
+        "kind": "local",
+        "url": "./#33.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "nahum",
+    "book": 34,
+    "title": "Nahum",
+    "genre": "Prophetic writing",
+    "overview": "Nineveh, once spared in Jonah’s story, is here addressed as an oppressive imperial capital. The poetry celebrates an empire’s collapse while raising hard questions about violence and vengeance.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: divine judgment. 2–3: Nineveh’s downfall.",
+        "refs": [
+          {
+            "label": "Nahum 1:1",
+            "ref": "34.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Before Nineveh fell in 612 BCE; compare the book’s rhetoric with Assyrian history.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Nahum 3:1–7. Why is the city called bloody?",
+        "refs": [
+          {
+            "label": "Nahum 3:1–7",
+            "ref": "34.3.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Nahum (KJV), local text",
+        "kind": "local",
+        "url": "./#34.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "habakkuk",
+    "book": 35,
+    "title": "Habakkuk",
+    "genre": "Prophetic writing",
+    "overview": "Habakkuk challenges the apparent success of violence and then questions the use of Babylon as an instrument of judgment. The closing prayer chooses trust without pretending harvests are safe.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: the prophet’s questions. 2: answer and woes. 3: prayer.",
+        "refs": [
+          {
+            "label": "Habakkuk 1:1",
+            "ref": "35.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Around the Babylonian threat to Judah; the precise date is uncertain.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Habakkuk 2:1–4. What does it mean for the righteous to live by faithfulness?",
+        "refs": [
+          {
+            "label": "Habakkuk 2:1–4",
+            "ref": "35.2.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Habakkuk (KJV), local text",
+        "kind": "local",
+        "url": "./#35.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "zephaniah",
+    "book": 36,
+    "title": "Zephaniah",
+    "genre": "Prophetic writing",
+    "overview": "The day of the Lord threatens Judah and its neighbors, yet the book ends with a gathered and rejoicing people. Trace how warnings about pride make room for a humble remnant.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: coming judgment. 2: nations. 3: judgment and renewed joy.",
+        "refs": [
+          {
+            "label": "Zephaniah 1:1",
+            "ref": "36.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Placed during Josiah’s reign in Judah; relationship to his reforms is debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Zephaniah 3:9–20. Who remains when judgment has passed?",
+        "refs": [
+          {
+            "label": "Zephaniah 3:9–20",
+            "ref": "36.3.9"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Zephaniah (KJV), local text",
+        "kind": "local",
+        "url": "./#36.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "haggai",
+    "book": 37,
+    "title": "Haggai",
+    "genre": "Prophetic writing",
+    "overview": "Four dated messages challenge returned exiles to rebuild the temple. Their stalled work is interpreted through a question about priorities and shared prosperity.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: rebuild the house. 2: encouragement and future hope.",
+        "refs": [
+          {
+            "label": "Haggai 1:1",
+            "ref": "37.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Persian-period Jerusalem, 520 BCE; dated oracles anchor the setting unusually well.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Haggai 1:1–15. Why have the people built homes while the temple lies ruined?",
+        "refs": [
+          {
+            "label": "Haggai 1:1–15",
+            "ref": "37.1.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Haggai (KJV), local text",
+        "kind": "local",
+        "url": "./#37.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "zechariah",
+    "book": 38,
+    "title": "Zechariah",
+    "genre": "Prophetic writing",
+    "overview": "Strange visions encourage a fragile restored community. Later chapters shift tone and imagery, so follow their movement rather than treating every image as a simple prediction chart.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–6: night visions. 7–8: fasting and justice. 9–14: future conflict and hope.",
+        "refs": [
+          {
+            "label": "Zechariah 1:1",
+            "ref": "38.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Begins in Persian-period Judah; authorship and date of chapters 9–14 are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Zechariah 8:1–23. What would restored communal life look like?",
+        "refs": [
+          {
+            "label": "Zechariah 8:1–23",
+            "ref": "38.8.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Zechariah (KJV), local text",
+        "kind": "local",
+        "url": "./#38.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "malachi",
+    "book": 39,
+    "title": "Malachi",
+    "genre": "Prophetic writing",
+    "overview": "A series of objections and replies exposes careless worship and broken relationships. Its closing summons to remember Moses and expect Elijah points readers toward a future reckoning.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: priests and covenant failures. 3–4: messenger, judgment and return.",
+        "refs": [
+          {
+            "label": "Malachi 1:1",
+            "ref": "39.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Postexilic Judah; “Malachi” may be a name or a title meaning messenger.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Malachi 3:1–12. How do the people challenge God’s justice?",
+        "refs": [
+          {
+            "label": "Malachi 3:1–12",
+            "ref": "39.3.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Malachi (KJV), local text",
+        "kind": "local",
+        "url": "./#39.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "matthew",
+    "book": 40,
+    "title": "Matthew",
+    "genre": "Gospel narrative",
+    "overview": "Matthew repeatedly connects Jesus with Israel’s Scriptures. Watch the five large teaching blocks and how the opening genealogy and closing commission frame his mission.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–4: origins and beginning. 5–7: mountain teaching. 8–20: ministry. 21–28: Jerusalem, death and resurrection.",
+        "refs": [
+          {
+            "label": "Matthew 1:1",
+            "ref": "40.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "First-century Jewish setting; traditional attribution to Matthew and final composition are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Matthew 5:1–12. Who receives blessing in Jesus’s kingdom?",
+        "refs": [
+          {
+            "label": "Matthew 5:1–12",
+            "ref": "40.5.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Matthew (KJV), local text",
+        "kind": "local",
+        "url": "./#40.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "mark",
+    "book": 41,
+    "title": "Mark",
+    "genre": "Gospel narrative",
+    "overview": "Mark moves quickly, but the turning point is a slow question: what kind of Messiah must suffer? The disciples’ misunderstanding invites readers to reconsider power and following.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–8: ministry in Galilee. 8–10: road to Jerusalem. 11–16: conflict, cross and empty tomb.",
+        "refs": [
+          {
+            "label": "Mark 1:1",
+            "ref": "41.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "First-century Roman world; the earliest recoverable ending at 16:8 deserves a note.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Mark 8:27–38. Why does Jesus redefine what following him means?",
+        "refs": [
+          {
+            "label": "Mark 8:27–38",
+            "ref": "41.8.27"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Mark (KJV), local text",
+        "kind": "local",
+        "url": "./#41.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "luke",
+    "book": 42,
+    "title": "Luke",
+    "genre": "Gospel narrative",
+    "overview": "Luke attends closely to outsiders, meals, prayer and the poor. Read it with Acts, its companion volume, to follow the movement from Jesus’s ministry into the church.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: beginnings. 3–9: ministry. 9–19: journey. 19–24: Jerusalem and resurrection.",
+        "refs": [
+          {
+            "label": "Luke 1:1",
+            "ref": "42.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "First-century Jewish and Roman settings; author and composition date are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Luke 4:16–30. How does Jesus describe the mission he is beginning?",
+        "refs": [
+          {
+            "label": "Luke 4:16–30",
+            "ref": "42.4.16"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Luke (KJV), local text",
+        "kind": "local",
+        "url": "./#42.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
     "id": "john",
     "book": 43,
     "title": "John",
@@ -135,6 +1898,995 @@
       }
     ],
     "status": "Sources linked",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "acts",
+    "book": 44,
+    "title": "Acts",
+    "genre": "Early church narrative",
+    "overview": "The sequel to Luke traces witness from Jerusalem toward Rome. Speeches, travel and disputes show a movement negotiating Gentile inclusion as it expands.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–7: Jerusalem. 8–12: Judea and beyond. 13–28: Paul’s missions and Rome.",
+        "refs": [
+          {
+            "label": "Acts 1:1",
+            "ref": "44.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "First-century eastern Mediterranean; “we” passages and historical precision are discussed.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Acts 15:1–35. How does the community decide what Gentile believers must do?",
+        "refs": [
+          {
+            "label": "Acts 15:1–35",
+            "ref": "44.15.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Acts (KJV), local text",
+        "kind": "local",
+        "url": "./#44.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "romans",
+    "book": 45,
+    "title": "Romans",
+    "genre": "Apostolic writing",
+    "overview": "Paul introduces his gospel to a church he did not found. His account of Jews and Gentiles belongs together with practical instructions about worship, neighbors and the weak.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–4: gospel and faith. 5–8: life in Christ. 9–11: Israel. 12–16: shared life.",
+        "refs": [
+          {
+            "label": "Romans 1:1",
+            "ref": "45.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Paul writes to believers in Rome, likely in the late 50s CE.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Romans 8:1–39. How does Paul describe freedom from condemnation?",
+        "refs": [
+          {
+            "label": "Romans 8:1–39",
+            "ref": "45.8.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Romans (KJV), local text",
+        "kind": "local",
+        "url": "./#45.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "1-corinthians",
+    "book": 46,
+    "title": "1 Corinthians",
+    "genre": "Apostolic writing",
+    "overview": "Paul answers reports and questions from a divided church. Each practical problem asks what the cross and resurrection mean for a community living together.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–4: divisions. 5–11: communal disputes. 12–14: gifts and worship. 15–16: resurrection and closing.",
+        "refs": [
+          {
+            "label": "1 Corinthians 1:1",
+            "ref": "46.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Mid-first-century Corinth, a Roman colonial city.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 1 Corinthians 13:1–13. Why does love interrupt the discussion of spiritual gifts?",
+        "refs": [
+          {
+            "label": "1 Corinthians 13:1–13",
+            "ref": "46.13.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "1 Corinthians (KJV), local text",
+        "kind": "local",
+        "url": "./#46.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "2-corinthians",
+    "book": 47,
+    "title": "2 Corinthians",
+    "genre": "Apostolic writing",
+    "overview": "Paul’s strained relationship with Corinth makes this letter intensely personal. Watch how weakness, generosity and suffering challenge ordinary claims to spiritual authority.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–7: defense and reconciliation. 8–9: collection. 10–13: contested authority.",
+        "refs": [
+          {
+            "label": "2 Corinthians 1:1",
+            "ref": "47.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Mid-first-century Corinth; some scholars debate whether the present book combines letters.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 2 Corinthians 4:7–18. Why is treasure carried in fragile vessels?",
+        "refs": [
+          {
+            "label": "2 Corinthians 4:7–18",
+            "ref": "47.4.7"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "2 Corinthians (KJV), local text",
+        "kind": "local",
+        "url": "./#47.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "galatians",
+    "book": 48,
+    "title": "Galatians",
+    "genre": "Apostolic writing",
+    "overview": "The urgent dispute concerns whether Gentile believers must take on Jewish law to belong. Paul ties the answer to Abraham’s promise and the Spirit’s work.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: gospel and confrontation. 3–4: promise and law. 5–6: freedom and life by the Spirit.",
+        "refs": [
+          {
+            "label": "Galatians 1:1",
+            "ref": "48.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Addressed to churches in Galatia; location and date depend on debated reconstructions.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Galatians 5:1–26. What keeps freedom from becoming self-indulgence?",
+        "refs": [
+          {
+            "label": "Galatians 5:1–26",
+            "ref": "48.5.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Galatians (KJV), local text",
+        "kind": "local",
+        "url": "./#48.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "ephesians",
+    "book": 49,
+    "title": "Ephesians",
+    "genre": "Apostolic writing",
+    "overview": "A sweeping vision of unity moves into habits of speech, work and households. Ask how reconciliation between Jew and Gentile becomes visible in a real community.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–3: blessing and reconciliation. 4–6: a shared life and spiritual struggle.",
+        "refs": [
+          {
+            "label": "Ephesians 1:1",
+            "ref": "49.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Traditionally Pauline; authorship and original audience are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Ephesians 2:11–22. What has happened to the dividing wall?",
+        "refs": [
+          {
+            "label": "Ephesians 2:11–22",
+            "ref": "49.2.11"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ephesians (KJV), local text",
+        "kind": "local",
+        "url": "./#49.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "philippians",
+    "book": 50,
+    "title": "Philippians",
+    "genre": "Apostolic writing",
+    "overview": "Paul writes from imprisonment to a church that supports him. Joy here is not denial of hardship; the poem in chapter 2 makes humility the pattern for shared life.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: gospel amid confinement. 2: Christ and humility. 3: warning and pursuit. 4: joy and support.",
+        "refs": [
+          {
+            "label": "Philippians 1:1",
+            "ref": "50.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Philippi was a Roman colony; location of Paul’s imprisonment is disputed.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Philippians 2:1–11. How does the story of Christ challenge rivalry?",
+        "refs": [
+          {
+            "label": "Philippians 2:1–11",
+            "ref": "50.2.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Philippians (KJV), local text",
+        "kind": "local",
+        "url": "./#50.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "colossians",
+    "book": 51,
+    "title": "Colossians",
+    "genre": "Apostolic writing",
+    "overview": "The letter responds to pressures that seem to diminish Christ’s sufficiency. Its exalted language is followed by concrete instructions for relationships and community.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: Christ’s supremacy. 2: competing claims. 3–4: renewed life.",
+        "refs": [
+          {
+            "label": "Colossians 1:1",
+            "ref": "51.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Addressed to Colossae; authorship and the rival teaching’s nature are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Colossians 1:15–23. What role does Christ have in creation and reconciliation?",
+        "refs": [
+          {
+            "label": "Colossians 1:15–23",
+            "ref": "51.1.15"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Colossians (KJV), local text",
+        "kind": "local",
+        "url": "./#51.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "1-thessalonians",
+    "book": 52,
+    "title": "1 Thessalonians",
+    "genre": "Apostolic writing",
+    "overview": "An early Pauline letter comforts believers concerned about those who have died before Christ’s return. Its hope is meant to reshape conduct and mutual care now.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–3: relationship and encouragement. 4–5: holy life and hope.",
+        "refs": [
+          {
+            "label": "1 Thessalonians 1:1",
+            "ref": "52.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Mid-first-century Thessalonica under Roman rule.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 1 Thessalonians 4:13–18. How does hope address grief?",
+        "refs": [
+          {
+            "label": "1 Thessalonians 4:13–18",
+            "ref": "52.4.13"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "1 Thessalonians (KJV), local text",
+        "kind": "local",
+        "url": "./#52.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "2-thessalonians",
+    "book": 53,
+    "title": "2 Thessalonians",
+    "genre": "Apostolic writing",
+    "overview": "Alarm about the day of the Lord meets a call for steadiness. The writer also addresses communal burdens caused by those refusing to work.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: endurance. 2: day of the Lord. 3: work and discipline.",
+        "refs": [
+          {
+            "label": "2 Thessalonians 1:1",
+            "ref": "53.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Related to 1 Thessalonians; Pauline authorship and sequence are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 2 Thessalonians 2:1–12. Why does the letter warn against premature certainty?",
+        "refs": [
+          {
+            "label": "2 Thessalonians 2:1–12",
+            "ref": "53.2.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "2 Thessalonians (KJV), local text",
+        "kind": "local",
+        "url": "./#53.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "1-timothy",
+    "book": 54,
+    "title": "1 Timothy",
+    "genre": "Apostolic writing",
+    "overview": "Instructions to Timothy address teaching, leadership and care for different groups. Read the household rules in their social setting and notice the repeated concern for integrity.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: teaching. 2–3: worship and leaders. 4–6: conduct, care and money.",
+        "refs": [
+          {
+            "label": "1 Timothy 1:1",
+            "ref": "54.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Set in Ephesus; Pauline authorship and date are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 1 Timothy 3:1–16. What qualities matter in a community leader?",
+        "refs": [
+          {
+            "label": "1 Timothy 3:1–16",
+            "ref": "54.3.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "1 Timothy (KJV), local text",
+        "kind": "local",
+        "url": "./#54.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "2-timothy",
+    "book": 55,
+    "title": "2 Timothy",
+    "genre": "Apostolic writing",
+    "overview": "The letter speaks as a final charge amid hardship and desertion. Images of a soldier, athlete and farmer urge patient, faithful teaching rather than spectacle.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: courage. 2: endurance. 3–4: Scripture, ministry and farewell.",
+        "refs": [
+          {
+            "label": "2 Timothy 1:1",
+            "ref": "55.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Presented as Paul’s final imprisonment; authorship and date are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 2 Timothy 3:10–4:8. What kind of perseverance is being requested?",
+        "refs": [
+          {
+            "label": "2 Timothy 3:10–4:8",
+            "ref": "55.3.10"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "2 Timothy (KJV), local text",
+        "kind": "local",
+        "url": "./#55.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "titus",
+    "book": 56,
+    "title": "Titus",
+    "genre": "Apostolic writing",
+    "overview": "Community order on Crete is tied to everyday conduct. The letter repeatedly connects good works with grace rather than treating them as a substitute for it.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: appoint leaders. 2: teach sound living. 3: grace and public conduct.",
+        "refs": [
+          {
+            "label": "Titus 1:1",
+            "ref": "56.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Set on Crete; Pauline authorship and chronology are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Titus 3:3–8. How does the writer relate salvation and good works?",
+        "refs": [
+          {
+            "label": "Titus 3:3–8",
+            "ref": "56.3.3"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Titus (KJV), local text",
+        "kind": "local",
+        "url": "./#56.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "philemon",
+    "book": 57,
+    "title": "Philemon",
+    "genre": "Apostolic writing",
+    "overview": "A short personal letter presses a slaveholder to receive Onesimus as a beloved brother. Read its tactful appeal alongside the hard reality of Roman slavery and what it leaves unsaid.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–7: greeting. 8–22: appeal for Onesimus. 23–25: farewell.",
+        "refs": [
+          {
+            "label": "Philemon 1:1",
+            "ref": "57.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "A Pauline prison letter; place of imprisonment is disputed.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Philemon 1:8–22. What change does Paul ask Philemon to make?",
+        "refs": [
+          {
+            "label": "Philemon 1:8–22",
+            "ref": "57.1.8"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Philemon (KJV), local text",
+        "kind": "local",
+        "url": "./#57.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "hebrews",
+    "book": 58,
+    "title": "Hebrews",
+    "genre": "Apostolic writing",
+    "overview": "A sustained sermon uses Israel’s Scriptures to present Jesus as the decisive priest and mediator. Its warnings are as important as its comparisons with tabernacle worship.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–4: Son and faithful response. 5–10: priesthood and sacrifice. 11–13: endurance.",
+        "refs": [
+          {
+            "label": "Hebrews 1:1",
+            "ref": "58.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Audience faces pressure; writer is unnamed and the exact community is unknown.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Hebrews 11:1–12:3. What does faith look like across generations?",
+        "refs": [
+          {
+            "label": "Hebrews 11:1–12:3",
+            "ref": "58.11.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Hebrews (KJV), local text",
+        "kind": "local",
+        "url": "./#58.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "james",
+    "book": 59,
+    "title": "James",
+    "genre": "Apostolic writing",
+    "overview": "James asks whether claimed faith shows up in speech, care for the poor and treatment of others. Its compact wisdom often feels deliberately uncomfortable.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: hearing and doing. 3–4: speech and conflict. 5: wealth, patience and prayer.",
+        "refs": [
+          {
+            "label": "James 1:1",
+            "ref": "59.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Addressed to “twelve tribes” in dispersion; identification of James and date are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read James 2:14–26. What does James mean by faith without works?",
+        "refs": [
+          {
+            "label": "James 2:14–26",
+            "ref": "59.2.14"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "James (KJV), local text",
+        "kind": "local",
+        "url": "./#59.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "1-peter",
+    "book": 60,
+    "title": "1 Peter",
+    "genre": "Apostolic writing",
+    "overview": "Believers are called strangers and pilgrims while living under scrutiny. Read the exhortations about suffering alongside the promise of hope and the ethics of doing good.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: identity and holiness. 2–4: conduct amid hostility. 5: elders and endurance.",
+        "refs": [
+          {
+            "label": "1 Peter 1:1",
+            "ref": "60.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Communities in Asia Minor; authorship, setting and date are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 1 Peter 2:9–12. What does a priestly people do in public?",
+        "refs": [
+          {
+            "label": "1 Peter 2:9–12",
+            "ref": "60.2.9"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "1 Peter (KJV), local text",
+        "kind": "local",
+        "url": "./#60.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "2-peter",
+    "book": 61,
+    "title": "2 Peter",
+    "genre": "Apostolic writing",
+    "overview": "The letter counters teachers who mock future judgment. Its discussion of a seeming delay asks readers to understand patience and practice holiness.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1: growth and witness. 2: false teachers. 3: delayed coming.",
+        "refs": [
+          {
+            "label": "2 Peter 1:1",
+            "ref": "61.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Claims Petrine authority; authorship and late composition are widely debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 2 Peter 3:1–18. How is divine patience different from indifference?",
+        "refs": [
+          {
+            "label": "2 Peter 3:1–18",
+            "ref": "61.3.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "2 Peter (KJV), local text",
+        "kind": "local",
+        "url": "./#61.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "1-john",
+    "book": 62,
+    "title": "1 John",
+    "genre": "Apostolic writing",
+    "overview": "This letter tests claims about knowing God by truth about Jesus and love for fellow believers. Its repeated contrasts are meant to give assurance amid conflict.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–2: light and obedience. 3–4: love and testing claims. 5: assurance.",
+        "refs": [
+          {
+            "label": "1 John 1:1",
+            "ref": "62.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Connected to Johannine communities; author, opponents and date are debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 1 John 4:7–21. Can love of God be separated from love of others?",
+        "refs": [
+          {
+            "label": "1 John 4:7–21",
+            "ref": "62.4.7"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "1 John (KJV), local text",
+        "kind": "local",
+        "url": "./#62.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "2-john",
+    "book": 63,
+    "title": "2 John",
+    "genre": "Apostolic writing",
+    "overview": "An elder addresses an elect lady and her children, warning that hospitality can also support misleading teachers. The brief letter holds love and discernment together.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–6: truth and love. 7–13: deceivers and hospitality.",
+        "refs": [
+          {
+            "label": "2 John 1:1",
+            "ref": "63.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Recipient may be a person or a church; identification remains debated.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 2 John 1:4–11. When should welcome have boundaries?",
+        "refs": [
+          {
+            "label": "2 John 1:4–11",
+            "ref": "63.1.4"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "2 John (KJV), local text",
+        "kind": "local",
+        "url": "./#63.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "3-john",
+    "book": 64,
+    "title": "3 John",
+    "genre": "Apostolic writing",
+    "overview": "Three named figures bring a church conflict into focus. The elder praises practical support for traveling workers and criticizes a leader’s refusal to receive them.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–8: Gaius’s welcome. 9–12: Diotrephes and Demetrius. 13–15: farewell.",
+        "refs": [
+          {
+            "label": "3 John 1:1",
+            "ref": "64.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "An elder writes to Gaius; the local dispute is only partly visible.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read 3 John 1:5–12. How does authority reveal itself through hospitality?",
+        "refs": [
+          {
+            "label": "3 John 1:5–12",
+            "ref": "64.1.5"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "3 John (KJV), local text",
+        "kind": "local",
+        "url": "./#64.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "jude",
+    "book": 65,
+    "title": "Jude",
+    "genre": "Apostolic writing",
+    "overview": "Jude uses vivid biblical and other Jewish traditions to warn against corrupting influences. Notice that his response also calls for mercy toward people in doubt.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–4: warning. 5–16: examples of judgment. 17–25: perseverance.",
+        "refs": [
+          {
+            "label": "Jude 1:1",
+            "ref": "65.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Author identifies himself as Jude; use of 1 Enoch and relation to 2 Peter matter.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Jude 1:17–25. How should a community resist error without losing mercy?",
+        "refs": [
+          {
+            "label": "Jude 1:17–25",
+            "ref": "65.1.17"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Jude (KJV), local text",
+        "kind": "local",
+        "url": "./#65.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
+    "checked": "2026-11-25"
+  },
+  {
+    "id": "revelation",
+    "book": 66,
+    "title": "Revelation",
+    "genre": "Apostolic writing",
+    "overview": "Apocalyptic visions address actual churches facing pressure and compromise. Read symbols against the book’s worship scenes and its closing vision of God dwelling with humanity.",
+    "sections": [
+      {
+        "heading": "How the book is arranged",
+        "text": "1–3: messages to churches. 4–11: heavenly throne and judgments. 12–20: conflict and judgment. 21–22: new creation.",
+        "refs": [
+          {
+            "label": "Revelation 1:1",
+            "ref": "66.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "Historical and literary setting",
+        "text": "Written for seven churches in Roman Asia; date and symbol interpretations vary.",
+        "refs": []
+      },
+      {
+        "heading": "Start with this passage",
+        "text": "Read Revelation 21:1–22:5. How does the final city answer the book’s earlier violence?",
+        "refs": [
+          {
+            "label": "Revelation 21:1–22:5",
+            "ref": "66.21.1"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "Revelation (KJV), local text",
+        "kind": "local",
+        "url": "./#66.1.1"
+      }
+    ],
+    "status": "Editorial draft — source review pending",
     "checked": "2026-11-25"
   }
 ]
