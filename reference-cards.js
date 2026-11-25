@@ -4,31 +4,31 @@ window.ScriptureCards = (() => {
   const books = new Map(), shards = new Map();
   const escape = s => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   async function load(){
-    const [response,glossary]=await Promise.all([fetch('reference/entries.json?v=29'),fetch('reference/glossary.json?v=29')]);
+    const [response,glossary]=await Promise.all([fetch('reference/entries.json?v=30'),fetch('reference/glossary.json?v=30')]);
     entries=[...(response.ok?await response.json():[]),...(glossary.ok?await glossary.json():[])];
     return entries;
   }
   async function loadBook(book){
-    if(!books.has(book))books.set(book,fetch(`reference/catalog/links-${String(book).padStart(2,'0')}.json?v=29`).then(r=>{if(!r.ok)throw Error('Name index unavailable');return r.json()}));
+    if(!books.has(book))books.set(book,fetch(`reference/catalog/links-${String(book).padStart(2,'0')}.json?v=30`).then(r=>{if(!r.ok)throw Error('Name index unavailable');return r.json()}));
     return books.get(book);
   }
   async function getEntry(id){
     if(id.startsWith('dict-')){
       const match=id.match(/^dict-(easton|smith)-([a-z])/);if(!match)return;
       const name=match[1]+'-'+match[2];
-      if(!shards.has(name))shards.set(name,fetch(`reference/dictionaries/${name}.json?v=29`).then(r=>r.json()));
+      if(!shards.has(name))shards.set(name,fetch(`reference/dictionaries/${name}.json?v=30`).then(r=>r.json()));
       return (await shards.get(name))[id];
     }
     if(!id.startsWith('step-'))return entries.find(e=>e.id===id);
     const index=await catalogIndex(); const meta=index.find(e=>e.id===id);if(!meta)return;
-    if(!shards.has(meta.letter))shards.set(meta.letter,fetch(`reference/catalog/${meta.letter}.json?v=29`).then(r=>r.json()));
+    if(!shards.has(meta.letter))shards.set(meta.letter,fetch(`reference/catalog/${meta.letter}.json?v=30`).then(r=>r.json()));
     return (await shards.get(meta.letter))[id];
   }
-  function dictionaryIndex(){return dictionaryPromise ||= Promise.all([...'abcdefghijklmnopqrstuvwxyz'].map(letter=>fetch(`reference/dictionaries/index-${letter}.json?v=29`).then(r=>r.json()))).then(shards=>shards.flat())}
-  function atlasPlaces(){return placesPromise ||= fetch('data/atlas-places.json?v=29').then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[])}
+  function dictionaryIndex(){return dictionaryPromise ||= Promise.all([...'abcdefghijklmnopqrstuvwxyz'].map(letter=>fetch(`reference/dictionaries/index-${letter}.json?v=30`).then(r=>r.json()))).then(shards=>shards.flat())}
+  function atlasPlaces(){return placesPromise ||= fetch('data/atlas-places.json?v=30').then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[])}
   async function enriched(entry){
     if(entry.id.startsWith('dict-'))return entry;
-    editorialPromise ||= fetch('reference/editorial.json?v=29').then(r=>r.json());
+    editorialPromise ||= fetch('reference/editorial.json?v=30').then(r=>r.json());
     const editorial=(await editorialPromise)[entry.id];
     entry=editorial?{...entry,...editorial,status:'Editorial draft · owner review pending'}:entry;
     // A shared spelling can name several people or places. Never silently
@@ -37,7 +37,12 @@ window.ScriptureCards = (() => {
     const sameName=catalog.filter(e=>e.title.toLowerCase()===entry.title.toLowerCase());
     if(sameName.length<=1){
       const references=(await dictionaryIndex()).filter(e=>e.title.toLowerCase()===entry.title.toLowerCase());
-      entry={...entry,historical:(await Promise.all(references.slice(0,2).map(e=>getEntry(e.id)))).filter(Boolean)};
+      const historical=(await Promise.all(references.slice(0,2).map(e=>getEntry(e.id)))).filter(Boolean);
+      entry={...entry,historical};
+      if(historical.length&&!editorial&&entry.id.startsWith('step-')){
+        const excerpt=historical[0].article.slice(0,380).replace(/\s+\S*$/,'').trim();
+        entry.summary=`${historical[0].subgroup}’s historic dictionary describes ${entry.title}: ${excerpt}${historical[0].article.length>380?'…':''}`;
+      }
     }
     if(entry.category!=='Place')return entry;
     const places=await atlasPlaces();
@@ -51,7 +56,7 @@ window.ScriptureCards = (() => {
   function reviewState(id){try{return JSON.parse(localStorage.getItem('sa-reference-review:'+id)||'null')}catch{return null}}
   function reviewControls(entry,container){if(!entry.id)return;const section=document.createElement('section');section.className='reference-review';const label=document.createElement('label');label.textContent='Your review note';const note=document.createElement('textarea');note.rows=2;note.placeholder='Record a correction or source to check';note.value=reviewState(entry.id)?.note||'';label.append(note);const button=document.createElement('button');button.type='button';button.className='secondary';button.textContent=reviewState(entry.id)?.checked?'✓ Reviewed on this device':'Mark reviewed';const save=()=>{const value={checked:true,note:note.value,updated:new Date().toISOString()};localStorage.setItem('sa-reference-review:'+entry.id,JSON.stringify(value));button.textContent='✓ Reviewed on this device';document.dispatchEvent(new Event('reference-review-saved'))};button.onclick=save;note.onchange=save;section.append(label,button);container.append(section)}
   let indexPromise;
-  function catalogIndex(){return indexPromise ||= fetch('reference/catalog/index.json?v=29').then(r=>r.json())}
+  function catalogIndex(){return indexPromise ||= fetch('reference/catalog/index.json?v=30').then(r=>r.json())}
   function matches(text,ref,offset=0){
     const found=[];
     for(const entry of entries){
