@@ -4,23 +4,23 @@ window.ScriptureCards = (() => {
   const books = new Map(), shards = new Map();
   const escape = s => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   async function load(){
-    const [response,glossary]=await Promise.all([fetch('reference/entries.json?v=26'),fetch('reference/glossary.json?v=26')]);
+    const [response,glossary]=await Promise.all([fetch('reference/entries.json?v=27'),fetch('reference/glossary.json?v=27')]);
     entries=[...(response.ok?await response.json():[]),...(glossary.ok?await glossary.json():[])];
     return entries;
   }
   async function loadBook(book){
-    if(!books.has(book))books.set(book,fetch(`reference/catalog/links-${String(book).padStart(2,'0')}.json?v=26`).then(r=>{if(!r.ok)throw Error('Name index unavailable');return r.json()}));
+    if(!books.has(book))books.set(book,fetch(`reference/catalog/links-${String(book).padStart(2,'0')}.json?v=27`).then(r=>{if(!r.ok)throw Error('Name index unavailable');return r.json()}));
     return books.get(book);
   }
   async function getEntry(id){
     if(!id.startsWith('step-'))return entries.find(e=>e.id===id);
     const index=await catalogIndex(); const meta=index.find(e=>e.id===id);if(!meta)return;
-    if(!shards.has(meta.letter))shards.set(meta.letter,fetch(`reference/catalog/${meta.letter}.json?v=26`).then(r=>r.json()));
+    if(!shards.has(meta.letter))shards.set(meta.letter,fetch(`reference/catalog/${meta.letter}.json?v=27`).then(r=>r.json()));
     return (await shards.get(meta.letter))[id];
   }
-  function atlasPlaces(){return placesPromise ||= fetch('data/atlas-places.json?v=26').then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[])}
+  function atlasPlaces(){return placesPromise ||= fetch('data/atlas-places.json?v=27').then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[])}
   async function enriched(entry){
-    editorialPromise ||= fetch('reference/editorial.json?v=26').then(r=>r.json());
+    editorialPromise ||= fetch('reference/editorial.json?v=27').then(r=>r.json());
     const editorial=(await editorialPromise)[entry.id];
     entry=editorial?{...entry,...editorial,status:'Editorial draft · owner review pending'}:entry;
     if(entry.category!=='Place')return entry;
@@ -33,9 +33,9 @@ window.ScriptureCards = (() => {
   }
   async function verse(ref){const [b,c,v]=ref.split('.').map(Number);if(!bookText.has(b))bookText.set(b,fetch(`data/${String(b).padStart(2,'0')}.json`).then(r=>r.json()));return (await bookText.get(b))[c-1]?.[v-1]}
   function reviewState(id){try{return JSON.parse(localStorage.getItem('sa-reference-review:'+id)||'null')}catch{return null}}
-  function reviewControls(entry,container){if(!entry.id)return;const section=document.createElement('section');section.className='reference-review';const label=document.createElement('label');label.textContent='Your review note';const note=document.createElement('textarea');note.rows=2;note.placeholder='Record a correction or source to check';note.value=reviewState(entry.id)?.note||'';label.append(note);const button=document.createElement('button');button.type='button';button.className='secondary';button.textContent=reviewState(entry.id)?.checked?'✓ Reviewed on this device':'Mark reviewed';const save=()=>{const value={checked:true,note:note.value,updated:new Date().toISOString()};localStorage.setItem('sa-reference-review:'+entry.id,JSON.stringify(value));button.textContent='✓ Reviewed on this device'};button.onclick=save;note.onchange=save;section.append(label,button);container.append(section)}
+  function reviewControls(entry,container){if(!entry.id)return;const section=document.createElement('section');section.className='reference-review';const label=document.createElement('label');label.textContent='Your review note';const note=document.createElement('textarea');note.rows=2;note.placeholder='Record a correction or source to check';note.value=reviewState(entry.id)?.note||'';label.append(note);const button=document.createElement('button');button.type='button';button.className='secondary';button.textContent=reviewState(entry.id)?.checked?'✓ Reviewed on this device':'Mark reviewed';const save=()=>{const value={checked:true,note:note.value,updated:new Date().toISOString()};localStorage.setItem('sa-reference-review:'+entry.id,JSON.stringify(value));button.textContent='✓ Reviewed on this device';document.dispatchEvent(new Event('reference-review-saved'))};button.onclick=save;note.onchange=save;section.append(label,button);container.append(section)}
   let indexPromise;
-  function catalogIndex(){return indexPromise ||= fetch('reference/catalog/index.json?v=26').then(r=>r.json())}
+  function catalogIndex(){return indexPromise ||= fetch('reference/catalog/index.json?v=27').then(r=>r.json())}
   function matches(text,ref,offset=0){
     const found=[];
     for(const entry of entries){

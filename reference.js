@@ -3,6 +3,11 @@
  try{
   const [legacy,bulk]=await Promise.all([ScriptureCards.load(),ScriptureCards.catalogIndex()]);
   const all=[...legacy.map(e=>({id:e.id,title:e.title,identity:e.title,category:e.category})),...bulk];
+  const progress=document.getElementById('review-progress');
+  function updateProgress(){const checked=all.filter(e=>{try{return JSON.parse(localStorage.getItem('sa-reference-review:'+e.id)||'null')?.checked}catch{return false}}).length;progress.textContent=`${checked.toLocaleString()} of ${all.length.toLocaleString()} entries marked reviewed on this device`}
+  document.getElementById('next-unreviewed').onclick=()=>{const current=all.findIndex(e=>e.id===decodeURIComponent(location.hash.slice(1)));for(let step=1;step<=all.length;step++){const e=all[(current+step+all.length)%all.length];try{if(JSON.parse(localStorage.getItem('sa-reference-review:'+e.id)||'null')?.checked)continue}catch{}location.hash=e.id;return}progress.textContent='Every entry is marked reviewed on this device'};
+  document.addEventListener('reference-review-saved',updateProgress);
+  updateProgress();
   const books=await fetch('data/books.json').then(r=>r.json());
   const label=ref=>{const [b,c,v]=ref.split('.').map(Number);return `${books[b-1]?.name||'Book'} ${c}:${v}`};
   async function show(id){
