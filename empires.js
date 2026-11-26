@@ -7,8 +7,8 @@ const wide=()=>innerWidth>=900;
 function setSheet(st){sheet.dataset.state=st;restore.hidden=st!=='hidden';setTimeout(()=>{shell.style.setProperty('--sheet-peek',(st==='hidden'||wide()?0:sheet.getBoundingClientRect().height)+'px');map?.resize()},280)}
 $('sheet-handle').onclick=()=>{const s=sheet.dataset.state;setSheet(s==='full'?'peek':s==='peek'?'half':'full')};$('sheet-min').onclick=()=>setSheet('hidden');restore.onclick=()=>setSheet('half');
 {let t;new MutationObserver(()=>{status.classList.remove('faded');clearTimeout(t);t=setTimeout(()=>status.classList.add('faded'),4500)}).observe(status,{childList:true,characterData:true,subtree:true})}
-let map,ready=false,cur=0,eras,empires;
-const [info,emp,land,water]=await Promise.all(['data/eras.json?v=1','data/empires.geojson?v=1','data/base-land.geojson?v=1','data/base-water.geojson?v=1'].map(u=>fetch(u).then(r=>r.json())));
+let partLabels=[],map,ready=false,cur=0,eras,empires;
+const [info,emp,land,water]=await Promise.all(['data/eras.json?v=2','data/empires.geojson?v=2','data/base-land.geojson?v=1','data/base-water.geojson?v=1'].map(u=>fetch(u).then(r=>r.json())));
 eras=info.eras;empires=emp;$('era-credit').textContent=info.credit;
 const bbox=g=>{let a=[180,90,-180,-90];const walk=c=>{if(typeof c[0]==='number'){a=[Math.min(a[0],c[0]),Math.min(a[1],c[1]),Math.max(a[2],c[0]),Math.max(a[3],c[1])]}else c.forEach(walk)};walk(g.coordinates);return a};
 for(const [k,e] of eras.entries()){const b=el('button',null,'era-chip');b.type='button';b.style.setProperty('--era',e.color);b.append(el('strong',e.title),el('small',e.when));b.onclick=()=>show(k);$('era-strip').append(b)}
@@ -19,8 +19,10 @@ function show(k){cur=k;const e=eras[k];
   if(e.note)detail.append(el('p',e.note,'tour-approx'));
   if(e.refs.length){const p=el('p',null,'reference-evidence');p.append('Read in KJV: ');e.refs.forEach(([l,r],i)=>{if(i)p.append(' · ');const a=el('a',l);a.href='./#'+r;p.append(a)});detail.append(p)}
   detail.append(el('p',info.missing,'walk-note'));
-  if(ready){map.setFilter('empire-fill',['==',['get','era'],e.era]);map.setFilter('empire-line',['==',['get','era'],e.era]);map.setPaintProperty('empire-fill','fill-color',e.color);map.setPaintProperty('empire-line','line-color',e.color);
-    const f=empires.features.find(x=>x.properties.era===e.era);const b=bbox(f.geometry);const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(ready){map.setFilter('empire-fill',['==',['get','era'],e.era]);map.setFilter('empire-line',['==',['get','era'],e.era]);const col=['coalesce',['get','color'],e.color];map.setPaintProperty('empire-fill','fill-color',col);map.setPaintProperty('empire-line','line-color',col);
+    map.setPaintProperty('empire-line','line-dasharray',e.note&&/by hand/.test(e.note)?[3,2]:[1,0]);
+    const fs=empires.features.filter(x=>x.properties.era===e.era);const b=fs.map(f=>bbox(f.geometry)).reduce((a,c)=>[Math.min(a[0],c[0]),Math.min(a[1],c[1]),Math.max(a[2],c[2]),Math.max(a[3],c[3])]);
+    for(const m of partLabels)m.remove();partLabels=fs.filter(f=>f.properties.label).map(f=>{const t=el('span',f.properties.name,'era-part');t.style.color=f.properties.color;return new maplibregl.Marker({element:t}).setLngLat(f.properties.label).addTo(map)});const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
     map.fitBounds([[b[0],b[1]],[b[2],b[3]]],{padding:wide()?{top:60,left:40,bottom:40,right:440}:{top:70,left:20,right:20,bottom:Math.round(Math.min(innerHeight*.5,sheet.getBoundingClientRect().height)+10)},duration:red?0:1200,maxZoom:7.5})}
 }
 show(0);
