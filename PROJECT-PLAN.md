@@ -81,3 +81,41 @@ The reader and Wall now share a local, keyboard-accessible explanation dialog. M
 - First reference emphasis: archaic words, places/maps, or historical context. Current working order: archaic words → context → maps.
 - Who may sign off scholarly articles, and whether the owner wants to review every article or approve editorial batches.
 - Whether the Apocrypha is explained in a reference article only or becomes a separate optional text collection later.
+
+
+## Formal audit response — November 25, 2026 (commit a82b31c)
+
+The external AI role audit graded the working app C and the research-grade goal D. These are audit findings, not a completed independent re-audit. Recheck counts against each future release. The goal of straight A means every gate below has recorded evidence; no grade is self-awarded solely because tasks were checked off.
+
+### Gate 0 — publication integrity (first)
+- [ ] State the site's historic Christian confession in its own editorial standard and Jesus article: Jesus Christ is the eternal Son of God (John 1:1–3); he died for our sins according to the Scriptures, was buried, and rose again on the third day according to the Scriptures (1 Corinthians 15:3–4). Have the owner review the exact wording. Keep biblical text distinct from commentary; label historical debate without ambiguity about the site's confession.
+- [ ] Resolve NEUU Easton/Smith distribution before further promotion: identify the exact CCEL XML editions and transcription permissions, document written permission or an independently cleared replacement, and make the public bundle match that decision. If permission is unresolved, remove the bundled 8,449 entries and related cached copies from the live deployment, while retaining original articles and indexes. Record upstream 5,000-character truncation wherever excerpts remain.
+- [ ] Correct sources.html: identify EOX imagery, Mapterhorn terrain, OpenFreeMap street tiles, the map engine, and Wall artwork with exact version, provider, attribution, use terms, online requirement, and last check. Remove the inaccurate no-third-party-layer assertion.
+- [ ] Update RESOURCE-REGISTER.md to separate currently bundled material, cleared reuse, conditional candidates, and online-only links; record original hashes and transformations. The KJV collation is reported as 31,102 verses with zero differences under documented normalization; independent source-file reproduction and omitted USFM conventions still need explicit verification.
+
+### Gate 1 — working reader and honest discovery
+- [ ] Link About this book from the reader for all 66 introductions, including deep links and keyboard access. Confirm each book route.
+- [ ] Rename “Search every entry” to the actual title/identity/category scope until article-body and verse searches exist. Show scope and result limits; distinguish duplicate names by identity, era, and verses.
+- [ ] Move “Review next entry” and device-local ✓ reviewed controls behind clearly marked author mode. Public editorial status requires a recorded reviewer, date, decision, and evidence, never a visitor's local click.
+- [ ] Fix dictionary dialog error handling after close/navigation, and load only relevant index shards. Validate backup schema, lengths, keys, and values; save a recoverable previous backup before replacement and test corrupt inputs.
+- [ ] Benchmark full-Bible search on an actual target iPhone; move scan/index work off the UI thread, expose all results through pagination, and record query latency and interface responsiveness.
+
+### Gate 2 — researched content, measured coverage
+- [ ] Review 64 remaining draft book introductions one by one for authorship, dating, structure, genre, interpretive claims, book-specific scholarly sources, uncertainty, and theological coherence. Record reviewer/date; do not claim all 66 reviewed because all 66 exist.
+- [ ] Publish a coverage ledger with separate counts for KJV verses, distinct indexed names (audit: 3,483), indexed occurrences, atlas locations (audit: 270), historic dictionary entries (audit: 8,449, subject to rights), short cards, full cited articles, and reviewed articles. Recompute automatically per release.
+- [ ] Build articles in batches beginning with Jesus, high-use people, places, archaic KJV words, and hard passages. Every article starts with a direct answer, then precise KJV links, primary/historical evidence, relevant dating, competing identifications or interpretations, claim-level citations, source editions, uncertainty, and reviewer/date/status. Human review must check imported nineteenth-century assertions.
+- [ ] For each place, distinguish biblical name, proposed modern site, contemporary city, archaeology, and modern imagery; cite site-specific evidence and alternatives. A geographic index point alone is not archaeological proof. Expand beyond 270 by evidence and identity quality, not a quota.
+
+### Gate 3 — atlas, offline behavior, and accessibility
+- [ ] Disclose 1.3× terrain vertical exaggeration in the atlas UI; label modern imagery/street data and online-only elevation/tiles. Pin the map engine as a local versioned asset if its license permits, with integrity and update record. Provide genuinely local place cards and an offline geographic fallback; do not count streamed imagery or map engine as offline.
+- [ ] Establish consistent header, passage picker, and navigation across reader, reference, atlas, and optional Wall. Remove maximum-scale=1 from Wall; verify readable minimum mobile type, zoom, tap targets, focus, contrast, and reduced motion.
+- [ ] Test a real iPhone Safari installation with airplane mode, first download, interrupted download, update, quota, Wall art and gestures, map fallback, search, and backup restore. Record device/iOS/browser versions, build SHA, steps, observed results, defects and retest. Run VoiceOver and keyboard tests. Automated link, license-manifest, KJV integrity, missing citation, and broken reference checks complement device tests.
+
+### Release evidence and order
+1. Repair critical confession/rights/sources statements, then route and status truthfulness.
+2. Fix reliability and record real phone/offline/accessibility tests; release measured fixes.
+3. Review introductions and a bounded article corpus; publish honest coverage metrics.
+4. Expand the corpus and geography in cited batches; repeat quality and regression checks.
+5. Seek an independent follow-up audit using the published evidence. An A requires verified integrity, licensed assets, substantive reviewed explanations, reliable navigation/search, accessible phone use, and a truthful offline claim.
+
+Owner-authorized iterative GitHub Pages deployment continues; verify the live deployment and cache version after changes. Do not replace FocusWord without separate approval.
