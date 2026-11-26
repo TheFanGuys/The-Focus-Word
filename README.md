@@ -114,4 +114,3 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 - `tools/build_place_links.py` builds two files:
   - `data/place-links.json`: STEP TIPNR place identities linked to atlas records. It links 218 identities, reaching 215 of 270 atlas places. A link is made only by a unique name or a shared verse, preferring the identity's primary name; ambiguous names are left unlinked.
   - `data/place-names.json`: a direct KJV name list of 70 well-known cities. It fills gaps in the STEP index, which has no New Testament occurrences of Jerusalem or Bethlehem. Jericho and Babylon are chosen by Testament (Herodian Jericho in the Gospels; Babylon in Revelation). Common words, frequent personal names and multi-site names are excluded.
-EOF
