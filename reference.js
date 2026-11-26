@@ -3,7 +3,7 @@
  const list=$('reference-list'),input=$('reference-search'),count=$('reference-count');
  const groupBox=$('reference-groups'),controls=$('reference-controls'),subgroup=$('reference-subgroup'),letter=$('reference-letter'),letters=$('reference-letters');
  const pages=$('reference-pages'),pageStatus=$('page-status');
- const groups=[['people','People'],['places','Places'],['words','Words & titles'],['dictionaries','Historic dictionaries']];
+ const groups=[['people','People'],['places','Places'],['words','Words & titles'],['dictionaries','Historic dictionary']];
  let all=[],group='',selectedLetter='',page=0,filtered=[];
  const pageSize=100;
  const reviewed=id=>{try{return !!JSON.parse(localStorage.getItem('sa-reference-review:'+id)||'null')?.checked}catch{return false}};
@@ -15,7 +15,7 @@
   const inGroup=(e,g)=>!g||g==='people'&&e.category==='Person'||g==='places'&&e.category==='Place'||g==='words'&&['KJV wording','KJV English','Name or title'].includes(e.category)||g==='dictionaries'&&e.category==='Historic dictionary';
   function updateProgress(){const checked=all.filter(e=>reviewed(e.id)).length;$('review-progress').textContent=`${checked.toLocaleString()} of ${all.length.toLocaleString()} entries marked reviewed on this device`}
   function updateGroups(){groupBox.replaceChildren();for(const [id,title] of groups){const button=document.createElement('button');button.type='button';button.className='reference-group'+(group===id?' selected':'');button.setAttribute('aria-pressed',String(group===id));const heading=document.createElement('strong');heading.textContent=title;const total=document.createElement('small');total.textContent=`${all.filter(e=>inGroup(e,id)).length.toLocaleString()} entries`;button.append(heading,total);button.onclick=()=>{group=group===id?'':id;page=0;subgroup.value='';updateOptions();render()};groupBox.append(button)}}
-  function updateOptions(){const options=group==='people'?['All people','Person']:group==='places'?['All places','Place']:group==='words'?['All words','KJV English','KJV wording','Name or title']:group==='dictionaries'?['Both dictionaries','Easton','Smith']:['All entries'];const previous=subgroup.value;subgroup.replaceChildren();for(const [i,value] of options.entries())subgroup.add(new Option(value,i===0?'':value));subgroup.value=[...subgroup.options].some(o=>o.value===previous)?previous:'';controls.hidden=false;updateGroups()}
+  function updateOptions(){const options=group==='people'?['All people','Person']:group==='places'?['All places','Place']:group==='words'?['All words','KJV English','KJV wording','Name or title']:group==='dictionaries'?['All Smith entries','Smith']:['All entries'];const previous=subgroup.value;subgroup.replaceChildren();for(const [i,value] of options.entries())subgroup.add(new Option(value,i===0?'':value));subgroup.value=[...subgroup.options].some(o=>o.value===previous)?previous:'';controls.hidden=false;updateGroups()}
   for(const value of ['',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'])letter.add(new Option(value||'All letters',value.toLowerCase()));
   for(const value of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'){const button=document.createElement('button');button.className='secondary';button.type='button';button.textContent=value;button.setAttribute('aria-label','Browse '+value);button.onclick=()=>{selectedLetter=value.toLowerCase();letter.value=selectedLetter;page=0;render()};letters.append(button)}
   subgroup.onchange=()=>{page=0;render()};letter.onchange=()=>{selectedLetter=letter.value;page=0;render()};

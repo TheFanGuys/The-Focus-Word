@@ -17,7 +17,7 @@ window.ScriptureCards = (() => {
     if(id.startsWith('dict-')){
       const match=id.match(/^dict-(easton|smith)-([a-z])/);if(!match)return;
       const name=match[1]+'-'+match[2];
-      if(!shards.has(name))shards.set(name,fetch(`reference/dictionaries/${name}.json?v=30`).then(r=>r.json()));
+      if(!shards.has(name))shards.set(name,fetch(`reference/dictionaries/${name}.json?v=37`).then(r=>r.json()));
       return (await shards.get(name))[id];
     }
     if(!id.startsWith('step-'))return entries.find(e=>e.id===id);
@@ -27,7 +27,7 @@ window.ScriptureCards = (() => {
   }
   function dictionaryLetter(letter){
     if(!/^[a-z]$/.test(letter))return Promise.resolve([]);
-    if(!dictionaryLetters.has(letter))dictionaryLetters.set(letter,fetch(`reference/dictionaries/index-${letter}.json?v=30`).then(r=>{if(!r.ok)throw Error('Dictionary index unavailable');return r.json()}));
+    if(!dictionaryLetters.has(letter))dictionaryLetters.set(letter,fetch(`reference/dictionaries/index-${letter}.json?v=37`).then(r=>{if(!r.ok)throw Error('Dictionary index unavailable');return r.json()}));
     return dictionaryLetters.get(letter);
   }
   function dictionaryIndex(){return dictionaryPromise ||= Promise.all([...'abcdefghijklmnopqrstuvwxyz'].map(dictionaryLetter)).then(parts=>parts.flat())}
