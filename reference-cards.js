@@ -1,7 +1,8 @@
 /* Shared offline reference lookup. Canonical KJV text is never modified. */
 window.ScriptureCards = (() => {
   let entries = [], dialog, returnFocus, placesPromise, editorialPromise, dictionaryPromise, bookText=new Map();
-  const books = new Map(), shards = new Map();
+  const books = new Map(), shards = new Map(), dictionaryLetters = new Map();
+  let dialogGeneration=0;
   const escape = s => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   async function load(){
     const [response,glossary]=await Promise.all([fetch('reference/entries.json?v=30'),fetch('reference/glossary.json?v=30')]);
@@ -24,7 +25,12 @@ window.ScriptureCards = (() => {
     if(!shards.has(meta.letter))shards.set(meta.letter,fetch(`reference/catalog/${meta.letter}.json?v=30`).then(r=>r.json()));
     return (await shards.get(meta.letter))[id];
   }
-  function dictionaryIndex(){return dictionaryPromise ||= Promise.all([...'abcdefghijklmnopqrstuvwxyz'].map(letter=>fetch(`reference/dictionaries/index-${letter}.json?v=30`).then(r=>r.json()))).then(shards=>shards.flat())}
+  function dictionaryLetter(letter){
+    if(!/^[a-z]$/.test(letter))return Promise.resolve([]);
+    if(!dictionaryLetters.has(letter))dictionaryLetters.set(letter,fetch(`reference/dictionaries/index-${letter}.json?v=30`).then(r=>{if(!r.ok)throw Error('Dictionary index unavailable');return r.json()}));
+    return dictionaryLetters.get(letter);
+  }
+  function dictionaryIndex(){return dictionaryPromise ||= Promise.all([...'abcdefghijklmnopqrstuvwxyz'].map(dictionaryLetter)).then(parts=>parts.flat())}
   function atlasPlaces(){return placesPromise ||= fetch('data/atlas-places.json?v=30').then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[])}
   async function enriched(entry){
     if(entry.id.startsWith('dict-'))return entry;
@@ -36,7 +42,7 @@ window.ScriptureCards = (() => {
     const catalog=await catalogIndex();
     const sameName=catalog.filter(e=>e.title.toLowerCase()===entry.title.toLowerCase());
     if(sameName.length<=1){
-      const references=(await dictionaryIndex()).filter(e=>e.title.toLowerCase()===entry.title.toLowerCase());
+      const references=(await dictionaryLetter(entry.title[0]?.toLowerCase())).filter(e=>e.title.toLowerCase()===entry.title.toLowerCase());
       const historical=(await Promise.all(references.slice(0,2).map(e=>getEntry(e.id)))).filter(Boolean);
       entry={...entry,historical};
       if(historical.length&&!editorial&&entry.id.startsWith('step-')){
@@ -93,9 +99,30 @@ window.ScriptureCards = (() => {
   const bookData=new Map();
   async function readyBook(book){const data=await loadBook(book);bookData.set(book,data);return data}
   function linkNode(text,ref,makeLink,offset=0){const parts=[];let at=0;for(const m of matches(text,ref,offset)){parts.push(text.slice(at,m.start));parts.push(makeLink(text.slice(m.start,m.end),m.entry));at=m.end}parts.push(text.slice(at));return parts}
-  function dialogShell(){if(!dialog){dialog=document.createElement('dialog');dialog.className='reference-dialog';dialog.addEventListener('close',()=>returnFocus?.focus());document.body.append(dialog)}dialog.replaceChildren();const close=document.createElement('button');close.type='button';close.textContent='Close';close.className='secondary';close.onclick=()=>dialog.close();dialog.append(close);return dialog}
-  async function fill(entry){const type=document.createElement('div');type.className='eyebrow';type.textContent=entry.category+(entry.status?' · '+entry.status:'');const title=document.createElement('h2');title.textContent=entry.title;const summary=document.createElement('p');summary.textContent=entry.placeContext||entry.summary;dialog.append(type,title,summary);if(entry.detail){const detail=document.createElement('p');detail.textContent=entry.detail;dialog.append(detail)}if(entry.modern){const location=document.createElement('p');location.textContent=`Proposed modern identification: ${entry.modern}. ${entry.placeUncertainty}`;dialog.append(location)}if(entry.id?.startsWith('step-')&&!entry.detail&&!entry.historical?.length){const intro=document.createElement('p');intro.textContent='The full article for this distinct identity still needs review. The passage below shows what the KJV says about this name.';dialog.append(intro);const ref=entry.refs?.[0];if(ref){const quote=document.createElement('blockquote');quote.textContent=(await verse(ref))||'';dialog.append(quote)}}const historic=entry.historical?.[0]||(entry.article?entry:null);if(historic){const label=document.createElement('h3');label.textContent=`Historic dictionary · ${historic.subgroup}`;const excerpt=document.createElement('p');excerpt.textContent=historic.article.slice(0,480)+(historic.article.length>480?'…':'');const caveat=document.createElement('small');caveat.textContent='Historic source; dates, identifications, and interpretations require review.';dialog.append(label,excerpt,caveat)}const more=document.createElement('a');more.href=`reference.html#${encodeURIComponent(entry.id)}`;more.textContent='Read full entry and see passages →';dialog.append(more);if(entry.atlasId){const p=document.createElement('p'),a=document.createElement('a');a.href=`atlas.html#${entry.atlasId}`;a.textContent='Explore in the atlas →';p.append(a);dialog.append(p)}externalSearch(entry,dialog);reviewControls(entry,dialog)}
-  async function open(entry,trigger){returnFocus=trigger;dialogShell();const loading=document.createElement('p');loading.textContent='Opening local reference…';dialog.append(loading);if(!dialog.open)dialog.showModal();dialog.firstChild.focus();try{if(entry.choices?.length>1){loading.textContent='This name refers to several people or places in this verse. Choose an entry:';for(const id of entry.choices){const item=await getEntry(id);if(!item)continue;const button=document.createElement('button');button.type='button';button.className='secondary';button.textContent=`${item.title} — ${item.identity} (${item.category})`;button.onclick=async()=>{dialogShell();await fill(await enriched(item))};dialog.append(button)}}else{const item=entry.summary?entry:await getEntry(entry.id);dialogShell();await fill(await enriched(item||{title:'Reference unavailable',category:'Offline data',summary:'Finish the offline download and retry.',id:entry.id}))}}catch{loading.textContent='This entry is unavailable. Finish the offline download and try again.'}}
+  function dialogShell(){if(!dialog){dialog=document.createElement('dialog');dialog.className='reference-dialog';dialog.addEventListener('close',()=>{dialogGeneration++;returnFocus?.focus()});document.body.append(dialog)}dialog.replaceChildren();const close=document.createElement('button');close.type='button';close.textContent='Close';close.className='secondary';close.onclick=()=>dialog.close();dialog.append(close);return dialog}
+  async function fill(entry){const type=document.createElement('div');type.className='eyebrow';type.textContent=entry.category+(entry.status?' · '+entry.status:'');const title=document.createElement('h2');title.textContent=entry.title;const summary=document.createElement('p');summary.textContent=entry.placeContext||entry.summary;dialog.append(type,title,summary);if(entry.detail){const detail=document.createElement('p');detail.textContent=entry.detail;dialog.append(detail)}if(entry.modern){const location=document.createElement('p');location.textContent=`Proposed modern identification: ${entry.modern}. ${entry.placeUncertainty}`;dialog.append(location)}if(entry.id?.startsWith('step-')&&!entry.detail&&!entry.historical?.length){const intro=document.createElement('p');intro.textContent='The full article for this distinct identity still needs review. The passage below shows what the KJV says about this name.';dialog.append(intro);const ref=entry.refs?.[0];if(ref){const quote=document.createElement('blockquote');quote.textContent=(await verse(ref))||'';if(dialog.open)dialog.append(quote)}}const historic=entry.historical?.[0]||(entry.article?entry:null);if(historic){const label=document.createElement('h3');label.textContent=`Historic dictionary · ${historic.subgroup}`;const excerpt=document.createElement('p');excerpt.textContent=historic.article.slice(0,480)+(historic.article.length>480?'…':'');const caveat=document.createElement('small');caveat.textContent='Historic source; dates, identifications, and interpretations require review.';dialog.append(label,excerpt,caveat);if(historic.excerptLimit){const limit=document.createElement('small');limit.textContent=historic.excerptLimit;dialog.append(limit)}}const more=document.createElement('a');more.href=`reference.html#${encodeURIComponent(entry.id)}`;more.textContent='Read full entry and see passages →';dialog.append(more);if(entry.atlasId){const p=document.createElement('p'),a=document.createElement('a');a.href=`atlas.html#${entry.atlasId}`;a.textContent='Explore in the atlas →';p.append(a);dialog.append(p)}externalSearch(entry,dialog);reviewControls(entry,dialog)}
+  async function open(entry,trigger){
+    const generation=++dialogGeneration;
+    returnFocus=trigger;dialogShell();const loading=document.createElement('p');loading.textContent='Opening local reference…';dialog.append(loading);
+    if(!dialog.open)dialog.showModal();dialog.firstChild.focus();
+    const current=()=>generation===dialogGeneration&&dialog.open;
+    try{
+      if(entry.choices?.length>1){
+        loading.textContent='This name refers to several people or places in this verse. Choose an entry:';
+        for(const id of entry.choices){
+          const item=await getEntry(id);if(!current())return;if(!item)continue;
+          const button=document.createElement('button');button.type='button';button.className='secondary';
+          button.textContent=`${item.title} — ${item.identity} (${item.category})`;
+          button.onclick=async()=>{const selected=++dialogGeneration;dialogShell();try{const detail=await enriched(item);if(selected===dialogGeneration&&dialog.open)await fill(detail)}catch{if(selected===dialogGeneration&&dialog.open)dialog.append('This entry is unavailable offline. Retry the download.')}};
+          dialog.append(button);
+        }
+      }else{
+        const item=entry.summary?entry:await getEntry(entry.id);if(!current())return;
+        const detail=await enriched(item||{title:'Reference unavailable',category:'Offline data',summary:'Finish the offline download and retry.',id:entry.id});
+        if(!current())return;dialogShell();await fill(detail);
+      }
+    }catch{if(current())loading.textContent='This entry is unavailable. Finish the offline download and try again.'}
+  }
   function createLink(label,entry){const button=document.createElement('button');button.type='button';button.className='verse-term';button.textContent=label;button.setAttribute('aria-label',`${label}, reference explanation`);button.onclick=()=>open(entry,button);return button}
   return {load,readyBook,catalogIndex,dictionaryIndex,getEntry,enriched,reviewControls,externalSearch,matches,linkNode,createLink,open,get entries(){return entries}};
 })();
