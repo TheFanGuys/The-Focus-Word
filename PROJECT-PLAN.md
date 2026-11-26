@@ -119,3 +119,33 @@ The external AI role audit graded the working app C and the research-grade goal 
 5. Seek an independent follow-up audit using the published evidence. An A requires verified integrity, licensed assets, substantive reviewed explanations, reliable navigation/search, accessible phone use, and a truthful offline claim.
 
 Owner-authorized iterative GitHub Pages deployment continues; verify the live deployment and cache version after changes. Do not replace FocusWord without separate approval.
+
+
+## Execution board — audit-to-A build plan (owner direction, November 25, 2026)
+
+This board supersedes the older “Immediate next build slice” when priorities conflict. Iterate on the authorized live Scripture Atlas site in small, working deployments. No invented completion dates or fictional human sign-offs. Record actual commit, test evidence, and coverage after each slice.
+
+| Sprint | Work to ship | Done when |
+|---|---|---|
+| 1. Truth and access | Publish the full confession in editorial standard and Jesus article; correct sources page and online labels; add all 66 reader → introduction links; scope search wording; remove public review controls; fix Wall zoom restriction. | Owner's confession text is present with John 1:1–3 and 1 Corinthians 15:3–4; all 66 links resolve; public claims match code; iPhone can zoom the Wall. |
+| 2. Offline dictionary and reference engine | Trace NEUU inputs and exact reuse terms while retaining the current dictionary through assessment; if unresolved, replace via a documented independent Easton/Smith transcription and re-run import. Build an identity-aware index by book/verse, alias, person/place/term type and same-name disambiguation. Preserve 8,449-entry functionality or report a measured replacement count. | Provenance, hashes and attribution are recorded; every published dictionary file is covered; no silent truncation; lookups open the correct identity from reader and Wall without loading all 26 indexes. |
+| 3. Research content | Review all 66 introductions; create real, original articles for key figures, locations and old KJV expressions; upgrade place cards with period, role, proposed identification, archaeology, alternatives and precise sources. Prioritize Jesus and high-frequency entries; continue in batches until every indexed person/place and every identified unfamiliar term has at least a useful answer, then deepen articles. | Coverage dashboard separates index, short answer, full article and reviewed counts. All 66 introductions have recorded source/review states; no generated placeholder passes for a researched article. |
+| 4. Navigation and search | One passage picker and predictable header across reader, reference, atlas and Wall; full-text and verse reference search with indexed aliases and pagination; search in a worker; robust error and empty states. | Actual phone measurements show usable typing and scrolling during full search; all results reachable; ambiguous names present clear choices; every destination has a route back to the verse. |
+| 5. Atlas and visual polish | Local versioned map engine; online modern satellite/street/terrain labels and 1.3× terrain disclosure; local offline place list and geographic overview; source-specific confidence and evidence; readable mobile typography and Wall controls. | Each mapped marker has a local card and verse route; online layers fail gracefully; modern and ancient labels cannot be confused; iPhone pinch, tilt, zoom and layer switching have recorded checks. |
+| 6. Reliability and independent re-audit | Validate import and retain recovery copy; test service-worker updates, storage quota, offline reading/Wall/reference, VoiceOver, keyboard, reduced motion, and text scaling. Generate automated KJV integrity, broken link, missing evidence and provenance checks. | A test matrix lists device, OS, build SHA, pass/fail and retest. Submit an evidence packet for independent audit, address findings and repeat until each domain passes. |
+
+### Editorial production rules
+- The index is a discovery aid, not the finished encyclopedia. For each indexed person/place and each selected KJV term, provide at minimum a direct local answer, relevant exact verses, disambiguation and a clearly labeled status. Do not claim universal term coverage until the term inventory has been audited against every verse.
+- Article layout: direct answer → biblical evidence → relevant historical/linguistic evidence → debated points → precise sources and editions → editorial status. Put original synthesis in Scripture Atlas; historic dictionary text is a clearly labeled historical source.
+- Review queue: draft → fact checked → theological checked → publication reviewed. AI assistance is disclosed as drafting or checking, never impersonated as an independent credentialed scholar. Owner can approve publication text; outside scholarly sign-off is recorded only when it actually occurs.
+- Track counts in generated release evidence: 31,102 verses; 66 introductions (reviewed separately); indexed names and verse matches; locally explained identities; full/reviewed articles; places with evidence cards; KJV term occurrences; bundled dictionary entries; offline bytes. Automated counts never substitute for article quality.
+
+### Release acceptance scorecard
+- **Theology:** the stated confession is unmistakable; no site-authored entry contradicts it; difficult readings are labeled as interpretations.
+- **Sources and rights:** exact dataset and asset provenance and credits match the deployed files; dictionary-source question is concluded with documented basis or replacement.
+- **Research:** 66 genuinely reviewed introductions; useful answers for indexed entities and selected terms; material historical/geographic claims have specific citations and uncertainty.
+- **Product:** complete KJV reader and Wall use the same verses; every book intro reachable; search complete and responsive; backups recoverable; consistent navigation.
+- **Field:** actual iPhone Safari, VoiceOver, keyboard, offline update, map fallback and Wall controls pass the recorded matrix.
+- **Audit:** independent follow-up scores each domain against published evidence; unresolved critical/high defects block an A claim.
+
+Start Sprint 1 immediately, then proceed through the board. A numerical target for article count is a planning measure only; the required outcome is broad useful coverage plus demonstrably reviewed depth.
