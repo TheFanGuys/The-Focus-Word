@@ -87,3 +87,8 @@ The book introductions named modern scholars for views their cited books do not 
 ## JFB checks complete — November 26, 2026 (cache v96)
 
 All 49 books with a JFB (1871) introduction on CCEL (Job–Malachi and Matthew–Revelation) now state JFB's actual position, read from the CCEL page on 2026-11-26. Their status reads "JFB checked 2026-11-26 · other sources not yet verified". Genesis–Esther (17 books) have no separate JFB introduction in this edition and keep "sources listed, not yet verified"; they need another free conservative source, such as ISBE 1915, for authorship. JFB is quoted as a historic 1871 source; some of its dates, such as Nineveh's fall, are now superseded and are noted where they appear.
+
+## Atlas home and your own images — November 26, 2026 (cache v97)
+
+- `atlas-home.html` is the Atlas landing page, with two choices: Place Atlas (`atlas.html`) and Bible Journeys. The menu's Atlas item opens it, and the map and Journeys each have a "← Atlas" button back to it.
+- `user-images.js`: every atlas place card and every Library entry (wherever "Search images" appears) can hold the user's own images. Add a photo from the device (resized to 1,400 px JPEG) or paste an https image address. Images are stored only on that device, in IndexedDB. They are not in the JSON backup and are never published.

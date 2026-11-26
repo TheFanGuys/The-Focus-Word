@@ -17,7 +17,7 @@ intros = {e['book']: e for e in json.loads((ROOT / 'reference/introductions.json
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
        "font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'")
 NAV = [('', 'Read'), ('introductions.html', 'Introductions'), ('doctrine.html', 'Doctrine'),
-       ('reference.html', 'Library'), ('atlas.html', 'Atlas'), ('wall.html?rev=13', 'Wall'), ('sources.html', 'About')]
+       ('reference.html', 'Library'), ('atlas-home.html', 'Atlas'), ('wall.html?rev=13', 'Wall'), ('sources.html', 'About')]
 
 
 def slug(name):
@@ -88,7 +88,7 @@ for number, book in enumerate(books, 1):
 (ROOT / 'bible/index.html').write_text(page('../', 'The King James Bible — Scripture Atlas', 'All 66 books of the King James Version.',
                                             f'{SITE}bible/', '<h1>The King James Bible</h1><ul class="static-books">' + ''.join(index_items) + '</ul>'))
 urls.insert(0, f'{SITE}bible/')
-main = ['', 'introductions.html', 'doctrine.html', 'reference.html', 'atlas.html', 'journeys.html', 'sources.html']
+main = ['', 'introductions.html', 'doctrine.html', 'reference.html', 'atlas-home.html', 'atlas.html', 'journeys.html', 'sources.html']
 urls = [SITE + m for m in main] + urls
 (ROOT / 'sitemap.xml').write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                                   + ''.join(f'<url><loc>{u}</loc></url>\n' for u in urls) + '</urlset>\n')
