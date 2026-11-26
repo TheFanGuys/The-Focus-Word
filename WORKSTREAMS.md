@@ -34,3 +34,9 @@ Use this with AGENTS.md, PROJECT-PLAN.md, and RESOURCE-REGISTER.md. Goal: severa
 ## Ready-to-paste starter
 
 “I am working on Scripture Atlas workstream [NUMBER — NAME] in TheFanGuys/Scripture-Atlas. Read current AGENTS.md, WORKSTREAMS.md, PROJECT-PLAN.md and RESOURCE-REGISTER.md, then inspect the relevant files. Implement your assigned scope end to end on a dedicated audit/[name] branch and open a draft PR; do not edit main directly. Coordinate shared files and schema changes through the handoff. Run meaningful checks and report the branch, commit, PR, files, measured coverage, tests and remaining gaps. The owner has authorized iterative deployment through the integration chat. Do not replace FocusWord. Begin now.”
+
+## Workstream 2 release handoff — November 25, 2026
+
+The owner explicitly authorized publication after a private-repository transition. PR #3 replaces the NEUU/CCEL dictionary with CrossWire Smith module 1.3 (1884 edition, source labeled public domain): 4,639 full records under 4,561 headings, with exact ZIP SHA-256 and 53 generated-file hashes in the manifest. The linked-name structural audit found 24,435 positions, 3,483 identities and 94 ambiguous positions with zero structural errors. This reduces historic dictionary record count by 3,810 while removing the upstream 5,000-character limit. Integration merges PR #3, checks conflict with shared `sources.html`, `sw.js`, HTML and register, verifies main/Pages deployment and old cache behavior, then reports the live SHA. The repository is private; Pages remains public. Device and editorial checks must be reported separately from deployment.
+
+Historical witness text intake follows exact-edition rights and transcription checks in RESOURCE-REGISTER.md. Full texts get their own collection rather than being pasted into verse popups; contextual cards can link to relevant sections offline.
