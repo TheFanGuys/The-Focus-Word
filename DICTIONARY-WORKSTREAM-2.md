@@ -16,3 +16,7 @@ The existing `reference/dictionaries/manifest.json` pins NEUU `b8e82aa7ca847f4d9
 ## Remaining integration work
 
 Resolve CCEL input rights or replace the bundle using an independently documented source and rerun the importer. Audit the 94 multiple-identity positions and aliases against the exact KJV passages, including reader and Wall behavior on a real phone. The data manifest and service worker are shared integration files; integration must bump the worker version and verify fresh and upgraded offline installs before release. Full independent scholarly article review belongs to workstream 3.
+
+## Follow-up integrity check
+
+`python3 checks/reference-integrity.py` checks every published name position against the locally bundled KJV and distinct catalog IDs. It reports 24,435 positions in 11,642 verses, covering 3,483 indexed identities, 94 ambiguous positions, and zero invalid offsets, missing IDs, or partial words. This is structural validation, not a judgment that every identity is historically correct. Historic title matches no longer overwrite an indexed person's or place's direct answer; they remain separately labeled historical reading with an explicit warning that spelling alone does not establish identity.
