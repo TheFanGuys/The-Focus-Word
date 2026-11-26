@@ -138,3 +138,4 @@ body.atlas-app>header{flex:none}
 .atlas-resource-list a{font-weight:600}.atlas-resource-list small{color:#4d6269;font:13px/1.45 'Source Sans 3',system-ui,sans-serif}
 .atlas-resource-label{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:10px;background:#eef2ef;border:1px solid #cdd8d4;font:600 12px 'Source Sans 3',system-ui,sans-serif;color:#31545f;vertical-align:1px}
 .atlas-home-art{height:240px}
+.atlas-home-art{height:auto;aspect-ratio:16/9;object-fit:cover}
