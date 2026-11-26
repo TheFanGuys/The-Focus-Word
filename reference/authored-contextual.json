@@ -498,8 +498,12 @@
     "summary": "Elymas is the sorcerer whom Paul confronted at Paphos; Acts also calls him Bar-jesus. The first cited verse introduces him by that other name.",
     "evidence": [
       {
+        "ref": "44.13.8",
+        "label": "KJV names Elymas and calls him a sorcerer"
+      },
+      {
         "ref": "44.13.6",
-        "label": "KJV passage identifying this distinct person"
+        "label": "The same person introduced as Bar-jesus"
       }
     ],
     "sourceTrail": "Bundled exact KJV (44.13.6); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-elymas cites this same verse as a historical research lead; its claims are not adopted without review.",
@@ -693,7 +697,7 @@
     "status": "Passage-based original draft · independent review pending"
   },
   "step-00873": {
-    "summary": "Erastus was sent with Timothy into Macedonia while Paul remained in Asia.",
+    "summary": "Erastus was sent with Timothy into Macedonia as one of the people who ministered to Paul, while Paul remained in Asia for a season.",
     "evidence": [
       {
         "ref": "44.19.22",
