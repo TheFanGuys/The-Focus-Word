@@ -24,6 +24,7 @@
   const persist=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify({sourceId,section:current.section,file:current.file,time:audio.currentTime||0,rate:audio.playbackRate}));}catch{}};
   function update(){
     const r=ref(),s=chosen(r);
+    if(current&&!audio.paused&&!candidates(r).some(item=>item.section===current.section)){audio.pause();persist();}
     play.disabled=!s&&audio.paused;
     play.textContent=audio.paused?'Play recording':'Pause';
     if(s){const name=document.querySelector('#jump-book').options[s.book-1]?.textContent||'Book';status.textContent=name+' '+s.chapterStart+'–'+s.chapterEnd+' · section '+String(s.section).padStart(3,'0')+(candidates(r).length>1?' · catalog overlap':'')+(r.chapter!==s.chapterStart?' · starts at chapter '+s.chapterStart:'');}
