@@ -33,3 +33,7 @@ Read `RESOURCE-REGISTER.md` before adding research sources. Its **Online** label
 4. Keep essential resources offline and mark external links as online-only.
 5. Review generated prose and citations before presenting it as reference scholarship.
 6. Consult `PROJECT-PLAN.md` for incomplete work and `WALL-ASSET-INVENTORY.json` for copied Wall assets. Bump `sw.js` cache version for every asset or code deployment, then test offline updates.
+
+## November 2026 audit gates
+
+The formal audit response and ordered acceptance criteria are in PROJECT-PLAN.md under “Formal audit response.” Treat its critical confession, dictionary rights, and public sources corrections as the first work. Indexed names and historic dictionary excerpts are not reviewed articles. Publish separate, measured counts for indexed and substantively reviewed content. Real iPhone Safari, VoiceOver, offline Wall/map, import failure, and update checks require recorded results before declaring research-grade quality. The audited build contains NEUU transcriptions whose exact reuse permission is unresolved; follow the register's remediation decision before further distribution. Ensure all 66 reader introduction routes work. Never treat a visitor-local reviewed marker as editorial sign-off.
