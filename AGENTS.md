@@ -69,3 +69,7 @@ Every place card links its proposed coordinates to Google Earth and Google Maps 
 ## Ancient World layer — November 25, 2026
 
 The atlas provides an online-only CAWM historical cartography layer alongside satellite terrain and modern street detail. Label it reconstructed historical geography, not satellite imagery or proof of a biblical place, and credit the Consortium of Ancient World Mappers and University of Iowa Libraries (CC BY 4.0). The provider's tile endpoint returned HTTP 503 during the initial integration check; retain local place cards and schematic fallback and verify actual tile loading on iPhone before counting the layer as working. No CAWM tiles are bundled offline.
+
+## Bible journeys integration — November 25, 2026
+
+The Place Atlas links to `journeys.html`, the owner's supplied self-contained Bible Journeys tool. It offers ten journeys and 279 stops, bundled KJV passages and drawn geography; external tiles and fonts are optional online resources. Routes, chronology and location choices are reconstructions, with debated sites labeled. The page is included in the offline download cache at version v61. Preserve the separate Place Atlas evidence cards and review individual journey notes, road outlines, archaeology claims, exact data provenance and KJV consistency before presenting them as independently reviewed scholarship. Verify actual iPhone Safari and airplane-mode navigation after deployment.
