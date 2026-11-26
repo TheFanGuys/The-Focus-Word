@@ -2,25 +2,26 @@
 <title>Scripture Atlas assisted timing review</title>
 <style>body{font:16px system-ui;max-width:760px;margin:auto;padding:18px;background:#171b24;color:#f7f3ec}button,input{font:inherit}button{padding:9px;margin:4px}li{padding:12px;border-bottom:1px solid #596170}audio{width:100%}input[type=number]{width:92px}small{display:block}</style>
 <h1>Assisted timing review</h1><p>Genesis 1, section 001. Suggestions never control reader playback. Load the original MP3 and suggestions; listen around each boundary, correct times, then approve verses individually. Save the export and upload it to the chat for independent review.</p>
-<label>Original MP3 <input id="audio-file" type="file" accept="audio/mpeg"></label><label>Suggestions JSON <input id="suggestions" type="file" accept="application/json,.json"></label>
+<label>Original MP3 <input id="audio-file" type="file" accept="audio/mpeg"></label><label>App KJV Genesis file (data/01.json) <input id="kjv" type="file" accept="application/json,.json"></label><label>Suggestions JSON <input id="suggestions" type="file" accept="application/json,.json"></label>
 <audio id="player" controls></audio><p id="status" role="status">Select the original recording.</p><ul id="list"></ul><button id="export" disabled>Export reviewed decisions</button>
 <script>
 const SHA='c13ded9af9d60453d0268dfc0b99dff31a86b40a8c0b9cf0b4b32f740f2a9d07', $=id=>document.getElementById(id);
-let source=null, decisions={};
+let source=null, decisions={}, scripture=null;
+$('kjv').onchange=async e=>{try{const data=JSON.parse(await e.target.files[0].text());if(!Array.isArray(data[0])||data[0].length!==31)throw Error('Expected the app Genesis chapter 1 with 31 verses');scripture=data[0];$('status').textContent='Genesis text loaded. Load the matching original recording and suggestions.'}catch(err){scripture=null;$('status').textContent=err.message}};
 $('audio-file').onchange=async e=>{source=null;decisions={};$('export').disabled=true;$('list').replaceChildren();
  const f=e.target.files[0];if(!f)return;$('status').textContent='Checking complete recording…';
  const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await f.arrayBuffer()))).map(x=>x.toString(16).padStart(2,'0')).join('');
  if(hash!==SHA||f.size!==61354441){$('status').textContent='Wrong recording or changed bytes. No review allowed.';return}
  $('player').src=URL.createObjectURL(f);$('status').textContent='Original section 001 verified. Load suggestions.'};
 $('suggestions').onchange=async e=>{try{if(!$('player').src)throw Error('Verify audio first');
- const d=JSON.parse(await e.target.files[0].text());if(d.schema!=='scripture-atlas-audio-suggestions-v1'||d.sha256!==SHA||d.section!=='001'||d.file!=='bible_001_kjv_128kb.mp3')throw Error('Suggestions do not match recording');
+ if(!scripture)throw Error('Load app KJV data/01.json first');const d=JSON.parse(await e.target.files[0].text());if(d.schema!=='scripture-atlas-audio-suggestions-v1'||d.sha256!==SHA||d.section!=='001'||d.file!=='bible_001_kjv_128kb.mp3')throw Error('Suggestions do not match recording');
  source=d;decisions={};$('list').replaceChildren();
  for(const [ref,v] of Object.entries(d.verses)){if(!/^1\.1\.(?:[1-9]|[12]\d|3[01])$/.test(ref)||!Number.isSafeInteger(v.startMs)||!Number.isSafeInteger(v.endMs)||v.endMs<=v.startMs)throw Error('Invalid boundary');
  const li=document.createElement('li'),title=document.createElement('strong');title.textContent='Genesis 1:'+ref.split('.')[2];
  const start=document.createElement('input'),end=document.createElement('input');for(const [input,ms] of [[start,v.startMs],[end,v.endMs]]){input.type='number';input.min='0';input.step='1';input.value=ms;input.setAttribute('aria-label',input===start?'Start milliseconds':'End milliseconds')}
  const listen=document.createElement('button');listen.textContent='Listen near start';listen.onclick=()=>{$('player').currentTime=Math.max(0,Number(start.value)/1000-2);$('player').play()};
  const approve=document.createElement('button');approve.textContent='Approve after listening';approve.onclick=()=>{const a=Number(start.value),b=Number(end.value);if(!Number.isSafeInteger(a)||!Number.isSafeInteger(b)||a<0||b<=a||b>3834397){$('status').textContent='Invalid interval';return}decisions[ref]={startMs:a,endMs:b,status:'reviewed-by-user',reviewedAt:new Date().toISOString()};approve.textContent='Approved';$('export').disabled=false};
- const note=document.createElement('small');note.textContent='Suggested '+v.startMs+'–'+v.endMs+' ms; matched '+v.matchedTokens+'/'+v.expectedTokens+' tokens. Check intro, omissions, repeats and adjacent boundaries.';
+ const note=document.createElement('small');note.textContent=scripture[Number(ref.split('.')[2])-1]+' — Suggested '+v.startMs+'–'+v.endMs+' ms; matched '+v.matchedTokens+'/'+v.expectedTokens+' tokens. Check intro, omissions, repeats and adjacent boundaries.';
  for(const input of [start,end])input.oninput=()=>{delete decisions[ref];approve.textContent='Approve after listening'};
  li.append(title,note,start,end,listen,approve);$('list').append(li)}
  $('status').textContent=Object.keys(d.verses).length+' suggestions loaded; '+d.flags.length+' text flags. Review flags in the suggestions JSON. Zero approved by default.';
