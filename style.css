@@ -171,3 +171,39 @@ body.atlas-app>header{flex:none}
 .era-city{font:700 12px 'Source Sans 3',system-ui,sans-serif;color:#1b2f38;text-decoration:none;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap}
 .era-part{font:700 11px 'Source Sans 3',system-ui,sans-serif;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap;pointer-events:none}
 .era-valley{font:italic 600 11px 'Source Sans 3',system-ui,sans-serif;color:#2f5f73;text-shadow:0 0 3px #fff,0 0 3px #fff;white-space:nowrap;pointer-events:none}
+/* Reading page (v110): text first */
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.reader-main{max-width:720px}
+.reader-bar{position:sticky;top:0;z-index:20;display:flex;gap:8px;align-items:center;margin:0 -4px 6px;padding:10px 4px;background:var(--paper,#f4f1ea);border-bottom:1px solid #d6dcd9}
+.reader-bar select{min-height:44px;padding:0 10px;border:1px solid #b9c6c9;border-radius:10px;background:#fff;font:600 16px 'Source Sans 3',system-ui,sans-serif;color:#172c39}
+.reader-bar #jump-book{flex:1 1 auto;min-width:0}.reader-bar #jump-chapter{flex:0 0 72px}
+.reader-pill{flex:none;min-height:44px;padding:0 14px;border:1px solid #1d3a48;border-radius:22px;background:#fff;color:#1d3a48;font:700 15px 'Source Sans 3',system-ui,sans-serif;white-space:nowrap}
+.reader-pill[aria-expanded=true]{background:#1d3a48;color:#fff}.reader-pill.is-playing{background:#a94926;border-color:#a94926;color:#fff}
+#settings-toggle{font-family:'Source Serif 4',Georgia,serif;font-size:17px;padding:0 13px}
+.reader-settings{display:grid;gap:10px;margin:4px 0 12px;padding:12px 14px;border:1px solid #d0d8d6;border-radius:12px;background:#fff}
+.reader-setting{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.reader-setting>span{flex:0 0 72px;font:700 13px 'Source Sans 3',system-ui,sans-serif;color:#4d6269;text-transform:uppercase;letter-spacing:.06em}
+.reader-setting button,.reader-setting select{min-height:44px}
+.listen-slot{margin:4px 0 12px}
+.reader-main .headline{margin-top:10px}.reader-main h1{margin:.1em 0 0}
+.reader-sub{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline;font:14px 'Source Sans 3',system-ui,sans-serif;color:#4d6269}
+.reader-sub .intro-reader-link{font-weight:600}
+#reading-location{display:none!important}
+.verse-target{background:#fff1c9;box-shadow:0 0 0 4px #fff1c9;border-radius:3px;animation:verse-flash 3s ease-out 1.5s forwards}
+@keyframes verse-flash{to{background:transparent;box-shadow:0 0 0 4px transparent}}
+.reader-main .verse{scroll-margin-top:80px}
+.reader-context{margin-top:28px}.reader-source{margin:24px 0 8px;font:12px 'Source Sans 3',system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#6b7c80}
+/* compact audio inside the Listen panel */
+.audio-compact{margin:0!important;padding:14px!important}
+.audio-compact>.eyebrow,.audio-compact>h2{display:none}
+.audio-compact #audio-status{margin:0 0 8px;font-size:14px}
+#listen-slot .audio-transport{grid-template-columns:repeat(3,1fr);max-width:320px;margin:6px auto 10px;padding:8px;gap:4px;border:0;background:none;box-shadow:none}
+#listen-slot .audio-transport .audio-chapter-nav,#listen-slot .audio-transport .audio-play-button{width:auto;min-height:74px}
+#listen-slot .audio-transport .audio-chapter-nav::before,#listen-slot .audio-transport .audio-play-button::before{width:56px;height:56px}
+#listen-slot .audio-transport .audio-nav-face,#listen-slot .audio-transport .audio-play-face{width:40px;height:40px;margin-top:8px;font-size:1.3rem}
+#listen-slot .audio-transport .audio-chapter-nav>span:last-child{margin-top:12px;font-size:.72rem}
+#listen-slot .audio-play-face::before{width:14px;height:17px}
+#listen-slot .audio-tools{margin-bottom:6px}
+@media(max-width:520px){.reader-bar{margin:0 -16px 6px;padding:8px 12px}}
+.reader-settings[hidden],.listen-slot[hidden]{display:none}
+.reader-main .nav{position:static;display:flex;justify-content:space-between;gap:10px;margin:22px 0 0;padding:16px 0 0;border-top:1px solid #d6dcd9;background:none;box-shadow:none}
+.reader-main .nav button{min-height:48px;padding:0 16px;font-size:16px}.reader-main .nav #progress:empty{display:none}
