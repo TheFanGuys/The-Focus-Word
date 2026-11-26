@@ -59,7 +59,7 @@ try{
  $('map-layer').onclick=()=>setMode(mode==='street'?'satellite':'street');
  $('ancient-map').onclick=()=>setMode(mode==='ancient'?'satellite':'ancient');
  map.on('error',event=>{if(event.error){status.textContent=mode==='ancient'?'Ancient map tiles could not load from CAWM. Try another layer or the local place list.':'Map imagery could not load. Try Ancient World, another layer, or the local place list.'}});window.addEventListener('offline',displayOffline);
- for(const place of places){const button=document.createElement('button');button.type='button';button.className='map-place';button.setAttribute('aria-label',(place.display||place.name)+', proposed location');button.title=place.display||place.name;button.textContent=place.display||place.name;button.onclick=()=>select(place,true);new maplibregl.Marker({element:button,anchor:'bottom'}).setLngLat([place.lon,place.lat]).addTo(map);markers.push({place,element:button})}
+ for(const place of places){const button=document.createElement('button');button.type='button';button.className='map-place';button.setAttribute('aria-label',(place.display||place.name)+', proposed location');button.title=place.display||place.name;button.textContent=place.name.replace(/ \d+$/,'');button.onclick=()=>select(place,true);new maplibregl.Marker({element:button,anchor:'bottom'}).setLngLat([place.lon,place.lat]).addTo(map);markers.push({place,element:button})}
  const updateMarkers=()=>{const zoom=map.getZoom();for(const [index,item] of markers.entries())item.element.hidden=zoom<8.5&&index>=55&&item.place.id!==selected.id};map.on('zoom',updateMarkers);updateMarkers();
  select(selected,false);
  $('reset-map').onclick=()=>map.flyTo({center:[35.2,31.6],zoom:7.2,pitch:55,bearing:-12,essential:true});
