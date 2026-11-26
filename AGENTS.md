@@ -45,3 +45,7 @@ The owner is running audit work in separate chats. Read `WORKSTREAMS.md` before 
 ## Historical witness editions and publication
 
 Host exact, documented editions of Josephus, Tacitus, the Didache, Ignatius, Polycarp, and Clement in a separately labeled historical texts collection when the edition and transcription reuse are recorded. The original works are ancient, but the edition/translation/scan is the unit of intake. Preserve full text without editorial truncation, cite book/chapter/section, distinguish original testimony from later interpretation, and label contested passages, chronology, and manuscript traditions. Mara bar Serapion is a possible allusion to Jesus, never a certain identification. See RESOURCE-REGISTER.md for approved candidate editions. For this repository, private source control does not make the GitHub Pages site private.
+
+## Reference navigation
+
+Keep one Reference Library at `reference.html`. It contains the offline people/place/word/dictionary browser and the online-only Research sources directory at `#research-sources`. `resources.html` is only a legacy redirect. `sources.html` remains the separate provenance and editorial-method disclosure. Update navigation and offline caching together; do not recreate a competing reference page.
