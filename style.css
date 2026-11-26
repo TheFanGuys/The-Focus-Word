@@ -38,3 +38,6 @@
 .research-directory{border-top:1px solid #cbd5d5;margin-top:3rem;padding-top:1.5rem}.research-directory section{border-top:1px solid #cbd5d5;margin-top:1.5rem;padding-top:1rem}.research-directory li{margin:.7rem 0}.research-directory h2{font-weight:normal;letter-spacing:normal}.research-directory a{font-weight:600}
 
 .local-source-catalog{padding:1rem 1.2rem;background:#edf3f1;border:1px solid #cad7d3;border-radius:12px}.local-source-catalog h3{margin-top:0}.local-source-catalog h4{margin:1.4rem 0 .35rem}.local-source-catalog li{margin:.65rem 0;line-height:1.55}.local-source-catalog a{white-space:nowrap}
+
+/* Reader search and phone controls */
+#search-page[hidden]{display:none}#search-page button{min-height:44px}#matches .result{min-height:44px}#matches .result small{line-height:1.5}#passage{overflow-wrap:anywhere}@media(max-width:750px){.topnav a,.topnav .active{min-height:44px;display:inline-flex;align-items:center}.topnav{height:auto;min-height:44px}.topnav .active{height:auto}.toolbar button,.nav button,.jump-bar button{min-height:44px}.directory{padding:28px 18px 72px}.directory h1{font-size:clamp(2rem,10vw,3rem)}.intro-detail{font-size:1rem}}
