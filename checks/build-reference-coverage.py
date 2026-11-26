@@ -394,6 +394,15 @@ for meta in index:
         if meta['id'] in drafts:
             break
 
+# Authored source-first cards are held separately from literal pattern extraction.
+# A singly linked exact KJV passage is required; never overwrite a full editorial article.
+for identity, card in read('reference/authored-contextual.json').items():
+    assert identity in catalog and identity not in editorial
+    assert card['summary'] and card['evidence'] and card['sourceTrail']
+    assert all(any(ref == position[0] for position in confirmed[identity])
+               for ref in (item['ref'] for item in card['evidence']))
+    drafts[identity] = card
+
 word_occurrences = Counter()
 verse_occurrences = Counter()
 total_tokens = 0
