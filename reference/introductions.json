@@ -113,9 +113,9 @@
         "url": "https://books.google.com/books?q=Julius%20Wellhausen%20Prolegomena%20to%20the%20History%20of%20Israel%201885"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Genesis — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -209,9 +209,9 @@
         "url": "https://books.google.com/books?q=Julius%20Wellhausen%20Prolegomena%20to%20the%20History%20of%20Israel%201885"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Exodus — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.ii.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -301,9 +301,9 @@
         "url": "https://books.google.com/books?q=Julius%20Wellhausen%20Prolegomena%20to%20the%20History%20of%20Israel%201885"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Leviticus — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.iii.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -389,9 +389,9 @@
         "url": "https://books.google.com/books?q=Julius%20Wellhausen%20Prolegomena%20to%20the%20History%20of%20Israel%201885"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Numbers — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.iv.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -476,9 +476,14 @@
         "url": "./#5.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Deuteronomy — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.v.html"
+      },
+      {
+        "label": "Martin Noth, The Deuteronomistic History (1943; English translation, JSOT Supplement 15, 1981) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Martin%20Noth%20The%20Deuteronomistic%20History%201981"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -564,9 +569,9 @@
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Joshua — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.vi.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -656,9 +661,9 @@
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Judges — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.vii.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -739,9 +744,14 @@
         "url": "./#8.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Ruth — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.viii.html"
+      },
+      {
+        "label": "Robert Alter, Strong as Death Is Love: The Song of Songs, Ruth, Esther, Jonah, and Daniel (Norton, 2015) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Robert%20Alter%20Strong%20as%20Death%20Is%20Love%20Ruth%202015"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -835,9 +845,9 @@
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Samuel — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.ix.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -923,9 +933,9 @@
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Samuel — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.x.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1023,9 +1033,9 @@
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Kings — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xi.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1119,9 +1129,9 @@
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Kings — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xii.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1207,9 +1217,9 @@
         "url": "https://books.google.com/books?q=Martin%20Noth%20The%20Chronicler%27s%20History%201987"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Chronicles — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xiii.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1295,9 +1305,9 @@
         "url": "https://books.google.com/books?q=Martin%20Noth%20The%20Chronicler%27s%20History%201987"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Chronicles — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xiv.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1383,9 +1393,9 @@
         "url": "https://books.google.com/books?q=H.%20G.%20M.%20Williamson%2C%20Ezra%2C%20Nehemiah%20(Word%20Biblical%20Commentary%2C%201985)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Ezra — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xv.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1467,9 +1477,9 @@
         "url": "https://books.google.com/books?q=H.%20G.%20M.%20Williamson%2C%20Ezra%2C%20Nehemiah%20(Word%20Biblical%20Commentary%2C%201985)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Nehemiah — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xvi.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1551,9 +1561,9 @@
         "url": "https://books.google.com/books?q=Adele%20Berlin%2C%20Esther%20(JPS%20Bible%20Commentary%2C%202001)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Esther — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xvii.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1634,9 +1644,14 @@
         "url": "./#18.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Job introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xviii.i.html"
+      },
+      {
+        "label": "Carol A. Newsom, The Book of Job: A Contest of Moral Imaginations (Oxford University Press, 2003) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Carol%20A.%20Newsom%20The%20Book%20of%20Job%20A%20Contest%20of%20Moral%20Imaginations"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1734,9 +1749,9 @@
         "url": "https://books.google.com/books?q=Hermann%20Gunkel%2C%20The%20Psalms%3A%20A%20Form-Critical%20Introduction%20(English%20translation%2C%201967)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Psalms introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xix.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1829,9 +1844,9 @@
         "url": "./#20.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Proverbs introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xx.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1912,9 +1927,14 @@
         "url": "./#21.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Ecclesiastes introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxi.i.html"
+      },
+      {
+        "label": "Michael V. Fox, A Time to Tear Down and a Time to Build Up: A Rereading of Ecclesiastes (Eerdmans, 1999) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Michael%20V.%20Fox%20A%20Time%20to%20Tear%20Down%20and%20a%20Time%20to%20Build%20Up%20Ecclesiastes%201999"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -1987,9 +2007,9 @@
         "url": "./#22.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Song of Solomon introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxii.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -2014,7 +2034,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Isaiah 1:1 names Isaiah son of Amoz and places visions across the reigns of four kings of Judah; later chapters address exile and restoration (Isaiah 1:1; 40:1). Jesus reads Isaiah 61 in the synagogue and says it is fulfilled in him; John also names Isaiah when citing the book (Luke 4:17–21; John 12:38–41). The historic church received the whole book under Isaiah's name and read its servant and royal texts as witnesses to Christ. Bernhard Duhm distinguished major literary divisions and proposed later voices for chapters 40–66; the number and dates of contributors remain debated.",
+        "text": "Isaiah 1:1 names Isaiah son of Amoz and places visions across the reigns of four kings of Judah; later chapters address exile and restoration (Isaiah 1:1; 40:1). Jesus reads Isaiah 61 in the synagogue and says it is fulfilled in him; John also names Isaiah when citing the book (Luke 4:17–21; John 12:38–41). The historic church received the whole book under Isaiah's name and read its servant and royal texts as witnesses to Christ. Jamieson, Fausset and Brown (1871) attribute the whole book, chapters 40–66 included, to Isaiah, noting that Luke 4:17 names Isaiah when quoting chapter 61 and arguing that the two parts belong together: the first ends with the exile and the second opens with redemption from it. Bernhard Duhm distinguished major literary divisions and proposed later voices for chapters 40–66; the number and dates of contributors remain debated.",
         "refs": [
           {
             "label": "Isaiah 1:1",
@@ -2087,12 +2107,12 @@
         "url": "https://books.google.com/books?q=Bernhard%20Duhm%2C%20Das%20Buch%20Jesaia%20(1892)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Isaiah introduction (checked 2026-11-26)",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxiii.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2175,9 +2195,9 @@
         "url": "https://books.google.com/books?q=Emanuel%20Tov%2C%20Textual%20Criticism%20of%20the%20Hebrew%20Bible%20(3rd%20ed.%2C%202012)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Jeremiah introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxiv.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -2263,9 +2283,9 @@
         "url": "https://books.google.com/books?q=Adele%20Berlin%2C%20Lamentations%20(Old%20Testament%20Library%2C%202002)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Lamentations introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxv.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -2363,9 +2383,9 @@
         "url": "https://books.google.com/books?q=Walther%20Zimmerli%2C%20Ezekiel%20(Hermeneia%2C%20English%20translation%2C%201979%E2%80%931983)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Ezekiel introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxvi.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -2390,7 +2410,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Daniel's narratives place him in Babylonian and Persian courts; visions in chapters 7–12 reach toward the future (Daniel 1:1–6; 7:1). Jesus names Daniel the prophet in Matthew 24:15 and uses the son-of-man imagery of Daniel 7 (Mark 14:62). The historic church received Daniel as prophetic Scripture and associated its named figure with the visions. John J. Collins argues for a second-century-BC setting for the final form of the apocalyptic visions; this differs from traditional dating.",
+        "text": "Daniel's narratives place him in Babylonian and Persian courts; visions in chapters 7–12 reach toward the future (Daniel 1:1–6; 7:1). Jesus names Daniel the prophet in Matthew 24:15 and uses the son-of-man imagery of Daniel 7 (Mark 14:62). The historic church received Daniel as prophetic Scripture and associated its named figure with the visions. Jamieson, Fausset and Brown (1871) hold that Daniel wrote the book in Babylon, pointing to its first-person visions (Daniel 7:1; 12:4), Jesus' words in Matthew 24:15, and the book's place in the Greek Septuagint before the Maccabean era; they trace the late-date view to the third-century critic Porphyry. John J. Collins argues for a second-century-BC setting for the final form of the apocalyptic visions; this differs from traditional dating.",
         "refs": [
           {
             "label": "Daniel 1:1",
@@ -2407,6 +2427,10 @@
           {
             "label": "Daniel 7:1",
             "ref": "27.7.1"
+          },
+          {
+            "label": "Daniel 12:4",
+            "ref": "27.12.4"
           }
         ]
       },
@@ -2455,12 +2479,12 @@
         "url": "https://books.google.com/books?q=John%20J.%20Collins%2C%20Daniel%20(Hermeneia%2C%201993)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Daniel introduction (checked 2026-11-26)",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxvii.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2546,9 +2570,9 @@
         "url": "./#28.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Hosea introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxviii.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -2634,9 +2658,9 @@
         "url": "https://books.google.com/books?q=John%20Barton%20Joel%20and%20Obadiah%20Old%20Testament%20Library%202001"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Joel introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxix.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -2713,9 +2737,14 @@
         "url": "./#30.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Amos introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxx.i.html"
+      },
+      {
+        "label": "Shalom M. Paul, Amos (Hermeneia; Fortress, 1991) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Shalom%20M.%20Paul%20Amos%20Hermeneia%201991"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -2797,9 +2826,9 @@
         "url": "https://books.google.com/books?q=John%20Barton%20Joel%20and%20Obadiah%20Old%20Testament%20Library%202001"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Obadiah introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxi.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -2824,7 +2853,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Jonah narrates the LORD's commission to Jonah son of Amittai and his mission to Nineveh (Jonah 1:1–2; 3:1–3). Jesus names Jonah and the Ninevites and compares Jonah's three days with his own burial and resurrection (Matthew 12:39–41). The historic church received Jonah as Scripture and read the sign of Jonah in light of Christ. Jack Sasson analyzes its literary form and questions of historical setting; the narrative does not identify its final writer.",
+        "text": "Jonah narrates the LORD's commission to Jonah son of Amittai and his mission to Nineveh (Jonah 1:1–2; 3:1–3). Jesus names Jonah and the Ninevites and compares Jonah's three days with his own burial and resurrection (Matthew 12:39–41). The historic church received Jonah as Scripture and read the sign of Jonah in light of Christ. Jamieson, Fausset and Brown (1871) read the book as history probably written by Jonah himself, date the prophet by 2 Kings 14:25 to the early eighth century BC, and reject a parable reading because Jesus treats Jonah's sign as real (Matthew 12:39–41). Jack Sasson analyzes its literary form and questions of historical setting; the narrative does not identify its final writer.",
         "refs": [
           {
             "label": "Jonah 1:1",
@@ -2837,6 +2866,10 @@
           {
             "label": "Jonah 3:1–3",
             "ref": "32.3.1"
+          },
+          {
+            "label": "2 Kings 14:25",
+            "ref": "12.14.25"
           }
         ]
       },
@@ -2880,12 +2913,17 @@
         "url": "./#32.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Jonah introduction (checked 2026-11-26)",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxii.i.html"
+      },
+      {
+        "label": "Jack M. Sasson, Jonah (Anchor Bible 24B; Doubleday, 1990) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Jack%20M.%20Sasson%20Jonah%20Anchor%20Bible%201990"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2959,9 +2997,9 @@
         "url": "./#33.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Micah introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxiii.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3046,9 +3084,9 @@
         "url": "./#34.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Nahum introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxiv.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3149,9 +3187,9 @@
         "url": "./#35.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Habakkuk introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxv.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3236,9 +3274,9 @@
         "url": "./#36.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Zephaniah introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxvi.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3319,9 +3357,9 @@
         "url": "./#37.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Haggai introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxvii.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3346,7 +3384,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Zechariah 1:1 names a prophet in Darius's reign; later chapters contain undated oracles (Zechariah 1:1; 9:1). Matthew 21:4–5 applies Zechariah 9:9 to Jesus' entry; Matthew 26:31 cites the struck shepherd. Christian tradition read the king, shepherd, and pierced one as important messianic passages. Bernhard Duhm distinguished later materials in chapters 9–14; their dates and relation to chapters 1–8 remain disputed.",
+        "text": "Zechariah 1:1 names a prophet in Darius's reign; later chapters contain undated oracles (Zechariah 1:1; 9:1). Matthew 21:4–5 applies Zechariah 9:9 to Jesus' entry; Matthew 26:31 cites the struck shepherd. Christian tradition read the king, shepherd, and pierced one as important messianic passages. Many modern interpreters assign chapters 9–14 to a different setting from chapters 1–8; their dates and relation to the earlier chapters remain disputed.",
         "refs": [
           {
             "label": "Zechariah 1:1",
@@ -3418,9 +3456,9 @@
         "url": "./#38.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Zechariah introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxviii.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3501,9 +3539,9 @@
         "url": "./#39.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Malachi introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxix.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3528,7 +3566,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Matthew opens with Jesus Christ son of David and Abraham and closes with the risen Jesus' commission (Matthew 1:1; 28:18–20). The Gospel itself does not name Matthew as its writer; Matthew 9:9 names a disciple Matthew. Papias, as reported by Eusebius, associates Matthew with a collection of Jesus' sayings; church tradition identifies the Gospel with the apostle. Raymond Brown discusses the Gospel's use of Mark and its Jewish setting; the precise relationship of Papias's report to the Greek Gospel is debated.",
+        "text": "Matthew opens with Jesus Christ son of David and Abraham and closes with the risen Jesus' commission (Matthew 1:1; 28:18–20). The Gospel itself does not name Matthew as its writer; Matthew 9:9 names a disciple Matthew. Papias, as reported by Eusebius, associates Matthew with a collection of Jesus' sayings; church tradition identifies the Gospel with the apostle. Jamieson, Fausset and Brown (1871) report that ancient writers unanimously credit the Gospel to the apostle Matthew, the tax collector of Capernaum (Matthew 9:9), place it before AD 70, and argue that the Greek Gospel is the original rather than a translation. Raymond Brown discusses the Gospel's use of Mark and its Jewish setting; the precise relationship of Papias's report to the Greek Gospel is debated.",
         "refs": [
           {
             "label": "Matthew 1:1",
@@ -3562,12 +3600,17 @@
         "url": "./#40.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Matthew introduction (checked 2026-11-26)",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.i.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3623,9 +3666,14 @@
         "url": "./#41.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Mark introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.ii.i.html"
+      },
+      {
+        "label": "Bruce M. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Bruce%20M.%20Metzger%20A%20Textual%20Commentary%20on%20the%20Greek%20New%20Testament%201994"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3680,9 +3728,14 @@
         "url": "./#42.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Luke introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.iii.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3719,7 +3772,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "John 21:24 identifies the beloved disciple's testimony, while the Gospel does not give him a personal name in that verse. John 20:31 states that its written signs serve faith in Jesus as the Christ and Son of God. Irenaeus associates the Gospel with John, a disciple of the Lord; this is the historic church attribution. Raymond Brown proposed stages of composition within a Johannine community; the relation between the final writer and beloved disciple remains debated.",
+        "text": "John 21:24 identifies the beloved disciple's testimony, while the Gospel does not give him a personal name in that verse. John 20:31 states that its written signs serve faith in Jesus as the Christ and Son of God. Irenaeus associates the Gospel with John, a disciple of the Lord; this is the historic church attribution. Jamieson, Fausset and Brown (1871) identify the writer as John son of Zebedee, the disciple whom Jesus loved (John 21:20–24), date the Gospel to about AD 90–94, and note that its authorship went unquestioned until the early nineteenth century. Raymond Brown proposed stages of composition within a Johannine community; the relation between the final writer and beloved disciple remains debated.",
         "refs": [
           {
             "label": "John 1:1",
@@ -3732,6 +3785,10 @@
           {
             "label": "John 20:31",
             "ref": "43.20.31"
+          },
+          {
+            "label": "John 21:20–24",
+            "ref": "43.21.20"
           }
         ]
       },
@@ -3766,12 +3823,17 @@
         "url": "https://bible.usccb.org/bible/john/0"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), John introduction (checked 2026-11-26)",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.iv.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3823,9 +3885,14 @@
         "url": "./#44.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Acts introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.v.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3906,9 +3973,14 @@
         "url": "./#45.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Romans introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.vi.i.html"
+      },
+      {
+        "label": "E. P. Sanders, Paul and Palestinian Judaism (Fortress, 1977) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=E.%20P.%20Sanders%20Paul%20and%20Palestinian%20Judaism%201977"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -3933,7 +4005,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Paul names himself and Sosthenes and addresses God's church at Corinth (1 Corinthians 1:1–2). Peter refers generally to Paul's letters in 2 Peter 3:15–16, without identifying this letter by name. The historic church received 1 Corinthians as Paul's instruction to a divided congregation. E. P. Sanders and later interpreters debate the social and Jewish setting of Paul's arguments; individual questions in Corinth must be inferred from Paul's replies.",
+        "text": "Paul names himself and Sosthenes and addresses God's church at Corinth (1 Corinthians 1:1–2). Peter refers generally to Paul's letters in 2 Peter 3:15–16, without identifying this letter by name. The historic church received 1 Corinthians as Paul's instruction to a divided congregation. E. P. Interpreters debate the social and Jewish setting of Paul's arguments; individual questions in Corinth must be inferred from Paul's replies.",
         "refs": [
           {
             "label": "1 Corinthians 1:1",
@@ -3963,9 +4035,9 @@
         "url": "./#46.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Corinthians introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.vii.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4029,9 +4101,9 @@
         "url": "https://books.google.com/books?q=Hans%20Dieter%20Betz%2C%202%20Corinthians%208%20and%209%20(1985)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Corinthians introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.viii.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4105,9 +4177,9 @@
         "url": "https://books.google.com/books?q=E.%20P.%20Sanders%2C%20Paul%20and%20Palestinian%20Judaism%20(1977)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Galatians introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.ix.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4132,7 +4204,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Ephesians 1:1 names Paul as an apostle and addresses the saints; the letter speaks of one body in Christ (Ephesians 2:11–22). Peter speaks of Paul's letters in 2 Peter 3:15–16 but does not identify Ephesians specifically. The historic church received Ephesians as Pauline and read its teaching on the church and grace widely. Raymond Brown discusses differences in vocabulary and style that lead some critics to propose a Pauline disciple; the address 'in Ephesus' is absent from some early witnesses.",
+        "text": "Ephesians 1:1 names Paul as an apostle and addresses the saints; the letter speaks of one body in Christ (Ephesians 2:11–22). Peter speaks of Paul's letters in 2 Peter 3:15–16 but does not identify Ephesians specifically. The historic church received Ephesians as Pauline and read its teaching on the church and grace widely. Jamieson, Fausset and Brown (1871) hold that Paul wrote it during his first Roman imprisonment, about AD 62, citing early witnesses such as Polycarp, Irenaeus and Tertullian; they argue that the missing words 'at Ephesus' in some manuscripts do not overturn the traditional destination. Raymond Brown discusses differences in vocabulary and style that lead some critics to propose a Pauline disciple; the address 'in Ephesus' is absent from some early witnesses.",
         "refs": [
           {
             "label": "Ephesians 1:1",
@@ -4166,12 +4238,17 @@
         "url": "./#49.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Ephesians introduction (checked 2026-11-26)",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.x.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4231,9 +4308,14 @@
         "url": "./#50.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Philippians introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xi.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4292,9 +4374,14 @@
         "url": "./#51.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Colossians introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xii.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4353,9 +4440,14 @@
         "url": "./#52.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Thessalonians introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xiii.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4410,9 +4502,14 @@
         "url": "./#53.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Thessalonians introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xiv.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4437,7 +4534,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "1 Timothy 1:1–3 names Paul and Timothy and places Timothy in Ephesus to address teaching in the church. Acts 20:17–31 independently depicts Paul's concern for the Ephesian elders but does not identify this letter. The historic church received 1 Timothy as Paul's instruction to a coworker about teaching and church order. Raymond Brown discusses vocabulary and church organization as reasons many critics place the Pastoral Letters after Paul; the letter presents itself as Pauline.",
+        "text": "1 Timothy 1:1–3 names Paul and Timothy and places Timothy in Ephesus to address teaching in the church. Acts 20:17–31 independently depicts Paul's concern for the Ephesian elders but does not identify this letter. The historic church received 1 Timothy as Paul's instruction to a coworker about teaching and church order. Jamieson, Fausset and Brown (1871) accept Paul's authorship, citing second-century witnesses such as Irenaeus and the Muratorian Fragment, and date the letter about AD 66–67 after a release from Paul's first Roman imprisonment; they answer the vocabulary and church-order objections as differences of subject and stage. Raymond Brown discusses vocabulary and church organization as reasons many critics place the Pastoral Letters after Paul; the letter presents itself as Pauline.",
         "refs": [
           {
             "label": "1 Timothy 1:1",
@@ -4467,12 +4564,17 @@
         "url": "./#54.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Timothy introduction (checked 2026-11-26)",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xv.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4532,9 +4634,14 @@
         "url": "./#55.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Timothy introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xvi.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4589,9 +4696,14 @@
         "url": "./#56.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Titus introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xvii.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4650,9 +4762,14 @@
         "url": "./#57.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Philemon introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xviii.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4729,9 +4846,14 @@
         "url": "./#58.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Hebrews introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xix.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4786,9 +4908,14 @@
         "url": "./#59.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), James introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xx.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4851,9 +4978,14 @@
         "url": "./#60.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Peter introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxi.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -4878,7 +5010,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "2 Peter 1:1 names Simon Peter and 3:1 calls the writing a second letter; 1:16–18 recalls the transfiguration. The Gospel accounts describe Peter at the transfiguration (Matthew 17:1–5), but no other apostle identifies the writer of this letter. The historic church eventually received 2 Peter in the canon, though Eusebius recorded early disputes over its reception. Richard Bauckham argues the letter uses a testamentary form; authorship, dependence on Jude, and date remain contested.",
+        "text": "2 Peter 1:1 names Simon Peter and 3:1 calls the writing a second letter; 1:16–18 recalls the transfiguration. The Gospel accounts describe Peter at the transfiguration (Matthew 17:1–5), but no other apostle identifies the writer of this letter. The historic church eventually received 2 Peter in the canon, though Eusebius recorded early disputes over its reception. Jamieson, Fausset and Brown (1871) defend Peter's authorship around AD 68–69, citing the eyewitness claim (2 Peter 1:16–18) and the reference to Paul's letters (2 Peter 3:15–16); they acknowledge that some early writers do not mention the letter, while Origen and later church lists received it. Richard Bauckham argues the letter uses a testamentary form; authorship, dependence on Jude, and date remain contested.",
         "refs": [
           {
             "label": "2 Peter 1:1",
@@ -4895,6 +5027,10 @@
           {
             "label": "2 Peter 1:16",
             "ref": "61.1.16"
+          },
+          {
+            "label": "2 Peter 3:15–16",
+            "ref": "61.3.15"
           }
         ]
       },
@@ -4916,9 +5052,9 @@
         "url": "./#61.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Peter introduction (checked 2026-11-26)",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxii.i.html"
       },
       {
         "label": "Richard Bauckham, Jude, 2 Peter (Word Biblical Commentary 50; Word, 1983) (not yet checked against the text)",
@@ -4926,7 +5062,7 @@
         "url": "https://books.google.com/books?q=Richard%20Bauckham%20Jude%202%20Peter%20Word%20Biblical%20Commentary%2050"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4982,9 +5118,14 @@
         "url": "./#62.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 John introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxiii.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -5039,9 +5180,14 @@
         "url": "./#63.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 John introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxiv.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -5096,9 +5242,14 @@
         "url": "./#64.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 3 John introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxv.i.html"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -5158,9 +5309,9 @@
         "url": "https://books.google.com/books?q=Richard%20Bauckham%20Jude%202%20Peter%20Word%20Biblical%20Commentary%2050"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Jude introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxvi.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
@@ -5224,9 +5375,9 @@
         "url": "https://books.google.com/books?q=Richard%20Bauckham%20The%20Theology%20of%20the%20Book%20of%20Revelation%201993"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Revelation introduction",
         "kind": "online only",
-        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxvii.i.html"
       }
     ],
     "status": "Draft · sources listed, not yet verified",
