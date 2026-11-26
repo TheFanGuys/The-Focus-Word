@@ -34,7 +34,7 @@ window.ScriptureCards = (() => {
   function atlasPlaces(){return placesPromise ||= fetch('data/atlas-places.json?v=30').then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[])}
   async function enriched(entry){
     if(entry.id.startsWith('dict-'))return entry;
-    editorialPromise ||= fetch('reference/editorial.json?v=31').then(r=>r.json());
+    editorialPromise ||= fetch('reference/editorial.json?v=32').then(r=>r.json());
     const editorial=(await editorialPromise)[entry.id];
     entry=editorial?{...entry,...editorial,status:'Editorial draft · owner review pending'}:entry;
     // A shared spelling can name several people or places. Never silently
