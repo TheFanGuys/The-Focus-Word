@@ -34,6 +34,23 @@ historic_titles = defaultdict(list)
 for entry in index: titles[entry['title'].casefold()].append(entry['id'])
 for entry in dictionary: historic_titles[entry['title'].casefold()].append(entry['id'])
 
+# A historic citation overlapping one distinct STEP identity is a research
+# candidate, not proof that every claim in Smith belongs to that identity.
+smith = {entry_id: record for letter in 'abcdefghijklmnopqrstuvwxyz'
+         for entry_id, record in read(f'reference/dictionaries/smith-{letter}.json').items()}
+book_names = {book['name'].casefold(): number for number, book in enumerate(read('data/books.json'), 1)}
+book_pattern = re.compile(r'(?<![A-Za-z])(' + '|'.join(re.escape(name) for name in sorted(book_names, key=len, reverse=True)) + r')\s+(\d+):(\d+)(?:[-–](\d+))?', re.I)
+def smith_refs(article):
+    refs = set()
+    for match in book_pattern.finditer(article):
+        book = book_names[match.group(1).casefold()]
+        chapter, first = int(match.group(2)), int(match.group(3))
+        last = int(match.group(4) or first)
+        if not (1 <= chapter <= len(books[book]) and 1 <= first <= last <= len(books[book][chapter-1]) and last-first <= 30):
+            continue
+        refs.update(f'{book}.{chapter}.{verse}' for verse in range(first, last+1))
+    return refs
+
 # A context claim must appear literally in a verse linked to this distinct ID.
 # Even when a name has one spelling, a verse with two possible identities is skipped.
 confirmed = defaultdict(list)
@@ -213,6 +230,64 @@ for meta in index:
         break
 
 # Link an atlas settlement only when its title and a singly linked KJV passage
+# Reverse an explicit "X begat Y" only when X and Y are independently linked
+# as distinct people at the exact offsets in the same verse.
+for meta in index:
+    if meta['category'] != 'Person' or meta['id'] in editorial or meta['id'] in drafts:
+        continue
+    for ref, offset, surface, verse_text in confirmed[meta['id']]:
+        if surface.casefold() != meta['title'].casefold():
+            continue
+        start = max(0, offset - 60)
+        match = re.search(r'\b([A-Z][A-Za-z-]+) begat $', verse_text[start:offset])
+        if not match:
+            continue
+        parent_start, parent_end = start + match.start(1), start + match.end(1)
+        parent_ids = [ids[0] for left, right, *ids in links[int(ref.split('.')[0])][ref]
+                      if left == parent_start and right == parent_end and len(ids) == 1
+                      and catalog[ids[0]]['category'] == 'Person']
+        if len(parent_ids) != 1 or parent_ids[0] == meta['id']:
+            continue
+        parent = verse_text[parent_start:parent_end]
+        drafts[meta['id']] = {
+            'summary': f'In {ref}, the KJV says {parent} begat {meta["title"]}. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity.',
+            'evidence': [{'ref': ref, 'label': 'KJV genealogy; both names separately linked'}],
+            'sourceTrail': 'Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.',
+            'status': 'Passage-based contextual draft · independent review pending'
+        }
+        break
+
+# Link an atlas settlement only when its title and a singly linked KJV passage
+# List membership is useful for the otherwise anonymous genealogical names.
+# Stop at punctuation that ends the list, and accept only intervening names and
+# conjunctions. "Sons of" can denote descendants or a family group, so do not
+# turn it into an unqualified immediate father/son relationship.
+family_header = re.compile(r'\b(?:the )?(sons|children) of ([A-Z][A-Za-z-]+)(?: were| are)?[;:]\s*', re.I)
+family_names = re.compile(r'(?:(?:and )?[A-Z][A-Za-z-]+,?\s*)*\Z')
+for meta in index:
+    if meta['category'] != 'Person' or meta['id'] in editorial or meta['id'] in drafts:
+        continue
+    for ref, offset, surface, verse_text in confirmed[meta['id']]:
+        if surface.casefold() != meta['title'].casefold():
+            continue
+        if (offset and verse_text[offset - 1] == '-') or verse_text[offset + len(surface):].startswith('-'):
+            continue
+        headers = [match for match in family_header.finditer(verse_text, max(0, offset - 240), offset)
+                   if match.end() <= offset and not any(mark in verse_text[match.end():offset] for mark in ';:')
+                   and family_names.fullmatch(verse_text[match.end():offset])]
+        if not headers:
+            continue
+        header = headers[-1]
+        group = header.group(2)
+        drafts[meta['id']] = {
+            'summary': f'In {ref}, {meta["title"]} is listed among the {header.group(1).lower()} of {group}. This identifies the named family or descent group in this passage; the wording does not by itself prove {group} was an immediate parent. Same-name people and wider history need separate research.',
+            'evidence': [{'ref': ref, 'label': f'KJV family list under {group}'}],
+            'sourceTrail': 'Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.',
+            'status': 'Passage-based contextual draft · independent review pending'
+        }
+        break
+
+# Link an atlas settlement only when its title and a singly linked KJV passage
 # Sweep every remaining person for an immediate, literal KJV office or role.
 # Keep the assertion at the level of the verse; "chief" without a named
 # constituency is especially limited and is not treated as a biography.
@@ -289,6 +364,14 @@ place_forms = [
     ('wilderness', re.compile(r'\bwilderness of $', re.I)),
     ('river', re.compile(r'\briver (?:of )?$', re.I)),
     ('mount', re.compile(r'\bmount $', re.I)),
+    ('brook', re.compile(r'\bbrook (?:of )?$', re.I)),
+    ('valley', re.compile(r'\bvalley of $', re.I)),
+    ('hill', re.compile(r'\bhill of $', re.I)),
+    ('plain', re.compile(r'\bplain of $', re.I)),
+    ('well', re.compile(r'\bwell (?:of )?$', re.I)),
+    ('province', re.compile(r'\bprovince of $', re.I)),
+    ('region', re.compile(r'\bregion of $', re.I)),
+    ('city', re.compile(r'\bcity (?:of )?$', re.I)),
 ]
 for meta in index:
     if meta['category'] != 'Place' or meta['id'] in editorial or meta['id'] in drafts:
@@ -333,23 +416,33 @@ for entry in glossary:
         'contextReviewed': False})
 
 identity_ledger = []
+smith_citation_matches = 0
 for meta in index:
     entry = catalog[meta['id']]
     overlay = editorial.get(meta['id']) or drafts.get(meta['id'])
+    candidate = historic_titles[meta['title'].casefold()]
+    citation_matches = []
+    if len(titles[meta['title'].casefold()]) == 1 and len(candidate) == 1:
+        cited = smith_refs(smith[candidate[0]]['article'])
+        citation_matches = sorted(cited.intersection(ref for ref, *_ in confirmed[meta['id']]),
+                                  key=lambda ref: tuple(map(int, ref.split('.'))))
+        smith_citation_matches += bool(citation_matches)
     identity_ledger.append({'id': meta['id'], 'title': meta['title'], 'category': meta['category'],
         'indexedPassages': len(entry['refs']), 'unambiguousLinkedPositions': len(confirmed[meta['id']]),
         'sameSpellingIdentities': len(titles[meta['title'].casefold()]),
         'sameSpellingSmithCandidates': historic_titles[meta['title'].casefold()],
+        'exactPassageSmithCandidates': [{'id': candidate[0], 'refs': citation_matches}] if citation_matches else [],
         'answerLevel': ('full-cited-draft' if editorial.get(meta['id'], {}).get('detail') and editorial[meta['id']].get('evidence')
                         else 'direct-contextual-draft' if overlay else 'indexed-only'),
         'independentlyReviewed': False})
 
 counts = Counter(x['answerLevel'] for x in identity_ledger)
-ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smith title overlap is candidate only. Person drafts require singly linked literal roles, appositions, genealogy verbs or two separately linked names in a son/daughter phrase. Place drafts require one atlas record matched by title and singly linked passage, or a literal KJV land, river, mount or wilderness form without a modern site claim. No independent review is inferred.',
+ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smith title overlap and exact cited-verse overlap are research candidates only. Person drafts require singly linked literal roles, appositions, genealogy verbs, two separately linked names in a relationship, or literal family-list membership. Place drafts require one atlas record matched by title and singly linked passage, or a literal KJV geographic form without a modern site claim. No independent review is inferred.',
     'indexedIdentities': len(index), 'byCategory': dict(Counter(x['category'] for x in index)),
     'linkedNamePositions': linked_positions, 'ambiguousNamePositions': ambiguous,
     'sharedSpellings': sum(len(ids) > 1 for ids in titles.values()),
     'historicSmithRecords': len(dictionary), 'historicSmithHeadings': len({x['title'].casefold() for x in dictionary}),
+    'identitiesWithExactPassageSmithCandidate': smith_citation_matches,
     'glossaryHeadwords': len(glossary), 'kjvTokens': total_tokens, 'uniqueKjvTokens': len(word_occurrences),
     'glossaryExactTokenOccurrences': sum(word_occurrences[x['headword']] for x in glossary_ledger),
     'directlyExplainedIdentities': counts['direct-contextual-draft'] + counts['full-cited-draft'],

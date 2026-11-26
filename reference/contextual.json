@@ -285,6 +285,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Abner is described as the son of Ner in this passage (9.26.5). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00059": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "1.11.27"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.11.27, the KJV says Terah begat Abram. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
   "step-00060": {
     "evidence": [
       {
@@ -449,6 +460,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 13.27.29, the KJV calls Shaphat the son of Adlai. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-00092": {
+    "evidence": [
+      {
+        "label": "KJV family list under Pahath-moab",
+        "ref": "15.10.30"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.30, Adna is listed among the sons of Pahath-moab. This identifies the named family or descent group in this passage; the wording does not by itself prove Pahath-moab was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00095": {
     "evidence": [
@@ -636,6 +658,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ahi is described as the son of Abdiel in this passage (13.5.15). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00125": {
+    "evidence": [
+      {
+        "label": "KJV family list under Shamer",
+        "ref": "13.7.34"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.34, Ahi is listed among the sons of Shamer. This identifies the named family or descent group in this passage; the wording does not by itself prove Shamer was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00127": {
     "evidence": [
@@ -835,6 +868,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 13.11.41, the KJV calls Zabad the son of Ahlai. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-00167": {
+    "evidence": [
+      {
+        "label": "KJV family list under Sheshan",
+        "ref": "13.2.31"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.31, Ahlai is listed among the children of Sheshan. This identifies the named family or descent group in this passage; the wording does not by itself prove Sheshan was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-00169": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.4.2"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.4.2, the KJV says Jahath begat Ahumai. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
   "step-00172": {
     "evidence": [
       {
@@ -846,6 +901,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 10.21.8, the KJV calls Rizpah the daughter of Aiah. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-00173": {
+    "evidence": [
+      {
+        "label": "KJV family list under Zibeon",
+        "ref": "13.1.40"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.1.40, Aiah is listed among the sons of Zibeon. This identifies the named family or descent group in this passage; the wording does not by itself prove Zibeon was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-00180": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.9.42"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.9.42, the KJV says Jarah begat Alemeth. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
   "step-00185": {
     "evidence": [
       {
@@ -856,6 +933,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Allon is called the son of Jedaiah in this passage (13.4.37). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00186": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "1.10.26"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.10.26, the KJV says Joktan begat Almodad. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
   },
   "step-00193": {
     "evidence": [
@@ -933,6 +1021,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Amasa is described as the son of Jether in this passage (11.2.5). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00205": {
+    "evidence": [
+      {
+        "label": "KJV family list under Elkanah",
+        "ref": "13.6.25"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.6.25, Amasai is listed among the sons of Elkanah. This identifies the named family or descent group in this passage; the wording does not by itself prove Elkanah was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00206": {
     "evidence": [
@@ -1080,13 +1179,13 @@
   "step-00222": {
     "evidence": [
       {
-        "label": "KJV passage naming the chief",
+        "label": "KJV family list under Uzziel",
         "ref": "13.15.10"
       }
     ],
-    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
     "status": "Passage-based contextual draft · independent review pending",
-    "summary": "In 13.15.10, the KJV calls Amminadab a chief. This is the role stated in this passage; its scope and any same-name people need further research."
+    "summary": "In 13.15.10, Amminadab is listed among the sons of Uzziel. This identifies the named family or descent group in this passage; the wording does not by itself prove Uzziel was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00223": {
     "evidence": [
@@ -1153,6 +1252,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 12.19.20, the KJV calls Isaiah the son of Amoz. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-00237": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "4.26.58"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 4.26.58, the KJV says Kohath begat Amram. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
+  "step-00238": {
+    "evidence": [
+      {
+        "label": "KJV family list under Bani",
+        "ref": "15.10.34"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.34, Amram is listed among the sons of Bani. This identifies the named family or descent group in this passage; the wording does not by itself prove Bani was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00239": {
     "evidence": [
@@ -1230,6 +1351,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 42.2.36, the KJV calls Anna a prophetess. This is the role stated in this passage; its scope and any same-name people need further research."
+  },
+  "step-00274": {
+    "evidence": [
+      {
+        "label": "KJV family list under Ulla",
+        "ref": "13.7.39"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.39, Arah is listed among the sons of Ulla. This identifies the named family or descent group in this passage; the wording does not by itself prove Ulla was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00282": {
     "evidence": [
@@ -1311,13 +1443,13 @@
   "step-00317": {
     "evidence": [
       {
-        "label": "KJV passage naming the chief",
+        "label": "KJV family list under Merari",
         "ref": "13.15.6"
       }
     ],
-    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
     "status": "Passage-based contextual draft · independent review pending",
-    "summary": "In 13.15.6, the KJV calls Asaiah a chief. This is the role stated in this passage; its scope and any same-name people need further research."
+    "summary": "In 13.15.6, Asaiah is listed among the sons of Merari. This identifies the named family or descent group in this passage; the wording does not by itself prove Merari was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00321": {
     "evidence": [
@@ -1363,6 +1495,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Asenath is described as the daughter of Poti in this passage (1.41.45). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00333": {
+    "evidence": [
+      {
+        "label": "KJV family list under Gomer",
+        "ref": "1.10.3"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.10.3, Ashkenaz is listed among the sons of Gomer. This identifies the named family or descent group in this passage; the wording does not by itself prove Gomer was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00343": {
     "evidence": [
       {
@@ -1373,6 +1516,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Assir is called the son of Ebiasaph in this passage (13.6.37). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00344": {
+    "evidence": [
+      {
+        "label": "KJV family list under Korah",
+        "ref": "2.6.24"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 2.6.24, Assir is listed among the sons of Korah. This identifies the named family or descent group in this passage; the wording does not by itself prove Korah was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00350": {
     "evidence": [
@@ -1450,6 +1604,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 13.2.39, the KJV says Azariah begat Helez. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-00367": {
+    "evidence": [
+      {
+        "label": "KJV family list under Ethan",
+        "ref": "13.2.8"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.8, Azariah is listed among the sons of Ethan. This identifies the named family or descent group in this passage; the wording does not by itself prove Ethan was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00368": {
     "evidence": [
@@ -1869,6 +2034,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 1.36.35, the KJV calls Hadad the son of Bedad. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-00475": {
+    "evidence": [
+      {
+        "label": "KJV family list under Ulam",
+        "ref": "13.7.17"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.17, Bedan is listed among the sons of Ulam. This identifies the named family or descent group in this passage; the wording does not by itself prove Ulam was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00479": {
     "evidence": [
       {
@@ -1901,6 +2077,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Bela is described as the son of Beor in this passage (1.36.32). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00483": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.8.1"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.8.1, the KJV says Benjamin begat Bela. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
   },
   "step-00488": {
     "evidence": [
@@ -1946,6 +2133,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 26.11.1, the KJV calls Pelatiah the son of Benaiah. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-00496": {
+    "evidence": [
+      {
+        "label": "KJV family list under Pahath-moab",
+        "ref": "15.10.30"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.30, Benaiah is listed among the sons of Pahath-moab. This identifies the named family or descent group in this passage; the wording does not by itself prove Pahath-moab was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-00498": {
+    "evidence": [
+      {
+        "label": "KJV family list under Nebo",
+        "ref": "15.10.43"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.43, Benaiah is listed among the sons of Nebo. This identifies the named family or descent group in this passage; the wording does not by itself prove Nebo was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00502": {
     "evidence": [
       {
@@ -1978,6 +2187,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ben-hadad is called king of Syria in this passage (12.8.7). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00515": {
+    "evidence": [
+      {
+        "label": "KJV family list under Jaaziah",
+        "ref": "13.24.26"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.24.26, Beno is listed among the sons of Jaaziah. This identifies the named family or descent group in this passage; the wording does not by itself prove Jaaziah was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00517": {
     "evidence": [
@@ -2078,6 +2298,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 16.3.6, the KJV calls Meshullam the son of Besodeiah. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-00537": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.4.12"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.4.12, the KJV says Eshton begat Beth-rapha. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
   "step-00538": {
     "evidence": [
       {
@@ -2099,6 +2330,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 10.20.6, the KJV calls Sheba the son of Bichri. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-00556": {
+    "evidence": [
+      {
+        "label": "KJV family list under Ezer",
+        "ref": "13.1.42"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.1.42, Bilhan is listed among the sons of Ezer. This identifies the named family or descent group in this passage; the wording does not by itself prove Ezer was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-00559": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.8.37"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.8.37, the KJV says Moza begat Binea. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
   },
   "step-00562": {
     "evidence": [
@@ -2187,6 +2440,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Bukki is described as the son of Jogli in this passage (4.34.22). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00575": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Bukkiah is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00590": {
     "evidence": [
@@ -2364,6 +2628,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Cyrus is called king of Persia in this passage (15.4.3). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00639": {
+    "evidence": [
+      {
+        "label": "KJV family list under Ithamar",
+        "ref": "15.8.2"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.8.2, Daniel is listed among the sons of Ithamar. This identifies the named family or descent group in this passage; the wording does not by itself prove Ithamar was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00642": {
     "evidence": [
       {
@@ -2507,6 +2782,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 7.9.28, the KJV calls Gaal the son of Ebed. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-00687": {
+    "evidence": [
+      {
+        "label": "KJV family list under Elpaal",
+        "ref": "13.8.12"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.8.12, Eber is listed among the sons of Elpaal. This identifies the named family or descent group in this passage; the wording does not by itself prove Elpaal was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-00689": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.1.18"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.1.18, the KJV says Shelah begat Eber. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
   "step-00692": {
     "evidence": [
       {
@@ -2573,6 +2870,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Elah is called king of Israel in this passage (12.18.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00711": {
+    "evidence": [
+      {
+        "label": "KJV family list under Shem",
+        "ref": "1.10.22"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.10.22, Elam is listed among the children of Shem. This identifies the named family or descent group in this passage; the wording does not by itself prove Shem was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00715": {
     "evidence": [
       {
@@ -2594,6 +2902,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 13.2.40, the KJV says Eleasah begat Sisamai. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-00722": {
+    "evidence": [
+      {
+        "label": "KJV family list under Mahli",
+        "ref": "13.23.21"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.23.21, Eleazar is listed among the sons of Mahli. This identifies the named family or descent group in this passage; the wording does not by itself prove Mahli was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00724": {
     "evidence": [
@@ -2760,6 +3079,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Eliasaph is described as the son of Lael in this passage (4.3.24). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00753": {
+    "evidence": [
+      {
+        "label": "KJV family list under Zattu",
+        "ref": "15.10.27"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.27, Eliashib is listed among the sons of Zattu. This identifies the named family or descent group in this passage; the wording does not by itself prove Zattu was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00756": {
     "evidence": [
       {
@@ -2782,6 +3112,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Eliashib is called a priest in this passage (16.13.4). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00759": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Eliathah is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00760": {
     "evidence": [
       {
@@ -2796,13 +3137,13 @@
   "step-00766": {
     "evidence": [
       {
-        "label": "KJV passage naming the chief",
+        "label": "KJV family list under Hebron",
         "ref": "13.15.9"
       }
     ],
-    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
     "status": "Passage-based contextual draft · independent review pending",
-    "summary": "In 13.15.9, the KJV calls Eliel a chief. This is the role stated in this passage; its scope and any same-name people need further research."
+    "summary": "In 13.15.9, Eliel is listed among the sons of Hebron. This identifies the named family or descent group in this passage; the wording does not by itself prove Hebron was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00773": {
     "evidence": [
@@ -2825,6 +3166,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Eliezer is described as the son of Dodavah in this passage (14.20.37). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00779": {
+    "evidence": [
+      {
+        "label": "KJV family list under Harim",
+        "ref": "15.10.31"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.31, Eliezer is listed among the sons of Harim. This identifies the named family or descent group in this passage; the wording does not by itself prove Harim was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00787": {
     "evidence": [
@@ -2859,6 +3211,39 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Elijah is called a prophet in this passage (11.18.36). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00795": {
+    "evidence": [
+      {
+        "label": "KJV family list under Neariah",
+        "ref": "13.3.23"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.3.23, Elioenai is listed among the sons of Neariah. This identifies the named family or descent group in this passage; the wording does not by itself prove Neariah was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-00798": {
+    "evidence": [
+      {
+        "label": "KJV family list under Pashur",
+        "ref": "15.10.22"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.22, Elioenai is listed among the sons of Pashur. This identifies the named family or descent group in this passage; the wording does not by itself prove Pashur was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-00799": {
+    "evidence": [
+      {
+        "label": "KJV family list under Zattu",
+        "ref": "15.10.27"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.27, Elioenai is listed among the sons of Zattu. This identifies the named family or descent group in this passage; the wording does not by itself prove Zattu was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00801": {
     "evidence": [
       {
@@ -2892,6 +3277,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Eliphelet is described as the son of Ahasbai in this passage (10.23.34). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00808": {
+    "evidence": [
+      {
+        "label": "KJV family list under Hashum",
+        "ref": "15.10.33"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.33, Eliphelet is listed among the sons of Hashum. This identifies the named family or descent group in this passage; the wording does not by itself prove Hashum was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00810": {
     "evidence": [
       {
@@ -2902,6 +3298,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Elisha is described as the son of Shaphat in this passage (11.19.19). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00811": {
+    "evidence": [
+      {
+        "label": "KJV family list under Javan",
+        "ref": "1.10.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.10.4, Elishah is listed among the sons of Javan. This identifies the named family or descent group in this passage; the wording does not by itself prove Javan was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-00812": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.2.41"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.41, the KJV says Jekamiah begat Elishama. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
   },
   "step-00814": {
     "evidence": [
@@ -3057,6 +3475,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 1.36.2, the KJV calls Adah the daughter of Elon. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-00848": {
+    "evidence": [
+      {
+        "label": "KJV family list under Shemaiah",
+        "ref": "13.26.7"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.26.7, Elzabad is listed among the sons of Shemaiah. This identifies the named family or descent group in this passage; the wording does not by itself prove Shemaiah was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00850": {
     "evidence": [
       {
@@ -3067,6 +3496,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 4.1.15, the KJV calls Ahira the son of Enan. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-00859": {
+    "evidence": [
+      {
+        "label": "KJV family list under Midian",
+        "ref": "1.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.25.4, Ephah is listed among the sons of Midian. This identifies the named family or descent group in this passage; the wording does not by itself prove Midian was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00864": {
     "evidence": [
@@ -3112,6 +3552,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Er is called the father of Lecah in this passage (13.4.21). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00870": {
+    "evidence": [
+      {
+        "label": "KJV family list under Judah",
+        "ref": "1.46.12"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.46.12, Er is listed among the sons of Judah. This identifies the named family or descent group in this passage; the wording does not by itself prove Judah was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-00874": {
+    "evidence": [
+      {
+        "label": "KJV family list under Gad",
+        "ref": "1.46.16"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.46.16, Eri is listed among the sons of Gad. This identifies the named family or descent group in this passage; the wording does not by itself prove Gad was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00881": {
     "evidence": [
       {
@@ -3155,6 +3617,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 13.11.37, the KJV calls Naarai the son of Ezbai. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-00894": {
+    "evidence": [
+      {
+        "label": "KJV family list under Bela",
+        "ref": "13.7.7"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.7, Ezbon is listed among the sons of Bela. This identifies the named family or descent group in this passage; the wording does not by itself prove Bela was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00896": {
     "evidence": [
@@ -3299,6 +3772,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Geber is described as the son of Uri in this passage (11.4.19). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00937": {
+    "evidence": [
+      {
+        "label": "KJV family list under Jeduthun",
+        "ref": "13.25.3"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.3, Gedaliah is listed among the sons of Jeduthun. This identifies the named family or descent group in this passage; the wording does not by itself prove Jeduthun was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00938": {
     "evidence": [
       {
@@ -3409,6 +3893,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Gershom is called the son of Manasseh in this passage (7.18.30). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00953": {
+    "evidence": [
+      {
+        "label": "KJV family list under Phinehas",
+        "ref": "15.8.2"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.8.2, Gershom is listed among the sons of Phinehas. This identifies the named family or descent group in this passage; the wording does not by itself prove Phinehas was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-00958": {
     "evidence": [
       {
@@ -3419,6 +3914,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Geuel is described as the son of Machi in this passage (4.13.15). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00960": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Giddalti is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00963": {
     "evidence": [
@@ -3485,6 +3991,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 11.16.21, the KJV calls Tibni the son of Ginath. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-00978": {
+    "evidence": [
+      {
+        "label": "KJV family list under Japheth",
+        "ref": "1.10.2"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.10.2, Gomer is listed among the sons of Japheth. This identifies the named family or descent group in this passage; the wording does not by itself prove Japheth was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-00979": {
     "evidence": [
@@ -3706,6 +4223,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Hanan is described as the son of Zaccur in this passage (16.13.13). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01032": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Hanani is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01033": {
     "evidence": [
       {
@@ -3716,6 +4244,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 11.16.1, the KJV calls Jehu the son of Hanani. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-01034": {
+    "evidence": [
+      {
+        "label": "KJV family list under Immer",
+        "ref": "15.10.20"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.20, Hanani is listed among the sons of Immer. This identifies the named family or descent group in this passage; the wording does not by itself prove Immer was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-01037": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Hananiah is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01043": {
     "evidence": [
@@ -3760,6 +4310,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Hanniel is described as the son of Ephod in this passage (4.34.23). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01056": {
+    "evidence": [
+      {
+        "label": "KJV family list under Reuben",
+        "ref": "1.46.9"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.46.9, Hanoch is listed among the sons of Reuben. This identifies the named family or descent group in this passage; the wording does not by itself prove Reuben was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01057": {
     "evidence": [
@@ -3838,6 +4399,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 16.3.10, the KJV calls Jedaiah the son of Harumaph. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-01083": {
+    "evidence": [
+      {
+        "label": "KJV family list under Jeduthun",
+        "ref": "13.25.3"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.3, Hashabiah is listed among the sons of Jeduthun. This identifies the named family or descent group in this passage; the wording does not by itself prove Jeduthun was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01085": {
     "evidence": [
       {
@@ -3892,6 +4464,39 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Hasshub is called the son of Azrikam in this passage (13.9.14). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01108": {
+    "evidence": [
+      {
+        "label": "KJV family list under Othniel",
+        "ref": "13.4.13"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.4.13, Hathath is listed among the sons of Othniel. This identifies the named family or descent group in this passage; the wording does not by itself prove Othniel was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-01112": {
+    "evidence": [
+      {
+        "label": "KJV family list under Shemaiah",
+        "ref": "13.3.22"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.3.22, Hattush is listed among the sons of Shemaiah. This identifies the named family or descent group in this passage; the wording does not by itself prove Shemaiah was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-01113": {
+    "evidence": [
+      {
+        "label": "KJV family list under David",
+        "ref": "15.8.2"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.8.2, Hattush is listed among the sons of David. This identifies the named family or descent group in this passage; the wording does not by itself prove David was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01115": {
     "evidence": [
@@ -3948,6 +4553,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 13.7.32, the KJV says Heber begat Japhlet. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-01130": {
+    "evidence": [
+      {
+        "label": "KJV family list under Kohath",
+        "ref": "13.23.12"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.23.12, Hebron is listed among the sons of Kohath. This identifies the named family or descent group in this passage; the wording does not by itself prove Kohath was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01134": {
     "evidence": [
       {
@@ -3991,6 +4607,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Heman is described as the son of Joel in this passage (13.15.17). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01145": {
+    "evidence": [
+      {
+        "label": "KJV family list under Dishon",
+        "ref": "1.36.26"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.36.26, Hemdan is listed among the children of Dishon. This identifies the named family or descent group in this passage; the wording does not by itself prove Dishon was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01148": {
     "evidence": [
@@ -4157,6 +4784,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Horam is called king of Gezer in this passage (6.10.33). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01206": {
+    "evidence": [
+      {
+        "label": "KJV family list under Lotan",
+        "ref": "13.1.39"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.1.39, Hori is listed among the sons of Lotan. This identifies the named family or descent group in this passage; the wording does not by itself prove Lotan was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01207": {
     "evidence": [
       {
@@ -4211,6 +4849,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Hoshea is described as the son of Elah in this passage (12.17.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01219": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Hothir is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01222": {
     "evidence": [
@@ -4465,6 +5114,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ishbah is called the father of Eshtemoa in this passage (13.4.17). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01287": {
+    "evidence": [
+      {
+        "label": "KJV family list under Appaim",
+        "ref": "13.2.31"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.31, Ishi is listed among the sons of Appaim. This identifies the named family or descent group in this passage; the wording does not by itself prove Appaim was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01293": {
     "evidence": [
       {
@@ -4498,6 +5158,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ishmael is described as the son of Nethaniah in this passage (12.25.25). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01296": {
+    "evidence": [
+      {
+        "label": "KJV family list under Pashur",
+        "ref": "15.10.22"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.22, Ishmael is listed among the sons of Pashur. This identifies the named family or descent group in this passage; the wording does not by itself prove Pashur was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01297": {
     "evidence": [
       {
@@ -4519,6 +5190,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ishmaiah is described as the son of Obadiah in this passage (13.27.19). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01308": {
+    "evidence": [
+      {
+        "label": "KJV family list under Israel",
+        "ref": "13.2.1"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.1, Issachar is listed among the sons of Israel. This identifies the named family or descent group in this passage; the wording does not by itself prove Israel was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01314": {
     "evidence": [
@@ -4563,6 +5245,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Izhar is called the son of Kohath in this passage (4.16.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01327": {
+    "evidence": [
+      {
+        "label": "KJV family list under Uzzi",
+        "ref": "13.7.3"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.3, Izrahiah is listed among the sons of Uzzi. This identifies the named family or descent group in this passage; the wording does not by itself prove Uzzi was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01331": {
     "evidence": [
@@ -4685,6 +5378,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jael is called the wife of Heber in this passage (7.4.17). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01358": {
+    "evidence": [
+      {
+        "label": "KJV family list under Shelomoth",
+        "ref": "13.24.22"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.24.22, Jahath is listed among the sons of Shelomoth. This identifies the named family or descent group in this passage; the wording does not by itself prove Shelomoth was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01359": {
     "evidence": [
       {
@@ -4717,6 +5421,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jahdo is called the son of Buz in this passage (13.5.14). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01371": {
+    "evidence": [
+      {
+        "label": "KJV family list under Naphtali",
+        "ref": "1.46.24"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.46.24, Jahzeel is listed among the sons of Naphtali. This identifies the named family or descent group in this passage; the wording does not by itself prove Naphtali was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01373": {
     "evidence": [
@@ -4806,6 +5521,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Japhia is called king of Lachish in this passage (6.10.3). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01398": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.7.32"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.32, the KJV says Heber begat Japhlet. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
   "step-01403": {
     "evidence": [
       {
@@ -4827,6 +5553,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jashobeam is described as the son of Zabdiel in this passage (13.27.2). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01408": {
+    "evidence": [
+      {
+        "label": "KJV family list under Bani",
+        "ref": "15.10.29"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.29, Jashub is listed among the sons of Bani. This identifies the named family or descent group in this passage; the wording does not by itself prove Bani was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01414": {
     "evidence": [
@@ -4915,6 +5652,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ethan is described as the son of Kishi in this passage (13.6.44). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01433": {
+    "evidence": [
+      {
+        "label": "KJV family list under Shubael",
+        "ref": "13.24.20"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.24.20, Jehdeiah is listed among the sons of Shubael. This identifies the named family or descent group in this passage; the wording does not by itself prove Shubael was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01437": {
     "evidence": [
@@ -5202,6 +5950,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jehu is described as the son of Nimshi in this passage (11.19.16). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01485": {
+    "evidence": [
+      {
+        "label": "KJV family list under Shamer",
+        "ref": "13.7.34"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.34, Jehubbah is listed among the sons of Shamer. This identifies the named family or descent group in this passage; the wording does not by itself prove Shamer was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01486": {
     "evidence": [
       {
@@ -5246,6 +6005,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jeiel is called a scribe in this passage (14.26.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01496": {
+    "evidence": [
+      {
+        "label": "KJV family list under Nebo",
+        "ref": "15.10.43"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.43, Jeiel is listed among the sons of Nebo. This identifies the named family or descent group in this passage; the wording does not by itself prove Nebo was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01498": {
     "evidence": [
       {
@@ -5267,6 +6037,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jekuthiel is called the father of Zanoah in this passage (13.4.18). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01503": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "7.11.1"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 7.11.1, the KJV says Gilead begat Jephthah. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
+  "step-01504": {
+    "evidence": [
+      {
+        "label": "KJV family list under Jether",
+        "ref": "13.7.38"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.38, Jephunneh is listed among the sons of Jether. This identifies the named family or descent group in this passage; the wording does not by itself prove Jether was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01505": {
     "evidence": [
@@ -5301,6 +6093,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jered is called the father of Gedor in this passage (13.4.18). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01511": {
+    "evidence": [
+      {
+        "label": "KJV family list under Hashum",
+        "ref": "15.10.33"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.33, Jeremai is listed among the sons of Hashum. This identifies the named family or descent group in this passage; the wording does not by itself prove Hashum was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01516": {
     "evidence": [
       {
@@ -5322,6 +6125,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jeremiah is called the son of Habaziniah in this passage (24.35.3). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01525": {
+    "evidence": [
+      {
+        "label": "KJV family list under Hebron",
+        "ref": "13.23.19"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.23.19, Jeriah is listed among the sons of Hebron. This identifies the named family or descent group in this passage; the wording does not by itself prove Hebron was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01528": {
     "evidence": [
@@ -5510,6 +6324,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 8.4.22, the KJV says Jesse begat David. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-01574": {
+    "evidence": [
+      {
+        "label": "KJV family list under Zerah",
+        "ref": "13.9.6"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.9.6, Jeuel is listed among the sons of Zerah. This identifies the named family or descent group in this passage; the wording does not by itself prove Zerah was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-01578": {
+    "evidence": [
+      {
+        "label": "KJV family list under Bilhan",
+        "ref": "13.7.10"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.10, Jeush is listed among the sons of Bilhan. This identifies the named family or descent group in this passage; the wording does not by itself prove Bilhan was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01583": {
     "evidence": [
       {
@@ -5531,6 +6367,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jezebel is described as the daughter of Ethbaal in this passage (11.16.31). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01591": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.4.14"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.4.14, the KJV says Seraiah begat Joab. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
   },
   "step-01592": {
     "evidence": [
@@ -5678,13 +6525,13 @@
   "step-01622": {
     "evidence": [
       {
-        "label": "KJV passage naming the chief",
+        "label": "KJV family list under Gershom",
         "ref": "13.15.7"
       }
     ],
-    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
     "status": "Passage-based contextual draft · independent review pending",
-    "summary": "In 13.15.7, the KJV calls Joel a chief. This is the role stated in this passage; its scope and any same-name people need further research."
+    "summary": "In 13.15.7, Joel is listed among the sons of Gershom. This identifies the named family or descent group in this passage; the wording does not by itself prove Gershom was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01624": {
     "evidence": [
@@ -6016,6 +6863,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Joseph is described as the son of Israel in this passage (13.5.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01690": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "40.1.16"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 40.1.16, the KJV says Jacob begat Joseph. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
   "step-01693": {
     "evidence": [
       {
@@ -6037,6 +6895,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Joshah is described as the son of Amaziah in this passage (13.4.34). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01700": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Joshbekashah is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01703": {
     "evidence": [
@@ -6125,6 +6994,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 14.35.9, the KJV calls Jozabad a chief. This is the role stated in this passage; its scope and any same-name people need further research."
+  },
+  "step-01718": {
+    "evidence": [
+      {
+        "label": "KJV family list under Pashur",
+        "ref": "15.10.22"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.22, Jozabad is listed among the sons of Pashur. This identifies the named family or descent group in this passage; the wording does not by itself prove Pashur was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01720": {
     "evidence": [
@@ -6269,6 +7149,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Kemuel is described as the son of Shiphtan in this passage (4.34.24). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01758": {
+    "evidence": [
+      {
+        "label": "KJV family list under Eliphaz",
+        "ref": "13.1.36"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.1.36, Kenaz is listed among the sons of Eliphaz. This identifies the named family or descent group in this passage; the wording does not by itself prove Eliphaz was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01759": {
     "evidence": [
       {
@@ -6345,6 +7236,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Kolaiah is called the son of Maaseiah in this passage (16.11.7). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01775": {
+    "evidence": [
+      {
+        "label": "KJV family list under Hebron",
+        "ref": "13.2.43"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.43, Korah is listed among the sons of Hebron. This identifies the named family or descent group in this passage; the wording does not by itself prove Hebron was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01776": {
     "evidence": [
@@ -6445,6 +7347,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Levi is called the son of Israel in this passage (13.6.38). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01804": {
+    "evidence": [
+      {
+        "label": "KJV family list under Merari",
+        "ref": "13.6.29"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.6.29, Libni is listed among the sons of Merari. This identifies the named family or descent group in this passage; the wording does not by itself prove Merari was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-01805": {
+    "evidence": [
+      {
+        "label": "KJV family list under Gershon",
+        "ref": "2.6.17"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 2.6.17, Libni is listed among the sons of Gershon. This identifies the named family or descent group in this passage; the wording does not by itself prove Gershon was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01811": {
     "evidence": [
       {
@@ -6455,6 +7379,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Lot is described as the son of Haran in this passage (1.11.31). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01812": {
+    "evidence": [
+      {
+        "label": "KJV family list under Seir",
+        "ref": "13.1.38"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.1.38, Lotan is listed among the sons of Seir. This identifies the named family or descent group in this passage; the wording does not by itself prove Seir was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01819": {
     "evidence": [
@@ -6478,6 +7413,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Maacah is described as the daughter of Talmai in this passage (10.3.3). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01828": {
+    "evidence": [
+      {
+        "label": "KJV family list under Bani",
+        "ref": "15.10.34"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.34, Maadai is listed among the sons of Bani. This identifies the named family or descent group in this passage; the wording does not by itself prove Bani was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01832": {
     "evidence": [
       {
@@ -6499,6 +7445,39 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 14.34.8, the KJV calls Maaseiah a governor. This is the role stated in this passage; its scope and any same-name people need further research."
+  },
+  "step-01837": {
+    "evidence": [
+      {
+        "label": "KJV family list under Harim",
+        "ref": "15.10.21"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.21, Maaseiah is listed among the sons of Harim. This identifies the named family or descent group in this passage; the wording does not by itself prove Harim was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-01838": {
+    "evidence": [
+      {
+        "label": "KJV family list under Pashur",
+        "ref": "15.10.22"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.22, Maaseiah is listed among the sons of Pashur. This identifies the named family or descent group in this passage; the wording does not by itself prove Pashur was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-01839": {
+    "evidence": [
+      {
+        "label": "KJV family list under Pahath-moab",
+        "ref": "15.10.30"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.30, Maaseiah is listed among the sons of Pahath-moab. This identifies the named family or descent group in this passage; the wording does not by itself prove Pahath-moab was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01840": {
     "evidence": [
@@ -6676,6 +7655,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Malchijah is described as the son of Harim in this passage (16.3.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01902": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Mallothi is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-01904": {
+    "evidence": [
+      {
+        "label": "KJV family list under Bani",
+        "ref": "15.10.29"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.29, Malluch is listed among the sons of Bani. This identifies the named family or descent group in this passage; the wording does not by itself prove Bani was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01911": {
     "evidence": [
       {
@@ -6686,6 +7687,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Manasseh is described as the son of Hezekiah in this passage (24.15.4). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01913": {
+    "evidence": [
+      {
+        "label": "KJV family list under Hashum",
+        "ref": "15.10.33"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.33, Manasseh is listed among the sons of Hashum. This identifies the named family or descent group in this passage; the wording does not by itself prove Hashum was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01918": {
     "evidence": [
@@ -6753,6 +7765,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 24.38.1, the KJV calls Shephatiah the son of Mattan. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-01935": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Mattaniah is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01936": {
     "evidence": [
       {
@@ -6775,6 +7798,39 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 14.20.14, the KJV calls Mattaniah a levite. This is the role stated in this passage; its scope and any same-name people need further research."
   },
+  "step-01939": {
+    "evidence": [
+      {
+        "label": "KJV family list under Elam",
+        "ref": "15.10.26"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.26, Mattaniah is listed among the sons of Elam. This identifies the named family or descent group in this passage; the wording does not by itself prove Elam was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-01940": {
+    "evidence": [
+      {
+        "label": "KJV family list under Zattu",
+        "ref": "15.10.27"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.27, Mattaniah is listed among the sons of Zattu. This identifies the named family or descent group in this passage; the wording does not by itself prove Zattu was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-01941": {
+    "evidence": [
+      {
+        "label": "KJV family list under Pahath-moab",
+        "ref": "15.10.30"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.30, Mattaniah is listed among the sons of Pahath-moab. This identifies the named family or descent group in this passage; the wording does not by itself prove Pahath-moab was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01943": {
     "evidence": [
       {
@@ -6786,6 +7842,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Mattaniah is called the son of Micha in this passage (16.11.22). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01949": {
+    "evidence": [
+      {
+        "label": "KJV family list under Hashum",
+        "ref": "15.10.33"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.33, Mattenai is listed among the sons of Hashum. This identifies the named family or descent group in this passage; the wording does not by itself prove Hashum was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-01952": {
     "evidence": [
       {
@@ -6796,6 +7863,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 40.1.15, the KJV says Matthan begat Jacob. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-01959": {
+    "evidence": [
+      {
+        "label": "KJV family list under Nebo",
+        "ref": "15.10.43"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.43, Mattithiah is listed among the sons of Nebo. This identifies the named family or descent group in this passage; the wording does not by itself prove Nebo was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-01964": {
     "evidence": [
@@ -6929,6 +8007,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 14.28.12, the KJV calls Berechiah the son of Meshillemoth. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-02005": {
+    "evidence": [
+      {
+        "label": "KJV family list under Zerubbabel",
+        "ref": "13.3.19"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.3.19, Meshullam is listed among the sons of Zerubbabel. This identifies the named family or descent group in this passage; the wording does not by itself prove Zerubbabel was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02009": {
     "evidence": [
       {
@@ -6961,6 +8050,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 12.22.3, the KJV calls Meshullam a scribe. This is the role stated in this passage; its scope and any same-name people need further research."
+  },
+  "step-02014": {
+    "evidence": [
+      {
+        "label": "KJV family list under Bani",
+        "ref": "15.10.29"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.29, Meshullam is listed among the sons of Bani. This identifies the named family or descent group in this passage; the wording does not by itself prove Bani was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02015": {
     "evidence": [
@@ -7083,6 +8183,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Michael is called the son of Baaseiah in this passage (13.6.40). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02054": {
+    "evidence": [
+      {
+        "label": "KJV family list under Izrahiah",
+        "ref": "13.7.3"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.3, Michael is listed among the sons of Izrahiah. This identifies the named family or descent group in this passage; the wording does not by itself prove Izrahiah was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02058": {
     "evidence": [
       {
@@ -7149,6 +8260,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 2.15.20, the KJV calls Miriam a prophetess. This is the role stated in this passage; its scope and any same-name people need further research."
   },
+  "step-02078": {
+    "evidence": [
+      {
+        "label": "KJV family list under Uzziel",
+        "ref": "2.6.22"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 2.6.22, Mishael is listed among the sons of Uzziel. This identifies the named family or descent group in this passage; the wording does not by itself prove Uzziel was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02093": {
     "evidence": [
       {
@@ -7204,6 +8326,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Naarai is described as the son of Ezbai in this passage (13.11.37). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02113": {
+    "evidence": [
+      {
+        "label": "KJV family list under Shammai",
+        "ref": "13.2.28"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.28, Nadab is listed among the sons of Shammai. This identifies the named family or descent group in this passage; the wording does not by itself prove Shammai was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02115": {
     "evidence": [
       {
@@ -7214,6 +8347,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Nadab is described as the son of Jeroboam in this passage (11.15.25). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02116": {
+    "evidence": [
+      {
+        "label": "KJV family list under Aaron",
+        "ref": "4.3.2"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 4.3.2, Nadab is listed among the sons of Aaron. This identifies the named family or descent group in this passage; the wording does not by itself prove Aaron was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02122": {
     "evidence": [
@@ -7247,6 +8391,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 10.17.27, the KJV calls Shobi the son of Nahash. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-02126": {
+    "evidence": [
+      {
+        "label": "KJV family list under Reuel",
+        "ref": "1.36.13"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.36.13, Nahath is listed among the sons of Reuel. This identifies the named family or descent group in this passage; the wording does not by itself prove Reuel was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02127": {
     "evidence": [
@@ -7358,6 +8513,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Nehushta is called the daughter of Elnathan in this passage (12.24.8). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02164": {
+    "evidence": [
+      {
+        "label": "KJV family list under Eliab",
+        "ref": "4.26.9"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 4.26.9, Nemuel is listed among the sons of Eliab. This identifies the named family or descent group in this passage; the wording does not by itself prove Eliab was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02169": {
     "evidence": [
       {
@@ -7401,6 +8567,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Nethaniah is called the son of Shelemiah in this passage (24.36.14). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02194": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "1.10.8"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.10.8, the KJV says Cush begat Nimrod. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
   },
   "step-02195": {
     "evidence": [
@@ -7556,6 +8733,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "On is called the son of Peleth in this passage (4.16.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02247": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.4.14"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.4.14, the KJV says Meonothai begat Ophrah. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
+  "step-02253": {
+    "evidence": [
+      {
+        "label": "KJV family list under Shemaiah",
+        "ref": "13.26.7"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.26.7, Othni is listed among the sons of Shemaiah. This identifies the named family or descent group in this passage; the wording does not by itself prove Shemaiah was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02254": {
     "evidence": [
       {
@@ -7643,6 +8842,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 11.4.17, the KJV calls Jehoshaphat the son of Paruah. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-02278": {
+    "evidence": [
+      {
+        "label": "KJV family list under Japhlet",
+        "ref": "13.7.33"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.33, Pasach is listed among the sons of Japhlet. This identifies the named family or descent group in this passage; the wording does not by itself prove Japhlet was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02290": {
     "evidence": [
@@ -7732,6 +8942,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Pelaliah is called the son of Amzi in this passage (16.11.12). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02304": {
+    "evidence": [
+      {
+        "label": "KJV family list under Hananiah",
+        "ref": "13.3.21"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.3.21, Pelatiah is listed among the sons of Hananiah. This identifies the named family or descent group in this passage; the wording does not by itself prove Hananiah was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02306": {
     "evidence": [
       {
@@ -7742,6 +8963,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Pelatiah is described as the son of Benaiah in this passage (26.11.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02311": {
+    "evidence": [
+      {
+        "label": "KJV family list under Jonathan",
+        "ref": "13.2.33"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.33, Peleth is listed among the sons of Jonathan. This identifies the named family or descent group in this passage; the wording does not by itself prove Jonathan was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02316": {
     "evidence": [
@@ -7897,6 +9129,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Puah is called the son of Dodo in this passage (7.10.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02374": {
+    "evidence": [
+      {
+        "label": "KJV family list under Ham",
+        "ref": "13.1.8"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.1.8, Put is listed among the sons of Ham. This identifies the named family or descent group in this passage; the wording does not by itself prove Ham was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02386": {
     "evidence": [
       {
@@ -7907,6 +9150,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Rachel is described as the daughter of Laban in this passage (1.29.10). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02389": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.2.44"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.44, the KJV says Shema begat Raham. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
   },
   "step-02393": {
     "evidence": [
@@ -7919,6 +9173,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 8.4.19, the KJV says Ram begat Amminadab. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-02395": {
+    "evidence": [
+      {
+        "label": "KJV family list under Parosh",
+        "ref": "15.10.25"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.25, Ramiah is listed among the sons of Parosh. This identifies the named family or descent group in this passage; the wording does not by itself prove Parosh was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02398": {
     "evidence": [
       {
@@ -7930,6 +9195,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 4.13.9, the KJV calls Palti the son of Raphu. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-02402": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "1.22.23"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.22.23, the KJV says Bethuel begat Rebekah. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
   "step-02403": {
     "evidence": [
       {
@@ -7940,6 +9216,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 12.10.23, the KJV calls Jehonadab the son of Rechab. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-02407": {
+    "evidence": [
+      {
+        "label": "KJV family list under Jahdai",
+        "ref": "13.2.47"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.47, Regem is listed among the sons of Jahdai. This identifies the named family or descent group in this passage; the wording does not by itself prove Jahdai was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02409": {
     "evidence": [
@@ -8139,6 +9426,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Saul is described as the son of Kish in this passage (9.10.21). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02476": {
+    "evidence": [
+      {
+        "label": "KJV family list under Cush",
+        "ref": "1.10.7"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.10.7, Seba is listed among the sons of Cush. This identifies the named family or descent group in this passage; the wording does not by itself prove Cush was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02478": {
     "evidence": [
       {
@@ -8149,6 +9447,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 13.2.22, the KJV says Segub begat Jair. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-02481": {
+    "evidence": [
+      {
+        "label": "KJV family list under Nadab",
+        "ref": "13.2.30"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.30, Seled is listed among the sons of Nadab. This identifies the named family or descent group in this passage; the wording does not by itself prove Nadab was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02484": {
     "evidence": [
@@ -8226,6 +9535,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Seraiah is described as the son of Neriah in this passage (24.51.59). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02495": {
+    "evidence": [
+      {
+        "label": "KJV family list under Zebulun",
+        "ref": "1.46.14"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.46.14, Sered is listed among the sons of Zebulun. This identifies the named family or descent group in this passage; the wording does not by itself prove Zebulun was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02499": {
     "evidence": [
@@ -8359,6 +9679,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shamgar is described as the son of Anath in this passage (7.3.31). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02526": {
+    "evidence": [
+      {
+        "label": "KJV family list under Michah",
+        "ref": "13.24.24"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.24.24, Shamir is listed among the sons of Michah. This identifies the named family or descent group in this passage; the wording does not by itself prove Michah was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02528": {
     "evidence": [
       {
@@ -8369,6 +9700,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shammah is described as the son of Agee in this passage (10.23.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02531": {
+    "evidence": [
+      {
+        "label": "KJV family list under Reuel",
+        "ref": "1.36.13"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.36.13, Shammah is listed among the sons of Reuel. This identifies the named family or descent group in this passage; the wording does not by itself prove Reuel was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-02533": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.2.44"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.44, the KJV says Rekem begat Shammai. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
   },
   "step-02537": {
     "evidence": [
@@ -8480,6 +9833,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Sheba is described as the son of Bichri in this passage (10.20.6). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02565": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "1.25.3"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.25.3, the KJV says Jokshan begat Sheba. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
   "step-02571": {
     "evidence": [
       {
@@ -8490,6 +9854,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shebna is called a scribe in this passage (12.19.2). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02573": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Shebuel is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02582": {
     "evidence": [
@@ -8615,13 +9990,13 @@
   "step-02600": {
     "evidence": [
       {
-        "label": "KJV passage naming the chief",
+        "label": "KJV family list under Izhar",
         "ref": "13.23.18"
       }
     ],
-    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
     "status": "Passage-based contextual draft · independent review pending",
-    "summary": "In 13.23.18, the KJV calls Shelomith a chief. This is the role stated in this passage; its scope and any same-name people need further research."
+    "summary": "In 13.23.18, Shelomith is listed among the sons of Izhar. This identifies the named family or descent group in this passage; the wording does not by itself prove Izhar was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02604": {
     "evidence": [
@@ -8644,6 +10019,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shelumiel is described as the son of Zurishaddai in this passage (4.1.6). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02608": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "1.5.32"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.5.32, the KJV says Noah begat Shem. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
   },
   "step-02609": {
     "evidence": [
@@ -8670,13 +10056,13 @@
   "step-02614": {
     "evidence": [
       {
-        "label": "KJV passage naming the chief",
+        "label": "KJV family list under Elizaphan",
         "ref": "13.15.8"
       }
     ],
-    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
     "status": "Passage-based contextual draft · independent review pending",
-    "summary": "In 13.15.8, the KJV calls Shemaiah a chief. This is the role stated in this passage; its scope and any same-name people need further research."
+    "summary": "In 13.15.8, Shemaiah is listed among the sons of Elizaphan. This identifies the named family or descent group in this passage; the wording does not by itself prove Elizaphan was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02615": {
     "evidence": [
@@ -8688,6 +10074,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shemaiah is described as the son of Nethaneel in this passage (13.24.6). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02617": {
+    "evidence": [
+      {
+        "label": "KJV family list under Shechaniah",
+        "ref": "13.3.22"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.3.22, Shemaiah is listed among the sons of Shechaniah. This identifies the named family or descent group in this passage; the wording does not by itself prove Shechaniah was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-02619": {
+    "evidence": [
+      {
+        "label": "KJV family list under Joel",
+        "ref": "13.5.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.5.4, Shemaiah is listed among the sons of Joel. This identifies the named family or descent group in this passage; the wording does not by itself prove Joel was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02620": {
     "evidence": [
@@ -8721,6 +10129,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shemaiah is called a prophet in this passage (14.12.15). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02624": {
+    "evidence": [
+      {
+        "label": "KJV family list under Jeduthun",
+        "ref": "14.29.14"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 14.29.14, Shemaiah is listed among the sons of Jeduthun. This identifies the named family or descent group in this passage; the wording does not by itself prove Jeduthun was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-02628": {
+    "evidence": [
+      {
+        "label": "KJV family list under Harim",
+        "ref": "15.10.31"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.31, Shemaiah is listed among the sons of Harim. This identifies the named family or descent group in this passage; the wording does not by itself prove Harim was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02633": {
     "evidence": [
@@ -8832,6 +10262,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shephatiah is called the son of Mahalaleel in this passage (16.11.4). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02668": {
+    "evidence": [
+      {
+        "label": "KJV family list under Ishi",
+        "ref": "13.2.31"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.31, Sheshan is listed among the sons of Ishi. This identifies the named family or descent group in this passage; the wording does not by itself prove Ishi was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02671": {
     "evidence": [
       {
@@ -8853,6 +10294,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 11.22.42, the KJV calls Azubah the daughter of Shilhi. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-02679": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "13.9.38"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.9.38, the KJV says Mikloth begat Shimeam. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
   },
   "step-02680": {
     "evidence": [
@@ -8909,6 +10361,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shimei is called the son of Kish in this passage (17.2.5). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02698": {
+    "evidence": [
+      {
+        "label": "KJV family list under Harim",
+        "ref": "15.10.31"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.31, Shimeon is listed among the sons of Harim. This identifies the named family or descent group in this passage; the wording does not by itself prove Harim was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02701": {
     "evidence": [
       {
@@ -8930,6 +10393,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shimri is called the son of Shemaiah in this passage (13.4.37). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02704": {
+    "evidence": [
+      {
+        "label": "KJV family list under Elizaphan",
+        "ref": "14.29.13"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 14.29.13, Shimri is listed among the sons of Elizaphan. This identifies the named family or descent group in this passage; the wording does not by itself prove Elizaphan was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02706": {
     "evidence": [
@@ -9041,6 +10515,39 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 12.12.21, the KJV calls Jehozabad the son of Shomer. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-02735": {
+    "evidence": [
+      {
+        "label": "KJV family list under Gad",
+        "ref": "1.46.16"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.46.16, Shuni is listed among the sons of Gad. This identifies the named family or descent group in this passage; the wording does not by itself prove Gad was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-02739": {
+    "evidence": [
+      {
+        "label": "KJV family list under Ephraim",
+        "ref": "13.7.20"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.20, Shuthelah is listed among the sons of Ephraim. This identifies the named family or descent group in this passage; the wording does not by itself prove Ephraim was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-02742": {
+    "evidence": [
+      {
+        "label": "KJV genealogy; both names separately linked",
+        "ref": "1.10.15"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.10.15, the KJV says Canaan begat Sidon. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity."
+  },
   "step-02743": {
     "evidence": [
       {
@@ -9062,6 +10569,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 44.15.22, the KJV calls Silas a chief. This is the role stated in this passage; its scope and any same-name people need further research."
+  },
+  "step-02746": {
+    "evidence": [
+      {
+        "label": "KJV family list under Israel",
+        "ref": "13.2.1"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.1, Simeon is listed among the sons of Israel. This identifies the named family or descent group in this passage; the wording does not by itself prove Israel was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02751": {
     "evidence": [
@@ -9117,6 +10635,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 44.18.17, the KJV calls Sosthenes a chief. This is the role stated in this passage; its scope and any same-name people need further research."
+  },
+  "step-02772": {
+    "evidence": [
+      {
+        "label": "KJV family list under Zophah",
+        "ref": "13.7.36"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.36, Suah is listed among the sons of Zophah. This identifies the named family or descent group in this passage; the wording does not by itself prove Zophah was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02775": {
     "evidence": [
@@ -9184,6 +10713,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Taphath is described as the daughter of Solomon in this passage (11.4.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02811": {
+    "evidence": [
+      {
+        "label": "KJV family list under Eliphaz",
+        "ref": "13.1.36"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.1.36, Teman is listed among the sons of Eliphaz. This identifies the named family or descent group in this passage; the wording does not by itself prove Eliphaz was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02813": {
     "evidence": [
       {
@@ -9239,6 +10779,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Tirhakah is called king of Ethiopia in this passage (12.19.9). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02834": {
+    "evidence": [
+      {
+        "label": "KJV family list under Jehaleleel",
+        "ref": "13.4.16"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.4.16, Tiria is listed among the sons of Jehaleleel. This identifies the named family or descent group in this passage; the wording does not by itself prove Jehaleleel was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02840": {
     "evidence": [
       {
@@ -9271,6 +10822,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Toi is called king of Hamath in this passage (10.8.9). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02846": {
+    "evidence": [
+      {
+        "label": "KJV family list under Issachar",
+        "ref": "1.46.13"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.46.13, Tola is listed among the sons of Issachar. This identifies the named family or descent group in this passage; the wording does not by itself prove Issachar was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02847": {
     "evidence": [
@@ -9341,13 +10903,13 @@
   "step-02871": {
     "evidence": [
       {
-        "label": "KJV passage naming the chief",
+        "label": "KJV family list under Kohath",
         "ref": "13.15.5"
       }
     ],
-    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.",
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
     "status": "Passage-based contextual draft · independent review pending",
-    "summary": "In 13.15.5, the KJV calls Uriel a chief. This is the role stated in this passage; its scope and any same-name people need further research."
+    "summary": "In 13.15.5, Uriel is listed among the sons of Kohath. This identifies the named family or descent group in this passage; the wording does not by itself prove Kohath was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02874": {
     "evidence": [
@@ -9359,6 +10921,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Uthai is described as the son of Ammihud in this passage (13.9.4). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02876": {
+    "evidence": [
+      {
+        "label": "KJV family list under Aram",
+        "ref": "1.10.23"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 1.10.23, Uz is listed among the children of Aram. This identifies the named family or descent group in this passage; the wording does not by itself prove Aram was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-02878": {
+    "evidence": [
+      {
+        "label": "KJV family list under Dishan",
+        "ref": "13.1.42"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.1.42, Uz is listed among the sons of Dishan. This identifies the named family or descent group in this passage; the wording does not by itself prove Dishan was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02879": {
     "evidence": [
@@ -9381,6 +10965,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Uzzi is called the son of Bukki in this passage (15.7.4). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02886": {
+    "evidence": [
+      {
+        "label": "KJV family list under Tola",
+        "ref": "13.7.2"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.7.2, Uzzi is listed among the sons of Tola. This identifies the named family or descent group in this passage; the wording does not by itself prove Tola was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02888": {
     "evidence": [
@@ -9425,6 +11020,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Uzziah is called the son of Zechariah in this passage (16.11.4). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02898": {
+    "evidence": [
+      {
+        "label": "KJV family list under Heman",
+        "ref": "13.25.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.25.4, Uzziel is listed among the sons of Heman. This identifies the named family or descent group in this passage; the wording does not by itself prove Heman was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02902": {
     "evidence": [
@@ -9492,6 +11098,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 13.2.37, the KJV says Zabad begat Ephlal. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-02913": {
+    "evidence": [
+      {
+        "label": "KJV family list under Hashum",
+        "ref": "15.10.33"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.33, Zabad is listed among the sons of Hashum. This identifies the named family or descent group in this passage; the wording does not by itself prove Hashum was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-02914": {
+    "evidence": [
+      {
+        "label": "KJV family list under Nebo",
+        "ref": "15.10.43"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.43, Zabad is listed among the sons of Nebo. This identifies the named family or descent group in this passage; the wording does not by itself prove Nebo was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02916": {
     "evidence": [
       {
@@ -9502,6 +11130,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 16.3.20, the KJV calls Baruch the son of Zabbai. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-02919": {
+    "evidence": [
+      {
+        "label": "KJV family list under Zerah",
+        "ref": "13.2.6"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.2.6, Zimri is listed among the sons of Zerah. This identifies the named family or descent group in this passage; the wording does not by itself prove Zerah was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02920": {
     "evidence": [
@@ -9657,6 +11296,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 40.10.2, the KJV calls James the son of Zebedee. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
   },
+  "step-02960": {
+    "evidence": [
+      {
+        "label": "KJV family list under Nebo",
+        "ref": "15.10.43"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.43, Zebina is listed among the sons of Nebo. This identifies the named family or descent group in this passage; the wording does not by itself prove Nebo was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-02963": {
+    "evidence": [
+      {
+        "label": "KJV family list under Isshiah",
+        "ref": "13.24.25"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.24.25, Zechariah is listed among the sons of Isshiah. This identifies the named family or descent group in this passage; the wording does not by itself prove Isshiah was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02965": {
     "evidence": [
       {
@@ -9701,6 +11362,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Zechariah is described as the son of Jehoiada in this passage (14.24.20). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02973": {
+    "evidence": [
+      {
+        "label": "KJV family list under Asaph",
+        "ref": "14.29.13"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 14.29.13, Zechariah is listed among the sons of Asaph. This identifies the named family or descent group in this passage; the wording does not by itself prove Asaph was an immediate parent. Same-name people and wider history need separate research."
+  },
+  "step-02978": {
+    "evidence": [
+      {
+        "label": "KJV family list under Elam",
+        "ref": "15.10.26"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.10.26, Zechariah is listed among the sons of Elam. This identifies the named family or descent group in this passage; the wording does not by itself prove Elam was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-02979": {
     "evidence": [
       {
@@ -9722,6 +11405,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Zechariah is described as the son of Bebai in this passage (15.8.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02982": {
+    "evidence": [
+      {
+        "label": "KJV family list under Pharosh",
+        "ref": "15.8.3"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 15.8.3, Zechariah is listed among the sons of Pharosh. This identifies the named family or descent group in this passage; the wording does not by itself prove Pharosh was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-02983": {
     "evidence": [
@@ -9877,6 +11571,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Zerah is called the son of Adaiah in this passage (13.6.41). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-03011": {
+    "evidence": [
+      {
+        "label": "KJV family list under Reuel",
+        "ref": "13.1.37"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.1.37, Zerah is listed among the sons of Reuel. This identifies the named family or descent group in this passage; the wording does not by itself prove Reuel was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-03012": {
     "evidence": [
       {
@@ -9931,6 +11636,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "In 9.26.6, the KJV calls Abishai the son of Zeruiah. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research."
+  },
+  "step-03025": {
+    "evidence": [
+      {
+        "label": "KJV family list under Jehieli",
+        "ref": "13.26.22"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.26.22, Zetham is listed among the sons of Jehieli. This identifies the named family or descent group in this passage; the wording does not by itself prove Jehieli was an immediate parent. Same-name people and wider history need separate research."
   },
   "step-03029": {
     "evidence": [
@@ -10053,6 +11769,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Zimri is called the son of Salu in this passage (4.25.14). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-03057": {
+    "evidence": [
+      {
+        "label": "KJV family list under Jehaleleel",
+        "ref": "13.4.16"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.",
+    "status": "Passage-based contextual draft · independent review pending",
+    "summary": "In 13.4.16, Ziph is listed among the sons of Jehaleleel. This identifies the named family or descent group in this passage; the wording does not by itself prove Jehaleleel was an immediate parent. Same-name people and wider history need separate research."
+  },
   "step-03060": {
     "evidence": [
       {
@@ -10141,6 +11868,17 @@
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Achshaph is a place named in the KJV. In 6.11.1, the passage says “And it came to pass, when Jabin king of Hazor had heard those things, that he sent to Jobab king of Madon, and to the king of Shimron, and to the king of Achshaph.” The atlas’s proposed map location is Tel Regev. Alternative proposed sites are recorded in the atlas."
   },
+  "step-03148": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: city",
+        "ref": "6.3.16"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 6.3.16, the KJV names Adam as a city. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
+  },
   "step-03154": {
     "evidence": [
       {
@@ -10217,6 +11955,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aee7248. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Alexandria is a place named in the KJV. In 44.27.6, the passage says “And there the centurion found a ship of Alexandria sailing into Italy.” The atlas’s proposed map location is Alexandria. The atlas lists one proposed point; the biblical passage does not prove the modern site."
+  },
+  "step-03181": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: hill",
+        "ref": "10.2.24"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 10.2.24, the KJV names Ammah as a hill. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-03182": {
     "evidence": [
@@ -10305,6 +12054,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abc358b. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Arad is a place named in the KJV. In 4.21.1, the passage says “And when king Arad the Canaanite, which dwelt in the south, heard tell that Israel came by the way of the spies.” The atlas’s proposed map location is Tel Arad. Alternative proposed sites are recorded in the atlas."
+  },
+  "step-03207": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: region",
+        "ref": "5.3.4"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 5.3.4, the KJV names Argob as a region. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-03208": {
     "evidence": [
@@ -10470,6 +12230,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a62fe31. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Berea is a place named in the KJV. In 44.17.10, the passage says “And the brethren immediately sent away Paul and Silas by night unto Berea.” The atlas’s proposed map location is Veria. The atlas lists one proposed point; the biblical passage does not prove the modern site."
+  },
+  "step-03276": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: brook",
+        "ref": "9.30.9"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 9.30.9, the KJV names Besor as a brook. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-03281": {
     "evidence": [
@@ -10702,6 +12473,17 @@
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Chephirah is a place named in the KJV. In 6.9.17, the passage says “And the children of Israel journeyed, and came unto their cities on the third day. Now their cities were Gibeon, and Chephirah, and Beeroth, and Kirjath-jearim.” The atlas’s proposed map location is Khirbet el Kefireh. The atlas lists one proposed point; the biblical passage does not prove the modern site."
   },
+  "step-03369": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: brook",
+        "ref": "11.17.3"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 11.17.3, the KJV names Cherith as a brook. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
+  },
   "step-03375": {
     "evidence": [
       {
@@ -10812,6 +12594,17 @@
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Dor is a place named in the KJV. In 6.12.23, the passage says “The king of Dor in the coast of Dor, one.” The atlas’s proposed map location is Tel Dor. The atlas lists one proposed point; the biblical passage does not prove the modern site."
   },
+  "step-03419": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: plain",
+        "ref": "27.3.1"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 27.3.1, the KJV names Dura as a plain. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
+  },
   "step-03430": {
     "evidence": [
       {
@@ -10855,6 +12648,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a3fc47a. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Ekron is a place named in the KJV. In 6.13.3, the passage says “From Sihor, which is before Egypt, even unto the borders of Ekron northward, which is counted to the Canaanite.” The atlas’s proposed map location is Tel Miqne. The atlas lists one proposed point; the biblical passage does not prove the modern site."
+  },
+  "step-03438": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: province",
+        "ref": "27.8.2"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 27.8.2, the KJV names Elam as a province. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-03439": {
     "evidence": [
@@ -10933,6 +12737,17 @@
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "In 6.15.9, the KJV names Ephron as a mount. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
+  "step-03472": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: well",
+        "ref": "1.26.20"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 1.26.20, the KJV names Esek as a well. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
+  },
   "step-03475": {
     "evidence": [
       {
@@ -10987,6 +12802,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a8e53d5. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Ezion-geber is a place named in the KJV. In 11.9.26, the passage says “And king Solomon made a navy of ships in Ezion-geber, which is beside Eloth, on the shore of the Red sea, in the land of Edom.” The atlas’s proposed map location is Jezirat Faraun. Alternative proposed sites are recorded in the atlas."
+  },
+  "step-03493": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: hill",
+        "ref": "6.24.30"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 6.24.30, the KJV names Gaash as a hill. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-03496": {
     "evidence": [
@@ -11240,6 +13066,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6d9af3. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Haran is a place named in the KJV. In 1.11.32, the passage says “and Terah died in Haran.” The atlas’s proposed map location is Harran. The atlas lists one proposed point; the biblical passage does not prove the modern site."
+  },
+  "step-03574": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: well",
+        "ref": "7.7.1"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 7.7.1, the KJV names Harod as a well. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-03578": {
     "evidence": [
@@ -11497,13 +13334,13 @@
   "step-03685": {
     "evidence": [
       {
-        "label": "KJV geographic wording: land",
-        "ref": "19.42.6"
+        "label": "KJV geographic wording: plain",
+        "ref": "1.13.10"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
     "status": "Passage-based place draft · location and independent review pending",
-    "summary": "In 19.42.6, the KJV names Jordan as a land. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
+    "summary": "In 1.13.10, the KJV names Jordan as a plain. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-03687": {
     "evidence": [
@@ -11604,6 +13441,17 @@
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Kibroth-hattaavah is a place named in the KJV. In 4.11.34, the passage says “And he called the name of that place Kibroth-hattaavah.” The atlas’s proposed map location is Erweis el Ebeirig. Alternative proposed sites are recorded in the atlas."
   },
+  "step-03708": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: brook",
+        "ref": "10.15.23"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 10.15.23, the KJV names Kidron as a brook. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
+  },
   "step-03713": {
     "evidence": [
       {
@@ -11659,6 +13507,17 @@
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Laodicea is a place named in the KJV. In 51.2.1, the passage says “For I would that ye knew what great conflict I have for you, and for them at Laodicea, and for as many as have not seen my face in the flesh.” The atlas’s proposed map location is Laodicea on the Lycus. The atlas lists one proposed point; the biblical passage does not prove the modern site."
   },
+  "step-03729": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: city",
+        "ref": "44.27.8"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 44.27.8, the KJV names Lasea as a city. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
+  },
   "step-03737": {
     "evidence": [
       {
@@ -11691,6 +13550,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a2c5cc7. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Lod is a place named in the KJV. In 13.8.12, the passage says “Eber, and Misham, and Shamed, who built Ono, and Lod, with the towns thereof.” The atlas’s proposed map location is Lod. The atlas lists one proposed point; the biblical passage does not prove the modern site."
+  },
+  "step-03746": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: city",
+        "ref": "44.27.5"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 44.27.5, the KJV names Lycia as a city. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-03747": {
     "evidence": [
@@ -11856,6 +13726,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a03a5d0. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Moladah is a place named in the KJV. In 6.15.26, the passage says “Amam, and Shema, and Moladah.” The atlas’s proposed map location is Khirbet el Waten. Alternative proposed sites are recorded in the atlas."
+  },
+  "step-03817": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: plain",
+        "ref": "1.12.6"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 1.12.6, the KJV names Moreh as a plain. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
+  },
+  "step-03818": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: hill",
+        "ref": "7.7.1"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 7.7.1, the KJV names Moreh as a hill. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-03819": {
     "evidence": [
@@ -12275,6 +14167,17 @@
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "In 2.16.1, the KJV names Sin as a wilderness. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
+  "step-04010": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: well",
+        "ref": "10.3.26"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 10.3.26, the KJV names Sirah as a well. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
+  },
   "step-04012": {
     "evidence": [
       {
@@ -12329,6 +14232,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a8a6a5b. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Syene is a place named in the KJV. In 26.29.10, the passage says “Behold, therefore I am against thee, and against thy rivers, and I will make the land of Egypt utterly waste and desolate, from the tower of Syene even unto the border of Ethiopia.” The atlas’s proposed map location is Aswan. The atlas lists one proposed point; the biblical passage does not prove the modern site."
+  },
+  "step-04035": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: plain",
+        "ref": "9.10.3"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 9.10.3, the KJV names Tabor as a plain. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-04039": {
     "evidence": [
@@ -12473,6 +14387,17 @@
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Tob is a place named in the KJV. In 7.11.3, the passage says “Then Jephthah fled from his brethren, and dwelt in the land of Tob.” The atlas’s proposed map location is Et Tayibeh. Alternative proposed sites are recorded in the atlas."
   },
+  "step-04079": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: region",
+        "ref": "42.3.1"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 42.3.1, the KJV names Trachonitis as a region. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
+  },
   "step-04081": {
     "evidence": [
       {
@@ -12549,6 +14474,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abfbfb9. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending",
     "summary": "Zeboiim is a place named in the KJV. In 1.14.2, the passage says “That these made war with Bera king of Sodom, and with Birsha king of Gomorrah, Shinab king of Admah, and Shemeber king of Zeboiim, and the king of Bela, which is Zoar.” The atlas’s proposed map location is south of the Lisan. Alternative proposed sites are recorded in the atlas."
+  },
+  "step-04120": {
+    "evidence": [
+      {
+        "label": "KJV geographic wording: brook",
+        "ref": "5.2.14"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.",
+    "status": "Passage-based place draft · location and independent review pending",
+    "summary": "In 5.2.14, the KJV names Zered as a brook. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research."
   },
   "step-04124": {
     "evidence": [

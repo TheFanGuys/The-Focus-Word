@@ -282,3 +282,7 @@ The remaining reference-phase acceptance target is useful passage-specific in-ap
 ## Reference role pass — November 26, 2026
 
 PR #46 added 53 passage-bound literal person-role drafts across the whole remaining identity index and regenerated the ledger. Current measured coverage is 1,165 directly explained of 3,483 distinct identities, 2,318 indexed only, 18 full cited drafts included in the explained total, zero independently reviewed. All 84 glossary headwords still need sense-by-passage review. These short drafts are not biographies, place identifications, or independently reviewed articles. Continue source-checked person/place research and term sense linking across the full corpus. PR #5's introductions and entries remain separate. See REFERENCE-COVERAGE-HANDOFF.md for method, checks and device/deployment gaps.
+
+## Reference family and source-candidate pass — November 26, 2026
+
+The next whole-index pass adds 176 direct passage cards across family lists, explicit genealogy, and geographic forms. Regenerated coverage: 1,341/3,483 directly explained, 2,142 indexed only, zero independently reviewed; 84 glossary headwords still need sense-by-passage review. The 787 exact-cited Smith overlaps are candidate research relationships only, including 526 indexed-only identities. Continue source-specific writing and identity disambiguation; never count historic source overlap as an explanation. See REFERENCE-COVERAGE-HANDOFF.md for checks and live/device test status.
