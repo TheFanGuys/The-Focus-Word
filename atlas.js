@@ -28,7 +28,7 @@ function offlineOverview(){
  if(selected){const [x,y]=project(selected),t=document.createElementNS(ns,'text');t.setAttribute('x',Math.min(650,x+12));t.setAttribute('y',Math.max(30,y-10));t.setAttribute('fill','#592f1c');t.setAttribute('font-size','18');t.setAttribute('font-weight','bold');t.textContent=selected.display||selected.name;svg.append(t)}
  fallback.replaceChildren(svg);const caption=document.createElement('p');caption.textContent='Offline schematic overview · dots show proposed coordinates, not ancient roads, borders, or terrain. Use “Find a place” to open a place card with its local evidence.';fallback.append(caption);if(navigator.onLine){const a=document.createElement('a');a.href='https://cawm.lib.uiowa.edu/';a.target='_blank';a.rel='noopener noreferrer';a.textContent='Open CAWM ancient map source ↗';fallback.append(a)}
 }
-function displayOffline(){offlineOverview();fallback.hidden=false;$('terrain-map').hidden=true;$('reset-map').hidden=true;$('tilt-map').hidden=true;$('map-layer').hidden=true;$('ancient-map').hidden=true;$('open-layers').hidden=true;status.textContent='Offline geographic overview · place cards and passages are stored locally.'}
+function displayOffline(){offlineOverview();fallback.hidden=false;$('terrain-map').hidden=true;$('reset-map').hidden=true;$('tilt-map').hidden=true;$('map-layer').hidden=true;$('terrain-view').hidden=true;$('satellite-view').hidden=true;$('ancient-map').hidden=true;$('open-layers').hidden=true;status.textContent='Offline geographic overview · place cards and passages are stored locally.'}
 
 function showDetail(place){
  selected=place;detail.replaceChildren();
@@ -50,12 +50,12 @@ try{
  if(!navigator.onLine){displayOffline();return}if(!window.maplibregl)throw Error('Map engine unavailable.');
  const ancientStyle={version:8,sources:{ancient:{type:'raster',tiles:['https://cawm.lib.uiowa.edu/tiles/{z}/{x}/{y}.png'],tileSize:256,maxzoom:12,attribution:'Consortium of Ancient World Mappers, University of Iowa Libraries · CC BY 4.0'}},layers:[{id:'ancient',type:'raster',source:'ancient'}]};
  const satelliteStyle={version:8,sources:{satellite:{type:'raster',tiles:['https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg'],tileSize:256,maxzoom:14,attribution:'EOxCloudless by EOX IT Services GmbH (modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0'},elevation:{type:'raster-dem',url:'https://tiles.mapterhorn.com/tilejson.json',encoding:'terrarium'}},layers:[{id:'satellite',type:'raster',source:'satellite'}],terrain:{source:'elevation',exaggeration:1.3}};
- map=new maplibregl.Map({container:'terrain-map',center:[35.2,31.6],zoom:7.2,pitch:55,bearing:-12,maxPitch:80,minZoom:4,maxZoom:19,attributionControl:false,style:satelliteStyle});
+ map=new maplibregl.Map({container:'terrain-map',center:[35.2,31.6],zoom:8.6,pitch:60,bearing:-12,maxPitch:80,minZoom:4,maxZoom:19,attributionControl:false,style:satelliteStyle});
  map.addControl(new maplibregl.NavigationControl({visualizePitch:true}), 'top-right');map.addControl(new maplibregl.ScaleControl({maxWidth:100,unit:'metric'}));
- let mode='satellite';map.on('load',()=>{map.resize();status.textContent='Satellite terrain · drag to move · pinch to zoom · two fingers to tilt';});
+ let mode='terrain';map.on('load',()=>{map.resize();status.textContent='Satellite terrain · drag to move · pinch to zoom · two fingers to tilt';});
  async function setMode(next){
-   const streetButton=$('map-layer'),ancientButton=$('ancient-map');
-   streetButton.disabled=true;ancientButton.disabled=true;
+   const streetButton=$('map-layer'),ancientButton=$('ancient-map'),terrainButton=$('terrain-view'),satelliteButton=$('satellite-view');
+   for(const button of [streetButton,ancientButton,terrainButton,satelliteButton])button.disabled=true;
    try{
      let style;
      if(next==='street'){
@@ -63,23 +63,24 @@ try{
        if(!response.ok)throw Error('English map style unavailable');
        style=await response.json();
        for(const layer of style.layers)if(layer.type==='symbol'&&layer.layout?.['text-field']&&layer.id!=='road_oneway'&&layer.id!=='road_oneway_opposite')layer.layout['text-field']=['coalesce',['get','name_en'],['get','name:en'],['get','name:latin'],['get','name']];
-     }else style=next==='ancient'?ancientStyle:satelliteStyle;
+     }else style=next==='ancient'?ancientStyle:next==='satellite'?{...satelliteStyle,terrain:undefined}:satelliteStyle;
      map.setStyle(style);mode=next;
-     if(next==='ancient')map.easeTo({pitch:0,bearing:0,duration:500});
-     streetButton.textContent=next==='street'?'Satellite terrain':'Street detail · English labels';
-     ancientButton.textContent=next==='ancient'?'Satellite terrain':'Ancient world · reconstructed';
-     ancientButton.setAttribute('aria-pressed',String(next==='ancient'));
-     status.textContent=next==='ancient'?'Ancient World reconstruction · CAWM historical cartography, not satellite photography or proof of biblical boundaries · online only.':next==='street'?'Modern streets · English labels where available · online only.':'Modern satellite terrain · about 10 m source detail; use Google Earth for close city imagery.';
+     if(next==='terrain')map.easeTo({pitch:60,bearing:-12,duration:500});
+     else if(next==='satellite'||next==='ancient')map.easeTo({pitch:0,bearing:0,duration:500});
+     for(const [button,value] of [[terrainButton,'terrain'],[satelliteButton,'satellite'],[streetButton,'street'],[ancientButton,'ancient']])button.setAttribute('aria-pressed',String(next===value));
+     status.textContent=next==='ancient'?'Ancient World reconstruction · online only.':next==='street'?'Modern streets · English labels where available · online only.':next==='satellite'?'Overhead satellite imagery · about 10 m source detail · online only.':'3D satellite terrain · elevation exaggerated 1.3× · online only.';
    }catch(error){status.textContent='Map layer could not load. Check your connection and try again.'}
-   finally{streetButton.disabled=false;ancientButton.disabled=false}
+   finally{for(const button of [streetButton,ancientButton,terrainButton,satelliteButton])button.disabled=false}
  }
- $('map-layer').onclick=()=>setMode(mode==='street'?'satellite':'street');
- $('ancient-map').onclick=()=>setMode(mode==='ancient'?'satellite':'ancient');
+ $('terrain-view').onclick=()=>setMode('terrain');
+ $('satellite-view').onclick=()=>setMode('satellite');
+ $('map-layer').onclick=()=>setMode('street');
+ $('ancient-map').onclick=()=>setMode('ancient');
  map.on('error',event=>{if(event.error){status.textContent=mode==='ancient'?'Ancient map tiles could not load from CAWM. Try another layer or the local place list.':'Map imagery could not load. Try Ancient World, another layer, or the local place list.'}});window.addEventListener('offline',displayOffline);
  for(const place of places){const button=document.createElement('button');button.type='button';button.className='map-place';button.setAttribute('aria-label',(place.display||place.name)+', proposed location');button.title=place.display||place.name;button.textContent=place.name.replace(/ \d+$/,'');button.onclick=()=>{if(sheet.dataset.state==='hidden'||sheet.dataset.state==='peek')setSheet('half');select(place,true)};new maplibregl.Marker({element:button,anchor:'bottom'}).setLngLat([place.lon,place.lat]).addTo(map);markers.push({place,element:button})}
  const updateMarkers=()=>{const zoom=map.getZoom();for(const [index,item] of markers.entries())item.element.hidden=zoom<8.5&&index>=55&&item.place.id!==selected.id};map.on('zoom',updateMarkers);updateMarkers();
  select(selected,false);
- $('reset-map').onclick=()=>map.flyTo({center:[35.2,31.6],zoom:7.2,pitch:55,bearing:-12,essential:true});
+ $('reset-map').onclick=()=>map.flyTo({center:[35.2,31.6],zoom:8.6,pitch:60,bearing:-12,essential:true});
  $('tilt-map').onclick=()=>map.easeTo({pitch:map.getPitch()>20?0:65,duration:500});
 }catch(error){if(!places.length){status.textContent='Place data unavailable. Finish the offline download and retry.';return}displayOffline();status.textContent='Interactive terrain unavailable · showing local geographic overview and place evidence.'}
 })();
