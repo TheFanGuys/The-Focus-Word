@@ -111,6 +111,38 @@ for meta in index:
         if meta['id'] in drafts:
             break
 
+# Broaden literal appositions while retaining passage-specific identity and word boundaries.
+# A linked substring inside a hyphenated name is not an independent named person.
+appositions = [
+    ('son', re.compile(r'^,? (?:the )?son of ([A-Z][a-z]+)\b(?!-)')),
+    ('daughter', re.compile(r'^,? (?:the )?daughter of ([A-Z][a-z]+)\b(?!-)')),
+    ('king', re.compile(r'^ (?:the )?king of ([A-Z][a-z]+)\b(?!-)')),
+]
+for meta in index:
+    if meta['category'] != 'Person' or meta['id'] in editorial or meta['id'] in drafts:
+        continue
+    for ref, offset, surface, verse_text in confirmed[meta['id']]:
+        if surface.casefold() != meta['title'].casefold():
+            continue
+        if offset and verse_text[offset - 1] == '-':
+            continue
+        if verse_text[offset + len(surface):].startswith('-'):
+            continue
+        for role, pattern in appositions:
+            match = pattern.match(verse_text[offset + len(surface):])
+            if not match:
+                continue
+            phrase = f'king of {match.group(1)}' if role == 'king' else f'the {role} of {match.group(1)}'
+            drafts[meta['id']] = {
+                'summary': f'{meta["title"]} is called {phrase} in this passage ({ref}). This identifies what the KJV says here; the wider life and any same-name people still need research.',
+                'evidence': [{'ref': ref, 'label': 'KJV identification in this passage'}],
+                'sourceTrail': 'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.',
+                'status': 'Passage-based contextual draft · independent review pending'
+            }
+            break
+        if meta['id'] in drafts:
+            break
+
 # Link an atlas settlement only when its title and a singly linked KJV passage
 # identify exactly one distinct STEP place. A matching spelling alone is insufficient.
 atlas = read('data/atlas-places.json')
