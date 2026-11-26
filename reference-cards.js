@@ -38,7 +38,7 @@ window.ScriptureCards = (() => {
     const editorial=(await editorialPromise)[entry.id];
     entry=editorial?{...entry,...editorial,status:'Editorial draft · owner review pending'}:entry;
     if(entry.id.startsWith('step-') && !editorial){
-      contextualPromise ||= fetch('reference/contextual.json?v=74').then(r=>{if(!r.ok)throw Error('Contextual index unavailable');return r.json()});
+      contextualPromise ||= fetch('reference/contextual.json?v=75').then(r=>{if(!r.ok)throw Error('Contextual index unavailable');return r.json()});
       const context=(await contextualPromise)[entry.id];
       if(context)entry={...entry,...context};
     }
