@@ -26,8 +26,31 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Jewish and Christian tradition associates the Pentateuch with Moses. The text of Genesis does not name its writer. Modern scholarship commonly describes a long process of preserving and editing traditions, but the stages and dates remain debated. The USCCB introduction discusses editing in the sixth or fifth century BCE; this is a scholarly reconstruction, not a date supplied by Genesis.",
-        "refs": []
+        "text": "Genesis does not name its writer; its genealogies connect creation, the flood, and the ancestors of Israel (Genesis 2:4; 11:27). Jesus speaks of Moses as a witness to him (John 5:46), while the apostles treat Abraham's promise as foundational (Galatians 3:8). Jewish and Christian tradition places Genesis within the five books associated with Moses. Julius Wellhausen argued that the Pentateuch contains strands edited across centuries; his proposed sequence is a reconstruction, not a claim made by Genesis.",
+        "refs": [
+          {
+            "label": "Genesis 1:1",
+            "ref": "1.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "The promised offspring of Abraham becomes the frame for the gospel to the nations; Paul identifies the promise's fulfillment in Christ (Genesis 12:3; Galatians 3:8, 16).",
+        "refs": [
+          {
+            "label": "Genesis 12:3",
+            "ref": "1.12.3"
+          },
+          {
+            "label": "Galatians 3:8",
+            "ref": "48.3.8"
+          },
+          {
+            "label": "Galatians 3:16",
+            "ref": "48.3.16"
+          }
+        ]
       },
       {
         "heading": "Questions to bring to the text",
@@ -59,10 +82,15 @@
         "label": "USCCB, The Pentateuch: Introduction",
         "kind": "online only",
         "url": "https://bible.usccb.org/bible/thepentateuch/0"
+      },
+      {
+        "label": "Julius Wellhausen, Prolegomena to the History of Israel (1883 English translation) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Julius%20Wellhausen%2C%20Prolegomena%20to%20the%20History%20of%20Israel%20(1883%20English%20translation)"
       }
     ],
-    "status": "Sources linked",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "exodus",
@@ -82,9 +110,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Egypt and Sinai; precise route and the date of the exodus remain disputed.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Exodus opens with Israel in Egypt and recounts Moses' call, the departure, and the covenant at Sinai (Exodus 1:1; 3:1–10; 19:1). Jesus cites the burning-bush account as the book of Moses when teaching the resurrection (Mark 12:26). Jewish and Christian tradition receives Exodus as part of the Mosaic Torah. Julius Wellhausen's source analysis proposes multiple compositional layers; neither that model nor a precise exodus date is stated by the narrative.",
+        "refs": [
+          {
+            "label": "Exodus 1:1",
+            "ref": "2.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "The Passover and deliverance from bondage become a pattern for understanding Christ's sacrifice and the church's redemption (Exodus 12:5–13; 1 Corinthians 5:7).",
+        "refs": [
+          {
+            "label": "Exodus 12:13",
+            "ref": "2.12.13"
+          },
+          {
+            "label": "1 Corinthians 5:7",
+            "ref": "46.5.7"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -102,10 +149,15 @@
         "label": "Exodus (KJV), local text",
         "kind": "local",
         "url": "./#2.1.1"
+      },
+      {
+        "label": "Julius Wellhausen, Prolegomena to the History of Israel (1883 English translation) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Julius%20Wellhausen%2C%20Prolegomena%20to%20the%20History%20of%20Israel%20(1883%20English%20translation)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "leviticus",
@@ -125,9 +177,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Israel camped at Sinai; priestly instruction is framed within the wilderness journey.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Leviticus places the LORD's speech to Moses at the tabernacle and gives laws about sacrifices, purity, and holiness (Leviticus 1:1; 19:2). Jesus cites Leviticus 19:18 in teaching the command to love one's neighbor (Mark 12:31). The historic church read Leviticus within the Mosaic law and interpreted its sacrifices in light of Christ. Julius Wellhausen dated much priestly material later than the wilderness setting; that dating concerns composition, not the setting claimed by the book.",
+        "refs": [
+          {
+            "label": "Leviticus 1:1",
+            "ref": "3.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Its sacrifices and priestly ministry frame Hebrews' account of Christ's once-for-all offering and priesthood (Leviticus 16:15–17; Hebrews 9:11–12).",
+        "refs": [
+          {
+            "label": "Leviticus 16:15",
+            "ref": "3.16.15"
+          },
+          {
+            "label": "Hebrews 9:11–12",
+            "ref": "58.9.11"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -145,10 +216,15 @@
         "label": "Leviticus (KJV), local text",
         "kind": "local",
         "url": "./#3.1.1"
+      },
+      {
+        "label": "Julius Wellhausen, Prolegomena to the History of Israel (1883 English translation) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Julius%20Wellhausen%2C%20Prolegomena%20to%20the%20History%20of%20Israel%20(1883%20English%20translation)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "numbers",
@@ -168,9 +244,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Sinai, wilderness routes and plains of Moab; many stops cannot be fixed confidently on a modern map.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Numbers begins with a census in the wilderness of Sinai and ends on the plains of Moab (Numbers 1:1; 36:13). Jesus compares the lifted serpent in the wilderness with his own lifting up (John 3:14–15). Jewish and Christian tradition counts Numbers among the books of Moses. Julius Wellhausen's compositional model separates priestly and other materials; the precise locations of many wilderness stops remain disputed.",
+        "refs": [
+          {
+            "label": "Numbers 1:1",
+            "ref": "4.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Jesus applies the lifted serpent in the wilderness to his own lifting up, calling for belief and life (Numbers 21:8–9; John 3:14–15).",
+        "refs": [
+          {
+            "label": "Numbers 21:8",
+            "ref": "4.21.8"
+          },
+          {
+            "label": "John 3:14–15",
+            "ref": "43.3.14"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -188,10 +283,15 @@
         "label": "Numbers (KJV), local text",
         "kind": "local",
         "url": "./#4.1.1"
+      },
+      {
+        "label": "Julius Wellhausen, Prolegomena to the History of Israel (1883 English translation) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Julius%20Wellhausen%2C%20Prolegomena%20to%20the%20History%20of%20Israel%20(1883%20English%20translation)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "deuteronomy",
@@ -211,9 +311,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Speeches are set east of the Jordan; the formation of Deuteronomy is a major scholarly debate.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Deuteronomy presents Moses speaking east of Jordan, rehearsing the law and covenant before Israel enters the land (Deuteronomy 1:1–5). Jesus quotes Deuteronomy when resisting temptation and names Moses in discussion of its divorce law (Matthew 4:4; Mark 10:3–5). The historic church received the book as Moses' covenant instruction, while recognizing its account of his death in chapter 34. Martin Noth connected the book's theology to a later history of Israel; the dating and extent of later editing remain contested.",
+        "refs": [
+          {
+            "label": "Deuteronomy 1:1",
+            "ref": "5.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Jesus quotes this book in temptation, while Peter applies Moses' promised prophet to him (Deuteronomy 18:15; Matthew 4:4; Acts 3:22–23).",
+        "refs": [
+          {
+            "label": "Deuteronomy 18:15",
+            "ref": "5.18.15"
+          },
+          {
+            "label": "Acts 3:22–23",
+            "ref": "44.3.22"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -231,10 +350,15 @@
         "label": "Deuteronomy (KJV), local text",
         "kind": "local",
         "url": "./#5.1.1"
+      },
+      {
+        "label": "Julius Wellhausen, Prolegomena to the History of Israel (1883 English translation) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Julius%20Wellhausen%2C%20Prolegomena%20to%20the%20History%20of%20Israel%20(1883%20English%20translation)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "joshua",
@@ -254,9 +378,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Canaan and the Jordan valley; archaeological and historical interpretations of conquest differ.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Joshua names Joshua as Moses' successor and narrates the crossing of Jordan and settlement in Canaan (Joshua 1:1–2; 24:26). Hebrews 4:8 names Joshua when distinguishing Israel's entry from the rest still promised to God's people. The historic church treated the conquest narrative as part of Israel's history after Moses. Martin Noth placed Joshua within a Deuteronomistic history shaped by later editors; archaeology and the chronology of individual sites remain disputed.",
+        "refs": [
+          {
+            "label": "Joshua 1:1",
+            "ref": "6.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Joshua leads Israel into the land, yet Hebrews distinguishes that rest from the fuller rest still open through God's word (Joshua 1:2; Hebrews 4:8–11).",
+        "refs": [
+          {
+            "label": "Joshua 1:2",
+            "ref": "6.1.2"
+          },
+          {
+            "label": "Hebrews 4:8–11",
+            "ref": "58.4.8"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -274,10 +417,15 @@
         "label": "Joshua (KJV), local text",
         "kind": "local",
         "url": "./#6.1.1"
+      },
+      {
+        "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "judges",
@@ -297,9 +445,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Tribal Israel before the monarchy; individual judges’ dates are uncertain.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Judges describes Israel after Joshua, recurring oppression and deliverance, and the absence of a king (Judges 2:16–19; 21:25). Hebrews 11:32 names Gideon, Barak, Samson, and Jephthah among examples of faith. Christian tradition reads these accounts as Israel's troubled period before the monarchy; the book does not identify its final compiler. Martin Noth argued that Judges was shaped as part of a later Deuteronomistic history; its cycles should not be treated as a complete dated chronology.",
+        "refs": [
+          {
+            "label": "Judges 1:1",
+            "ref": "7.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Israel's repeated need for deliverance anticipates a lasting king; Luke presents Jesus as the one whose reign will have no end (Judges 21:25; Luke 1:32–33).",
+        "refs": [
+          {
+            "label": "Judges 21:25",
+            "ref": "7.21.25"
+          },
+          {
+            "label": "Luke 1:32–33",
+            "ref": "42.1.32"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -317,10 +484,15 @@
         "label": "Judges (KJV), local text",
         "kind": "local",
         "url": "./#7.1.1"
+      },
+      {
+        "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "ruth",
@@ -340,9 +512,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Set in the days of the judges, around Bethlehem; composition may be later than the narrated events.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Ruth is set in the days of the judges and follows a Moabite widow who joins Naomi's family in Bethlehem (Ruth 1:1–4; 4:13–17). Matthew 1:5 includes Ruth in Jesus' genealogy. The historic church received Ruth as a witness to providence and to David's family line. Robert Alter discusses the book's literary shaping; its narrator does not identify an author or date the composition.",
+        "refs": [
+          {
+            "label": "Ruth 1:1",
+            "ref": "8.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Ruth joins the line of David and is named in Matthew's genealogy of Jesus Christ (Ruth 4:17–22; Matthew 1:5–6).",
+        "refs": [
+          {
+            "label": "Ruth 4:17",
+            "ref": "8.4.17"
+          },
+          {
+            "label": "Matthew 1:5–6",
+            "ref": "40.1.5"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -360,10 +551,15 @@
         "label": "Ruth (KJV), local text",
         "kind": "local",
         "url": "./#8.1.1"
+      },
+      {
+        "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "1-samuel",
@@ -383,9 +579,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Transition from tribal confederation to monarchy; chronology is debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The narrative opens with Samuel's birth and follows Saul's kingship and David's rise (1 Samuel 1:1; 8:5; 16:13). Acts 13:20–22 recalls Samuel, Saul, and David as part of Israel's history. Christian tradition reads Samuel as historical narrative; Samuel cannot have written the entire account because his death occurs in 1 Samuel 25:1. Martin Noth proposed later editorial shaping of the royal histories; individual source layers and dates remain debated.",
+        "refs": [
+          {
+            "label": "1 Samuel 1:1",
+            "ref": "9.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "David is anointed as king; Acts traces the promise to Israel's savior Jesus from David's offspring (1 Samuel 16:13; Acts 13:22–23).",
+        "refs": [
+          {
+            "label": "1 Samuel 16:13",
+            "ref": "9.16.13"
+          },
+          {
+            "label": "Acts 13:22–23",
+            "ref": "44.13.22"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -403,10 +618,15 @@
         "label": "1 Samuel (KJV), local text",
         "kind": "local",
         "url": "./#9.1.1"
+      },
+      {
+        "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "2-samuel",
@@ -426,9 +646,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Jerusalem and the united monarchy; accounts invite comparison with Chronicles.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The book opens after Saul's death and narrates David's reign, covenant promise, and household crises (2 Samuel 1:1; 7:12–16). Luke 1:32–33 connects Jesus' promised throne with David's house. The historic church reads David's covenant as central to the royal narrative and messianic expectation. Martin Noth argued that the present Samuel–Kings narrative was shaped by later theological editing; its compiler is unnamed.",
+        "refs": [
+          {
+            "label": "2 Samuel 1:1",
+            "ref": "10.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "God's promise of an enduring Davidic throne is invoked in Gabriel's announcement of Jesus' kingdom (2 Samuel 7:12–16; Luke 1:32–33).",
+        "refs": [
+          {
+            "label": "2 Samuel 7:12",
+            "ref": "10.7.12"
+          },
+          {
+            "label": "Luke 1:32–33",
+            "ref": "42.1.32"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -446,10 +685,15 @@
         "label": "2 Samuel (KJV), local text",
         "kind": "local",
         "url": "./#10.1.1"
+      },
+      {
+        "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "1-kings",
@@ -469,9 +713,32 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Israel and Judah; regnal chronology is complex and often reconstructed.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Kings moves from David's succession through Solomon's temple and the division of the kingdom (1 Kings 1:1; 6:1; 12:16–20). Jesus refers to Solomon's glory and the queen of the south who came to hear him (Matthew 6:29; 12:42). Christian tradition received Kings as Israel's royal history and a warning about covenant unfaithfulness. Martin Noth proposed a Deuteronomistic editor or school for Kings; its regnal chronology involves modern reconstruction.",
+        "refs": [
+          {
+            "label": "1 Kings 1:1",
+            "ref": "11.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Solomon builds the temple, yet Jesus speaks of one greater than Solomon and of a greater presence than the temple (1 Kings 6:1; Matthew 12:6, 42).",
+        "refs": [
+          {
+            "label": "1 Kings 6:1",
+            "ref": "11.6.1"
+          },
+          {
+            "label": "Matthew 12:6",
+            "ref": "40.12.6"
+          },
+          {
+            "label": "Matthew 12:42",
+            "ref": "40.12.42"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -489,10 +756,15 @@
         "label": "1 Kings (KJV), local text",
         "kind": "local",
         "url": "./#11.1.1"
+      },
+      {
+        "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "2-kings",
@@ -512,9 +784,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Assyrian and Babylonian expansion; compare biblical explanations with imperial records.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The account continues the divided monarchies through the falls of Samaria and Jerusalem and ends in Babylon (2 Kings 17:6; 25:8–12, 27–30). Luke 4:25–27 recalls Elijah and Elisha, whose ministries are narrated in Kings. The historic church read the exiles as part of the covenant history narrated by the prophets. Martin Noth argued for exilic editorial shaping; comparing the text with Assyrian and Babylonian records requires care with dates and perspective.",
+        "refs": [
+          {
+            "label": "2 Kings 1:1",
+            "ref": "12.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "The failure of Israel's and Judah's kings points to the need for the enduring reign promised to Jesus (2 Kings 17:6; 25:8–12; Luke 1:32–33). This is a canonical reading, not an explicit prediction in those narratives.",
+        "refs": [
+          {
+            "label": "2 Kings 25:8",
+            "ref": "12.25.8"
+          },
+          {
+            "label": "Luke 1:32–33",
+            "ref": "42.1.32"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -532,10 +823,15 @@
         "label": "2 Kings (KJV), local text",
         "kind": "local",
         "url": "./#12.1.1"
+      },
+      {
+        "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "1-chronicles",
@@ -555,9 +851,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Looks back on David from a later perspective, often associated with postexilic Judah.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Chronicles opens with genealogies and retells David's reign with sustained attention to worship and the temple (1 Chronicles 1:1; 22:1–5). Matthew 1:1 traces Jesus to David and Abraham, connecting to the genealogical concern of Chronicles. The historic church received Chronicles as Scripture alongside Samuel–Kings; its author is not named in the book. Martin Noth investigated the Chronicler as a later historian; the narrator's perspective is commonly placed after the exile.",
+        "refs": [
+          {
+            "label": "1 Chronicles 1:1",
+            "ref": "13.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "David's lineage and preparation for worship carry the royal promise forward; Matthew begins Jesus' genealogy by naming him son of David (1 Chronicles 17:11–14; Matthew 1:1).",
+        "refs": [
+          {
+            "label": "1 Chronicles 17:11",
+            "ref": "13.17.11"
+          },
+          {
+            "label": "Matthew 1:1",
+            "ref": "40.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -575,10 +890,15 @@
         "label": "1 Chronicles (KJV), local text",
         "kind": "local",
         "url": "./#13.1.1"
+      },
+      {
+        "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "2-chronicles",
@@ -598,9 +918,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "From Solomon to the Persian decree; narrated era and final composition differ.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The book begins with Solomon and his temple and ends with Cyrus's decree after Judah's exile (2 Chronicles 1:1; 36:22–23). Jesus refers to Solomon's temple and speaks of its greater significance in Matthew 12:6. Christian tradition reads this as a complementary account of Judah's kings and temple worship. Martin Noth's study of the Chronicler treats the history as a later retelling; the precise date and relationship to Ezra–Nehemiah remain debated.",
+        "refs": [
+          {
+            "label": "2 Chronicles 1:1",
+            "ref": "14.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "The temple and its later destruction make restoration a central hope; Jesus speaks of his body as the temple raised in three days (2 Chronicles 36:19–23; John 2:19–21).",
+        "refs": [
+          {
+            "label": "2 Chronicles 36:19",
+            "ref": "14.36.19"
+          },
+          {
+            "label": "John 2:19–21",
+            "ref": "43.2.19"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -618,10 +957,15 @@
         "label": "2 Chronicles (KJV), local text",
         "kind": "local",
         "url": "./#14.1.1"
+      },
+      {
+        "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "ezra",
@@ -641,9 +985,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Persian-period Judah; the sequence of Ezra and Nehemiah is debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Ezra begins with Cyrus's decree and recounts return, temple rebuilding, and Ezra's teaching of the law (Ezra 1:1–4; 7:6, 10). The New Testament does not name Ezra as this book's author; John 2:20 presupposes the later temple setting. The historic church received Ezra with the postexilic accounts, often alongside Nehemiah. H. G. M. Williamson argues for layered source material and discusses the disputed sequence of Ezra's and Nehemiah's missions.",
+        "refs": [
+          {
+            "label": "Ezra 1:1",
+            "ref": "15.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "The return and rebuilding preserve a worshiping people; John identifies Jesus' body as the temple in his account of Jesus' death and resurrection (Ezra 6:14–16; John 2:19–21). This is a later canonical connection.",
+        "refs": [
+          {
+            "label": "Ezra 6:14",
+            "ref": "15.6.14"
+          },
+          {
+            "label": "John 2:19–21",
+            "ref": "43.2.19"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -661,10 +1024,15 @@
         "label": "Ezra (KJV), local text",
         "kind": "local",
         "url": "./#15.1.1"
+      },
+      {
+        "label": "H. G. M. Williamson, Ezra, Nehemiah (Word Biblical Commentary, 1985) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=H.%20G.%20M.%20Williamson%2C%20Ezra%2C%20Nehemiah%20(Word%20Biblical%20Commentary%2C%201985)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "nehemiah",
@@ -684,9 +1052,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Persian-period Jerusalem; first-person memoir material is combined with other records.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Nehemiah's first-person account begins at the Persian court and follows Jerusalem's wall rebuilding and covenant renewal (Nehemiah 1:1–4; 6:15). The New Testament does not identify its compiler; the temple and city form the setting of Jesus' ministry in the Gospels. Christian tradition commonly grouped Nehemiah with Ezra as an account of restoration. H. G. M. Williamson distinguishes memoir passages from other materials and discusses the chronology of the two leaders.",
+        "refs": [
+          {
+            "label": "Nehemiah 1:1",
+            "ref": "16.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Rebuilt Jerusalem and renewed covenant life set the stage for the city where Jesus dies and rises (Nehemiah 12:27; Luke 24:46–47). This is historical continuity rather than a direct prediction.",
+        "refs": [
+          {
+            "label": "Nehemiah 12:27",
+            "ref": "16.12.27"
+          },
+          {
+            "label": "Luke 24:46–47",
+            "ref": "42.24.46"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -704,10 +1091,15 @@
         "label": "Nehemiah (KJV), local text",
         "kind": "local",
         "url": "./#16.1.1"
+      },
+      {
+        "label": "H. G. M. Williamson, Ezra, Nehemiah (Word Biblical Commentary, 1985) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=H.%20G.%20M.%20Williamson%2C%20Ezra%2C%20Nehemiah%20(Word%20Biblical%20Commentary%2C%201985)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "esther",
@@ -727,9 +1119,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Set in the Persian court; historicity and literary shaping are discussed.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Esther locates its narrative at the Persian court under Ahasuerus and recounts a threat to the Jews and the origin of Purim (Esther 1:1–2; 9:20–28). The New Testament does not cite Esther by name or identify its author. The historic church received its story of deliverance in the biblical canon, though its reception history varies among traditions. Adele Berlin treats the book's literary form and Persian setting critically; its unnamed author and historical detail remain debated.",
+        "refs": [
+          {
+            "label": "Esther 1:1",
+            "ref": "17.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "The rescue of threatened Jews preserves the people from whom Christ comes according to the flesh (Esther 9:20–22; Romans 9:4–5). The book itself does not explicitly name a Messiah.",
+        "refs": [
+          {
+            "label": "Esther 9:20",
+            "ref": "17.9.20"
+          },
+          {
+            "label": "Romans 9:4–5",
+            "ref": "45.9.4"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -747,10 +1158,15 @@
         "label": "Esther (KJV), local text",
         "kind": "local",
         "url": "./#17.1.1"
+      },
+      {
+        "label": "Adele Berlin, Esther (JPS Bible Commentary, 2001) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Adele%20Berlin%2C%20Esther%20(JPS%20Bible%20Commentary%2C%202001)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "job",
@@ -770,9 +1186,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Wisdom literature with an intentionally unspecific setting; dating is uncertain.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Job introduces a man in the land of Uz and frames his suffering with speeches and a final divine response (Job 1:1; 38:1). James 5:11 names Job's endurance and the Lord's compassion. The historic church read Job as wisdom about suffering and God's sovereignty; the book gives no author or date. Carol Newsom studies Job's dialogues as crafted wisdom literature; the time of composition cannot be read from the story's setting.",
+        "refs": [
+          {
+            "label": "Job 1:1",
+            "ref": "18.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Job hopes for a living redeemer and longs for a mediator; Christians read this hope alongside Christ's living mediation (Job 19:25; 1 Timothy 2:5). Job's words should first be read in their own dialogue.",
+        "refs": [
+          {
+            "label": "Job 19:25",
+            "ref": "18.19.25"
+          },
+          {
+            "label": "1 Timothy 2:5",
+            "ref": "54.2.5"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -790,10 +1225,15 @@
         "label": "Job (KJV), local text",
         "kind": "local",
         "url": "./#18.1.1"
+      },
+      {
+        "label": "Carol A. Newsom, The Book of Job: A Contest of Moral Imaginations (2003) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Carol%20A.%20Newsom%2C%20The%20Book%20of%20Job%3A%20A%20Contest%20of%20Moral%20Imaginations%20(2003)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "psalms",
@@ -813,9 +1253,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Composed and collected over many periods; individual headings require interpretation.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The Psalter gathers prayers and songs under headings associated with David, Asaph, the sons of Korah, and others (Psalms 3:1; 50:1; 90:1). Jesus calls Psalm 110 David's speech and applies it to the Messiah (Mark 12:35–37). The historic church prayed the Psalms and read many of them in relation to Christ. Hermann Gunkel classified psalms by literary form; headings and final collection should not be assigned one author or date.",
+        "refs": [
+          {
+            "label": "Psalms 1:1",
+            "ref": "19.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Jesus and the apostles read royal and suffering psalms in relation to his reign, death, and resurrection (Psalm 110:1; Psalm 16:10; Acts 2:25–36).",
+        "refs": [
+          {
+            "label": "Psalm 110:1",
+            "ref": "19.110.1"
+          },
+          {
+            "label": "Acts 2:25–36",
+            "ref": "44.2.25"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -833,10 +1292,15 @@
         "label": "Psalms (KJV), local text",
         "kind": "local",
         "url": "./#19.1.1"
+      },
+      {
+        "label": "Hermann Gunkel, The Psalms: A Form-Critical Introduction (English translation, 1967) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Hermann%20Gunkel%2C%20The%20Psalms%3A%20A%20Form-Critical%20Introduction%20(English%20translation%2C%201967)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "proverbs",
@@ -856,9 +1320,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "A multi-collection wisdom book; headings attribute different sections to different figures.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Proverbs names Solomon at its opening and also identifies sayings of the wise, Agur, and Lemuel (Proverbs 1:1; 22:17; 30:1; 31:1). The New Testament does not assign authorship to the full collection; Hebrews 12:5–6 quotes Proverbs 3:11–12 as Scripture. Christian tradition reads the collections together as instruction in wisdom and the fear of the LORD. Michael Fox emphasizes the distinct collections and settings; the book itself does not date their final assembly.",
+        "refs": [
+          {
+            "label": "Proverbs 1:1",
+            "ref": "20.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Proverbs calls for wisdom and the fear of the LORD; Paul names Christ the wisdom of God (Proverbs 1:7; 1 Corinthians 1:24). This is a theological connection, not a claim that every proverb predicts Jesus.",
+        "refs": [
+          {
+            "label": "Proverbs 1:7",
+            "ref": "20.1.7"
+          },
+          {
+            "label": "1 Corinthians 1:24",
+            "ref": "46.1.24"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -876,10 +1359,15 @@
         "label": "Proverbs (KJV), local text",
         "kind": "local",
         "url": "./#20.1.1"
+      },
+      {
+        "label": "Michael V. Fox, Proverbs / Ecclesiastes / Song of Songs studies (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Michael%20V.%20Fox%2C%20Proverbs%20%2F%20Ecclesiastes%20%2F%20Song%20of%20Songs%20studies%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "ecclesiastes",
@@ -899,9 +1387,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "The speaker is presented as a son of David; the identity and framing are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The speaker calls himself son of David and king in Jerusalem and examines toil, mortality, and the fear of God (Ecclesiastes 1:1, 12; 12:13). The New Testament does not identify the speaker or quote Ecclesiastes with a named author. Christian tradition commonly associated the speaker with Solomon, while recognizing the book's literary voice. Michael Fox distinguishes the framed speaker from an identifiable historical author and debates the book's composition date.",
+        "refs": [
+          {
+            "label": "Ecclesiastes 1:1",
+            "ref": "21.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Its account of mortality and the limits of human toil invites comparison with Paul's claim that labor in the risen Lord is not vain (Ecclesiastes 1:2; 1 Corinthians 15:58). This is a canonical comparison.",
+        "refs": [
+          {
+            "label": "Ecclesiastes 1:2",
+            "ref": "21.1.2"
+          },
+          {
+            "label": "1 Corinthians 15:58",
+            "ref": "46.15.58"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -919,10 +1426,15 @@
         "label": "Ecclesiastes (KJV), local text",
         "kind": "local",
         "url": "./#21.1.1"
+      },
+      {
+        "label": "Michael V. Fox, Proverbs / Ecclesiastes / Song of Songs studies (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Michael%20V.%20Fox%2C%20Proverbs%20%2F%20Ecclesiastes%20%2F%20Song%20of%20Songs%20studies%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "song-of-solomon",
@@ -942,9 +1454,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Poetic setting is elusive; Solomonic attribution and dramatic structure are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The opening associates the songs with Solomon, while the poems voice lovers, companions, and family members (Song of Solomon 1:1–6). The New Testament does not identify its author or quote it as an explicit prediction of Christ. The historic church often read the lovers' language figuratively of Christ and the church, alongside its plain poetic sense. Michael Fox reads the work as a collection of love poetry; Solomonic attribution and the extent of a single plot remain disputed.",
+        "refs": [
+          {
+            "label": "Song of Solomon 1:1",
+            "ref": "22.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Its poetry celebrates committed love; Ephesians 5:25–32 uses marriage to speak of Christ and the church. The Song itself is not an explicit allegory in its own text.",
+        "refs": [
+          {
+            "label": "Song of Solomon 2:16",
+            "ref": "22.2.16"
+          },
+          {
+            "label": "Ephesians 5:25–32",
+            "ref": "49.5.25"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -962,10 +1493,15 @@
         "label": "Song of Solomon (KJV), local text",
         "kind": "local",
         "url": "./#22.1.1"
+      },
+      {
+        "label": "Michael V. Fox, Proverbs / Ecclesiastes / Song of Songs studies (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Michael%20V.%20Fox%2C%20Proverbs%20%2F%20Ecclesiastes%20%2F%20Song%20of%20Songs%20studies%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "isaiah",
@@ -985,9 +1521,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Multiple historical horizons; scholars debate whether the book preserves several prophetic voices.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Isaiah 1:1 names Isaiah son of Amoz and places visions across the reigns of four kings of Judah; later chapters address exile and restoration (Isaiah 1:1; 40:1). Jesus reads Isaiah 61 in the synagogue and says it is fulfilled in him; John also names Isaiah when citing the book (Luke 4:17–21; John 12:38–41). The historic church received the whole book under Isaiah's name and read its servant and royal texts as witnesses to Christ. Bernhard Duhm distinguished major literary divisions and proposed later voices for chapters 40–66; the number and dates of contributors remain debated.",
+        "refs": [
+          {
+            "label": "Isaiah 1:1",
+            "ref": "23.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Isaiah's royal child and suffering servant are read in the New Testament as witnesses to Jesus' identity and saving work (Isaiah 9:6; 53:4–6; Matthew 8:17; Acts 8:32–35).",
+        "refs": [
+          {
+            "label": "Isaiah 53:4",
+            "ref": "23.53.4"
+          },
+          {
+            "label": "Acts 8:32–35",
+            "ref": "44.8.32"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1005,10 +1560,15 @@
         "label": "Isaiah (KJV), local text",
         "kind": "local",
         "url": "./#23.1.1"
+      },
+      {
+        "label": "Bernhard Duhm, Das Buch Jesaia (1892) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Bernhard%20Duhm%2C%20Das%20Buch%20Jesaia%20(1892)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "jeremiah",
@@ -1028,9 +1588,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Late monarchy and exile; Hebrew and Greek editions differ in length and arrangement.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Jeremiah 1:1–3 names a priest from Anathoth and dates his ministry through Judah's final kings and exile. Jesus refers to Jeremiah's prophecy in Matthew 2:17–18; Hebrews 8:8–12 quotes the promised new covenant. The historic church received Jeremiah's oracles and narratives as prophetic Scripture. Emanuel Tov compares the shorter Greek and longer Hebrew forms, evidence of a complex textual and editorial history.",
+        "refs": [
+          {
+            "label": "Jeremiah 1:1",
+            "ref": "24.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Jeremiah promises a new covenant; Hebrews quotes that promise in explaining Christ's priestly work (Jeremiah 31:31–34; Hebrews 8:8–12).",
+        "refs": [
+          {
+            "label": "Jeremiah 31:31",
+            "ref": "24.31.31"
+          },
+          {
+            "label": "Hebrews 8:8–12",
+            "ref": "58.8.8"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1048,10 +1627,15 @@
         "label": "Jeremiah (KJV), local text",
         "kind": "local",
         "url": "./#24.1.1"
+      },
+      {
+        "label": "Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed., 2012) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Emanuel%20Tov%2C%20Textual%20Criticism%20of%20the%20Hebrew%20Bible%20(3rd%20ed.%2C%202012)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "lamentations",
@@ -1071,9 +1655,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "After the Babylonian destruction of Jerusalem; traditional attribution to Jeremiah is unconfirmed.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The poems mourn Zion after Jerusalem's destruction, but the book itself does not name its poet (Lamentations 1:1; 2:11). The New Testament does not identify its author; Jesus also laments Jerusalem in Luke 19:41–44. The historic church often attributed the poems to Jeremiah, a tradition not stated in the Hebrew poems. Adele Berlin argues for reading the poems' distinct voices and forms without assuming a single identifiable author.",
+        "refs": [
+          {
+            "label": "Lamentations 1:1",
+            "ref": "25.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Jerusalem's grief is not a direct prediction, but Luke records Jesus weeping over the same city (Lamentations 1:1; Luke 19:41–44). Both passages should retain their distinct historical settings.",
+        "refs": [
+          {
+            "label": "Lamentations 1:1",
+            "ref": "25.1.1"
+          },
+          {
+            "label": "Luke 19:41–44",
+            "ref": "42.19.41"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1091,10 +1694,15 @@
         "label": "Lamentations (KJV), local text",
         "kind": "local",
         "url": "./#25.1.1"
+      },
+      {
+        "label": "Adele Berlin, Lamentations (Old Testament Library, 2002) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Adele%20Berlin%2C%20Lamentations%20(Old%20Testament%20Library%2C%202002)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "ezekiel",
@@ -1114,9 +1722,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Babylonian exile; many visions use symbolic imagery and should be read with their setting.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Ezekiel names a priest among the exiles by the river Chebar and dates many visions (Ezekiel 1:1–3; 40:1). The New Testament echoes Ezekiel's shepherd and temple imagery without naming its author in a direct authorship statement (John 10:11; Revelation 21:22). Christian tradition received Ezekiel as the exilic prophet's book and read its restoration visions spiritually as well as historically. Walther Zimmerli analyzed layers and revisions within the prophetic book; the relation of dated visions to final composition remains debated.",
+        "refs": [
+          {
+            "label": "Ezekiel 1:1",
+            "ref": "26.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "God promises to seek his sheep and give them one shepherd; Jesus identifies himself as the good shepherd (Ezekiel 34:11, 23; John 10:11, 16).",
+        "refs": [
+          {
+            "label": "Ezekiel 34:23",
+            "ref": "26.34.23"
+          },
+          {
+            "label": "John 10:11",
+            "ref": "43.10.11"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1134,10 +1761,15 @@
         "label": "Ezekiel (KJV), local text",
         "kind": "local",
         "url": "./#26.1.1"
+      },
+      {
+        "label": "Walther Zimmerli, Ezekiel (Hermeneia, English translation, 1979–1983) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Walther%20Zimmerli%2C%20Ezekiel%20(Hermeneia%2C%20English%20translation%2C%201979%E2%80%931983)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "daniel",
@@ -1157,9 +1789,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Set in Babylonian and Persian courts; historical-critical dating differs from traditional views.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Daniel's narratives place him in Babylonian and Persian courts; visions in chapters 7–12 reach toward the future (Daniel 1:1–6; 7:1). Jesus names Daniel the prophet in Matthew 24:15 and uses the son-of-man imagery of Daniel 7 (Mark 14:62). The historic church received Daniel as prophetic Scripture and associated its named figure with the visions. John J. Collins argues for a second-century-BC setting for the final form of the apocalyptic visions; this differs from traditional dating.",
+        "refs": [
+          {
+            "label": "Daniel 1:1",
+            "ref": "27.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Jesus uses Daniel's son-of-man language when speaking of his vindication and coming (Daniel 7:13–14; Mark 14:62).",
+        "refs": [
+          {
+            "label": "Daniel 7:13",
+            "ref": "27.7.13"
+          },
+          {
+            "label": "Mark 14:62",
+            "ref": "41.14.62"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1177,10 +1828,15 @@
         "label": "Daniel (KJV), local text",
         "kind": "local",
         "url": "./#27.1.1"
+      },
+      {
+        "label": "John J. Collins, Daniel (Hermeneia, 1993) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20J.%20Collins%2C%20Daniel%20(Hermeneia%2C%201993)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "hosea",
@@ -1200,9 +1856,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Eighth-century northern kingdom before Samaria fell; biographical details are sparse.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Hosea 1:1 names Hosea son of Beeri and locates his ministry under kings of Judah and Israel. Jesus cites Hosea 6:6 twice to explain mercy and his ministry (Matthew 9:13; 12:7). Christian tradition received Hosea's marriage imagery as a prophetic portrayal of God's covenant faithfulness. Francis Andersen and David Noel Freedman discuss disputed wording and the book's arrangement; its final editing cannot be dated from the superscription alone.",
+        "refs": [
+          {
+            "label": "Hosea 1:1",
+            "ref": "28.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "God's call of a son out of Egypt is applied by Matthew to Jesus' childhood; Matthew also reports Jesus citing Hosea's call for mercy (Hosea 11:1; Matthew 2:15; 9:13).",
+        "refs": [
+          {
+            "label": "Hosea 11:1",
+            "ref": "28.11.1"
+          },
+          {
+            "label": "Matthew 2:15",
+            "ref": "40.2.15"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1220,10 +1895,15 @@
         "label": "Hosea (KJV), local text",
         "kind": "local",
         "url": "./#28.1.1"
+      },
+      {
+        "label": "Francis I. Andersen and David Noel Freedman, Hosea (Anchor Bible, 1980) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Francis%20I.%20Andersen%20and%20David%20Noel%20Freedman%2C%20Hosea%20(Anchor%20Bible%2C%201980)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "joel",
@@ -1243,9 +1923,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Judah; the book gives few chronological anchors and its date is debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Joel names Joel son of Pethuel and calls for repentance amid a devastating locust crisis (Joel 1:1–4; 2:12–17). Peter cites Joel's promise of the Spirit at Pentecost (Acts 2:16–21). The historic church read Joel's day of the LORD and Spirit promise in relation to Christ and the church. John Barton notes the lack of kings or clear chronological anchors; proposals for the prophet's date vary widely.",
+        "refs": [
+          {
+            "label": "Joel 1:1",
+            "ref": "29.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Peter cites Joel's promise of the poured-out Spirit at Pentecost after Jesus' exaltation (Joel 2:28–32; Acts 2:16–33).",
+        "refs": [
+          {
+            "label": "Joel 2:28",
+            "ref": "29.2.28"
+          },
+          {
+            "label": "Acts 2:16–33",
+            "ref": "44.2.16"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1263,10 +1962,15 @@
         "label": "Joel (KJV), local text",
         "kind": "local",
         "url": "./#29.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "amos",
@@ -1286,9 +1990,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Eighth-century northern Israel during relative prosperity.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Amos 1:1 names a herdsman from Tekoa and places his words in the reigns of Uzziah and Jeroboam. James quotes Amos's restoration promise at the Jerusalem council (Acts 15:15–17). Christian tradition received Amos's judgments and restoration oracle as prophetic Scripture. Shalom Paul examines the eighth-century setting while distinguishing the book's oracles from possible later arrangement.",
+        "refs": [
+          {
+            "label": "Amos 1:1",
+            "ref": "30.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "James cites Amos's promise to raise David's fallen dwelling when discussing Gentiles turning to God (Amos 9:11–12; Acts 15:15–18).",
+        "refs": [
+          {
+            "label": "Amos 9:11",
+            "ref": "30.9.11"
+          },
+          {
+            "label": "Acts 15:15–18",
+            "ref": "44.15.15"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1306,10 +2029,15 @@
         "label": "Amos (KJV), local text",
         "kind": "local",
         "url": "./#30.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "obadiah",
@@ -1329,9 +2057,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Linked to violence against Jerusalem; the exact event and date are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Obadiah is a vision against Edom for violence toward Jerusalem; the prophet's biography is absent (Obadiah 1:1, 10–14). The New Testament does not name Obadiah as author or quote the book with an authorship claim. The historic church received this short prophecy among the Twelve. John Barton discusses whether Jerusalem's disaster is the Babylonian destruction or an earlier event; the choice affects proposed dating.",
+        "refs": [
+          {
+            "label": "Obadiah 1:1",
+            "ref": "31.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Obadiah ends with the LORD's kingdom; Revelation announces the world's kingdom becoming the kingdom of the Lord and his Christ (Obadiah 1:21; Revelation 11:15). This is a canonical connection rather than a direct NT quotation of Obadiah.",
+        "refs": [
+          {
+            "label": "Obadiah 1:21",
+            "ref": "31.1.21"
+          },
+          {
+            "label": "Revelation 11:15",
+            "ref": "66.11.15"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1349,10 +2096,15 @@
         "label": "Obadiah (KJV), local text",
         "kind": "local",
         "url": "./#31.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "jonah",
@@ -1372,9 +2124,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Nineveh is an Assyrian city; the narrative’s literary form and composition are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Jonah narrates the LORD's commission to Jonah son of Amittai and his mission to Nineveh (Jonah 1:1–2; 3:1–3). Jesus names Jonah and the Ninevites and compares Jonah's three days with his own burial and resurrection (Matthew 12:39–41). The historic church received Jonah as Scripture and read the sign of Jonah in light of Christ. Jack Sasson analyzes its literary form and questions of historical setting; the narrative does not identify its final writer.",
+        "refs": [
+          {
+            "label": "Jonah 1:1",
+            "ref": "32.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Jesus explicitly calls Jonah's three days a sign of his own burial and resurrection (Jonah 1:17; Matthew 12:39–41).",
+        "refs": [
+          {
+            "label": "Jonah 1:17",
+            "ref": "32.1.17"
+          },
+          {
+            "label": "Matthew 12:39–41",
+            "ref": "40.12.39"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1392,10 +2163,15 @@
         "label": "Jonah (KJV), local text",
         "kind": "local",
         "url": "./#32.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "micah",
@@ -1415,9 +2191,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Eighth-century Judah; sections may preserve material from more than one setting.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Micah 1:1 names Micah of Moresheth and dates his visions to reigns of Judah's kings. Matthew 2:5–6 cites Micah's Bethlehem prophecy in the account of Jesus' birth. The historic church read Micah's ruler and shepherd promises as messianic. John Barton examines how judgment and restoration oracles may reflect different settings; the superscription need not date each passage's final form.",
+        "refs": [
+          {
+            "label": "Micah 1:1",
+            "ref": "33.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Matthew cites Micah's promise that a ruler will come from Bethlehem in the account of Jesus' birth (Micah 5:2; Matthew 2:5–6).",
+        "refs": [
+          {
+            "label": "Micah 5:2",
+            "ref": "33.5.2"
+          },
+          {
+            "label": "Matthew 2:5–6",
+            "ref": "40.2.5"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1435,10 +2230,15 @@
         "label": "Micah (KJV), local text",
         "kind": "local",
         "url": "./#33.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "nahum",
@@ -1458,9 +2258,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Before Nineveh fell in 612 BCE; compare the book’s rhetoric with Assyrian history.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Nahum 1:1 names Nahum of Elkosh and announces the fall of Nineveh (Nahum 1:1; 3:7). The New Testament does not name Nahum as author or quote his book to establish its date. Christian tradition received Nahum among the Twelve as a prophetic account of divine judgment. John Barton places the book before Nineveh's fall in 612 BC while discussing the rhetorical nature of its descriptions.",
+        "refs": [
+          {
+            "label": "Nahum 1:1",
+            "ref": "34.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Nahum announces judgment on Nineveh; Romans quotes the good-news image of Nahum 1:15 alongside Isaiah when discussing the preaching of Christ (Nahum 1:15; Romans 10:15). Romans' wording also draws on Isaiah 52:7.",
+        "refs": [
+          {
+            "label": "Nahum 1:15",
+            "ref": "34.1.15"
+          },
+          {
+            "label": "Romans 10:15",
+            "ref": "45.10.15"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1478,10 +2297,15 @@
         "label": "Nahum (KJV), local text",
         "kind": "local",
         "url": "./#34.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "habakkuk",
@@ -1501,9 +2325,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Around the Babylonian threat to Judah; the precise date is uncertain.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Habakkuk identifies a prophet who questions violence and receives a vision concerning the Chaldeans (Habakkuk 1:1–6; 2:2). Paul cites Habakkuk 2:4 when expounding righteousness by faith (Romans 1:17; Galatians 3:11). The historic church read the prophet's dialogue and prayer alongside Paul's use of the just living by faith. John Barton discusses the Babylonian context and the book's different literary forms; its precise composition date remains uncertain.",
+        "refs": [
+          {
+            "label": "Habakkuk 1:1",
+            "ref": "35.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Paul cites 'the just shall live by faith' in explaining the gospel of righteousness by faith (Habakkuk 2:4; Romans 1:17; Galatians 3:11).",
+        "refs": [
+          {
+            "label": "Habakkuk 2:4",
+            "ref": "35.2.4"
+          },
+          {
+            "label": "Romans 1:17",
+            "ref": "45.1.17"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1521,10 +2364,15 @@
         "label": "Habakkuk (KJV), local text",
         "kind": "local",
         "url": "./#35.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "zephaniah",
@@ -1544,9 +2392,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Placed during Josiah’s reign in Judah; relationship to his reforms is debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Zephaniah 1:1 supplies a genealogy and places the prophet in Josiah's reign. The New Testament does not identify an author beyond this superscription; its day-of-the-LORD language echoes in later Christian proclamation (1 Thessalonians 5:2). Christian tradition received the book among the Twelve as a warning and promise of restoration. John Barton discusses whether all its restoration material belongs to the reign named in the opening line.",
+        "refs": [
+          {
+            "label": "Zephaniah 1:1",
+            "ref": "36.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "The hope of God dwelling among his people can be read alongside the New Testament promise of God's presence with the redeemed (Zephaniah 3:15–17; Revelation 21:3). This is a canonical comparison.",
+        "refs": [
+          {
+            "label": "Zephaniah 3:17",
+            "ref": "36.3.17"
+          },
+          {
+            "label": "Revelation 21:3",
+            "ref": "66.21.3"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1564,10 +2431,15 @@
         "label": "Zephaniah (KJV), local text",
         "kind": "local",
         "url": "./#36.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "haggai",
@@ -1587,9 +2459,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Persian-period Jerusalem, 520 BCE; dated oracles anchor the setting unusually well.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Haggai dates messages to the second year of Darius and calls returned exiles to rebuild the temple (Haggai 1:1–8). Hebrews 12:26–27 cites Haggai 2:6 when describing a final shaking. The historic church received Haggai as a postexilic prophet and read the promise of God's presence in its wider canonical setting. John Barton observes that dated oracles give unusually firm historical anchors, though their arrangement and later reception still require interpretation.",
+        "refs": [
+          {
+            "label": "Haggai 1:1",
+            "ref": "37.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Hebrews quotes Haggai's promised shaking in its account of the unshakable kingdom received through Christ (Haggai 2:6; Hebrews 12:26–28).",
+        "refs": [
+          {
+            "label": "Haggai 2:6",
+            "ref": "37.2.6"
+          },
+          {
+            "label": "Hebrews 12:26–28",
+            "ref": "58.12.26"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1607,10 +2498,15 @@
         "label": "Haggai (KJV), local text",
         "kind": "local",
         "url": "./#37.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "zechariah",
@@ -1630,9 +2526,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Begins in Persian-period Judah; authorship and date of chapters 9–14 are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Zechariah 1:1 names a prophet in Darius's reign; later chapters contain undated oracles (Zechariah 1:1; 9:1). Matthew 21:4–5 applies Zechariah 9:9 to Jesus' entry; Matthew 26:31 cites the struck shepherd. Christian tradition read the king, shepherd, and pierced one as important messianic passages. Bernhard Duhm distinguished later materials in chapters 9–14; their dates and relation to chapters 1–8 remain disputed.",
+        "refs": [
+          {
+            "label": "Zechariah 1:1",
+            "ref": "38.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "The Gospels apply Zechariah's humble king and struck shepherd to Jesus (Zechariah 9:9; 13:7; Matthew 21:4–5; 26:31).",
+        "refs": [
+          {
+            "label": "Zechariah 9:9",
+            "ref": "38.9.9"
+          },
+          {
+            "label": "Matthew 21:4–5",
+            "ref": "40.21.4"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1650,10 +2565,15 @@
         "label": "Zechariah (KJV), local text",
         "kind": "local",
         "url": "./#38.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "malachi",
@@ -1673,9 +2593,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Postexilic Judah; “Malachi” may be a name or a title meaning messenger.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Malachi 1:1 addresses Israel and confronts priestly and communal unfaithfulness; the word malachi can mean 'my messenger' (Malachi 3:1). Jesus identifies John the Baptist with the promised messenger in Matthew 11:10. The historic church received Malachi as the closing book of the Twelve and read its messenger promise in the Gospel context. John Barton discusses whether 'Malachi' is a personal name or a title and places the concerns in postexilic Judah.",
+        "refs": [
+          {
+            "label": "Malachi 1:1",
+            "ref": "39.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "How this book points to Christ",
+        "text": "Jesus identifies John the Baptist as the messenger preparing the way; the Gospels then place Jesus at the center of that arrival (Malachi 3:1; Matthew 11:10).",
+        "refs": [
+          {
+            "label": "Malachi 3:1",
+            "ref": "39.3.1"
+          },
+          {
+            "label": "Matthew 11:10",
+            "ref": "40.11.10"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1693,10 +2632,15 @@
         "label": "Malachi (KJV), local text",
         "kind": "local",
         "url": "./#39.1.1"
+      },
+      {
+        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "matthew",
@@ -1716,9 +2660,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "First-century Jewish setting; traditional attribution to Matthew and final composition are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Matthew opens with Jesus Christ son of David and Abraham and closes with the risen Jesus' commission (Matthew 1:1; 28:18–20). The Gospel itself does not name Matthew as its writer; Matthew 9:9 names a disciple Matthew. Papias, as reported by Eusebius, associates Matthew with a collection of Jesus' sayings; church tradition identifies the Gospel with the apostle. Raymond Brown discusses the Gospel's use of Mark and its Jewish setting; the precise relationship of Papias's report to the Greek Gospel is debated.",
+        "refs": [
+          {
+            "label": "Matthew 1:1",
+            "ref": "40.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1736,10 +2685,15 @@
         "label": "Matthew (KJV), local text",
         "kind": "local",
         "url": "./#40.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "mark",
@@ -1759,9 +2713,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "First-century Roman world; the earliest recoverable ending at 16:8 deserves a note.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Mark opens by naming its subject, Jesus Christ, rather than its writer (Mark 1:1). The apostles' preaching in Acts 10:37–43 follows a similar broad arc from baptism to resurrection, without identifying Mark's author. Papias, reported by Eusebius, connects Mark to Peter's recollections; this became the church's traditional attribution. Bruce Metzger discusses manuscript evidence for Mark 16:9–20; dating and the relation of the written Gospel to Peter's preaching remain debated.",
+        "refs": [
+          {
+            "label": "Mark 1:1",
+            "ref": "41.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1779,10 +2738,15 @@
         "label": "Mark (KJV), local text",
         "kind": "local",
         "url": "./#41.1.1"
+      },
+      {
+        "label": "Bruce M. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Bruce%20M.%20Metzger%2C%20A%20Textual%20Commentary%20on%20the%20Greek%20New%20Testament%20(2nd%20ed.%2C%201994)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "luke",
@@ -1802,9 +2766,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "First-century Jewish and Roman settings; author and composition date are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Luke 1:1–4 claims careful investigation from earlier accounts and eyewitness testimony but does not name the narrator. Acts 1:1 addresses the same Theophilus and refers back to a first volume; it does not explicitly name Luke. Irenaeus identifies Luke, Paul's companion, as the Gospel's writer, an attribution preserved in church tradition. Raymond Brown discusses the Gospel's sources and composition date; the 'we' passages in Acts do not settle every authorship question.",
+        "refs": [
+          {
+            "label": "Luke 1:1",
+            "ref": "42.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1822,10 +2791,15 @@
         "label": "Luke (KJV), local text",
         "kind": "local",
         "url": "./#42.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "john",
@@ -1858,11 +2832,11 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The Gospel does not name its author in the narrative. John 21:24 points to the testimony of the disciple whom Jesus loved. Christian tradition identifies him with John son of Zebedee; scholars differ about the authorship and final editing of the present text. The USCCB introduction places final editing around 90–100 CE, while acknowledging uncertainty about its location.",
+        "text": "John 21:24 identifies the beloved disciple's testimony, while the Gospel does not give him a personal name in that verse. John 20:31 states that its written signs serve faith in Jesus as the Christ and Son of God. Irenaeus associates the Gospel with John, a disciple of the Lord; this is the historic church attribution. Raymond Brown proposed stages of composition within a Johannine community; the relation between the final writer and beloved disciple remains debated.",
         "refs": [
           {
-            "label": "John 21:24",
-            "ref": "43.21.24"
+            "label": "John 1:1",
+            "ref": "43.1.1"
           }
         ]
       },
@@ -1895,10 +2869,15 @@
         "label": "USCCB, The Gospel According to John: Introduction",
         "kind": "online only",
         "url": "https://bible.usccb.org/bible/john/0"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Sources linked",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "acts",
@@ -1918,9 +2897,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "First-century eastern Mediterranean; “we” passages and historical precision are discussed.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Acts 1:1 links this work to the account addressed to Theophilus and follows the witness from Jerusalem toward Rome (Acts 1:8). Paul's letters independently name coworkers, but they do not explicitly identify the writer of Acts. Irenaeus attributes Acts to Luke, Paul's companion; the church received Luke and Acts together. Raymond Brown discusses authorship and date, and historians compare the 'we' passages and speeches with the letters of Paul.",
+        "refs": [
+          {
+            "label": "Acts 1:1",
+            "ref": "44.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1938,10 +2922,15 @@
         "label": "Acts (KJV), local text",
         "kind": "local",
         "url": "./#44.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "romans",
@@ -1961,9 +2950,32 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Paul writes to believers in Rome, likely in the late 50s CE.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Romans 1:1 names Paul; 16:22 names Tertius as the one who wrote the letter down, and the address is to Rome (Romans 1:7). Peter refers to Paul's letters as writings that require careful interpretation (2 Peter 3:15–16), though he does not name Romans. The historic church received Romans as a Pauline letter and read its account of justification at the heart of Christian teaching. E. P. Sanders challenged older readings of Paul's Jewish context; scholars debate how Romans relates justification, Israel, and the law.",
+        "refs": [
+          {
+            "label": "Romans 1:1",
+            "ref": "45.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "The gospel at the center",
+        "text": "Paul says God's righteousness is revealed through faith in Jesus Christ, whom God set forth as a propitiation through faith in his blood (Romans 3:21–26). Those justified by faith have peace with God through Jesus Christ (Romans 5:1). Paul calls readers to confess Jesus as Lord and believe that God raised him from the dead (Romans 10:9–10).",
+        "refs": [
+          {
+            "label": "Romans 3:21–26",
+            "ref": "45.3.21"
+          },
+          {
+            "label": "Romans 5:1",
+            "ref": "45.5.1"
+          },
+          {
+            "label": "Romans 10:9–10",
+            "ref": "45.10.9"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -1981,10 +2993,15 @@
         "label": "Romans (KJV), local text",
         "kind": "local",
         "url": "./#45.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "1-corinthians",
@@ -2004,9 +3021,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Mid-first-century Corinth, a Roman colonial city.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Paul names himself and Sosthenes and addresses God's church at Corinth (1 Corinthians 1:1–2). Peter refers generally to Paul's letters in 2 Peter 3:15–16, without identifying this letter by name. The historic church received 1 Corinthians as Paul's instruction to a divided congregation. E. P. Sanders and later interpreters debate the social and Jewish setting of Paul's arguments; individual questions in Corinth must be inferred from Paul's replies.",
+        "refs": [
+          {
+            "label": "1 Corinthians 1:1",
+            "ref": "46.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2024,10 +3046,15 @@
         "label": "1 Corinthians (KJV), local text",
         "kind": "local",
         "url": "./#46.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "2-corinthians",
@@ -2047,9 +3074,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Mid-first-century Corinth; some scholars debate whether the present book combines letters.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Paul and Timothy address the church at Corinth, and the letter discusses suffering, reconciliation, and a collection (2 Corinthians 1:1; 8:1–4). Peter's reference to Paul's letters in 2 Peter 3:15–16 does not specify this one. The historic church received the book as a Pauline letter about apostolic ministry. Hans Dieter Betz argued that chapters 10–13 may have a distinct letter history; the book itself presents a unified address.",
+        "refs": [
+          {
+            "label": "2 Corinthians 1:1",
+            "ref": "47.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2067,10 +3099,15 @@
         "label": "2 Corinthians (KJV), local text",
         "kind": "local",
         "url": "./#47.1.1"
+      },
+      {
+        "label": "Hans Dieter Betz, 2 Corinthians 8 and 9 (1985) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Hans%20Dieter%20Betz%2C%202%20Corinthians%208%20and%209%20(1985)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "galatians",
@@ -2090,9 +3127,28 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Addressed to churches in Galatia; location and date depend on debated reconstructions.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Galatians 1:1–2 names Paul and addresses churches of Galatia; chapter 2 recounts his encounter with other apostles. Peter acknowledges Paul's letters in 2 Peter 3:15–16; Acts 15 also records an apostolic dispute over Gentiles and the law. The historic church received Galatians as Paul's defense of the gospel of grace. E. P. Sanders's account of Second Temple Judaism prompted renewed debate over Paul's use of 'works of the law'; the exact destination and date remain disputed.",
+        "refs": [
+          {
+            "label": "Galatians 1:1",
+            "ref": "48.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "The gospel at the center",
+        "text": "Paul says a person is not justified by the works of the law but by the faith of Jesus Christ, and that believers have believed in Christ Jesus to be justified (Galatians 2:16). Read that claim within Paul's argument about Gentiles, table fellowship, and the promise to Abraham.",
+        "refs": [
+          {
+            "label": "Galatians 2:16",
+            "ref": "48.2.16"
+          },
+          {
+            "label": "Galatians 3:8",
+            "ref": "48.3.8"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2110,10 +3166,15 @@
         "label": "Galatians (KJV), local text",
         "kind": "local",
         "url": "./#48.1.1"
+      },
+      {
+        "label": "E. P. Sanders, Paul and Palestinian Judaism (1977) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=E.%20P.%20Sanders%2C%20Paul%20and%20Palestinian%20Judaism%20(1977)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "ephesians",
@@ -2133,9 +3194,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Traditionally Pauline; authorship and original audience are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Ephesians 1:1 names Paul as an apostle and addresses the saints; the letter speaks of one body in Christ (Ephesians 2:11–22). Peter speaks of Paul's letters in 2 Peter 3:15–16 but does not identify Ephesians specifically. The historic church received Ephesians as Pauline and read its teaching on the church and grace widely. Raymond Brown discusses differences in vocabulary and style that lead some critics to propose a Pauline disciple; the address 'in Ephesus' is absent from some early witnesses.",
+        "refs": [
+          {
+            "label": "Ephesians 1:1",
+            "ref": "49.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2153,10 +3219,15 @@
         "label": "Ephesians (KJV), local text",
         "kind": "local",
         "url": "./#49.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "philippians",
@@ -2176,9 +3247,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Philippi was a Roman colony; location of Paul’s imprisonment is disputed.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Philippians 1:1 names Paul and Timothy and addresses saints in Philippi; the letter refers to Paul's imprisonment (Philippians 1:7, 13). Peter's mention of Paul's letters in 2 Peter 3:15–16 does not name Philippians. The historic church received Philippians as Paul's letter and read its hymn about Christ as central testimony. Raymond Brown notes that Rome, Caesarea, and Ephesus have all been proposed as the prison location; the letter does not identify it conclusively.",
+        "refs": [
+          {
+            "label": "Philippians 1:1",
+            "ref": "50.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2196,10 +3272,15 @@
         "label": "Philippians (KJV), local text",
         "kind": "local",
         "url": "./#50.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "colossians",
@@ -2219,9 +3300,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Addressed to Colossae; authorship and the rival teaching’s nature are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Colossians 1:1–2 names Paul and Timothy and addresses believers at Colossae; 4:18 includes a closing greeting in Paul's name. Peter mentions Paul's letters generally in 2 Peter 3:15–16. Christian tradition received the letter as Paul's teaching about Christ's supremacy. Raymond Brown discusses disputed Pauline authorship on stylistic grounds; the rival teaching addressed in chapter 2 is only partially recoverable.",
+        "refs": [
+          {
+            "label": "Colossians 1:1",
+            "ref": "51.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2239,10 +3325,15 @@
         "label": "Colossians (KJV), local text",
         "kind": "local",
         "url": "./#51.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "1-thessalonians",
@@ -2262,9 +3353,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Mid-first-century Thessalonica under Roman rule.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Paul, Silvanus, and Timothy address the church in Thessalonica and speak of their recent visit (1 Thessalonians 1:1; 2:1–2). Acts 17:1–9 narrates Paul's visit to Thessalonica, giving a second apostolic account of the setting. The historic church received this as an early Pauline letter about faith, endurance, and Christ's return. Raymond Brown discusses the letter's date and the relationship between Acts and Paul's own recollections; its exact chronology remains reconstructed.",
+        "refs": [
+          {
+            "label": "1 Thessalonians 1:1",
+            "ref": "52.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2282,10 +3378,15 @@
         "label": "1 Thessalonians (KJV), local text",
         "kind": "local",
         "url": "./#52.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "2-thessalonians",
@@ -2305,9 +3406,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Related to 1 Thessalonians; Pauline authorship and sequence are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The opening names Paul, Silvanus, and Timothy and addresses the Thessalonians (2 Thessalonians 1:1). Acts 17:1–9 records Paul's ministry in that city but does not mention a second letter. Christian tradition received both Thessalonian letters as Pauline counsel about perseverance and the day of the Lord. Raymond Brown discusses disputed authorship and sequence because of differences in eschatological emphasis and the letter's reliance on 1 Thessalonians.",
+        "refs": [
+          {
+            "label": "2 Thessalonians 1:1",
+            "ref": "53.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2325,10 +3431,15 @@
         "label": "2 Thessalonians (KJV), local text",
         "kind": "local",
         "url": "./#53.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "1-timothy",
@@ -2348,9 +3459,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Set in Ephesus; Pauline authorship and date are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "1 Timothy 1:1–3 names Paul and Timothy and places Timothy in Ephesus to address teaching in the church. Acts 20:17–31 independently depicts Paul's concern for the Ephesian elders but does not identify this letter. The historic church received 1 Timothy as Paul's instruction to a coworker about teaching and church order. Raymond Brown discusses vocabulary and church organization as reasons many critics place the Pastoral Letters after Paul; the letter presents itself as Pauline.",
+        "refs": [
+          {
+            "label": "1 Timothy 1:1",
+            "ref": "54.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2368,10 +3484,15 @@
         "label": "1 Timothy (KJV), local text",
         "kind": "local",
         "url": "./#54.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "2-timothy",
@@ -2391,9 +3512,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Presented as Paul’s final imprisonment; authorship and date are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "2 Timothy 1:1–2 names Paul and Timothy and speaks of chains and approaching death (2 Timothy 1:16; 4:6–8). Acts ends with Paul under house arrest and does not narrate the final imprisonment implied by this letter (Acts 28:30–31). Christian tradition received 2 Timothy as Paul's final counsel to his coworker. Raymond Brown discusses disputed authorship of the Pastorals; the exact imprisonment and chronology cannot be fixed from Acts.",
+        "refs": [
+          {
+            "label": "2 Timothy 1:1",
+            "ref": "55.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2411,10 +3537,15 @@
         "label": "2 Timothy (KJV), local text",
         "kind": "local",
         "url": "./#55.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "titus",
@@ -2434,9 +3565,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Set on Crete; Pauline authorship and chronology are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Titus 1:1–5 names Paul and Titus and says Titus was left in Crete to appoint elders. Acts mentions Crete on Paul's voyage but does not narrate the commission described here (Acts 27:7–13). The historic church received Titus among Paul's pastoral letters. Raymond Brown discusses vocabulary and church structures as arguments for later composition; the Crete assignment is stated by the letter itself.",
+        "refs": [
+          {
+            "label": "Titus 1:1",
+            "ref": "56.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2454,10 +3590,15 @@
         "label": "Titus (KJV), local text",
         "kind": "local",
         "url": "./#56.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "philemon",
@@ -2477,9 +3618,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "A Pauline prison letter; place of imprisonment is disputed.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Paul names himself and Timothy and appeals to Philemon concerning Onesimus while writing as a prisoner (Philemon 1:1, 10). Colossians 4:9 names Onesimus, providing another apostolic text relevant to the same name. Christian tradition received Philemon as a personal Pauline letter calling for changed relations in Christ. Raymond Brown discusses possible prison settings such as Rome or Ephesus; the letter gives no city.",
+        "refs": [
+          {
+            "label": "Philemon 1:1",
+            "ref": "57.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2497,10 +3643,15 @@
         "label": "Philemon (KJV), local text",
         "kind": "local",
         "url": "./#57.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "hebrews",
@@ -2520,9 +3671,32 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Audience faces pressure; writer is unnamed and the exact community is unknown.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Hebrews opens with God's speech through the Son and never names its human writer (Hebrews 1:1–2; 13:22–25). The apostles do not identify its author elsewhere in the New Testament; Hebrews itself interprets Psalm 110 in relation to Christ (Hebrews 5:5–6). The church received Hebrews as Scripture, while Origen famously acknowledged uncertainty about its human author. Raymond Brown discusses proposals including Paul, Apollos, and others; none is named in the text.",
+        "refs": [
+          {
+            "label": "Hebrews 1:1",
+            "ref": "58.1.1"
+          }
+        ]
+      },
+      {
+        "heading": "The gospel at the center",
+        "text": "Hebrews says Christ entered the holy place by his own blood and obtained eternal redemption (Hebrews 9:12). His sacrifice puts away sin, and the once-for-all offering of his body stands in contrast to repeated sacrifices (Hebrews 9:26; 10:10–14).",
+        "refs": [
+          {
+            "label": "Hebrews 9:12",
+            "ref": "58.9.12"
+          },
+          {
+            "label": "Hebrews 9:26",
+            "ref": "58.9.26"
+          },
+          {
+            "label": "Hebrews 10:10–14",
+            "ref": "58.10.10"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2540,10 +3714,15 @@
         "label": "Hebrews (KJV), local text",
         "kind": "local",
         "url": "./#58.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "james",
@@ -2563,9 +3742,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Addressed to “twelve tribes” in dispersion; identification of James and date are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "James 1:1 names James, servant of God and of the Lord Jesus Christ, writing to twelve tribes in the dispersion. Galatians 1:19 names James the Lord's brother and Acts 15 records a leader James, but neither verse explicitly identifies this letter's writer. The historic church commonly associated the letter with James of Jerusalem. Raymond Brown discusses arguments about Greek style and dating; identification with the Lord's brother remains a historical inference.",
+        "refs": [
+          {
+            "label": "James 1:1",
+            "ref": "59.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2583,10 +3767,15 @@
         "label": "James (KJV), local text",
         "kind": "local",
         "url": "./#59.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "1-peter",
@@ -2606,9 +3795,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Communities in Asia Minor; authorship, setting and date are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "1 Peter 1:1 names Peter and addresses believers across several provinces of Asia Minor; 5:13 sends greetings from 'Babylon'. Acts 2:14–36 depicts Peter preaching Jesus' death and resurrection, consonant with the letter's confession. The historic church received the letter as Peter's and often understood 'Babylon' as Rome. Raymond Brown discusses Greek style and possible help from Silvanus (1 Peter 5:12); the location and literary role of that coworker remain debated.",
+        "refs": [
+          {
+            "label": "1 Peter 1:1",
+            "ref": "60.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2626,10 +3820,15 @@
         "label": "1 Peter (KJV), local text",
         "kind": "local",
         "url": "./#60.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "2-peter",
@@ -2649,9 +3848,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Claims Petrine authority; authorship and late composition are widely debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "2 Peter 1:1 names Simon Peter and 3:1 calls the writing a second letter; 1:16–18 recalls the transfiguration. The Gospel accounts describe Peter at the transfiguration (Matthew 17:1–5), but no other apostle identifies the writer of this letter. The historic church eventually received 2 Peter in the canon, though Eusebius recorded early disputes over its reception. Richard Bauckham argues the letter uses a testamentary form; authorship, dependence on Jude, and date remain contested.",
+        "refs": [
+          {
+            "label": "2 Peter 1:1",
+            "ref": "61.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2669,10 +3873,15 @@
         "label": "2 Peter (KJV), local text",
         "kind": "local",
         "url": "./#61.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "1-john",
@@ -2692,9 +3901,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Connected to Johannine communities; author, opponents and date are debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The letter opens with eyewitness testimony about the word of life and does not give an author's personal name (1 John 1:1–4). John 20:31 and 1 John 5:13 both state an aim that readers believe in the Son of God, without proving identical authorship. The historic church associated the letter with John and read it alongside the Fourth Gospel. Raymond Brown discusses Johannine community conflicts and the relation of this letter to the Gospel; details of the opponents are inferred from its arguments.",
+        "refs": [
+          {
+            "label": "1 John 1:1",
+            "ref": "62.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2712,10 +3926,15 @@
         "label": "1 John (KJV), local text",
         "kind": "local",
         "url": "./#62.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "2-john",
@@ -2735,9 +3954,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Recipient may be a person or a church; identification remains debated.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "The sender calls himself 'the elder' and writes to 'the elect lady and her children' (2 John 1:1). The New Testament gives no separate apostolic identification of this elder; the letter's insistence on Jesus Christ come in flesh echoes 1 John 4:2. Christian tradition commonly connected the elder to John, while discussing whether the addressee is an individual or congregation. Raymond Brown reads the address in its Johannine setting; the recipient's identity and the writer's relation to the apostle remain debated.",
+        "refs": [
+          {
+            "label": "2 John 1:1",
+            "ref": "63.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2755,10 +3979,15 @@
         "label": "2 John (KJV), local text",
         "kind": "local",
         "url": "./#63.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "3-john",
@@ -2778,9 +4007,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "An elder writes to Gaius; the local dispute is only partly visible.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "An elder writes to Gaius about hospitality, Diotrephes, and Demetrius (3 John 1:1, 5–12). No other New Testament passage unambiguously identifies this Gaius or the letter's elder. The historic church received the letter with the Johannine writings. Raymond Brown discusses local authority and hospitality in the Johannine community; the letter gives only one side of the dispute.",
+        "refs": [
+          {
+            "label": "3 John 1:1",
+            "ref": "64.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2798,10 +4032,15 @@
         "label": "3 John (KJV), local text",
         "kind": "local",
         "url": "./#64.1.1"
+      },
+      {
+        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "jude",
@@ -2821,9 +4060,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Author identifies himself as Jude; use of 1 Enoch and relation to 2 Peter matter.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Jude 1:1 calls the sender Jude, brother of James, and warns against intruders; verses 14–15 cite Enochic tradition. Matthew 13:55 names Jude among Jesus' brothers, but does not explicitly identify him as this letter's writer. The historic church commonly associated Jude with the Lord's family while noting his use of noncanonical traditions. Richard Bauckham studies the letter's relation to 2 Peter and Jewish traditions; priority and exact date remain disputed.",
+        "refs": [
+          {
+            "label": "Jude 1:1",
+            "ref": "65.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2841,10 +4085,15 @@
         "label": "Jude (KJV), local text",
         "kind": "local",
         "url": "./#65.1.1"
+      },
+      {
+        "label": "Richard Bauckham, Jude, 2 Peter / Theology of Revelation (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Richard%20Bauckham%2C%20Jude%2C%202%20Peter%20%2F%20Theology%20of%20Revelation%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   },
   {
     "id": "revelation",
@@ -2864,9 +4113,14 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Written for seven churches in Roman Asia; date and symbol interpretations vary.",
-        "refs": []
+        "heading": "Authorship and setting",
+        "text": "Revelation names John and addresses seven churches in Asia, locating the vision on Patmos (Revelation 1:1, 4, 9). Jesus is represented as speaking to the churches (Revelation 2–3), but the text does not identify John as the son of Zebedee. Irenaeus associated the visionary John with the apostle; the church has read the work as prophecy and worship. Richard Bauckham distinguishes its apocalyptic literary form and discusses its Roman imperial setting; authorship and dating are debated.",
+        "refs": [
+          {
+            "label": "Revelation 1:1",
+            "ref": "66.1.1"
+          }
+        ]
       },
       {
         "heading": "Start with this passage",
@@ -2884,9 +4138,14 @@
         "label": "Revelation (KJV), local text",
         "kind": "local",
         "url": "./#66.1.1"
+      },
+      {
+        "label": "Richard Bauckham, Jude, 2 Peter / Theology of Revelation (bibliographic lead) (research lead; consult edition)",
+        "kind": "online only",
+        "url": "https://books.google.com/books?q=Richard%20Bauckham%2C%20Jude%2C%202%20Peter%20%2F%20Theology%20of%20Revelation%20(bibliographic%20lead)"
       }
     ],
-    "status": "Editorial draft — source review pending",
-    "checked": "2026-11-25"
+    "status": "Sourced draft · 2026-11-26",
+    "checked": "2026-11-26"
   }
 ]
