@@ -1,4 +1,4 @@
-/* Section-level KJV audio. Chapter offsets and verse timestamps are pending review. */
+/* KJV audio: section playback and reviewed verse-seek API. */
 (() => {
   'use strict';
   const sourceId='librivox-armenta-kjv-original-128k';
@@ -136,6 +136,6 @@
     if(data.schema!=='scripture-atlas-audio-source-inventory-v1'||data.sections?.length!==127||data.chapterOffsetsVerified!==false)throw Error('Unexpected audio inventory');
     sections=data.sections;update();
   }).catch(e=>{status.textContent=e.message;play.disabled=true;});
-  window.ScriptureAtlasAudio={inventory:()=>sections.slice(),snapshot:()=>({sourceId,section:current,selected:chosen(ref()),time:audio.currentTime,duration:audio.duration,loaded:!!current&&Number.isFinite(audio.duration)}),seek:(section,t)=>{if(current?.section!==section||!Number.isFinite(audio.duration)||!Number.isFinite(t)||t<0||t>=audio.duration)return false;audio.currentTime=t;return true;}};
+  window.ScriptureAtlasAudio={inventory:()=>sections.slice(),snapshot:()=>({sourceId,section:current,selected:chosen(ref()),time:audio.currentTime,duration:audio.duration,loaded:!!current&&Number.isFinite(audio.duration)}),seek:(section,t)=>{if(current?.section!==section||!Number.isFinite(audio.duration)||!Number.isFinite(t)||t<0||t>=audio.duration)return false;audio.currentTime=t;persist();update();return true;},seekReviewed:async(section,t)=>{const s=sections.find(row=>row.section===section);if(!s||!Number.isFinite(t)||t<0||t>=s.durationSec)return false;if(current?.section!==section)load(s);audio.currentTime=t;persist();update();try{await audio.play();update();return true}catch{return false}}};
   update();
 })();
