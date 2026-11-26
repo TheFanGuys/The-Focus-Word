@@ -11,19 +11,18 @@ try{verses=JSON.parse(localStorage.getItem(VERSE_KEY)||'{}')?.sections||{}}catch
 const panel=document.querySelector('.audio-panel');
 const consoleBox=document.createElement('section');consoleBox.id='audio-timing-studio';consoleBox.className='audio-timing-studio';
 consoleBox.setAttribute('aria-label','Audio timing recorder');
-consoleBox.innerHTML='<div class="audio-timing-heading"><strong>Timing recorder</strong><span>Draft marks save on this device</span></div><div class="audio-timing-selectors"><label for="timing-chapter">Chapter <select id="timing-chapter"></select></label><label for="timing-verse">Verse <select id="timing-verse"></select></label></div><div class="audio-record-buttons"><button type="button" id="mark-chapter-start" aria-label="Start chapter">● Start chapter</button><button type="button" id="mark-chapter-end" aria-label="End chapter">■ End chapter</button><button type="button" id="mark-verse-start" aria-label="Start verse">● Start verse</button><button type="button" id="mark-verse-end" aria-label="End verse">■ End verse</button></div><p id="timing-live" role="status" aria-live="polite">Load a recording to mark its timing.</p><p id="timing-progress"></p><div class="audio-timing-actions"><button id="timing-export" type="button">Export all timing marks</button><label class="import" for="timing-import">Restore timing marks <input id="timing-import" type="file" accept=".json,application/json"></label></div><details><summary>View and correct saved times</summary><div id="timing-list"></div></details><p class="audio-note">Start and end marks use the recording clock. Rewind and press a button again to correct its time. Export regularly, then upload the JSON here. These marks remain unreviewed.</p>';
+consoleBox.innerHTML='<div class="audio-timing-heading"><strong>Timing recorder</strong><span>Draft marks save on this device</span></div><div class="audio-timing-selectors"><label for="timing-chapter">Chapter <select id="timing-chapter"></select></label><label for="timing-verse">Verse <select id="timing-verse"></select></label></div><div class="audio-record-buttons"><button type="button" id="mark-chapter-start" aria-label="Start chapter"><span class="record-icon" aria-hidden="true">●</span><span>Chapter start</span></button><button type="button" id="mark-verse-start" aria-label="Start verse"><span class="record-icon" aria-hidden="true">●</span><span>Verse start</span></button></div><p id="timing-live" role="status" aria-live="polite">Load a recording to mark its timing.</p><p id="timing-progress"></p><div class="audio-timing-actions"><button id="timing-export" type="button">Export all timing marks</button><label class="import" for="timing-import">Restore timing marks <input id="timing-import" type="file" accept=".json,application/json"></label></div><details><summary>View and correct saved times</summary><div id="timing-list"></div></details><p class="audio-note">Tap a start as the reader begins. The next start closes the previous chapter or verse at that same time. Rewind and replace a mark to correct it. Export regularly; marks remain unreviewed.</p>';
 panel.querySelector('#audio-clock').after(consoleBox);
 const $=id=>consoleBox.querySelector('#'+id),chapter=$('timing-chapter'),verse=$('timing-verse'),live=$('timing-live');
-const ids=['mark-chapter-start','mark-chapter-end','mark-verse-start','mark-verse-end'];
+const ids=['mark-chapter-start','mark-verse-start'];
 const fmt=ms=>Math.floor(ms/60000)+':'+String((ms%60000/1000).toFixed(2)).padStart(5,'0');
 const slot=s=>String(s.section).padStart(3,'0');
 const cmarks=s=>chapters[slot(s)]?.chapters||{};
 const vmarks=s=>verses[slot(s)]?.verses||{};
 const ref=(s,c,v)=>s.book+'.'+c+'.'+v;
-let displayed=null,loadedChapter=null,loadedBook=null,lastClock=-1,mode=null;
+let displayed=null,loadedChapter=null,loadedBook=null,lastClock=-1;
 const flash=button=>{
- for(const id of ids){const b=$(id);b.classList.toggle('is-armed',b===button);b.setAttribute('aria-pressed',String(b===button))}
- button.classList.add('is-recorded');setTimeout(()=>button.classList.remove('is-recorded'),1000);
+ button.classList.add('is-recorded');setTimeout(()=>button.classList.remove('is-recorded'),1200);
 };
 function save(){
  try{
@@ -63,9 +62,9 @@ function render(force=false){
  const active=snap.loaded&&snap.section?.section===s.section;
  const verseReady=Number.isInteger(v)&&v>0&&loadedChapter===s.book+'.'+c&&verse.value!=='';
  $('mark-chapter-start').disabled=!active;
- $('mark-chapter-end').disabled=!active||!Number.isSafeInteger(cmarks(s)[c]?.startMs);
  $('mark-verse-start').disabled=!active||!verseReady;
- $('mark-verse-end').disabled=!active||!verseReady||!Number.isSafeInteger(vmarks(s)[ref(s,c,v)]?.startMs);
+ $('mark-chapter-start').setAttribute('aria-pressed',String(Number.isSafeInteger(cmarks(s)[c]?.startMs)));
+ $('mark-verse-start').setAttribute('aria-pressed',String(verseReady&&Number.isSafeInteger(vmarks(s)[ref(s,c,v)]?.startMs)));
  if(!active)live.textContent='Press Play to load section '+id+' before marking.';
  else if(force||Math.floor(snap.time)!==lastClock){lastClock=Math.floor(snap.time);live.textContent='Recording '+fmt(Math.round(snap.time*1000))+' · section '+id;}
  if(!force)return;
@@ -88,29 +87,30 @@ function render(force=false){
   item.append(caption,jump,remove);list.append(item);
  }
 }
-for(const [id,kind,edge] of [['mark-chapter-start','chapter','start'],['mark-chapter-end','chapter','end'],['mark-verse-start','verse','start'],['mark-verse-end','verse','end']]){
+for(const [id,kind] of [['mark-chapter-start','chapter'],['mark-verse-start','verse']]){
  $(id).onclick=()=>{
   const snap=player.snapshot(),s=snap.selected,c=Number(chapter.value),v=Number(verse.value);
   if(!s||!snap.loaded||snap.section?.section!==s.section||!Number.isFinite(snap.time)||snap.time<0||snap.time>=snap.duration)return;
   const ms=Math.round(snap.time*1000),name=kind==='chapter'?'chapter '+c:'verse '+ref(s,c,v);
   if(kind==='verse'&&(!Number.isInteger(v)||v<1))return;
   const key=kind==='chapter'?c:ref(s,c,v);
-  const map=kind==='chapter'?cmarks(s):vmarks(s);
-  if(edge==='end'&&!Number.isSafeInteger(map[key]?.startMs)){live.textContent='Mark the start of '+name+' first.';return}
-  if(edge==='end'&&ms<=map[key].startMs){live.textContent='End must come after the start. Move forward and try again.';return}
-  const prior=map[key]?.[edge+'Ms'];
-  if(Number.isSafeInteger(prior)&&!confirm('Replace '+name+' '+edge+' at '+fmt(prior)+'?'))return;
   if(kind==='chapter')chapters[slot(s)]??={book:s.book,file:s.file,sha1:s.sha1,bytes:s.bytes,chapters:{}};
   else verses[slot(s)]??={file:s.file,sha1:s.sha1,verses:{}};
-  const target=kind==='chapter'?chapters[slot(s)].chapters:verses[slot(s)].verses;
-  target[key]??={capturedAt:new Date().toISOString(),status:'user-marked-unreviewed'};
-  target[key][edge+'Ms']=ms;
-  if(edge==='start'&&Number.isSafeInteger(target[key].endMs)&&target[key].endMs<=ms)delete target[key].endMs;
+  const map=kind==='chapter'?cmarks(s):vmarks(s);
+  const prior=map[key]?.startMs;
+  if(Number.isSafeInteger(prior)&&!confirm('Replace '+name+' start at '+fmt(prior)+'?'))return;
+  // The latest earlier open mark ends precisely when the next start is captured.
+  // Never overwrite a manually set end, and do not close a mark in the wrong order.
+  const previous=Object.entries(map).filter(([n,m])=>n!==String(key)&&Number.isSafeInteger(m.startMs)&&m.startMs<ms&&!Number.isSafeInteger(m.endMs)).sort((a,b)=>b[1].startMs-a[1].startMs)[0];
+  if(previous)previous[1].endMs=ms,previous[1].endBasis='next-start';
+  map[key]??={capturedAt:new Date().toISOString(),status:'user-marked-unreviewed'};
+  map[key].startMs=ms;
+  if(Number.isSafeInteger(map[key].endMs)&&map[key].endMs<=ms)delete map[key].endMs;
   if(!save())return;
   flash($(id));
-  if(kind==='chapter'&&edge==='end'&&chapter.selectedIndex<chapter.options.length-1){chapter.selectedIndex++;verseOptions(s,Number(chapter.value))}
-  if(kind==='verse'&&edge==='end'&&verse.selectedIndex<verse.options.length-1)verse.selectedIndex++;
-  render(true);live.textContent='Saved '+name+' '+edge+' at '+fmt(ms)+'.';
+  if(kind==='chapter'&&chapter.selectedIndex<chapter.options.length-1){chapter.selectedIndex++;verseOptions(s,Number(chapter.value))}
+  if(kind==='verse'&&verse.selectedIndex<verse.options.length-1)verse.selectedIndex++;
+  render(true);live.textContent='Saved '+name+' start at '+fmt(ms)+(previous?'; closed previous at the same time.':'.');
  };
 }
 chapter.onchange=()=>{verseOptions(player.snapshot().selected,Number(chapter.value));render(true)};
