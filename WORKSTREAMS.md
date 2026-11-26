@@ -52,3 +52,7 @@ Workstream 4 is next for product integration. Start from current `main`, coordin
 ## Atlas workstream 4 publication handoff — November 25, 2026
 
 Merged PR #9 (`audit/atlas-geography`, base `6069453da2179c7e41d2a40be7d57c93a3a16e0c`, atlas merge SHA `852670b4625f22ce81b5af727bdc40ba0c98dbb7`) includes 22 city evidence drafts, 270 plotted points and an offline schematic overview. It touches `atlas.js`, `atlas.html`, `data/atlas-evidence.json`, `reference-cards.js` and `sw.js`. The evidence JSON is 20,222 bytes. All 22 IDs and passage references matched existing atlas records; JS syntax and JSON parse passed. Zero cards independently reviewed. Integration must verify the final main/Pages SHA, cache version, offline download and iPhone behavior, and reconcile shared reference/card and service-worker changes. Modern tiles and map engine stream online. Next: expand the other 248 cards and evaluate pinned Pleiades/CAWM sources separately.
+
+## Audio phase 2 handoff — November 25, 2026
+
+The live section-level player and owner-approved voice are documented in PROJECT-PLAN.md and `audio/PHASE-2-HANDOFF.md`. Offline per-section saving and verified deletion are proposed in `audit/audio-phase-2-offline`; integration reconciles `index.html`, `sw.js` cache version and live Pages deployment. Do not mark phase 2 chapter-accurate: source inventory contains section ranges, not the 1,189 intra-section chapter offsets. Real iPhone offline and resume tests remain open.
