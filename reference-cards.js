@@ -5,7 +5,7 @@ window.ScriptureCards = (() => {
   let dialogGeneration=0;
   const escape = s => String(s).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
   async function load(){
-    const [response,glossary]=await Promise.all([fetch('reference/entries.json?v=30'),fetch('reference/glossary.json?v=30')]);
+    const [response,glossary]=await Promise.all([fetch('reference/entries.json?v=30'),fetch('reference/glossary.json?v=69')]);
     entries=[...(response.ok?await response.json():[]),...(glossary.ok?await glossary.json():[])];
     return entries;
   }

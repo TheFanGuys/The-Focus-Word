@@ -26,7 +26,7 @@ legacy = read('reference/entries.json')
 editorial = read('reference/editorial.json')
 books = {number: read(f'data/{number:02}.json') for number in range(1, 67)}
 links = {number: read(f'reference/catalog/links-{number:02}.json') for number in range(1, 67)}
-assert len(index) == len(catalog) == 3483 and len(glossary) == 53 and len(dictionary) == 4639
+assert len(index) == len(catalog) == 3483 and len(glossary) == 84 and len(dictionary) == 4639
 assert len({x['id'] for x in dictionary}) == len(dictionary)
 
 titles = defaultdict(list)
