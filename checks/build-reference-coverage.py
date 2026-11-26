@@ -143,17 +143,55 @@ for meta in index:
         if meta['id'] in drafts:
             break
 
+# Explicit genealogy verbs identify a relationship only when the linked subject
+# and the named object occur together. "Bare Abram a son" names a recipient,
+# so skip that construction and continue to later passages.
+genealogy_patterns = [
+    ('begat', re.compile(r'^ begat ([A-Z][a-z]+)\b(?!-)')),
+    ('bare', re.compile(r'^ bare ([A-Z][a-z]+)\b(?!-)')),
+    ('father', re.compile(r'^ (?:was|is) the father of ([A-Z][a-z]+)\b(?!-)')),
+]
+for meta in index:
+    if meta['category'] != 'Person' or meta['id'] in editorial or meta['id'] in drafts:
+        continue
+    for ref, offset, surface, verse_text in confirmed[meta['id']]:
+        if surface.casefold() != meta['title'].casefold():
+            continue
+        if (offset and verse_text[offset - 1] == '-') or verse_text[offset + len(surface):].startswith('-'):
+            continue
+        after = verse_text[offset + len(surface):]
+        for role, pattern in genealogy_patterns:
+            match = pattern.match(after)
+            if not match:
+                continue
+            if role == 'bare' and re.match(r' (?:a|an) (?:son|daughter)\b', after[match.end():], re.I):
+                continue
+            phrase = (f'{meta["title"]} begat {match.group(1)}' if role == 'begat'
+                      else f'{meta["title"]} bare {match.group(1)}' if role == 'bare'
+                      else f'{meta["title"]} is the father of {match.group(1)}')
+            drafts[meta['id']] = {
+                'summary': f'In {ref}, the KJV says {phrase}. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.',
+                'evidence': [{'ref': ref, 'label': 'KJV relationship in this passage'}],
+                'sourceTrail': 'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.',
+                'status': 'Passage-based contextual draft · independent review pending'
+            }
+            break
+        if meta['id'] in drafts:
+            break
+
 # Link an atlas settlement only when its title and a singly linked KJV passage
 # identify exactly one distinct STEP place. A matching spelling alone is insufficient.
 atlas = read('data/atlas-places.json')
 atlas_titles = defaultdict(list)
+numbered_atlas_titles = defaultdict(list)
 for place in atlas['places']:
     atlas_titles[place['name'].casefold()].append(place)
+    numbered_atlas_titles[re.sub(r' [0-9]+$', '', place['name'].casefold())].append(place)
 for meta in index:
     if meta['category'] != 'Place' or meta['id'] in editorial or meta['id'] in drafts:
         continue
     options = []
-    for place in atlas_titles[meta['title'].casefold()]:
+    for place in (atlas_titles[meta['title'].casefold()] or numbered_atlas_titles[meta['title'].casefold()]):
         linked = [(p['ref'], text, offset, surface) for p in place['passages']
                   for ref, offset, surface, text in confirmed[meta['id']]
                   if ref == p['ref'] and surface.casefold() == meta['title'].casefold()]
