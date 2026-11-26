@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://thefanguys.github.io/scripture-atlas/sitemap.xml

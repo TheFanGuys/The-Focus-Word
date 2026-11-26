@@ -59,3 +59,10 @@ The dictionary's search index is divided into 26 letter files to keep each GitHu
 - **KJV supplied-word italics:** `data/italics.json` holds 21,163 ranges from the eBible OSIS file, aligned to the collated verses (`tools/build_italics.py`). The words themselves are unchanged.
 - **One primary menu** (Read · Introductions · Doctrine · Library · Atlas · Wall · About) on the regular pages. The Wall and Journeys are full-screen and keep their back buttons.
 - **Not done:** ISBE 1915 and Keil & Delitzsch. The pinned CrossWire module downloads were not reachable from the build environment.
+
+## Low batch — November 26, 2026 (cache v92)
+
+- **Type:** Source Serif 4 (reading) and Source Sans 3 (interface), SIL OFL, self-hosted in `vendor/fonts/`. They replace Georgia and system fonts in `style.css`.
+- **Citations:** a "Cite this page" line with a stable URL, revision date and Copy button on every Library entry, book introduction and doctrine article (`cite.js`).
+- **Search-engine pages:** `tools/build_static_pages.py` generates `bible/` (an index, 66 book pages and 1,189 chapter pages, with KJV italics), plus `sitemap.xml` and `robots.txt`. These pages are not in the offline download. Rebuild after any text or italics change.
+- **Search:** full-Bible search runs in `search-worker.js`, with a main-thread fallback. Results page through 100 at a time, so every match is reachable.
