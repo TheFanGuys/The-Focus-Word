@@ -149,3 +149,7 @@ This board supersedes the older “Immediate next build slice” when priorities
 - **Audit:** independent follow-up scores each domain against published evidence; unresolved critical/high defects block an A claim.
 
 Start Sprint 1 immediately, then proceed through the board. A numerical target for article count is a planning measure only; the required outcome is broad useful coverage plus demonstrably reviewed depth.
+
+## Separate-chat execution
+
+Use `WORKSTREAMS.md` for seven numbered chat assignments, branch/PR boundaries, integration order, and required handoff. The integration chat maintains this plan and verifies deployed SHA and field evidence. Workstreams can proceed concurrently without treating another chat's work as finished.
