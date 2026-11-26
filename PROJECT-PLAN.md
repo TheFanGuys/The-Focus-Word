@@ -177,3 +177,7 @@ Dataset order from the attached November 25 source list: (1) use pinned OpenBibl
 ### Atlas release ledger — November 25, 2026
 
 Merged workstream 4 PR #9 (atlas merge SHA `852670b4625f22ce81b5af727bdc40ba0c98dbb7`): 270 mapped points remain in the local OpenBible-derived index; 22 receive original expanded city evidence drafts (20,222-byte JSON), with explicit uncertainty, selected KJV passages and source trail. Independently reviewed cards: **0**. Other 248 cards retain brief indexed context. A coordinate-only schematic supports map failure/offline use; it is not a licensed terrain basemap. Offline CORE includes the evidence JSON, while modern satellite, elevation, street tiles and map engine require the network. Syntax and referential integrity checks passed; iPhone Safari, VoiceOver, offline upgrade and live Pages tests remain release checks. New OpenBible/Pleiades/CAWM imports have not occurred in this change.
+
+## City imagery handoff — November 25, 2026
+
+The atlas now offers direct online Google Earth and Google Maps satellite links for every one of the 270 proposed points. These provide modern city close-ups without claiming Google's imagery is an ancient reconstruction or bundling it offline. The in-app 10 m Sentinel mosaic stays as-is. Check the links on iPhone Safari and assess any future high-resolution in-app provider's access terms, attribution, key/billing needs and offline restrictions before adoption.
