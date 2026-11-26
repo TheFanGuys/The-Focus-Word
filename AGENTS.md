@@ -65,3 +65,7 @@ Merged workstream 4 PR #9 (atlas merge SHA `852670b4625f22ce81b5af727bdc40ba0c98
 ## Modern city imagery links — November 25, 2026
 
 Every place card links its proposed coordinates to Google Earth and Google Maps satellite for a sharper modern close-up when online. Google imagery opens on Google's site and is not embedded or cached in Scripture Atlas. The in-app EOxCloudless Sentinel mosaic remains about 10 m native resolution; additional zoom cannot reveal finer detail. External modern imagery does not establish a biblical identification; disputed sites remain explicitly qualified. Verify Earth/Maps behavior on iPhone Safari and continue independently sourcing any licensed high-resolution layer before adding it to the local map.
+
+## Ancient World layer — November 25, 2026
+
+The atlas provides an online-only CAWM historical cartography layer alongside satellite terrain and modern street detail. Label it reconstructed historical geography, not satellite imagery or proof of a biblical place, and credit the Consortium of Ancient World Mappers and University of Iowa Libraries (CC BY 4.0). The provider's tile endpoint returned HTTP 503 during the initial integration check; retain local place cards and schematic fallback and verify actual tile loading on iPhone before counting the layer as working. No CAWM tiles are bundled offline.
