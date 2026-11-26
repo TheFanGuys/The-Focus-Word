@@ -290,3 +290,7 @@ The next whole-index pass adds 176 direct passage cards across family lists, exp
 ## Historic exact-citation navigation — November 26, 2026
 
 A 54 KB offline mapping exposes 787 single-title Smith entries only where the historic article cites an exact KJV passage linked to the distinct STEP identity. Of these, 526 identities remain indexed-only: source visibility is useful but not a completed explanation or independent review. Reader, Wall and Library cards label the nineteenth-century source and link to the matching KJV passage. Counts remain 1,341 directly explained, 2,142 indexed only, 84 glossary headwords awaiting context review and zero independently reviewed. See REFERENCE-COVERAGE-HANDOFF.md.
+
+## KJV English passage-sense correction — November 26, 2026
+
+Corrected the misleading universal `draught` gloss: its five exact KJV uses distinguish a drain/privy from a catch of fish. Added passage-specific drafts for all ten `quick` uses and linked both terms to the active verse in reader/Wall cards. This yields 15 passage-sense drafts across two of 84 glossary headwords, zero independently reviewed. Continue the remaining 82 headwords and context-sensitive senses across the exact-token occurrence inventory. See REFERENCE-COVERAGE-HANDOFF.md for tests and release status.

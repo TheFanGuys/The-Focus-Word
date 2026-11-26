@@ -409,10 +409,13 @@ glossary_ledger = []
 for entry in glossary:
     term = entry['title'].casefold()
     listed = entry.get('refs', [])
+    sense_refs = entry.get('passageSenses', {})
+    assert set(sense_refs) <= set(listed)
     missing = [ref for ref in listed if term not in {w.casefold() for w in re.findall(r"[A-Za-z]+(?:['’][A-Za-z]+)?", books[int(ref.split('.')[0])][int(ref.split('.')[1])-1][int(ref.split('.')[2])-1])}]
     glossary_ledger.append({'id': entry['id'], 'headword': term,
         'listedPassages': len(listed), 'exactTokenOccurrences': word_occurrences[term],
         'versesWithExactToken': verse_occurrences[term], 'listedPassagesWithoutExactToken': missing,
+        'passageSenseDrafts': len(sense_refs),
         'contextReviewed': False})
 
 identity_ledger = []
@@ -448,6 +451,7 @@ ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smit
     'identitiesWithExactPassageSmithCandidate': smith_citation_matches,
     'glossaryHeadwords': len(glossary), 'kjvTokens': total_tokens, 'uniqueKjvTokens': len(word_occurrences),
     'glossaryExactTokenOccurrences': sum(word_occurrences[x['headword']] for x in glossary_ledger),
+    'glossaryPassageSenseDrafts': sum(x['passageSenseDrafts'] for x in glossary_ledger),
     'directlyExplainedIdentities': counts['direct-contextual-draft'] + counts['full-cited-draft'],
     'fullCitedDraftIdentities': counts['full-cited-draft'], 'independentlyReviewedIdentities': 0,
     'indexedOnlyIdentities': counts['indexed-only'], 'newContextualDrafts': len(drafts),

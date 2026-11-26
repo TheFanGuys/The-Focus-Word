@@ -34,6 +34,7 @@
    const title=document.createElement('h1');title.textContent=entry.title;
    const summary=document.createElement('p');summary.textContent=entry.summary||'';card.append(back,type,title);ScriptureCards.editControls(entry,card);card.append(summary);
    if(entry.detail){const detail=document.createElement('p');detail.textContent=entry.detail;card.append(detail)}
+   if(entry.passageSenses){const heading=document.createElement('h2');heading.textContent='Meaning by passage';card.append(heading);for(const [ref,sense] of Object.entries(entry.passageSenses)){const row=document.createElement('p'),link=document.createElement('a');link.href='./#'+ref;link.textContent=label(ref,books);row.append(link,document.createTextNode(' — '+sense));card.append(row)}}
    if(entry.sourceTrail){const trail=document.createElement('p');trail.className='reference-evidence';trail.textContent='Source trail: '+entry.sourceTrail;card.append(trail)}
    if(entry.id.startsWith('step-')&&!entry.detail){const notice=document.createElement('p');notice.textContent='This distinct identity needs a full explanatory article. The passages below are direct biblical evidence.';card.append(notice)}
    if(entry.placeContext){const p=document.createElement('p');p.textContent=`In the biblical account: ${entry.placeContext}`;card.append(p)}
