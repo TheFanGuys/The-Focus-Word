@@ -1,0 +1,50 @@
+/* Empires through time: AWMC borders over an offline Natural Earth base map, with KJV passages per era. */
+(async()=>{
+const $=id=>document.getElementById(id);
+const status=$('map-status'),detail=$('place-detail'),sheet=$('place-sheet'),restore=$('sheet-restore'),shell=$('atlas-shell');
+const el=(t,x,c)=>{const n=document.createElement(t);if(x!=null)n.textContent=x;if(c)n.className=c;return n};
+const wide=()=>innerWidth>=900;
+function setSheet(st){sheet.dataset.state=st;restore.hidden=st!=='hidden';setTimeout(()=>{shell.style.setProperty('--sheet-peek',(st==='hidden'||wide()?0:sheet.getBoundingClientRect().height)+'px');map?.resize()},280)}
+$('sheet-handle').onclick=()=>{const s=sheet.dataset.state;setSheet(s==='full'?'peek':s==='peek'?'half':'full')};$('sheet-min').onclick=()=>setSheet('hidden');restore.onclick=()=>setSheet('half');
+{let t;new MutationObserver(()=>{status.classList.remove('faded');clearTimeout(t);t=setTimeout(()=>status.classList.add('faded'),4500)}).observe(status,{childList:true,characterData:true,subtree:true})}
+let map,ready=false,cur=0,eras,empires;
+const [info,emp,land,water]=await Promise.all(['data/eras.json?v=1','data/empires.geojson?v=1','data/base-land.geojson?v=1','data/base-water.geojson?v=1'].map(u=>fetch(u).then(r=>r.json())));
+eras=info.eras;empires=emp;$('era-credit').textContent=info.credit;
+const bbox=g=>{let a=[180,90,-180,-90];const walk=c=>{if(typeof c[0]==='number'){a=[Math.min(a[0],c[0]),Math.min(a[1],c[1]),Math.max(a[2],c[0]),Math.max(a[3],c[1])]}else c.forEach(walk)};walk(g.coordinates);return a};
+for(const [k,e] of eras.entries()){const b=el('button',null,'era-chip');b.type='button';b.style.setProperty('--era',e.color);b.append(el('strong',e.title),el('small',e.when));b.onclick=()=>show(k);$('era-strip').append(b)}
+function show(k){cur=k;const e=eras[k];
+  [...$('era-strip').children].forEach((b,i)=>{b.classList.toggle('on',i===k);b.setAttribute('aria-pressed',String(i===k))});
+  $('era-strip').children[k].scrollIntoView({inline:'center',block:'nearest',behavior:'smooth'});
+  detail.replaceChildren(el('div',e.when,'eyebrow'),el('h2',e.title),el('p',e.text));
+  if(e.note)detail.append(el('p',e.note,'tour-approx'));
+  if(e.refs.length){const p=el('p',null,'reference-evidence');p.append('Read in KJV: ');e.refs.forEach(([l,r],i)=>{if(i)p.append(' · ');const a=el('a',l);a.href='./#'+r;p.append(a)});detail.append(p)}
+  detail.append(el('p',info.missing,'walk-note'));
+  if(ready){map.setFilter('empire-fill',['==',['get','era'],e.era]);map.setFilter('empire-line',['==',['get','era'],e.era]);map.setPaintProperty('empire-fill','fill-color',e.color);map.setPaintProperty('empire-line','line-color',e.color);
+    const f=empires.features.find(x=>x.properties.era===e.era);const b=bbox(f.geometry);const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+    map.fitBounds([[b[0],b[1]],[b[2],b[3]]],{padding:wide()?{top:60,left:40,bottom:40,right:440}:{top:70,left:20,right:20,bottom:Math.round(Math.min(innerHeight*.5,sheet.getBoundingClientRect().height)+10)},duration:red?0:1200,maxZoom:7.5})}
+}
+show(0);
+try{
+  if(!window.maplibregl)throw Error('Map engine unavailable');
+  map=new maplibregl.Map({container:'terrain-map',center:[35,33],zoom:3.6,attributionControl:false,maxZoom:12,style:{version:8,
+    sources:{land:{type:'geojson',data:land},water:{type:'geojson',data:water},empires:{type:'geojson',data:empires},
+      sat:{type:'raster',tiles:['https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg'],tileSize:256,maxzoom:14},
+      cities:{type:'geojson',data:{type:'FeatureCollection',features:info.cities.map(([n,id,lon,lat])=>({type:'Feature',properties:{name:n,id},geometry:{type:'Point',coordinates:[lon,lat]}}))}}},
+    layers:[{id:'sea',type:'background',paint:{'background-color':'#a9c4cf'}},
+      {id:'sat',type:'raster',source:'sat',layout:{visibility:'none'}},
+      {id:'land',type:'fill',source:'land',paint:{'fill-color':'#efe6d2'}},
+      {id:'coast',type:'line',source:'land',paint:{'line-color':'#8aa3ad','line-width':0.8}},
+      {id:'lakes',type:'fill',source:'water',filter:['==',['get','kind'],'lake'],paint:{'fill-color':'#a9c4cf'}},
+      {id:'rivers',type:'line',source:'water',filter:['==',['get','kind'],'river'],paint:{'line-color':'#7fa6b8','line-width':1}},
+      {id:'empire-fill',type:'fill',source:'empires',filter:['==',['get','era'],eras[0].era],paint:{'fill-color':eras[0].color,'fill-opacity':0.32}},
+      {id:'empire-line',type:'line',source:'empires',filter:['==',['get','era'],eras[0].era],paint:{'line-color':eras[0].color,'line-width':2}},
+      {id:'city-dot',type:'circle',source:'cities',filter:['any',['in',['get','name'],['literal',['Jerusalem','Rome','Babylon','Shushan (Susa)','Alexandria','Athens']]],['>=',['zoom'],5]],paint:{'circle-radius':4,'circle-color':'#1b2f38','circle-stroke-color':'#fff','circle-stroke-width':1.5}}]}});
+  map.addControl(new maplibregl.NavigationControl({showCompass:false}),'top-right');
+  map.on('load',()=>{ready=true;
+    const MAIN=new Set(['Jerusalem','Rome','Babylon','Shushan (Susa)','Alexandria','Athens']),labels=[];
+    for(const [n,id,lon,lat] of info.cities){const a=el('a',n,'era-city');a.href='atlas.html#'+id;labels.push([n,a]);const left=n==='Alexandria'||n==='Rome',up=n==='Babylon';new maplibregl.Marker({element:a,anchor:up?'bottom':left?'right':'left',offset:up?[0,-5]:[left?-6:6,0]}).setLngLat([lon,lat]).addTo(map)}
+    const declutter=()=>{const z=map.getZoom();for(const [n,a] of labels)a.style.display=MAIN.has(n)||z>=5?'':'none'};map.on('zoomend',declutter);declutter();
+    show(cur);status.textContent='Tap an era below. The base map works offline.'});
+  let sat=false;$('sat-toggle').onclick=()=>{sat=!sat;map.setLayoutProperty('sat','visibility',sat?'visible':'none');map.setPaintProperty('land','fill-opacity',sat?0:1);$('sat-toggle').setAttribute('aria-pressed',String(sat));$('sat-toggle').textContent=sat?'Plain map':'Satellite';if(sat&&!navigator.onLine)status.textContent='Satellite imagery needs internet.'};
+}catch(err){status.textContent='The map could not start ('+(err.message||err)+'). The era notes below still work.'}
+})();
