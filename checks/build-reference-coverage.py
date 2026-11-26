@@ -394,6 +394,15 @@ for meta in index:
         if meta['id'] in drafts:
             break
 
+# Authored source-first cards are held separately from literal pattern extraction.
+# A singly linked exact KJV passage is required; never overwrite a full editorial article.
+for identity, card in read('reference/authored-contextual.json').items():
+    assert identity in catalog and identity not in editorial
+    assert card['summary'] and card['evidence'] and card['sourceTrail']
+    assert all(any(ref == position[0] for position in confirmed[identity])
+               for ref in (item['ref'] for item in card['evidence']))
+    drafts[identity] = card
+
 word_occurrences = Counter()
 verse_occurrences = Counter()
 total_tokens = 0
@@ -443,7 +452,7 @@ for meta in index:
         'independentlyReviewed': False})
 
 counts = Counter(x['answerLevel'] for x in identity_ledger)
-ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smith title overlap and exact cited-verse overlap are research candidates only. Person drafts require singly linked literal roles, appositions, genealogy verbs, two separately linked names in a relationship, or literal family-list membership. Place drafts require one atlas record matched by title and singly linked passage, or a literal KJV geographic form without a modern site claim. No independent review is inferred.',
+ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smith title overlap and exact cited-verse overlap are research candidates only. Person drafts require singly linked literal roles, appositions, genealogy verbs, two separately linked names in a relationship, or literal family-list membership. Place drafts require one atlas record matched by title and singly linked passage, or a literal KJV geographic form without a modern site claim. No independent review is inferred. Authored source-first person drafts require individually checked exact singly linked KJV verses; historic Smith citation remains a lead, not adopted content.',
     'indexedIdentities': len(index), 'byCategory': dict(Counter(x['category'] for x in index)),
     'linkedNamePositions': linked_positions, 'ambiguousNamePositions': ambiguous,
     'sharedSpellings': sum(len(ids) > 1 for ids in titles.values()),

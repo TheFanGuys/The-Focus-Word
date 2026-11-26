@@ -1,0 +1,743 @@
+{
+  "step-00004": {
+    "summary": "Abagtha was one of seven chamberlains serving King Ahasuerus; Esther names him among the attendants summoned when the king was merry with wine.",
+    "evidence": [
+      {
+        "ref": "17.1.10",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (17.1.10); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-abagtha cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00032": {
+    "summary": "Abihu was a son of Aaron and Elisheba, named alongside Nadab, Eleazar and Ithamar in Aaron’s family line.",
+    "evidence": [
+      {
+        "ref": "2.6.23",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (2.6.23); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-abihu cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00040": {
+    "summary": "Abimael appears in Genesis’s genealogy of Joktan’s descendants. This verse lists his name but gives no account of his individual deeds.",
+    "evidence": [
+      {
+        "ref": "1.10.28",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (1.10.28); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-abimael cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00078": {
+    "summary": "Adalia is named in Esther’s account of the sons of Haman. The verse lists him with Poratha and Aridatha; it does not describe him separately.",
+    "evidence": [
+      {
+        "ref": "17.9.8",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (17.9.8); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-adalia cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00080": {
+    "summary": "Adbeel is named among Ishmael’s sons in the list of their generations, after Kedar and before Mibsam.",
+    "evidence": [
+      {
+        "ref": "1.25.13",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (1.25.13); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-adbeel cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00082": {
+    "summary": "Addi occurs in Luke’s genealogy. The verse places him between Melchi and Cosam in the stated sequence of fathers and sons.",
+    "evidence": [
+      {
+        "ref": "42.3.28",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (42.3.28); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-addi cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00091": {
+    "summary": "Admatha was one of the seven princes of Persia and Media described as having access to King Ahasuerus and a leading place in his kingdom.",
+    "evidence": [
+      {
+        "ref": "17.1.14",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (17.1.14); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-admatha cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00107": {
+    "summary": "Agabus was a prophet in the gathering described in Acts. He foretold a widespread famine; Acts says it happened during the reign of Claudius.",
+    "evidence": [
+      {
+        "ref": "44.11.28",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.11.28); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-agabus cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00158": {
+    "summary": "Ehi is named in Genesis’s list of Benjamin’s sons. This passage gives his place in that family list without a separate account of his life.",
+    "evidence": [
+      {
+        "ref": "1.46.21",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (1.46.21); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-ehi cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00159": {
+    "summary": "Ahisamach was the father of Aholiab, the Danite appointed to help with the work commanded for the tabernacle.",
+    "evidence": [
+      {
+        "ref": "2.31.6",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (2.31.6); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-ahisamach cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00171": {
+    "summary": "Ahuzzath was a friend of Abimelech who accompanied him and the commander Phichol from Gerar to Isaac.",
+    "evidence": [
+      {
+        "ref": "1.26.26",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (1.26.26); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-ahuzzath cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00187": {
+    "summary": "Cleopas was one of the two travelers speaking with the risen Jesus on the road in Luke 24. He asks why the apparent stranger has not heard what happened in Jerusalem.",
+    "evidence": [
+      {
+        "ref": "42.24.18",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (42.24.18); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-cleopas cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00188": {
+    "summary": "Alvah is listed as a duke among the descendants of Esau. The verse supplies a genealogical title, not a biography or a securely located territory.",
+    "evidence": [
+      {
+        "ref": "1.36.40",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (1.36.40); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-alvah cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00189": {
+    "summary": "Alvan was a child of Shobal in the genealogy of Esau’s family; Genesis lists him with Manahath, Ebal, Shepho and Onam.",
+    "evidence": [
+      {
+        "ref": "1.36.23",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (1.36.23); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-alvan cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00191": {
+    "summary": "Amalek was born to Eliphaz, Esau’s son, by Timna. This card concerns the named person in Genesis’s genealogy; later references to Amalekites concern a people.",
+    "evidence": [
+      {
+        "ref": "1.36.12",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (1.36.12); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-amalek cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00212": {
+    "summary": "Ami names a family group in the register of those returning from exile. The text says “children of Ami” without identifying a specific individual’s actions.",
+    "evidence": [
+      {
+        "ref": "15.2.57",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (15.2.57); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-ami cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00229": {
+    "summary": "Amok appears in Nehemiah’s register of chief priests in the days of Jeshua. This list provides his priestly setting but no separate episode.",
+    "evidence": [
+      {
+        "ref": "16.12.7",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (16.12.7); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-amok cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00248": {
+    "summary": "Anan is named among those attached to the written covenant in Nehemiah 10. The verse itself gives a name in a signing list.",
+    "evidence": [
+      {
+        "ref": "16.10.26",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (16.10.26); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-anan cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00257": {
+    "summary": "Andrew was Simon Peter’s brother and a fisherman. Matthew places both brothers beside the Sea of Galilee when Jesus saw them casting a net.",
+    "evidence": [
+      {
+        "ref": "40.4.18",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (40.4.18); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-andrew cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00258": {
+    "summary": "Andronicus is greeted by Paul together with Junia as his kinsfolk and former fellow prisoners. Paul says they were in Christ before him; the phrase about apostles has been interpreted in more than one way.",
+    "evidence": [
+      {
+        "ref": "45.16.7",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (45.16.7); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-andronicus cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00262": {
+    "summary": "Annas is named with Caiaphas in Luke’s dating of John the Baptist’s call. The passage does not explain their differing priestly roles.",
+    "evidence": [
+      {
+        "ref": "42.3.2",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (42.3.2); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-annas cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00266": {
+    "summary": "Apelles receives Paul’s greeting as a person “approved in Christ.” The nearby reference to Aristobulus’s household is a separate greeting.",
+    "evidence": [
+      {
+        "ref": "45.16.10",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (45.16.10); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-apelles cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00268": {
+    "summary": "Apollos was a Jew from Alexandria who came to Ephesus. Acts describes him as eloquent and well acquainted with the Scriptures.",
+    "evidence": [
+      {
+        "ref": "44.18.24",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.18.24); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-apollos cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00271": {
+    "summary": "Aquila was a Jew born in Pontus who came from Italy with his wife Priscilla after Claudius’s expulsion order. Paul met them in Corinth.",
+    "evidence": [
+      {
+        "ref": "44.18.2",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.18.2); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-aquila cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00281": {
+    "summary": "Aran was a child of Dishan in Esau’s genealogy; the verse names him alongside Uz without recounting further deeds.",
+    "evidence": [
+      {
+        "ref": "1.36.28",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (1.36.28); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-aran cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00283": {
+    "summary": "Archelaus succeeded his father Herod as ruler in Judaea. Joseph feared to settle there and went toward Galilee after a dream warning.",
+    "evidence": [
+      {
+        "ref": "40.2.22",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (40.2.22); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-archelaus cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00284": {
+    "summary": "Archippus was instructed by the Colossian church to attend to the ministry he had received in the Lord and complete it; this verse does not define that ministry.",
+    "evidence": [
+      {
+        "ref": "51.4.17",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (51.4.17); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-archippus cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00292": {
+    "summary": "Aridai is named in Esther’s list of Haman’s sons. The list does not give him a separate action or office.",
+    "evidence": [
+      {
+        "ref": "17.9.9",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (17.9.9); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-aridai cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00293": {
+    "summary": "Aridatha is named with Poratha and Adalia in Esther’s account of Haman’s sons. No separate biography is given here.",
+    "evidence": [
+      {
+        "ref": "17.9.8",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (17.9.8); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-aridatha cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00296": {
+    "summary": "Ariel was among the leading and knowledgeable men Ezra summoned while seeking ministers for the house of God.",
+    "evidence": [
+      {
+        "ref": "15.8.16",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (15.8.16); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-ariel cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00299": {
+    "summary": "Arisai is named with Parmashta and Aridai in Esther’s list of Haman’s sons. The verse does not distinguish an individual role.",
+    "evidence": [
+      {
+        "ref": "17.9.9",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (17.9.9); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-arisai cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00300": {
+    "summary": "Aristarchus was a Macedonian companion of Paul seized during the disturbance at Ephesus and carried into the theater.",
+    "evidence": [
+      {
+        "ref": "44.19.29",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.19.29); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-aristarchus cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00301": {
+    "summary": "Aristobulus is named through the household to which Paul sends greetings. The verse does not say that Aristobulus himself received the greeting.",
+    "evidence": [
+      {
+        "ref": "45.16.10",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (45.16.10); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-aristobulus cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00305": {
+    "summary": "Arod is named as the ancestor of the Arodite family in the census of Israel; the verse gives a clan designation rather than an episode in his life.",
+    "evidence": [
+      {
+        "ref": "4.26.17",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (4.26.17); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-arod cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00308": {
+    "summary": "Artemas was someone Paul might send to Titus in place of Tychicus. Titus was then to come to Paul at Nicopolis, where Paul intended to winter.",
+    "evidence": [
+      {
+        "ref": "56.3.12",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (56.3.12); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-artemas cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00330": {
+    "summary": "Ashbel is named among Benjamin’s sons in Jacob’s family list in Genesis 46.",
+    "evidence": [
+      {
+        "ref": "1.46.21",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (1.46.21); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-ashbel cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00334": {
+    "summary": "Ashpenaz was the master of the Babylonian king’s eunuchs, ordered to bring selected Israelites of royal and noble descent for service.",
+    "evidence": [
+      {
+        "ref": "27.1.3",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (27.1.3); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-ashpenaz cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00337": {
+    "summary": "Asnah designates a family group in the returnees register. Ezra gives “children of Asnah” without a separate personal account.",
+    "evidence": [
+      {
+        "ref": "15.2.50",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (15.2.50); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-asnah cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00338": {
+    "summary": "Aspatha appears in Esther’s list of Haman’s sons, alongside Parshandatha and Dalphon.",
+    "evidence": [
+      {
+        "ref": "17.9.7",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (17.9.7); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-aspatha cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00340": {
+    "summary": "Asriel is named as the ancestor of the Asrielite family in the census of Manasseh’s descendants.",
+    "evidence": [
+      {
+        "ref": "4.26.31",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (4.26.31); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-asriel cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00341": {
+    "summary": "Asshur appears among Shem’s children in the nations genealogy. The name also occurs in geographical contexts; this card concerns the genealogical person.",
+    "evidence": [
+      {
+        "ref": "1.10.22",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (1.10.22); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-asshur cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00345": {
+    "summary": "Asyncritus is among the people Paul asks the Roman Christians to greet, alongside a group of believers with them; the verse adds no office.",
+    "evidence": [
+      {
+        "ref": "45.16.14",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (45.16.14); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-asyncritus cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00354": {
+    "summary": "Athlai is named among the sons of Bebai in Ezra’s list concerning men with foreign wives.",
+    "evidence": [
+      {
+        "ref": "15.10.28",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (15.10.28); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-athlai cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00417": {
+    "summary": "Baalis was king of the Ammonites. In Jeremiah, Johanan reports that Baalis sent Ishmael to kill Gedaliah, but Gedaliah does not believe the warning.",
+    "evidence": [
+      {
+        "ref": "24.40.14",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (24.40.14); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-baalis cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00431": {
+    "summary": "Bakbukiah is described as second among his brethren in a group associated with thanksgiving and prayer in Nehemiah’s account of Jerusalem.",
+    "evidence": [
+      {
+        "ref": "16.11.17",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (16.11.17); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-bakbukiah cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00450": {
+    "summary": "Elymas is the sorcerer whom Paul confronted at Paphos; Acts also calls him Bar-jesus. The first cited verse introduces him by that other name.",
+    "evidence": [
+      {
+        "ref": "44.13.8",
+        "label": "KJV names Elymas and calls him a sorcerer"
+      },
+      {
+        "ref": "44.13.6",
+        "label": "The same person introduced as Bar-jesus"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.13.6); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-elymas cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00453": {
+    "summary": "Bartholomew is named among the twelve apostles in Matthew’s list. This verse does not establish a proposed identification with Nathanael.",
+    "evidence": [
+      {
+        "ref": "40.10.3",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (40.10.3); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-bartholomew cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00546": {
+    "summary": "Bigtha was one of the seven chamberlains serving King Ahasuerus, named in the account of the king’s feast.",
+    "evidence": [
+      {
+        "ref": "17.1.10",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (17.1.10); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-bigtha cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00551": {
+    "summary": "Bildad the Shuhite was one of Job’s three friends who arranged to visit him after hearing of his suffering.",
+    "evidence": [
+      {
+        "ref": "18.2.11",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (18.2.11); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-bildad cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00557": {
+    "summary": "Bilshan is named among those who returned with Zerubbabel in Ezra’s account of the exiles.",
+    "evidence": [
+      {
+        "ref": "15.2.2",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (15.2.2); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-bilshan cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00568": {
+    "summary": "Biztha was one of the seven chamberlains serving King Ahasuerus, named among those he summoned at the feast.",
+    "evidence": [
+      {
+        "ref": "17.1.10",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (17.1.10); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-biztha cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00569": {
+    "summary": "Blastus was a chamberlain of Herod whom the people of Tyre and Sidon befriended while seeking peace because they depended on the king’s country for food.",
+    "evidence": [
+      {
+        "ref": "44.12.20",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.12.20); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-blastus cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00582": {
+    "summary": "Buzi was the father of the priest Ezekiel. The prophetic call is located near the river Chebar in the land of the Chaldeans.",
+    "evidence": [
+      {
+        "ref": "26.1.3",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (26.1.3); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-buzi cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00598": {
+    "summary": "Carshena was one of the seven princes of Persia and Media with privileged access to King Ahasuerus.",
+    "evidence": [
+      {
+        "ref": "17.1.14",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (17.1.14); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-carshena cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00617": {
+    "summary": "Chuza was Herod’s steward and Joanna’s husband. Luke names Joanna among women who supported Jesus and his followers from their resources.",
+    "evidence": [
+      {
+        "ref": "42.8.3",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (42.8.3); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-chuza cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00636": {
+    "summary": "Damaris was a woman in Athens who believed after Paul’s speech; Acts names her with Dionysius and other believers.",
+    "evidence": [
+      {
+        "ref": "44.17.34",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.17.34); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-damaris cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00646": {
+    "summary": "Dathan was a son of Eliab from Reuben’s line who joined the group that challenged Moses in Numbers 16.",
+    "evidence": [
+      {
+        "ref": "4.16.1",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (4.16.1); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-dathan cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00662": {
+    "summary": "Demetrius was an Ephesian silversmith who made silver shrines for Diana and brought income to other craftsmen.",
+    "evidence": [
+      {
+        "ref": "44.19.24",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.19.24); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-demetrius cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00669": {
+    "summary": "Dionysius was an Areopagite who believed after Paul’s speech in Athens; Acts names him alongside Damaris.",
+    "evidence": [
+      {
+        "ref": "44.17.34",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.17.34); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-dionysius cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00680": {
+    "summary": "Drusilla was the Jewish wife of Felix. She was present when Felix sent for Paul to hear him speak about faith in Christ.",
+    "evidence": [
+      {
+        "ref": "44.24.24",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.24.24); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-drusilla cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00717": {
+    "summary": "Eldad was one of two men on whom the Spirit rested in the camp; Numbers says he and Medad prophesied despite not going to the tabernacle.",
+    "evidence": [
+      {
+        "ref": "4.11.26",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (4.11.26); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-eldad cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00794": {
+    "summary": "Elimelech was Naomi’s husband and father of Mahlon and Chilion. The family left Bethlehem in Judah for Moab during the famine.",
+    "evidence": [
+      {
+        "ref": "8.1.2",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (8.1.2); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-elimelech cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00855": {
+    "summary": "Epaphras is called a dear fellow servant and faithful minister of Christ through whom the Colossians learned the message.",
+    "evidence": [
+      {
+        "ref": "51.1.7",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (51.1.7); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-epaphras cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00873": {
+    "summary": "Erastus was sent with Timothy into Macedonia as one of the people who ministered to Paul, while Paul remained in Asia for a season.",
+    "evidence": [
+      {
+        "ref": "44.19.22",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.19.22); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-erastus cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00889": {
+    "summary": "Eutychus was a young man who fell from an upper window after falling asleep during Paul’s long address; Acts later says Paul returned him alive.",
+    "evidence": [
+      {
+        "ref": "44.20.9",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.20.9); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-eutychus cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00926": {
+    "summary": "Gallio was the deputy of Achaia before whose judgment seat opponents brought Paul.",
+    "evidence": [
+      {
+        "ref": "44.18.12",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (44.18.12); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-gallio cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  },
+  "step-00956": {
+    "summary": "Geshem was called an Arabian and, with Sanballat and Tobiah, mocked Nehemiah’s effort to rebuild Jerusalem’s wall.",
+    "evidence": [
+      {
+        "ref": "16.2.19",
+        "label": "KJV passage identifying this distinct person"
+      }
+    ],
+    "sourceTrail": "Bundled exact KJV (16.2.19); STEP TIPNR distinct identity index (CC BY 4.0). CrossWire Smith 1884 module record dict-smith-geshem cites this same verse as a historical research lead; its claims are not adopted without review.",
+    "status": "Passage-based original draft · independent review pending"
+  }
+}
