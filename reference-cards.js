@@ -50,8 +50,10 @@ window.ScriptureCards = (() => {
     if(entry.category!=='Place')return entry;
     const places=await atlasPlaces();
     // A name alone may denote multiple sites. Require an overlapping passage.
-    const place=places.find(p=>p.name.toLowerCase()===entry.title.toLowerCase() &&
+    const candidates=places.filter(p=>p.name.toLowerCase().replace(/ [0-9]+$/,'')===entry.title.toLowerCase() &&
       (p.passages||[]).some(item=>entry.refs?.includes(item.ref)));
+    // Never select a numbered same-name site when multiple records fit this identity.
+    const place=candidates.length===1?candidates[0]:null;
     return place?{...entry,atlasId:place.id,placeContext:place.context,modern:place.modern,
       placePassages:place.passages,placeUncertainty:place.alternatives?'Alternative proposed locations are recorded.':'This proposed identification is represented by one point in the current atlas.'}:entry;
   }
