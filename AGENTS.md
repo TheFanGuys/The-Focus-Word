@@ -53,3 +53,7 @@ Keep one Reference Library at `reference.html`. It contains the offline people/p
 ## Local source intake guide
 
 The Reference Library contains a source intake guide listing already bundled material separately from open-license and public-domain candidates. Never label a candidate as installed until full source files are pinned, imported, attributed, checked, and covered by offline download. Preserve the distinction between source text, editorial article, and external research link.
+
+## Next product work: Place Atlas
+
+After the reference source guide, prioritize the atlas. Expand local city/place evidence cards, accurate identity-to-atlas links, proposed modern identifications and alternatives, confidence labels, exact KJV passages, and the offline place view. Use the map/data candidates in RESOURCE-REGISTER.md only after recording a pinned download and license. Modern street/satellite layers and ancient map layers must be explicitly labeled. Do not treat a Roman-era gazetteer or route geometry as direct proof of a biblical location. Preserve workstream 4 boundaries and integrate its PR against current main.
