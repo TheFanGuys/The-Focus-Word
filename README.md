@@ -127,3 +127,7 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 ## Jerusalem through the ages (v109)
 - `jerusalem.html` reuses `empires.js` (now configured by `data-eras` / `data-shapes` on `<body>`). Six eras: City of David, Solomon, Hezekiah, Nehemiah, the time of Jesus, the Old City today.
 - Wall outlines in `data/jerusalem.geojson` are hand-drawn and approximate. Modern gate and landmark positions use Wikipedia coordinates (Damascus, Herod's, Lions', Golden, Dung, Zion, Jaffa and New Gates; Dome of the Rock; Al-Aqsa; Holy Sepulchre; Bethesda; Gethsemane; Tower of David). Gihon, Siloam and the valley lines are approximate.
+
+## Cleaner reading page (v110)
+- `index.html`: one sticky bar (book, chapter, ▶ Listen, Aa settings), whole chapter by default (short passages still in Aa), linked verse highlighted and scrolled to, one Previous/Next chapter row.
+- The audio timing recorder moved to `recorder.html` (linked in the Menu as "Audio timing tool"); `audio-chapter-tags.js` no longer loads on the reading page.
