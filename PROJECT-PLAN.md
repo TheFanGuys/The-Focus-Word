@@ -225,3 +225,10 @@ The chapter transport now has three matching square raised controls. Last chapte
 ## Compact reading and timing view — November 25, 2026
 
 The transport uses three evenly aligned circular metal-style controls in a single trim. The center Play face is neutral at rest and lights red with a Pause symbol while playing. Existing Last/Next controls navigate Bible text only. Owner draft chapter/verse start ticks appear on the recording seek bar in source-section time (gold chapter, green verse). Untimed verses cannot be placed on a time axis; the compact chapter count shows marked versus total, and the numbered grid remains available in collapsed details. On a narrow screen while passage text is visible, the same two REC controls dock at the bottom for marking while reading; no duplicate capture controls or new timing schema. Export and corrections live in collapsed details. Verify iPhone Safari safe-area, scroll, persistence and all marker positions on device; marks remain unreviewed and do not enable highlighting.
+
+
+## Reader timing dock correction — November 25, 2026
+
+The long audio storage/source explanation now lives in a collapsed Audio downloads and details section before the Bible passage. On narrow screens when the passage is visible, the existing chapter and verse REC controls form a fixed bottom reading dock with a compact Play/Pause control; the dock no longer requires audio metadata to appear. The passage gains bottom breathing room so the dock does not cover its last line. The same two REC buttons remain the source of timing marks. Verify on an actual iPhone Safari, including scrolling, keyboard/safe area, playback loading, button availability and updates after cache activation. Draft marks remain unreviewed.
+
+A candidate automation route is offline forced alignment of the exact original MP3 sections against independently verified spoken KJV transcript chunks, producing provisional chapter/verse starts with confidence and review flags. Introductory speech, announcements, omissions and re-readings require segmentation and listening review; do not promote automated marks directly to reviewed highlighting.

@@ -22,7 +22,15 @@ const vmarks=s=>verses[slot(s)]?.verses||{};
 const ref=(s,c,v)=>s.book+'.'+c+'.'+v;
 let displayed=null,loadedChapter=null,loadedBook=null,lastClock=-1,lastDuration=NaN;
 const markerLane=panel.querySelector("#audio-markers"),recordButtons=consoleBox.querySelector(".audio-record-buttons");
-function dock(){const bounds=document.querySelector("#passage").getBoundingClientRect(),snap=player.snapshot();recordButtons.classList.toggle("is-reading-dock",!!snap.loaded&&bounds.top<innerHeight-88&&bounds.bottom>72)}
+const dockPlay=document.createElement('button');dockPlay.id='timing-dock-play';dockPlay.type='button';dockPlay.setAttribute('aria-label','Play recording');dockPlay.textContent='▶';dockPlay.onclick=()=>panel.querySelector('#audio-play').click();recordButtons.prepend(dockPlay);
+function dock(){
+ const bounds=document.querySelector("#passage").getBoundingClientRect(),mainPlay=panel.querySelector('#audio-play');
+ const visible=bounds.top<innerHeight-48&&bounds.bottom>72;
+ recordButtons.classList.toggle("is-reading-dock",visible);
+ document.body.classList.toggle("audio-reading-docked",visible&&matchMedia("(max-width:520px)").matches);
+ const playing=mainPlay.getAttribute('aria-label')==='Pause recording';
+ dockPlay.textContent=playing?'Ⅱ':'▶';dockPlay.setAttribute('aria-label',playing?'Pause recording':'Play recording');dockPlay.classList.toggle('is-playing',playing);dockPlay.disabled=mainPlay.disabled;
+}
 window.addEventListener("scroll",dock,{passive:true});window.addEventListener("resize",dock);
 const flash=button=>{
  button.classList.add('is-recorded');setTimeout(()=>button.classList.remove('is-recorded'),1200);
