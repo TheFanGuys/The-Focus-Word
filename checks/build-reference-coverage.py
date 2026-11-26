@@ -111,6 +111,48 @@ for meta in index:
         if meta['id'] in drafts:
             break
 
+# Link an atlas settlement only when its title and a singly linked KJV passage
+# identify exactly one distinct STEP place. A matching spelling alone is insufficient.
+atlas = read('data/atlas-places.json')
+atlas_titles = defaultdict(list)
+for place in atlas['places']:
+    atlas_titles[place['name'].casefold()].append(place)
+for meta in index:
+    if meta['category'] != 'Place' or meta['id'] in editorial or meta['id'] in drafts:
+        continue
+    options = []
+    for place in atlas_titles[meta['title'].casefold()]:
+        linked = [(p['ref'], text, offset, surface) for p in place['passages']
+                  for ref, offset, surface, text in confirmed[meta['id']]
+                  if ref == p['ref'] and surface.casefold() == meta['title'].casefold()]
+        if linked:
+            options.append((place, linked))
+    if len(options) != 1:
+        continue
+    place, linked = options[0]
+    ref, verse_text, offset, surface = linked[0]
+    # Quote only a bounded clause containing the actual linked name.
+    begin = max(verse_text.rfind(';', 0, offset), verse_text.rfind(':', 0, offset)) + 1
+    endings = [p for p in (verse_text.find(';', offset), verse_text.find(':', offset)) if p >= 0]
+    end = min(endings) if endings else len(verse_text)
+    clause = verse_text[begin:end].strip().rstrip('.,;:')
+    if len(clause) > 220:
+        begin = verse_text.rfind(' ', 0, max(0, offset - 60)) + 1 if offset > 60 else 0
+        boundary = min(len(verse_text), offset + len(surface) + 100)
+        end = verse_text.find(' ', boundary) if boundary < len(verse_text) else len(verse_text)
+        if end < 0:
+            end = len(verse_text)
+        clause = ('…' if begin else '') + verse_text[begin:end].strip().rstrip('.,;:') + ('…' if end < len(verse_text) else '')
+    uncertainty = ('Alternative proposed sites are recorded in the atlas.'
+                   if place.get('alternatives') else
+                   'The atlas lists one proposed point; the biblical passage does not prove the modern site.')
+    drafts[meta['id']] = {
+        'summary': f'{meta["title"]} is a place named in the KJV. In {ref}, the passage says “{clause}.” The atlas’s proposed map location is {place["modern"]}. {uncertainty}',
+        'evidence': [{'ref': ref, 'label': 'KJV passage naming this distinct place'}],
+        'sourceTrail': f'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit {atlas["source_commit"]} (CC BY 4.0), atlas record {place["id"]}. Proposed point and site alternatives require independent review.',
+        'status': 'Passage-based place draft · location and independent review pending'
+    }
+
 word_occurrences = Counter()
 verse_occurrences = Counter()
 total_tokens = 0
