@@ -291,7 +291,14 @@
       "42.5.9"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “draught” can mean a drain or privy in its New Testament setting. Read the surrounding sentence to check the sense in each passage.",
+    "summary": "In KJV English, “draught” has different senses: a privy or drain, or a catch of fish. Open a linked verse for its passage-specific explanation.",
+    "passageSenses": {
+      "12.10.27": "A privy or latrine: the former house of Baal is made into a place for waste.",
+      "40.15.17": "A privy or drain: Jesus describes what passes through the body and is expelled.",
+      "41.7.19": "A privy or drain: food passes through the body and is expelled.",
+      "42.5.4": "A catch of fish: Jesus tells Simon to lower the nets for a catch.",
+      "42.5.9": "The catch of fish just taken, which astonishes Simon and the others."
+    },
     "status": "Original glossary draft · context review pending"
   },
   {
@@ -745,7 +752,19 @@
       "60.4.5"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “quick” can mean living or alive in phrases such as “quick and dead”. Read the surrounding sentence to check the sense in each passage.",
+    "summary": "In KJV English, “quick” can mean living, alive or responsive; the passage determines which sense is intended.",
+    "passageSenses": {
+      "3.13.10": "Living, raw flesh visible in the affected skin; this is a description in the priestly examination.",
+      "3.13.24": "Living flesh affected by a burn, in the passage's skin examination.",
+      "4.16.30": "Alive: going down into the pit while still living.",
+      "19.55.15": "Alive: the people are described as going down to the grave while living.",
+      "19.124.3": "Alive: swallowed up while still living, in the psalm's image of danger.",
+      "23.11.3": "Perceptive or responsive in understanding; here it describes the ruler's discernment in the fear of the LORD.",
+      "44.10.42": "The living, in the phrase ‘the quick and dead’.",
+      "55.4.1": "The living, in the phrase ‘the quick and the dead’.",
+      "58.4.12": "Living and active: a description of the word of God in this passage.",
+      "60.4.5": "The living, in the phrase ‘the quick and the dead’."
+    },
     "status": "Original glossary draft · context review pending"
   },
   {
@@ -1432,3 +1451,4 @@
     "status": "Original glossary draft · context review pending"
   }
 ]
+
