@@ -80,6 +80,37 @@ for meta in index:
         }
         break
 
+# Second pass: explicit roles and relationships in singly linked KJV positions.
+# Do not infer a biography, political territory, or a Smith article from the phrase.
+role_patterns = [
+    ('king', re.compile(r'^(?: the | was | is )king of ([A-Z][a-z]+)')),
+    ('brother', re.compile(r'^(?: the | was | is )brother of ([A-Z][a-z]+)')),
+    ('father', re.compile(r'^(?: the | was | is )father of ([A-Z][a-z]+)')),
+    ('wife', re.compile(r'^(?: the | was | is )wife of ([A-Z][a-z]+)')),
+    ('mother', re.compile(r'^(?: the | was | is )mother of ([A-Z][a-z]+)')),
+]
+for meta in index:
+    if meta['category'] != 'Person' or meta['id'] in editorial or meta['id'] in drafts:
+        continue
+    name = meta['title']
+    for ref, offset, surface, verse_text in confirmed[meta['id']]:
+        if surface.casefold() != name.casefold():
+            continue
+        for role, pattern in role_patterns:
+            match = pattern.match(verse_text[offset + len(surface):])
+            if not match:
+                continue
+            description = 'king' if role == 'king' else f'the {role}'
+            drafts[meta['id']] = {
+                'summary': f'{name} is called {description} of {match.group(1)} in this passage ({ref}). This identifies what the KJV says here; the wider life and any same-name people still need research.',
+                'evidence': [{'ref': ref, 'label': 'KJV identification in this passage'}],
+                'sourceTrail': 'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.',
+                'status': 'Passage-based contextual draft · independent review pending'
+            }
+            break
+        if meta['id'] in drafts:
+            break
+
 word_occurrences = Counter()
 verse_occurrences = Counter()
 total_tokens = 0
