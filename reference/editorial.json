@@ -358,5 +358,277 @@
         "label": "Revelation 1:9"
       }
     ]
+  },
+  "place-a58735e": {
+    "summary": "Caesarea in Acts 10 is the Mediterranean coastal city where Cornelius lived and where Peter visited his household.",
+    "detail": "Acts 10:1 names Cornelius in Caesarea; Peter arrives and speaks at his house in Acts 10:24–48. Acts 12:19 and 23:23–35 also locate events in Caesarea. The selected atlas point represents Caesarea Maritima, not Caesarea Philippi; it cannot locate Cornelius’s house. The modern point is a proposed city identification, not a photograph of the first-century city.",
+    "evidence": [
+      {
+        "ref": "44.10.1",
+        "label": "Acts 10:1"
+      },
+      {
+        "ref": "44.10.24",
+        "label": "Acts 10:24–48"
+      },
+      {
+        "ref": "44.23.23",
+        "label": "Acts 23:23–35"
+      }
+    ],
+    "source": "KJV passages listed; proposed city identification from OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f; identification review pending."
+  },
+  "atlas-a58735e": {
+    "summary": "Caesarea in Acts 10 is the Mediterranean coastal city where Cornelius lived and where Peter visited his household.",
+    "detail": "Acts 10:1 names Cornelius in Caesarea; Peter arrives and speaks at his house in Acts 10:24–48. Acts 12:19 and 23:23–35 also locate events in Caesarea. The selected atlas point represents Caesarea Maritima, not Caesarea Philippi; it cannot locate Cornelius’s house. The modern point is a proposed city identification, not a photograph of the first-century city.",
+    "evidence": [
+      {
+        "ref": "44.10.1",
+        "label": "Acts 10:1"
+      },
+      {
+        "ref": "44.10.24",
+        "label": "Acts 10:24–48"
+      },
+      {
+        "ref": "44.23.23",
+        "label": "Acts 23:23–35"
+      }
+    ],
+    "source": "KJV passages listed; proposed city identification from OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f; identification review pending."
+  },
+  "place-af2161c": {
+    "summary": "Capernaum was a Galilean town where the Gospels place Jesus’ residence, teaching, and healing.",
+    "detail": "Matthew 4:13 says Jesus left Nazareth and dwelt in Capernaum by the sea. Mark 1:21–28 places his synagogue teaching there; Matthew 8:5–13 begins a centurion’s request in the town. The atlas selects Tell Hum on the Sea of Galilee, while the source geocoding also records Khirbet Minyeh as an alternative. The marker gives a proposed site, not the location of a particular Gospel building.",
+    "evidence": [
+      {
+        "ref": "40.4.13",
+        "label": "Matthew 4:13"
+      },
+      {
+        "ref": "41.1.21",
+        "label": "Mark 1:21–28"
+      },
+      {
+        "ref": "40.8.5",
+        "label": "Matthew 8:5–13"
+      }
+    ],
+    "source": "KJV passages listed; proposed city identification from OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f; identification review pending."
+  },
+  "atlas-af2161c": {
+    "summary": "Capernaum was a Galilean town where the Gospels place Jesus’ residence, teaching, and healing.",
+    "detail": "Matthew 4:13 says Jesus left Nazareth and dwelt in Capernaum by the sea. Mark 1:21–28 places his synagogue teaching there; Matthew 8:5–13 begins a centurion’s request in the town. The atlas selects Tell Hum on the Sea of Galilee, while the source geocoding also records Khirbet Minyeh as an alternative. The marker gives a proposed site, not the location of a particular Gospel building.",
+    "evidence": [
+      {
+        "ref": "40.4.13",
+        "label": "Matthew 4:13"
+      },
+      {
+        "ref": "41.1.21",
+        "label": "Mark 1:21–28"
+      },
+      {
+        "ref": "40.8.5",
+        "label": "Matthew 8:5–13"
+      }
+    ],
+    "source": "KJV passages listed; proposed city identification from OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f; identification review pending."
+  },
+  "place-a69c1d4": {
+    "summary": "Damascus is the city Saul was traveling toward when Acts describes his encounter with the risen Jesus.",
+    "detail": "Acts 9:1–2 says Saul obtained letters for the synagogues at Damascus. Acts 9:3–19 recounts the road encounter, his arrival, and Ananias’s visit; Galatians 1:17 also names Damascus in Paul’s own account. The atlas points to the modern city. Neither the road encounter nor Ananias’s house can be fixed from that city marker.",
+    "evidence": [
+      {
+        "ref": "44.9.2",
+        "label": "Acts 9:1–2"
+      },
+      {
+        "ref": "44.9.3",
+        "label": "Acts 9:3–19"
+      },
+      {
+        "ref": "48.1.17",
+        "label": "Galatians 1:17"
+      }
+    ],
+    "source": "KJV passages listed; proposed city identification from OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f; identification review pending."
+  },
+  "atlas-a69c1d4": {
+    "summary": "Damascus is the city Saul was traveling toward when Acts describes his encounter with the risen Jesus.",
+    "detail": "Acts 9:1–2 says Saul obtained letters for the synagogues at Damascus. Acts 9:3–19 recounts the road encounter, his arrival, and Ananias’s visit; Galatians 1:17 also names Damascus in Paul’s own account. The atlas points to the modern city. Neither the road encounter nor Ananias’s house can be fixed from that city marker.",
+    "evidence": [
+      {
+        "ref": "44.9.2",
+        "label": "Acts 9:1–2"
+      },
+      {
+        "ref": "44.9.3",
+        "label": "Acts 9:3–19"
+      },
+      {
+        "ref": "48.1.17",
+        "label": "Galatians 1:17"
+      }
+    ],
+    "source": "KJV passages listed; proposed city identification from OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f; identification review pending."
+  },
+  "place-ae023a9": {
+    "summary": "Joppa was a coastal town where Acts places Tabitha’s death and restoration and Peter’s stay with Simon the tanner.",
+    "detail": "Joshua 19:46 names the coastal place; Acts 9:36–43 recounts Tabitha (Dorcas) and Peter’s stay at Joppa. Acts 10:5–6 says Cornelius sent for Peter while he was lodging with Simon. The atlas uses modern Jaffa as the proposed coastal identification. Its point does not locate Simon’s house or any first-century street.",
+    "evidence": [
+      {
+        "ref": "6.19.46",
+        "label": "Joshua 19:46"
+      },
+      {
+        "ref": "44.9.36",
+        "label": "Acts 9:36–43"
+      },
+      {
+        "ref": "44.10.5",
+        "label": "Acts 10:5–6"
+      }
+    ],
+    "source": "KJV passages listed; proposed city identification from OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f; identification review pending."
+  },
+  "atlas-ae023a9": {
+    "summary": "Joppa was a coastal town where Acts places Tabitha’s death and restoration and Peter’s stay with Simon the tanner.",
+    "detail": "Joshua 19:46 names the coastal place; Acts 9:36–43 recounts Tabitha (Dorcas) and Peter’s stay at Joppa. Acts 10:5–6 says Cornelius sent for Peter while he was lodging with Simon. The atlas uses modern Jaffa as the proposed coastal identification. Its point does not locate Simon’s house or any first-century street.",
+    "evidence": [
+      {
+        "ref": "6.19.46",
+        "label": "Joshua 19:46"
+      },
+      {
+        "ref": "44.9.36",
+        "label": "Acts 9:36–43"
+      },
+      {
+        "ref": "44.10.5",
+        "label": "Acts 10:5–6"
+      }
+    ],
+    "source": "KJV passages listed; proposed city identification from OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f; identification review pending."
+  },
+  "place-af5884f": {
+    "summary": "Nazareth was the town where Luke says Jesus had been brought up and where he read in the synagogue.",
+    "detail": "Matthew 2:23 connects Jesus’ childhood residence with Nazareth; Luke 4:16–30 narrates his synagogue reading and the townspeople’s reaction. Matthew 4:13 says he later left Nazareth for Capernaum. The atlas point locates the modern town area; the cited passages do not establish the precise location of the synagogue or Jesus’ home.",
+    "evidence": [
+      {
+        "ref": "40.2.23",
+        "label": "Matthew 2:23"
+      },
+      {
+        "ref": "42.4.16",
+        "label": "Luke 4:16–30"
+      },
+      {
+        "ref": "40.4.13",
+        "label": "Matthew 4:13"
+      }
+    ],
+    "source": "KJV passages listed; proposed city identification from OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f; identification review pending."
+  },
+  "atlas-af5884f": {
+    "summary": "Nazareth was the town where Luke says Jesus had been brought up and where he read in the synagogue.",
+    "detail": "Matthew 2:23 connects Jesus’ childhood residence with Nazareth; Luke 4:16–30 narrates his synagogue reading and the townspeople’s reaction. Matthew 4:13 says he later left Nazareth for Capernaum. The atlas point locates the modern town area; the cited passages do not establish the precise location of the synagogue or Jesus’ home.",
+    "evidence": [
+      {
+        "ref": "40.2.23",
+        "label": "Matthew 2:23"
+      },
+      {
+        "ref": "42.4.16",
+        "label": "Luke 4:16–30"
+      },
+      {
+        "ref": "40.4.13",
+        "label": "Matthew 4:13"
+      }
+    ],
+    "source": "KJV passages listed; proposed city identification from OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f; identification review pending."
+  },
+  "kjv-conversation": {
+    "summary": "In many KJV passages, ‘conversation’ means conduct or manner of life. Philippians 3:20 uses it for the believer’s heavenly citizenship or commonwealth, so context matters.",
+    "detail": "Psalm 37:14 speaks of people with ‘upright conversation’; Philippians 1:27 calls for conduct fitting the gospel. In Philippians 3:20, ‘our conversation is in heaven’ refers to civic belonging or citizenship, not merely talking. Reading the surrounding verses prevents a modern meaning of conversation as speech from flattening these distinct uses.",
+    "evidence": [
+      {
+        "ref": "19.37.14",
+        "label": "Psalm 37:14"
+      },
+      {
+        "ref": "50.1.27",
+        "label": "Philippians 1:27"
+      },
+      {
+        "ref": "50.3.20",
+        "label": "Philippians 3:20"
+      }
+    ]
+  },
+  "kjv-countenance": {
+    "summary": "‘Countenance’ often means a face or its expression; in a blessing it can convey favor shown through a person’s face.",
+    "detail": "Cain’s countenance falls after his offering is not accepted (Genesis 4:5–6): the narrative depicts his changed expression. Numbers 6:24–26 asks the LORD to lift up his countenance upon Israel and give peace; the blessing uses the image of a face turned toward someone in favor. Do not give every occurrence the same emotional sense without reading its context.",
+    "evidence": [
+      {
+        "ref": "1.4.5",
+        "label": "Genesis 4:5–6"
+      },
+      {
+        "ref": "4.6.26",
+        "label": "Numbers 6:24–26"
+      }
+    ]
+  },
+  "kjv-draught": {
+    "summary": "‘Draught’ has different meanings in the KJV: a privy or waste outlet in some passages, and a catch of fish in Luke 5.",
+    "detail": "In 2 Kings 10:27, a ‘draught house’ is a privy. Matthew 15:17 describes what enters the mouth and is cast out into the draught. Luke 5:4–9 instead uses ‘draught’ for a catch of fish after Jesus tells Simon to let down the nets. The surrounding words decide which sense applies; the short glossary definition previously covered only the first sense.",
+    "evidence": [
+      {
+        "ref": "12.10.27",
+        "label": "2 Kings 10:27"
+      },
+      {
+        "ref": "40.15.17",
+        "label": "Matthew 15:17"
+      },
+      {
+        "ref": "42.5.4",
+        "label": "Luke 5:4–9"
+      }
+    ]
+  },
+  "kjv-meat": {
+    "summary": "In many KJV passages, ‘meat’ means food broadly. It does not always mean animal flesh.",
+    "detail": "Genesis 1:29 uses ‘meat’ for seed-bearing plants and fruit supplied as food. Genesis 9:3 then speaks of every moving thing as meat, so the word can also include animals. The meaning depends on the particular passage; replace neither use with the narrower modern meaning of meat without checking its context.",
+    "evidence": [
+      {
+        "ref": "1.1.29",
+        "label": "Genesis 1:29–30"
+      },
+      {
+        "ref": "1.9.3",
+        "label": "Genesis 9:3"
+      }
+    ]
+  },
+  "kjv-quick": {
+    "summary": "In KJV phrases such as ‘quick and dead,’ ‘quick’ means living. In Hebrews 4:12 it describes the word of God as living and active.",
+    "detail": "Acts 10:42 calls Christ the judge of the quick and dead: living and dead people. Hebrews 4:12 says the word of God is ‘quick, and powerful,’ using ‘quick’ for living rather than fast. Leviticus 13:10 speaks of ‘quick raw flesh,’ where the sense is living tissue. These contexts share the idea of life, although their subjects differ.",
+    "evidence": [
+      {
+        "ref": "44.10.42",
+        "label": "Acts 10:42"
+      },
+      {
+        "ref": "58.4.12",
+        "label": "Hebrews 4:12"
+      },
+      {
+        "ref": "3.13.10",
+        "label": "Leviticus 13:10"
+      }
+    ]
   }
 }
