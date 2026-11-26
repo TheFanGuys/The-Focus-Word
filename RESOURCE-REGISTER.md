@@ -92,3 +92,16 @@ These are exact-edition candidates, not bundled texts. Before release record sou
 ## Dictionary replacement release record
 
 PR #3 uses the [CrossWire Smith module 1.3](https://www.crosswire.org/sword/modules/ModInfo.jsp?modName=Smith), whose metadata states 1884 and `DistributionLicense=Public Domain`. Download: `https://www.crosswire.org/ftpmirror/pub/sword/packages/rawzip/Smith.zip`; ZIP SHA-256 `88a2c2d11f70b2484fa39d61a8e821849dca799d51e1593e8a2839f6313a8f9a`. Import code, input hashes, per-file output hashes and transformations are in `checks/import-crosswire-smith.py` and `reference/dictionaries/manifest.json`. No CCEL or NEUU bytes are imported. The generated bundle has 4,639 historical records across 4,561 headings; repeated headings remain distinct. No 5,000-character cutoff is applied. Easton remains online-only until an independently documented local source is imported. This record describes the proposed PR until deployment verification confirms it is on main and Pages.
+
+## Atlas candidates from source list — checked 2026-11-25
+
+| Dataset | Local atlas use | Rights and gate |
+|---|---|---|
+| [OpenBible Bible Geocoding Data](https://github.com/openbibleinfo/Bible-Geocoding-Data) | Expand local biblical place records, coordinates, alternatives and uncertainty. | CC BY 4.0 for data; OSM-derived pieces ODbL; images vary. Pin source and preserve per-place uncertainty. |
+| [Pleiades downloads](https://pleiades.stoa.org/downloads) | Ancient name/place cross-check, alternate location candidates and stable place IDs. | Official downloads say CC BY 3.0; pin a numbered release. Roman-era place labels do not establish biblical identity. |
+| [CAWM tiles](https://cawm.lib.uiowa.edu/index.html) | Optional ancient-world online map layer. | Official server says CC BY 4.0 with named contributors. Verify tile availability, service conditions and appropriate credit; streamed tiles are not offline assets. |
+| [UBS Project MARBLE Bible Routes](https://devtb.ubsglobal.fyi/tools-resources/bible-routes-from-ubs-project-marble/) | Candidate route overlay, reviewed journey by journey. | UBS says CC BY-SA 4.0 and attribution; pin individual SVG/GeoJSON and show reconstructed routes as approximate. |
+| [Itiner-e](https://www.itiner-e.org/about) | Optional dated Roman-road context layer, especially for journeys in the Roman period. | CC BY 4.0 per project; do not display Roman roads as unqualified Bible-era routes. |
+| DARE tiles, AWMC GIS, Wikimedia Commons and Library of Congress maps | Later optional layers and individual media items. | PDF lists mixed or version-dependent terms; verify the exact tile/data/file and attribution before bundling. |
+
+Priority is locally useful place cards, then optional map layers. The source list is intake evidence, not proof that any candidate is currently installed.
