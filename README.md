@@ -77,3 +77,9 @@ The book introductions named modern scholars for views their cited books do not 
 - **1–2 Chronicles:** cite Noth's *The Chronicler's History*, not *The Deuteronomistic History*.
 - **Wellhausen:** English translation dated 1885.
 - Every modern-scholar citation is labeled "not yet checked against the text". The JFB links still point to CCEL's table of contents rather than each book's page; book-specific links and claim-by-claim checks remain to do.
+
+## JFB checks — November 26, 2026 (cache v95)
+
+- Every introduction now links its own JFB (1871) page on CCEL instead of the table of contents. Genesis–Esther link to the verse-by-verse commentary because this CCEL edition has no separate introduction for those books.
+- JFB's actual position was read and summarized into the authorship section of Daniel, Isaiah, Jonah, 2 Peter, John, Ephesians, 1 Timothy and Matthew. Their status reads "JFB checked 2026-11-26 · other sources not yet verified".
+- Every modern scholar named in an introduction now has a listed source; 19 books gained Raymond E. Brown's *An Introduction to the New Testament* (1997). Two attributions that did not match the scholar's known work were rewritten without the name: Sanders on 1 Corinthians and Duhm on Zechariah 9–14.
