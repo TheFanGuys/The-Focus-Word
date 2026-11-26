@@ -11,7 +11,7 @@ try{verses=JSON.parse(localStorage.getItem(VERSE_KEY)||'{}')?.sections||{}}catch
 const panel=document.querySelector('.audio-panel');
 const consoleBox=document.createElement('section');consoleBox.id='audio-timing-studio';consoleBox.className='audio-timing-studio';
 consoleBox.setAttribute('aria-label','Audio timing recorder');
-consoleBox.innerHTML='<div class="audio-timing-heading"><strong>Timing recorder</strong><span>Draft marks save on this device</span></div><div class="audio-timing-selectors"><label for="timing-chapter">Chapter <select id="timing-chapter"></select></label><label for="timing-verse">Verse <select id="timing-verse"></select></label></div><div class="audio-record-buttons"><button type="button" id="mark-chapter-start" aria-label="Start chapter"><span class="record-icon" aria-hidden="true">REC</span><span>Chapter start</span></button><button type="button" id="mark-verse-start" aria-label="Start verse"><span class="record-icon" aria-hidden="true">REC</span><span>Verse start</span></button></div><details class="timing-menu"><summary>Timing progress and tools</summary><p id="timing-live" role="status" aria-live="polite">Load a recording to mark its timing.</p><p id="timing-progress"></p><details class="timing-progress-details"><summary>Chapter timing details</summary><div id="timing-map" class="audio-timing-map" aria-label="Chapter timing progress"></div></details><details class="timing-data"><summary>Export, restore and correct marks</summary><div class="audio-timing-actions"><button id="timing-export" type="button">Export all timing marks</button><label class="import" for="timing-import">Restore timing marks <input id="timing-import" type="file" accept=".json,application/json"></label></div><div id="timing-list"></div><p class="audio-note">Tap a start as the reader begins. The Bible stays on that chapter until you mark the next chapter’s opening. The next start closes the previous chapter or verse at that same time. Rewind and replace a mark to correct it. Export regularly; marks remain unreviewed.</p></details></details>';
+consoleBox.innerHTML='<div class="audio-timing-heading"><strong>Timing recorder</strong><span>Draft marks save on this device</span></div><div class="audio-timing-selectors"><label for="timing-chapter">Chapter <select id="timing-chapter"></select></label><label for="timing-verse">Verse <select id="timing-verse"></select></label></div><div class="audio-record-buttons"><button type="button" id="mark-chapter-start" aria-label="Start chapter"><span class="record-icon" aria-hidden="true">REC</span><span>Chapter start</span></button><button type="button" id="mark-verse-start" aria-label="Start verse"><span class="record-icon" aria-hidden="true">REC</span><span>Verse start</span></button></div><details class="timing-menu"><summary>Timing progress and tools</summary><p id="timing-live" role="status" aria-live="polite">Load a recording to mark its timing.</p><p id="timing-progress"></p><details class="timing-progress-details"><summary>Chapter timing details</summary><div id="timing-map" class="audio-timing-map" aria-label="Chapter timing progress"></div></details><details class="timing-data"><summary>Export, restore and correct marks</summary><div class="audio-timing-actions"><button id="timing-export" type="button">Export all timing marks</button><label class="import" for="timing-import">Restore timing marks <input id="timing-import" type="file" accept=".json,application/json"></label></div><div id="timing-list"></div><p class="audio-note">Tap Chapter start at the first spoken word. Keep marking verses while reading that chapter. Tap Chapter start again at the next chapter’s first word; the Bible then opens that chapter and closes the previous mark. Rewind and replace a mark to correct it. Export regularly; marks remain unreviewed.</p></details></details>';
 panel.querySelector('#audio-clock').after(consoleBox);
 const $=id=>consoleBox.querySelector('#'+id),chapter=$('timing-chapter'),verse=$('timing-verse'),live=$('timing-live');
 const ids=['mark-chapter-start','mark-verse-start'];
@@ -69,12 +69,15 @@ function render(force=false){
   loadedChapter=null;force=true;
  }
  const c=Number(chapter.value),v=Number(verse.value);
+ const nextChapter=Number.isSafeInteger(cmarks(s)[c]?.startMs)&&c<s.chapterEnd?c+1:c;
  if(loadedChapter!==s.book+'.'+c)verseOptions(s,c);
  const active=snap.loaded&&snap.section?.section===s.section;
  if(Number.isFinite(snap.duration)&&snap.duration!==lastDuration){lastDuration=snap.duration;force=true}
  recordButtons.dataset.ref="Chapter "+c+" · Verse "+(v||"—");dock();
  const verseReady=Number.isInteger(v)&&v>0&&loadedChapter===s.book+'.'+c&&verse.value!=='';
  $('mark-chapter-start').disabled=!active;
+ $('mark-chapter-start').setAttribute('aria-label','Mark chapter '+nextChapter+' start');
+ $('mark-chapter-start').querySelector('span:last-child').textContent='Chapter '+nextChapter+' start';
  $('mark-verse-start').disabled=!active||!verseReady;
  $('mark-chapter-start').setAttribute('aria-pressed',String(Number.isSafeInteger(cmarks(s)[c]?.startMs)));
  $('mark-verse-start').setAttribute('aria-pressed',String(verseReady&&Number.isSafeInteger(vmarks(s)[ref(s,c,v)]?.startMs)));
@@ -133,7 +136,8 @@ function render(force=false){
 }
 for(const [id,kind] of [['mark-chapter-start','chapter'],['mark-verse-start','verse']]){
  $(id).onclick=()=>{
-  const snap=player.snapshot(),s=snap.selected,c=Number(chapter.value),v=Number(verse.value);
+  const snap=player.snapshot(),s=snap.selected,readingChapter=Number(chapter.value),v=Number(verse.value);
+  const c=kind==='chapter'&&Number.isSafeInteger(cmarks(s)[readingChapter]?.startMs)&&readingChapter<s.chapterEnd?readingChapter+1:readingChapter;
   if(!s||!snap.loaded||snap.section?.section!==s.section||!Number.isFinite(snap.time)||snap.time<0||snap.time>=snap.duration)return;
   const ms=Math.round(snap.time*1000),name=kind==='chapter'?'chapter '+c:'verse '+ref(s,c,v);
   if(kind==='verse'&&(!Number.isInteger(v)||v<1))return;
@@ -152,15 +156,17 @@ for(const [id,kind] of [['mark-chapter-start','chapter'],['mark-verse-start','ve
   if(Number.isSafeInteger(map[key].endMs)&&map[key].endMs<=ms)delete map[key].endMs;
   if(!save())return;
   flash($(id));
-  if(kind==='chapter'){
-   // Show the chapter whose opening was just heard. Advancing the selector
-   // prepares the next mark without skipping the text being read aloud.
-   const reading=location.hash.match(/^#(\\d+)\\.(\\d+)\\./);
-   if(reading&&Number(reading[1])===s.book&&Number(reading[2])!==c)
-    location.hash='#'+s.book+'.'+c+'.1';
-   if(chapter.selectedIndex<chapter.options.length-1){
-    chapter.selectedIndex++;verseOptions(s,Number(chapter.value));
-   }
+  if(kind==='chapter'&&c!==readingChapter){
+   // Navigate with the reader's controls: changing the URL hash alone does
+   // not change its in-memory position or rendered Bible text.
+   const bookSelect=document.querySelector('#jump-book');
+   const chapterSelect=document.querySelector('#jump-chapter');
+   bookSelect.value=String(s.book-1);
+   bookSelect.dispatchEvent(new Event('change'));
+   chapterSelect.value=String(c-1);
+   document.querySelector('#jump-go').click();
+   chapter.value=String(c);
+   verseOptions(s,c);
   }
   if(kind==='verse'&&verse.selectedIndex<verse.options.length-1)verse.selectedIndex++;
   render(true);live.textContent='Saved '+name+' start at '+fmt(ms)+(previous?'; closed previous at the same time.':'.');
