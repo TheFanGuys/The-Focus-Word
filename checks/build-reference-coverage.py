@@ -38,6 +38,12 @@ for entry in dictionary: historic_titles[entry['title'].casefold()].append(entry
 # candidate, not proof that every claim in Smith belongs to that identity.
 smith = {entry_id: record for letter in 'abcdefghijklmnopqrstuvwxyz'
          for entry_id, record in read(f'reference/dictionaries/smith-{letter}.json').items()}
+BOOK_TITLES = [book['name'] for book in read('data/books.json')]
+def readable(ref):
+    """Turn an internal 'book.chapter.verse' code into a reader-facing reference."""
+    book, chapter, verse = (int(part) for part in str(ref).split('.'))
+    return f'{BOOK_TITLES[book - 1]} {chapter}:{verse}'
+
 book_names = {book['name'].casefold(): number for number, book in enumerate(read('data/books.json'), 1)}
 book_pattern = re.compile(r'(?<![A-Za-z])(' + '|'.join(re.escape(name) for name in sorted(book_names, key=len, reverse=True)) + r')\s+(\d+):(\d+)(?:[-–](\d+))?', re.I)
 def smith_refs(article):
@@ -90,7 +96,7 @@ for meta in index:
         else:
             phrase = f'called a {match.group(3)}'
         drafts[meta['id']] = {
-            'summary': f'{name} is {phrase} in this passage ({ref}). This identifies what the KJV says here; the wider life and any same-name people still need research.',
+            'summary': f'{name} is {phrase} in this passage ({readable(ref)}).',
             'evidence': [{'ref': ref, 'label': 'KJV identification in this passage'}],
             'sourceTrail': 'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.',
             'status': 'Passage-based contextual draft · independent review pending'
@@ -119,7 +125,7 @@ for meta in index:
                 continue
             description = 'king' if role == 'king' else f'the {role}'
             drafts[meta['id']] = {
-                'summary': f'{name} is called {description} of {match.group(1)} in this passage ({ref}). This identifies what the KJV says here; the wider life and any same-name people still need research.',
+                'summary': f'{name} is called {description} of {match.group(1)} in this passage ({readable(ref)}).',
                 'evidence': [{'ref': ref, 'label': 'KJV identification in this passage'}],
                 'sourceTrail': 'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.',
                 'status': 'Passage-based contextual draft · independent review pending'
@@ -151,7 +157,7 @@ for meta in index:
                 continue
             phrase = f'king of {match.group(1)}' if role == 'king' else f'the {role} of {match.group(1)}'
             drafts[meta['id']] = {
-                'summary': f'{meta["title"]} is called {phrase} in this passage ({ref}). This identifies what the KJV says here; the wider life and any same-name people still need research.',
+                'summary': f'{meta["title"]} is called {phrase} in this passage ({readable(ref)}).',
                 'evidence': [{'ref': ref, 'label': 'KJV identification in this passage'}],
                 'sourceTrail': 'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.',
                 'status': 'Passage-based contextual draft · independent review pending'
@@ -187,7 +193,7 @@ for meta in index:
                       else f'{meta["title"]} bare {match.group(1)}' if role == 'bare'
                       else f'{meta["title"]} is the father of {match.group(1)}')
             drafts[meta['id']] = {
-                'summary': f'In {ref}, the KJV says {phrase}. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.',
+                'summary': f'In {readable(ref)}, the KJV says {phrase}.',
                 'evidence': [{'ref': ref, 'label': 'KJV relationship in this passage'}],
                 'sourceTrail': 'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.',
                 'status': 'Passage-based contextual draft · independent review pending'
@@ -222,7 +228,7 @@ for meta in index:
         child = verse_text[child_start:child_end]
         relation = match.group(2)
         drafts[meta['id']] = {
-            'summary': f'In {ref}, the KJV calls {child} the {relation} of {meta["title"]}. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research.',
+            'summary': f'In {readable(ref)}, the KJV calls {child} the {relation} of {meta["title"]}.',
             'evidence': [{'ref': ref, 'label': 'KJV relationship; both names linked to distinct people'}],
             'sourceTrail': 'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.',
             'status': 'Passage-based contextual draft · independent review pending'
@@ -250,7 +256,7 @@ for meta in index:
             continue
         parent = verse_text[parent_start:parent_end]
         drafts[meta['id']] = {
-            'summary': f'In {ref}, the KJV says {parent} begat {meta["title"]}. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity.',
+            'summary': f'In {readable(ref)}, the KJV says {parent} begat {meta["title"]}. This is an explicit relationship in this genealogy; it does not settle the wider life or any same-name identity.',
             'evidence': [{'ref': ref, 'label': 'KJV genealogy; both names separately linked'}],
             'sourceTrail': 'Bundled KJV verse; STEP TIPNR distinct person identities and verse index (CC BY 4.0). No same-spelling Smith attribution.',
             'status': 'Passage-based contextual draft · independent review pending'
@@ -280,7 +286,7 @@ for meta in index:
         header = headers[-1]
         group = header.group(2)
         drafts[meta['id']] = {
-            'summary': f'In {ref}, {meta["title"]} is listed among the {header.group(1).lower()} of {group}. This identifies the named family or descent group in this passage; the wording does not by itself prove {group} was an immediate parent. Same-name people and wider history need separate research.',
+            'summary': f'In {readable(ref)}, {meta["title"]} is listed among the {header.group(1).lower()} of {group}. Biblical genealogies sometimes use “son of” for a later descendant.',
             'evidence': [{'ref': ref, 'label': f'KJV family list under {group}'}],
             'sourceTrail': 'Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). Family-group wording is kept distinct from a verified immediate parentage claim.',
             'status': 'Passage-based contextual draft · independent review pending'
@@ -305,7 +311,7 @@ for meta in index:
             continue
         role = match.group(1).lower()
         drafts[meta['id']] = {
-            'summary': f'In {ref}, the KJV calls {meta["title"]} {"an" if role[0] in "aeiou" else "a"} {role}. This is the role stated in this passage; its scope and any same-name people need further research.',
+            'summary': f'In {readable(ref)}, the KJV calls {meta["title"]} {"an" if role[0] in "aeiou" else "a"} {role}.',
             'evidence': [{'ref': ref, 'label': f'KJV passage naming the {role}'}],
             'sourceTrail': 'Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.',
             'status': 'Passage-based contextual draft · independent review pending'
@@ -346,11 +352,10 @@ for meta in index:
         if end < 0:
             end = len(verse_text)
         clause = ('…' if begin else '') + verse_text[begin:end].strip().rstrip('.,;:') + ('…' if end < len(verse_text) else '')
-    uncertainty = ('Alternative proposed sites are recorded in the atlas.'
-                   if place.get('alternatives') else
-                   'The atlas lists one proposed point; the biblical passage does not prove the modern site.')
+    uncertainty = (' Alternative proposed sites are recorded in the atlas.'
+                   if place.get('alternatives') else '')
     drafts[meta['id']] = {
-        'summary': f'{meta["title"]} is a place named in the KJV. In {ref}, the passage says “{clause}.” The atlas’s proposed map location is {place["modern"]}. {uncertainty}',
+        'summary': f'{meta["title"]} is a place named in the KJV. In {readable(ref)}, the passage says “{clause}.” The atlas’s proposed map location is {place["modern"]}.{uncertainty}',
         'evidence': [{'ref': ref, 'label': 'KJV passage naming this distinct place'}],
         'sourceTrail': f'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit {atlas["source_commit"]} (CC BY 4.0), atlas record {place["id"]}. Proposed point and site alternatives require independent review.',
         'status': 'Passage-based place draft · location and independent review pending'
@@ -385,7 +390,7 @@ for meta in index:
             if not pattern.search(verse_text[max(0, offset - 30):offset]):
                 continue
             drafts[meta['id']] = {
-                'summary': f'In {ref}, the KJV names {meta["title"]} as a {form}. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research.',
+                'summary': f'In {readable(ref)}, the KJV names {meta["title"]} as a {form}. No modern site is identified for this place yet.',
                 'evidence': [{'ref': ref, 'label': f'KJV geographic wording: {form}'}],
                 'sourceTrail': 'Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.',
                 'status': 'Passage-based place draft · location and independent review pending'
