@@ -43,6 +43,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Abidan is described as the son of Gideoni in this passage (4.1.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00025": {
+    "summary": "Abigail is called the wife of Nabal in this passage (9.30.5). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "9.30.5",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00028": {
     "evidence": [
       {
@@ -153,6 +164,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Abdon is described as the son of Micah in this passage (14.34.20). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00066": {
+    "summary": "Achish is called king of Gath in this passage (9.21.10). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "9.21.10",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00069": {
     "evidence": [
       {
@@ -207,6 +229,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Adriel is described as the son of Barzillai in this passage (10.21.8). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00108": {
+    "summary": "Agag is called king of Amalek in this passage (9.15.20). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "9.15.20",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00112": {
     "evidence": [
@@ -483,6 +516,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Anah is described as the daughter of Zibeon in this passage (1.36.2). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00282": {
+    "summary": "Arba is called the father of Anak in this passage (6.15.13). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "6.15.13",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-00315": {
+    "summary": "Asahel is called the brother of Joab in this passage (10.23.24). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "10.23.24",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00322": {
     "evidence": [
       {
@@ -736,6 +791,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Benaiah is described as the son of Jehoiada in this passage (10.8.18). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00502": {
+    "summary": "Ben-hadad is called king of Syria in this passage (11.20.1). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "11.20.1",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-00504": {
+    "summary": "Ben-hadad is called king of Syria in this passage (12.8.7). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "12.8.7",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00524": {
     "evidence": [
       {
@@ -824,6 +901,39 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Caleb is described as the son of Jephunneh in this passage (4.13.6). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00600": {
+    "summary": "Chedorlaomer is called king of Elam in this passage (1.14.9). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.14.9",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-00603": {
+    "summary": "Chelub is called the brother of Shuah in this passage (13.4.11). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.11",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-00634": {
+    "summary": "Cyrus is called king of Persia in this passage (15.4.3). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "15.4.3",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00642": {
     "evidence": [
       {
@@ -889,6 +999,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Eden is described as the son of Joah in this passage (14.29.12). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00697": {
+    "summary": "Eglon is called king of Moab in this passage (7.3.12). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "7.3.12",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00700": {
     "evidence": [
@@ -1264,6 +1385,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ephron is described as the son of Zohar in this passage (1.23.8). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00869": {
+    "summary": "Er is called the father of Lecah in this passage (13.4.21). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.21",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00896": {
     "evidence": [
       {
@@ -1274,6 +1406,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ezekiel is called a priest in this passage (26.1.3). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00898": {
+    "summary": "Ezer is called the father of Hushah in this passage (13.4.4). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.4",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00902": {
     "evidence": [
@@ -1484,6 +1627,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Haman is described as the son of Hammedatha in this passage (17.3.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01019": {
+    "summary": "Hamor is called the father of Shechem in this passage (1.34.6). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.34.6",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01023": {
     "evidence": [
       {
@@ -1550,6 +1704,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Hanun is described as the son of Nahash in this passage (10.10.2). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01066": {
+    "summary": "Hareph is called the father of Beth in this passage (13.2.51). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.51",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01085": {
     "evidence": [
       {
@@ -1571,6 +1736,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Hattush is described as the son of Hashabniah in this passage (16.3.10). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01124": {
+    "summary": "Heber is called the father of Socho in this passage (13.4.18). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.18",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01134": {
     "evidence": [
@@ -1615,6 +1791,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Hilkiah is called a priest in this passage (12.22.12). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01186": {
+    "summary": "Huram is called king of Tyre in this passage (14.2.3). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "14.2.3",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01214": {
     "evidence": [
@@ -1737,6 +1924,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Isaiah is called a prophet in this passage (12.20.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01282": {
+    "summary": "Ishbah is called the father of Eshtemoa in this passage (13.4.17). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.17",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01294": {
     "evidence": [
       {
@@ -1835,6 +2033,39 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jaazaniah is described as the son of Jeremiah in this passage (24.35.3). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01344": {
+    "summary": "Jabin is called king of Hazor in this passage (7.4.17). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "7.4.17",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-01351": {
+    "summary": "Jada is called the brother of Shammai in this passage (13.2.32). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.32",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-01356": {
+    "summary": "Jael is called the wife of Heber in this passage (7.4.17). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "7.4.17",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01364": {
     "evidence": [
@@ -2144,6 +2375,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jeiel is called a scribe in this passage (14.26.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01500": {
+    "summary": "Jekuthiel is called the father of Zanoah in this passage (13.4.18). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.18",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01509": {
     "evidence": [
       {
@@ -2154,6 +2396,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jerahmeel is described as the son of Hammelech in this passage (24.36.26). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01510": {
+    "summary": "Jered is called the father of Gedor in this passage (13.4.18). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.18",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01516": {
     "evidence": [
@@ -2309,6 +2562,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Joah is described as the son of Asaph in this passage (12.18.18). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01603": {
+    "summary": "Joanna is called the wife of Chuza in this passage (42.8.3). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "42.8.3",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01609": {
     "evidence": [
       {
@@ -2320,6 +2584,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Joash is described as the son of Ahaziah in this passage (12.11.2). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01610": {
+    "summary": "Joash is called king of Israel in this passage (12.13.14). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "12.13.14",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01616": {
     "evidence": [
       {
@@ -2330,6 +2605,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jobab is described as the son of Zerah in this passage (1.36.33). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01621": {
+    "summary": "Joel is called the brother of Nathan in this passage (13.11.38). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.11.38",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01624": {
     "evidence": [
@@ -2617,6 +2903,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Judah is described as the son of Senuah in this passage (16.11.9). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01735": {
+    "summary": "Judas is called the brother of James in this passage (44.1.13). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "44.1.13",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01738": {
     "evidence": [
       {
@@ -2627,6 +2924,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Judith is described as the daughter of Beeri in this passage (1.26.34). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01754": {
+    "summary": "Kemuel is called the father of Aram in this passage (1.22.21). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.22.21",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01755": {
     "evidence": [
@@ -2661,6 +2969,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Kore is described as the son of Imnah in this passage (14.31.14). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01782": {
+    "summary": "Laadah is called the father of Mareshah in this passage (13.4.21). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.21",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01783": {
     "evidence": [
       {
@@ -2671,6 +2990,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Laban is described as the son of Nahor in this passage (1.29.5). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01787": {
+    "summary": "Lahmi is called the brother of Goliath in this passage (13.20.5). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.20.5",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01811": {
     "evidence": [
@@ -2836,6 +3166,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Manasseh is described as the son of Hezekiah in this passage (24.15.4). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01918": {
+    "summary": "Mareshah is called the father of Hebron in this passage (13.2.42). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.42",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-01923": {
+    "summary": "Mary is called the mother of John in this passage (44.12.12). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "44.12.12",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01933": {
     "evidence": [
@@ -3079,6 +3431,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Oded is called a prophet in this passage (14.15.8). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02227": {
+    "summary": "Og is called king of Bashan in this passage (4.21.33). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "4.21.33",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02236": {
     "evidence": [
       {
@@ -3200,6 +3563,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Pelatiah is described as the son of Benaiah in this passage (26.11.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02316": {
+    "summary": "Penuel is called the father of Gedor in this passage (13.4.4). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.4",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02326": {
     "evidence": [
       {
@@ -3210,6 +3584,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Pethahiah is described as the son of Meshezabeel in this passage (16.11.24). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02335": {
+    "summary": "Pharaoh is called king of Egypt in this passage (5.11.3). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "5.11.3",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02349": {
     "evidence": [
@@ -3277,6 +3662,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Reuel is described as the son of Bashemath in this passage (1.36.10). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02434": {
+    "summary": "Rezin is called king of Syria in this passage (12.15.37). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "12.15.37",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02436": {
     "evidence": [
       {
@@ -3321,6 +3717,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Sallu is described as the son of Meshullam in this passage (16.11.7). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02459": {
+    "summary": "Salma is called the father of Beth in this passage (13.2.51). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.51",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02467": {
     "evidence": [
       {
@@ -3342,6 +3749,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Saul is described as the son of Kish in this passage (9.10.21). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02484": {
+    "summary": "Sargon is called king of Assyria in this passage (23.20.1). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "23.20.1",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02489": {
     "evidence": [
@@ -3397,6 +3815,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Sethur is described as the son of Michael in this passage (4.13.13). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02501": {
+    "summary": "Shaaph is called the father of Madmannah in this passage (13.2.49). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.49",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02503": {
     "evidence": [
@@ -3695,6 +4124,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shephatiah is described as the son of Mattan in this passage (24.38.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02671": {
+    "summary": "Sheva is called the father of Machbenah in this passage (13.2.49). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.49",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-02680": {
+    "summary": "Shimea is called the brother of David in this passage (10.21.21). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "10.21.21",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02689": {
     "evidence": [
       {
@@ -3728,6 +4179,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shimshai is called a scribe in this passage (15.4.8). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02719": {
+    "summary": "Shobal is called the father of Kirjath in this passage (13.2.50). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.50",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02722": {
     "evidence": [
       {
@@ -3738,6 +4200,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shobi is described as the son of Nahash in this passage (10.17.27). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02743": {
+    "summary": "Sihon is called king of Heshbon in this passage (5.29.7). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "5.29.7",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02796": {
     "evidence": [
@@ -3750,6 +4223,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Taphath is described as the daughter of Solomon in this passage (11.4.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02806": {
+    "summary": "Tehinnah is called the father of Ir in this passage (13.4.12). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.12",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02821": {
     "evidence": [
       {
@@ -3760,6 +4244,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Tibni is described as the son of Ginath in this passage (11.16.21). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02823": {
+    "summary": "Pul is called king of Assyria in this passage (12.15.19). This identifies what the KJV says here; the wider life and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "12.15.19",
+        "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02847": {
     "evidence": [
