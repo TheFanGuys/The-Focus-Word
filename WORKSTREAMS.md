@@ -44,3 +44,7 @@ Historical witness text intake follows exact-edition rights and transcription ch
 ## Reference navigation handoff
 
 The integration chat owns the shared Reference Library navigation. Link research directories to `reference.html#research-sources`; preserve `resources.html` as a compatibility redirect for existing bookmarks. Keep `sources.html` for source provenance and editorial standards, and coordinate any changes to those pages before merging.
+
+## Next integration item — atlas
+
+Workstream 4 is next for product integration. Start from current `main`, coordinate place IDs and source schema with workstreams 2 and 3, and hand off a draft PR with measured place count, card depth, local bytes, uncertainty labels and offline fallback. Prioritize OpenBible geocoding enrichment and existing 270 atlas records, then consider Pleiades cross-checks, a CAWM ancient-world layer, and reviewed UBS route overlays. Integration resolves shared `sw.js`, map credits, sources and navigation; verify live Pages and actual iPhone map/offline behavior separately. New historical or language source imports follow this atlas release unless an independent workstream is already underway.
