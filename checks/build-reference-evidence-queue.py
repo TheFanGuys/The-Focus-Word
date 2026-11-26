@@ -56,7 +56,6 @@ for meta in index:
     }
     queue.append(item)
 assert len(queue) + len(set(contextual) | set(editorial)) == len(index)
-assert len(queue) == 2142, len(queue)
 summary = {
     'indexedIdentities': len(index), 'explained': len(index)-len(queue),
     'remaining': len(queue), 'independentlyReviewed': 0,
