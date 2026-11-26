@@ -1757,6 +1757,10 @@
           {
             "label": "Ecclesiastes 1:1",
             "ref": "21.1.1"
+          },
+          {
+            "label": "Ecclesiastes 1:12",
+            "ref": "21.1.12"
           }
         ]
       },
@@ -2209,6 +2213,10 @@
           {
             "label": "Ezekiel 34:11",
             "ref": "26.34.11"
+          },
+          {
+            "label": "John 10:16",
+            "ref": "43.10.16"
           }
         ]
       },
@@ -2601,6 +2609,10 @@
           {
             "label": "Obadiah 1:1",
             "ref": "31.1.1"
+          },
+          {
+            "label": "Obadiah 1:10",
+            "ref": "31.1.10"
           }
         ]
       },
@@ -4036,6 +4048,10 @@
           {
             "label": "2 Peter 3:15",
             "ref": "61.3.15"
+          },
+          {
+            "label": "Philippians 1:13",
+            "ref": "50.1.13"
           }
         ]
       },
@@ -4439,6 +4455,10 @@
           {
             "label": "Colossians 4:9",
             "ref": "51.4.9"
+          },
+          {
+            "label": "Philemon 1:10",
+            "ref": "57.1.10"
           }
         ]
       },
@@ -4860,6 +4880,10 @@
           {
             "label": "3 John 1:1",
             "ref": "64.1.1"
+          },
+          {
+            "label": "3 John 1:5",
+            "ref": "64.1.5"
           }
         ]
       },
@@ -4975,6 +4999,14 @@
           {
             "label": "Revelation 1:1",
             "ref": "66.1.1"
+          },
+          {
+            "label": "Revelation 1:4",
+            "ref": "66.1.4"
+          },
+          {
+            "label": "Revelation 1:9",
+            "ref": "66.1.9"
           }
         ]
       },
