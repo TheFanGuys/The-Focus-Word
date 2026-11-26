@@ -6,6 +6,8 @@
  const groups=[['people','People'],['places','Places'],['words','Words & titles'],['dictionaries','Historic dictionary']];
  let all=[],group='',selectedLetter='',page=0,filtered=[];
  const pageSize=100;
+ const authorMode=new URLSearchParams(location.search).get('author')==='1';
+ $('author-review-bar').hidden=!authorMode;
  const reviewed=id=>{try{return !!JSON.parse(localStorage.getItem('sa-reference-review:'+id)||'null')?.checked}catch{return false}};
  const label=(ref,books)=>{const [b,c,v]=ref.split('.').map(Number);return `${books[b-1]?.name||'Book'} ${c}:${v}`};
  try{
@@ -13,7 +15,7 @@
   all=[...legacy.map(e=>({id:e.id,title:e.title,identity:e.title,category:e.category,subgroup:e.subgroup||''})),...bulk,...historic];
   all.sort((a,b)=>a.title.localeCompare(b.title,undefined,{sensitivity:'base'})||a.id.localeCompare(b.id));
   const inGroup=(e,g)=>!g||g==='people'&&e.category==='Person'||g==='places'&&e.category==='Place'||g==='words'&&['KJV wording','KJV English','Name or title'].includes(e.category)||g==='dictionaries'&&e.category==='Historic dictionary';
-  function updateProgress(){const checked=all.filter(e=>reviewed(e.id)).length;$('review-progress').textContent=`${checked.toLocaleString()} of ${all.length.toLocaleString()} entries marked reviewed on this device`}
+  function updateProgress(){if(!authorMode)return;const checked=all.filter(e=>reviewed(e.id)).length;$('review-progress').textContent=`${checked.toLocaleString()} of ${all.length.toLocaleString()} entries marked reviewed on this device`}
   function updateGroups(){groupBox.replaceChildren();for(const [id,title] of groups){const button=document.createElement('button');button.type='button';button.className='reference-group'+(group===id?' selected':'');button.setAttribute('aria-pressed',String(group===id));const heading=document.createElement('strong');heading.textContent=title;const total=document.createElement('small');total.textContent=`${all.filter(e=>inGroup(e,id)).length.toLocaleString()} entries`;button.append(heading,total);button.onclick=()=>{group=group===id?'':id;page=0;subgroup.value='';updateOptions();render()};groupBox.append(button)}}
   function updateOptions(){const options=group==='people'?['All people','Person']:group==='places'?['All places','Place']:group==='words'?['All words','KJV English','KJV wording','Name or title']:group==='dictionaries'?['All Smith entries','Smith']:['All entries'];const previous=subgroup.value;subgroup.replaceChildren();for(const [i,value] of options.entries())subgroup.add(new Option(value,i===0?'':value));subgroup.value=[...subgroup.options].some(o=>o.value===previous)?previous:'';controls.hidden=false;updateGroups()}
   for(const value of ['',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'])letter.add(new Option(value||'All letters',value.toLowerCase()));
@@ -32,7 +34,7 @@
    const back=document.createElement('button');back.className='secondary';back.type='button';back.textContent='← Back to results';back.onclick=()=>{history.replaceState(null,'','reference.html');render()};
    const type=document.createElement('div');type.className='eyebrow';type.textContent=`${entry.subgroup||entry.category} · ${entry.status||'Draft'}`;
    const title=document.createElement('h1');title.textContent=entry.title;
-   const summary=document.createElement('p');summary.textContent=entry.summary||'';card.append(back,type,title);ScriptureCards.editControls(entry,card);card.append(summary);
+   const summary=document.createElement('p');summary.textContent=entry.summary||'Index only';card.append(back,type,title);ScriptureCards.editControls(entry,card);card.append(summary);
    if(entry.detail){const detail=document.createElement('p');detail.textContent=entry.detail;card.append(detail)}
    if(entry.passageSenses){const heading=document.createElement('h2');heading.textContent='Meaning by passage';card.append(heading);for(const [ref,sense] of Object.entries(entry.passageSenses)){const row=document.createElement('p'),link=document.createElement('a');link.href='./#'+ref;link.textContent=label(ref,books);row.append(link,document.createTextNode(' — '+sense));card.append(row)}}
    if(entry.sourceTrail){const trail=document.createElement('p');trail.className='reference-evidence';trail.textContent='Source trail: '+entry.sourceTrail;card.append(trail)}
