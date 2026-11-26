@@ -127,3 +127,5 @@ body.atlas-app>header{flex:none}
 .sa-images-link{display:flex;flex-direction:column;gap:8px;margin-top:10px}.sa-images-link[hidden]{display:none}.sa-images-link input{min-height:42px;padding:0 10px;font:16px 'Source Sans 3',system-ui,sans-serif;border:1px solid #becbce;border-radius:6px}
 .sa-images-status,.sa-images-tip,.sa-images-note{font:13px/1.45 'Source Sans 3',system-ui,sans-serif;color:#4d6269;margin:.5rem 0}.sa-images-status:empty{display:none}
 .sa-image-viewer{max-width:96vw;max-height:92vh;padding:10px;border:0;border-radius:8px}.sa-image-viewer img{display:block;max-width:100%;max-height:78vh;margin:8px auto 0}.sa-image-viewer::backdrop{background:#000c}
+.atlas-menu-link{display:flex;align-items:center;min-height:44px;padding:0 .85rem;font:600 15px 'Source Sans 3',system-ui,sans-serif;color:#1b4356;text-decoration:none;border:1px solid #bac4bf;border-radius:8px}
+.atlas-toast{top:72px}
