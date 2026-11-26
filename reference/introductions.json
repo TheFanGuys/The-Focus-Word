@@ -1588,7 +1588,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Job introduces a man in the land of Uz and frames his suffering with speeches and a final divine response (Job 1:1; 38:1). James 5:11 names Job's endurance and the Lord's compassion. The historic church read Job as wisdom about suffering and God's sovereignty; the book gives no author or date. Carol Newsom studies Job's dialogues as crafted wisdom literature; the time of composition cannot be read from the story's setting.",
+        "text": "Job introduces a man in the land of Uz and frames his suffering with speeches and a final divine response (Job 1:1; 38:1). James 5:11 names Job's endurance and the Lord's compassion. The historic church read Job as wisdom about suffering and God's sovereignty; the book gives no author or date. Jamieson, Fausset and Brown (1871) treat Job as a real person, citing Ezekiel 14:14 and James 5:11, and suggest Job himself probably wrote the book, placing him around the time of Isaac. Carol Newsom studies Job's dialogues as crafted wisdom literature; the time of composition cannot be read from the story's setting.",
         "refs": [
           {
             "label": "Job 1:1",
@@ -1601,6 +1601,10 @@
           {
             "label": "Job 38:1",
             "ref": "18.38.1"
+          },
+          {
+            "label": "Ezekiel 14:14",
+            "ref": "26.14.14"
           }
         ]
       },
@@ -1644,7 +1648,7 @@
         "url": "./#18.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Job introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Job introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xviii.i.html"
       },
@@ -1654,7 +1658,7 @@
         "url": "https://books.google.com/books?q=Carol%20A.%20Newsom%20The%20Book%20of%20Job%20A%20Contest%20of%20Moral%20Imaginations"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1676,7 +1680,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The Psalter gathers prayers and songs under headings associated with David, Asaph, the sons of Korah, and others (Psalms 3:1; 50:1; 90:1). Jesus calls Psalm 110 David's speech and applies it to the Messiah (Mark 12:35–37). The historic church prayed the Psalms and read many of them in relation to Christ. Hermann Gunkel classified psalms by literary form; headings and final collection should not be assigned one author or date.",
+        "text": "The Psalter gathers prayers and songs under headings associated with David, Asaph, the sons of Korah, and others (Psalms 3:1; 50:1; 90:1). Jesus calls Psalm 110 David's speech and applies it to the Messiah (Mark 12:35–37). The historic church prayed the Psalms and read many of them in relation to Christ. Jamieson, Fausset and Brown (1871) treat the psalm titles as trustworthy, name David as the chief author alongside Asaph, the sons of Korah and others, and read David's sufferings and kingdom as a type of Christ's. Hermann Gunkel classified psalms by literary form; headings and final collection should not be assigned one author or date.",
         "refs": [
           {
             "label": "Psalms 1:1",
@@ -1749,12 +1753,12 @@
         "url": "https://books.google.com/books?q=Hermann%20Gunkel%2C%20The%20Psalms%3A%20A%20Form-Critical%20Introduction%20(English%20translation%2C%201967)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Psalms introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Psalms introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xix.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1776,7 +1780,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Proverbs names Solomon at its opening and also identifies sayings of the wise, Agur, and Lemuel (Proverbs 1:1; 22:17; 30:1; 31:1). The New Testament does not assign authorship to the full collection; Hebrews 12:5–6 quotes Proverbs 3:11–12 as Scripture. Christian tradition reads the collections together as instruction in wisdom and the fear of the LORD. Michael Fox emphasizes the distinct collections and settings; the book itself does not date their final assembly.",
+        "text": "Proverbs names Solomon at its opening and also identifies sayings of the wise, Agur, and Lemuel (Proverbs 1:1; 22:17; 30:1; 31:1). The New Testament does not assign authorship to the full collection; Hebrews 12:5–6 quotes Proverbs 3:11–12 as Scripture. Christian tradition reads the collections together as instruction in wisdom and the fear of the LORD. Jamieson, Fausset and Brown (1871) receive the book as Solomon's, with chapters 25–29 copied by Hezekiah's men (Proverbs 25:1) and the sayings of Agur and Lemuel included without speculation about who they were. Michael Fox emphasizes the distinct collections and settings; the book itself does not date their final assembly.",
         "refs": [
           {
             "label": "Proverbs 1:1",
@@ -1801,6 +1805,10 @@
           {
             "label": "Proverbs 31:1",
             "ref": "20.31.1"
+          },
+          {
+            "label": "Proverbs 25:1",
+            "ref": "20.25.1"
           }
         ]
       },
@@ -1844,12 +1852,12 @@
         "url": "./#20.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Proverbs introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Proverbs introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xx.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1871,7 +1879,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The speaker calls himself son of David and king in Jerusalem and examines toil, mortality, and the fear of God (Ecclesiastes 1:1, 12; 12:13). The New Testament does not identify the speaker or quote Ecclesiastes with a named author. Christian tradition commonly associated the speaker with Solomon, while recognizing the book's literary voice. Michael Fox distinguishes the framed speaker from an identifiable historical author and debates the book's composition date.",
+        "text": "The speaker calls himself son of David and king in Jerusalem and examines toil, mortality, and the fear of God (Ecclesiastes 1:1, 12; 12:13). The New Testament does not identify the speaker or quote Ecclesiastes with a named author. Christian tradition commonly associated the speaker with Solomon, while recognizing the book's literary voice. Jamieson, Fausset and Brown (1871) hold that Solomon wrote the book in old age, pointing to the speaker's claim to have been king over Israel (Ecclesiastes 1:12). Michael Fox distinguishes the framed speaker from an identifiable historical author and debates the book's composition date.",
         "refs": [
           {
             "label": "Ecclesiastes 1:1",
@@ -1927,7 +1935,7 @@
         "url": "./#21.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Ecclesiastes introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Ecclesiastes introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxi.i.html"
       },
@@ -1937,7 +1945,7 @@
         "url": "https://books.google.com/books?q=Michael%20V.%20Fox%20A%20Time%20to%20Tear%20Down%20and%20a%20Time%20to%20Build%20Up%20Ecclesiastes%201999"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1959,7 +1967,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The opening associates the songs with Solomon, while the poems voice lovers, companions, and family members (Song of Solomon 1:1–6). The New Testament does not identify its author or quote it as an explicit prediction of Christ. The historic church often read the lovers' language figuratively of Christ and the church, alongside its plain poetic sense. Michael Fox reads the work as a collection of love poetry; Solomonic attribution and the extent of a single plot remain disputed.",
+        "text": "The opening associates the songs with Solomon, while the poems voice lovers, companions, and family members (Song of Solomon 1:1–6). The New Testament does not identify its author or quote it as an explicit prediction of Christ. The historic church often read the lovers' language figuratively of Christ and the church, alongside its plain poetic sense. Jamieson, Fausset and Brown (1871) attribute the Song to Solomon early in his reign and read it chiefly as an allegory of Christ's love for the church, while not denying its vivid imagery. Michael Fox reads the work as a collection of love poetry; Solomonic attribution and the extent of a single plot remain disputed.",
         "refs": [
           {
             "label": "Song of Solomon 1:1",
@@ -2007,12 +2015,12 @@
         "url": "./#22.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Song of Solomon introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Song of Solomon introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxii.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2134,7 +2142,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Jeremiah 1:1–3 names a priest from Anathoth and dates his ministry through Judah's final kings and exile. Jesus refers to Jeremiah's prophecy in Matthew 2:17–18; Hebrews 8:8–12 quotes the promised new covenant. The historic church received Jeremiah's oracles and narratives as prophetic Scripture. Emanuel Tov compares the shorter Greek and longer Hebrew forms, evidence of a complex textual and editorial history.",
+        "text": "Jeremiah 1:1–3 names a priest from Anathoth and dates his ministry through Judah's final kings and exile. Jesus refers to Jeremiah's prophecy in Matthew 2:17–18; Hebrews 8:8–12 quotes the promised new covenant. The historic church received Jeremiah's oracles and narratives as prophetic Scripture. Jamieson, Fausset and Brown (1871) attribute the prophecies to Jeremiah, with Baruch as his scribe (Jeremiah 36:4), date his call to Josiah's thirteenth year (Jeremiah 1:2), and judge the longer Hebrew text to be probably the fullest edition from Jeremiah's own hand. Emanuel Tov compares the shorter Greek and longer Hebrew forms, evidence of a complex textual and editorial history.",
         "refs": [
           {
             "label": "Jeremiah 1:1",
@@ -2147,6 +2155,14 @@
           {
             "label": "Hebrews 8:8",
             "ref": "58.8.8"
+          },
+          {
+            "label": "Jeremiah 36:4",
+            "ref": "24.36.4"
+          },
+          {
+            "label": "Jeremiah 1:2",
+            "ref": "24.1.2"
           }
         ]
       },
@@ -2195,12 +2211,12 @@
         "url": "https://books.google.com/books?q=Emanuel%20Tov%2C%20Textual%20Criticism%20of%20the%20Hebrew%20Bible%20(3rd%20ed.%2C%202012)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Jeremiah introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Jeremiah introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxiv.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2222,7 +2238,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The poems mourn Zion after Jerusalem's destruction, but the book itself does not name its poet (Lamentations 1:1; 2:11). The New Testament does not identify its author; Jesus also laments Jerusalem in Luke 19:41–44. The historic church often attributed the poems to Jeremiah, a tradition not stated in the Hebrew poems. Adele Berlin argues for reading the poems' distinct voices and forms without assuming a single identifiable author.",
+        "text": "The poems mourn Zion after Jerusalem's destruction, but the book itself does not name its poet (Lamentations 1:1; 2:11). The New Testament does not identify its author; Jesus also laments Jerusalem in Luke 19:41–44. The historic church often attributed the poems to Jeremiah, a tradition not stated in the Hebrew poems. Jamieson, Fausset and Brown (1871) connect the book with Jeremiah's lament for Josiah (2 Chronicles 35:25) and date it to the fall of Jerusalem, citing the capture of Zedekiah in Lamentations 4:20. Adele Berlin argues for reading the poems' distinct voices and forms without assuming a single identifiable author.",
         "refs": [
           {
             "label": "Lamentations 1:1",
@@ -2235,6 +2251,14 @@
           {
             "label": "Lamentations 2:11",
             "ref": "25.2.11"
+          },
+          {
+            "label": "2 Chronicles 35:25",
+            "ref": "14.35.25"
+          },
+          {
+            "label": "Lamentations 4:20",
+            "ref": "25.4.20"
           }
         ]
       },
@@ -2283,12 +2307,12 @@
         "url": "https://books.google.com/books?q=Adele%20Berlin%2C%20Lamentations%20(Old%20Testament%20Library%2C%202002)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Lamentations introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Lamentations introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxv.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2310,7 +2334,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Ezekiel names a priest among the exiles by the river Chebar and dates many visions (Ezekiel 1:1–3; 40:1). The New Testament echoes Ezekiel's shepherd and temple imagery without naming its author in a direct authorship statement (John 10:11; Revelation 21:22). Christian tradition received Ezekiel as the exilic prophet's book and read its restoration visions spiritually as well as historically. Walther Zimmerli analyzed layers and revisions within the prophetic book; the relation of dated visions to final composition remains debated.",
+        "text": "Ezekiel names a priest among the exiles by the river Chebar and dates many visions (Ezekiel 1:1–3; 40:1). The New Testament echoes Ezekiel's shepherd and temple imagery without naming its author in a direct authorship statement (John 10:11; Revelation 21:22). Christian tradition received Ezekiel as the exilic prophet's book and read its restoration visions spiritually as well as historically. Jamieson, Fausset and Brown (1871) identify Ezekiel as a priest exiled with Jehoiachin (Ezekiel 1:1–3) and argue from the book's consistent tone and favorite expressions that it is a single, orderly work. Walther Zimmerli analyzed layers and revisions within the prophetic book; the relation of dated visions to final composition remains debated.",
         "refs": [
           {
             "label": "Ezekiel 1:1",
@@ -2383,12 +2407,12 @@
         "url": "https://books.google.com/books?q=Walther%20Zimmerli%2C%20Ezekiel%20(Hermeneia%2C%20English%20translation%2C%201979%E2%80%931983)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Ezekiel introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Ezekiel introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxvi.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2506,7 +2530,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Hosea 1:1 names Hosea son of Beeri and locates his ministry under kings of Judah and Israel. Jesus cites Hosea 6:6 twice to explain mercy and his ministry (Matthew 9:13; 12:7). Christian tradition received Hosea's marriage imagery as a prophetic portrayal of God's covenant faithfulness. Francis Andersen and David Noel Freedman discuss disputed wording and the book's arrangement; its final editing cannot be dated from the superscription alone.",
+        "text": "Hosea 1:1 names Hosea son of Beeri and locates his ministry under kings of Judah and Israel. Jesus cites Hosea 6:6 twice to explain mercy and his ministry (Matthew 9:13; 12:7). Christian tradition received Hosea's marriage imagery as a prophetic portrayal of God's covenant faithfulness. Jamieson, Fausset and Brown (1871) place Hosea's ministry from about 784 to 722 BC, from the days of Jeroboam II into Hezekiah's reign (Hosea 1:1). Francis Andersen and David Noel Freedman discuss disputed wording and the book's arrangement; its final editing cannot be dated from the superscription alone.",
         "refs": [
           {
             "label": "Hosea 1:1",
@@ -2570,12 +2594,12 @@
         "url": "./#28.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Hosea introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Hosea introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxviii.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2597,7 +2621,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Joel names Joel son of Pethuel and calls for repentance amid a devastating locust crisis (Joel 1:1–4; 2:12–17). Peter cites Joel's promise of the Spirit at Pentecost (Acts 2:16–21). The historic church read Joel's day of the LORD and Spirit promise in relation to Christ and the church. John Barton notes the lack of kings or clear chronological anchors; proposals for the prophet's date vary widely.",
+        "text": "Joel names Joel son of Pethuel and calls for repentance amid a devastating locust crisis (Joel 1:1–4; 2:12–17). Peter cites Joel's promise of the Spirit at Pentecost (Acts 2:16–21). The historic church read Joel's day of the LORD and Spirit promise in relation to Christ and the church. Jamieson, Fausset and Brown (1871) date Joel early in the reign of Joash, because the book names no Assyrian or Babylonian threat, mentions no idolatry, and shows the temple service flourishing. John Barton notes the lack of kings or clear chronological anchors; proposals for the prophet's date vary widely.",
         "refs": [
           {
             "label": "Joel 1:1",
@@ -2658,12 +2682,12 @@
         "url": "https://books.google.com/books?q=John%20Barton%20Joel%20and%20Obadiah%20Old%20Testament%20Library%202001"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Joel introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Joel introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxix.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2685,7 +2709,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Amos 1:1 names a herdsman from Tekoa and places his words in the reigns of Uzziah and Jeroboam. James quotes Amos's restoration promise at the Jerusalem council (Acts 15:15–17). Christian tradition received Amos's judgments and restoration oracle as prophetic Scripture. Shalom Paul examines the eighth-century setting while distinguishing the book's oracles from possible later arrangement.",
+        "text": "Amos 1:1 names a herdsman from Tekoa and places his words in the reigns of Uzziah and Jeroboam. James quotes Amos's restoration promise at the Jerusalem council (Acts 15:15–17). Christian tradition received Amos's judgments and restoration oracle as prophetic Scripture. Jamieson, Fausset and Brown (1871) describe Amos as a shepherd of Tekoa sent to Israel (Amos 7:14–15) and date him to the later years of Jeroboam II (Amos 1:1). Shalom Paul examines the eighth-century setting while distinguishing the book's oracles from possible later arrangement.",
         "refs": [
           {
             "label": "Amos 1:1",
@@ -2694,6 +2718,10 @@
           {
             "label": "Acts 15:15",
             "ref": "44.15.15"
+          },
+          {
+            "label": "Amos 7:14–15",
+            "ref": "30.7.14"
           }
         ]
       },
@@ -2737,7 +2765,7 @@
         "url": "./#30.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Amos introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Amos introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxx.i.html"
       },
@@ -2747,7 +2775,7 @@
         "url": "https://books.google.com/books?q=Shalom%20M.%20Paul%20Amos%20Hermeneia%201991"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2769,7 +2797,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Obadiah is a vision against Edom for violence toward Jerusalem; the prophet's biography is absent (Obadiah 1:1, 10–14). The New Testament does not name Obadiah as author or quote the book with an authorship claim. The historic church received this short prophecy among the Twelve. John Barton discusses whether Jerusalem's disaster is the Babylonian destruction or an earlier event; the choice affects proposed dating.",
+        "text": "Obadiah is a vision against Edom for violence toward Jerusalem; the prophet's biography is absent (Obadiah 1:1, 10–14). The New Testament does not name Obadiah as author or quote the book with an authorship claim. The historic church received this short prophecy among the Twelve. Jamieson, Fausset and Brown (1871) date Obadiah just after Nebuchadnezzar took Jerusalem, about 588 BC, and note that Jeremiah 49:7–10 closely parallels Obadiah's words. John Barton discusses whether Jerusalem's disaster is the Babylonian destruction or an earlier event; the choice affects proposed dating.",
         "refs": [
           {
             "label": "Obadiah 1:1",
@@ -2778,6 +2806,10 @@
           {
             "label": "Obadiah 1:10",
             "ref": "31.1.10"
+          },
+          {
+            "label": "Jeremiah 49:7–10",
+            "ref": "24.49.7"
           }
         ]
       },
@@ -2826,12 +2858,12 @@
         "url": "https://books.google.com/books?q=John%20Barton%20Joel%20and%20Obadiah%20Old%20Testament%20Library%202001"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Obadiah introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Obadiah introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxi.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2945,7 +2977,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Micah 1:1 names Micah of Moresheth and dates his visions to reigns of Judah's kings. Matthew 2:5–6 cites Micah's Bethlehem prophecy in the account of Jesus' birth. The historic church read Micah's ruler and shepherd promises as messianic. Some modern scholars assign the restoration oracles (chapters 4–7) to a later setting; the superscription places Micah's ministry in the reigns of Jotham, Ahaz and Hezekiah (Micah 1:1).",
+        "text": "Micah 1:1 names Micah of Moresheth and dates his visions to reigns of Judah's kings. Matthew 2:5–6 cites Micah's Bethlehem prophecy in the account of Jesus' birth. The historic church read Micah's ruler and shepherd promises as messianic. Jamieson, Fausset and Brown (1871) date Micah's ministry to the reigns named in Micah 1:1 and note that Jeremiah 26:18 quotes Micah 3:12 from Hezekiah's reign, making him a contemporary of Isaiah. Some modern scholars assign the restoration oracles (chapters 4–7) to a later setting; the superscription places Micah's ministry in the reigns of Jotham, Ahaz and Hezekiah (Micah 1:1).",
         "refs": [
           {
             "label": "Micah 1:1",
@@ -2954,6 +2986,14 @@
           {
             "label": "Matthew 2:5",
             "ref": "40.2.5"
+          },
+          {
+            "label": "Jeremiah 26:18",
+            "ref": "24.26.18"
+          },
+          {
+            "label": "Micah 3:12",
+            "ref": "33.3.12"
           }
         ]
       },
@@ -2997,12 +3037,12 @@
         "url": "./#33.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Micah introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Micah introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxiii.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3024,7 +3064,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Nahum 1:1 names Nahum of Elkosh and announces the fall of Nineveh (Nahum 1:1; 3:7). The New Testament does not name Nahum as author or quote his book to establish its date. Christian tradition received Nahum among the Twelve as a prophetic account of divine judgment. Nahum refers to the fall of Thebes (No, Nahum 3:8), which Assyria sacked in 663 BC, and Nineveh fell in 612 BC; the prophecy is therefore generally placed between those dates.",
+        "text": "Nahum 1:1 names Nahum of Elkosh and announces the fall of Nineveh (Nahum 1:1; 3:7). The New Testament does not name Nahum as author or quote his book to establish its date. Christian tradition received Nahum among the Twelve as a prophetic account of divine judgment. Nahum refers to the fall of Thebes (No, Nahum 3:8), which Assyria sacked in 663 BC, and Nineveh fell in 612 BC; the prophecy is therefore generally placed between those dates. Jamieson, Fausset and Brown (1871) date Nahum earlier, to Hezekiah's reign during Sennacherib's threat to Jerusalem; modern historians date Assyria's sack of Thebes to 663 BC and Nineveh's fall to 612 BC.",
         "refs": [
           {
             "label": "Nahum 1:1",
@@ -3084,12 +3124,12 @@
         "url": "./#34.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Nahum introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Nahum introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxiv.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3111,7 +3151,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Habakkuk identifies a prophet who questions violence and receives a vision concerning the Chaldeans (Habakkuk 1:1–6; 2:2). Paul cites Habakkuk 2:4 when expounding righteousness by faith (Romans 1:17; Galatians 3:11). The historic church read the prophet's dialogue and prayer alongside Paul's use of the just living by faith. The rise of the Chaldeans (Habakkuk 1:6) points to the late seventh century BC; interpreters differ on the exact date and on how the closing prayer (Habakkuk 3:1) relates to the dialogue.",
+        "text": "Habakkuk identifies a prophet who questions violence and receives a vision concerning the Chaldeans (Habakkuk 1:1–6; 2:2). Paul cites Habakkuk 2:4 when expounding righteousness by faith (Romans 1:17; Galatians 3:11). The historic church read the prophet's dialogue and prayer alongside Paul's use of the just living by faith. Jamieson, Fausset and Brown (1871) date Habakkuk about 610 BC, early in Jehoiakim's reign, because the Chaldeans are still coming rather than already arrived (Habakkuk 3:16), and connect Habakkuk 2:4 with Paul's use in Romans 1:17 and Galatians 3:11. The rise of the Chaldeans (Habakkuk 1:6) points to the late seventh century BC; interpreters differ on the exact date and on how the closing prayer (Habakkuk 3:1) relates to the dialogue.",
         "refs": [
           {
             "label": "Habakkuk 1:1",
@@ -3140,6 +3180,10 @@
           {
             "label": "Habakkuk 3:1",
             "ref": "35.3.1"
+          },
+          {
+            "label": "Habakkuk 3:16",
+            "ref": "35.3.16"
           }
         ]
       },
@@ -3187,12 +3231,12 @@
         "url": "./#35.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Habakkuk introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Habakkuk introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxv.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3214,7 +3258,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Zephaniah 1:1 supplies a genealogy and places the prophet in Josiah's reign. The New Testament does not identify an author beyond this superscription; its day-of-the-LORD language echoes in later Christian proclamation (1 Thessalonians 5:2). Christian tradition received the book among the Twelve as a warning and promise of restoration. Some modern scholars assign parts of the closing restoration promises (Zephaniah 3:14–20) to a later setting; the opening line dates the prophet to Josiah's reign (Zephaniah 1:1).",
+        "text": "Zephaniah 1:1 supplies a genealogy and places the prophet in Josiah's reign. The New Testament does not identify an author beyond this superscription; its day-of-the-LORD language echoes in later Christian proclamation (1 Thessalonians 5:2). Christian tradition received the book among the Twelve as a warning and promise of restoration. Jamieson, Fausset and Brown (1871) place Zephaniah in the earlier part of Josiah's reign, linking his condemnation of Baal worship to Josiah's reform, and doubt that the Hezekiah in his genealogy is the king, since the heading does not call him king (Zephaniah 1:1). Some modern scholars assign parts of the closing restoration promises (Zephaniah 3:14–20) to a later setting; the opening line dates the prophet to Josiah's reign (Zephaniah 1:1).",
         "refs": [
           {
             "label": "Zephaniah 1:1",
@@ -3274,12 +3318,12 @@
         "url": "./#36.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Zephaniah introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Zephaniah introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxvi.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3301,7 +3345,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Haggai dates messages to the second year of Darius and calls returned exiles to rebuild the temple (Haggai 1:1–8). Hebrews 12:26–27 cites Haggai 2:6 when describing a final shaking. The historic church received Haggai as a postexilic prophet and read the promise of God's presence in its wider canonical setting. The oracles are dated to the second year of Darius, 520 BC (Haggai 1:1), unusually firm historical anchors among the prophets.",
+        "text": "Haggai dates messages to the second year of Darius and calls returned exiles to rebuild the temple (Haggai 1:1–8). Hebrews 12:26–27 cites Haggai 2:6 when describing a final shaking. The historic church received Haggai as a postexilic prophet and read the promise of God's presence in its wider canonical setting. Jamieson, Fausset and Brown (1871) hold that Haggai probably returned from exile under Zerubbabel and Joshua, and that he and Zechariah roused the people to rebuild the temple (Ezra 5:1); they find the new temple's greater glory in the coming of 'the desire of all nations' (Haggai 2:7). The oracles are dated to the second year of Darius, 520 BC (Haggai 1:1), unusually firm historical anchors among the prophets.",
         "refs": [
           {
             "label": "Haggai 1:1",
@@ -3314,6 +3358,14 @@
           {
             "label": "Haggai 2:6",
             "ref": "37.2.6"
+          },
+          {
+            "label": "Ezra 5:1",
+            "ref": "15.5.1"
+          },
+          {
+            "label": "Haggai 2:7",
+            "ref": "37.2.7"
           }
         ]
       },
@@ -3357,12 +3409,12 @@
         "url": "./#37.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Haggai introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Haggai introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxvii.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3384,7 +3436,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Zechariah 1:1 names a prophet in Darius's reign; later chapters contain undated oracles (Zechariah 1:1; 9:1). Matthew 21:4–5 applies Zechariah 9:9 to Jesus' entry; Matthew 26:31 cites the struck shepherd. Christian tradition read the king, shepherd, and pierced one as important messianic passages. Many modern interpreters assign chapters 9–14 to a different setting from chapters 1–8; their dates and relation to the earlier chapters remain disputed.",
+        "text": "Zechariah 1:1 names a prophet in Darius's reign; later chapters contain undated oracles (Zechariah 1:1; 9:1). Matthew 21:4–5 applies Zechariah 9:9 to Jesus' entry; Matthew 26:31 cites the struck shepherd. Christian tradition read the king, shepherd, and pierced one as important messianic passages. Jamieson, Fausset and Brown (1871) treat Zechariah as a priest-prophet who began in 520 BC (Zechariah 1:1); they discuss Joseph Mede's theory that chapters 9–14 came from Jeremiah (prompted by Matthew 27:9) and note that the Hebrew canon and the Septuagint join these chapters to Zechariah. Many modern interpreters assign chapters 9–14 to a different setting from chapters 1–8; their dates and relation to the earlier chapters remain disputed.",
         "refs": [
           {
             "label": "Zechariah 1:1",
@@ -3405,6 +3457,10 @@
           {
             "label": "Zechariah 9:1",
             "ref": "38.9.1"
+          },
+          {
+            "label": "Matthew 27:9",
+            "ref": "40.27.9"
           }
         ]
       },
@@ -3456,12 +3512,12 @@
         "url": "./#38.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Zechariah introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Zechariah introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxviii.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3483,7 +3539,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Malachi 1:1 addresses Israel and confronts priestly and communal unfaithfulness; the word malachi can mean 'my messenger' (Malachi 3:1). Jesus identifies John the Baptist with the promised messenger in Matthew 11:10. The historic church received Malachi as the closing book of the Twelve and read its messenger promise in the Gospel context. Interpreters discuss whether 'Malachi' ('my messenger', compare Malachi 3:1) is a personal name or a title; the book's concerns fit postexilic Judah after the temple was rebuilt.",
+        "text": "Malachi 1:1 addresses Israel and confronts priestly and communal unfaithfulness; the word malachi can mean 'my messenger' (Malachi 3:1). Jesus identifies John the Baptist with the promised messenger in Matthew 11:10. The historic church received Malachi as the closing book of the Twelve and read its messenger promise in the Gospel context. Jamieson, Fausset and Brown (1871) date Malachi about 420 BC, near Nehemiah's second visit, because his rebukes parallel Nehemiah's reforms, and allow that 'Malachi' may be a title meaning 'my messenger'. Interpreters discuss whether 'Malachi' ('my messenger', compare Malachi 3:1) is a personal name or a title; the book's concerns fit postexilic Judah after the temple was rebuilt.",
         "refs": [
           {
             "label": "Malachi 1:1",
@@ -3539,12 +3595,12 @@
         "url": "./#39.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Malachi introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Malachi introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xxxix.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3632,7 +3688,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Mark opens by naming its subject, Jesus Christ, rather than its writer (Mark 1:1). The apostles' preaching in Acts 10:37–43 follows a similar broad arc from baptism to resurrection, without identifying Mark's author. Papias, reported by Eusebius, connects Mark to Peter's recollections; this became the church's traditional attribution. Bruce Metzger discusses manuscript evidence for Mark 16:9–20; dating and the relation of the written Gospel to Peter's preaching remain debated.",
+        "text": "Mark opens by naming its subject, Jesus Christ, rather than its writer (Mark 1:1). The apostles' preaching in Acts 10:37–43 follows a similar broad arc from baptism to resurrection, without identifying Mark's author. Papias, reported by Eusebius, connects Mark to Peter's recollections; this became the church's traditional attribution. Jamieson, Fausset and Brown (1871) follow Papias, Irenaeus and Clement in describing Mark as Peter's interpreter writing at Rome, but argue that this Mark was a different man from Paul's companion John Mark, and suggest a date somewhat before AD 64–68. Bruce Metzger discusses manuscript evidence for Mark 16:9–20; dating and the relation of the written Gospel to Peter's preaching remain debated.",
         "refs": [
           {
             "label": "Mark 1:1",
@@ -3666,7 +3722,7 @@
         "url": "./#41.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Mark introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Mark introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.ii.i.html"
       },
@@ -3676,7 +3732,7 @@
         "url": "https://books.google.com/books?q=Bruce%20M.%20Metzger%20A%20Textual%20Commentary%20on%20the%20Greek%20New%20Testament%201994"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3698,7 +3754,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Luke 1:1–4 claims careful investigation from earlier accounts and eyewitness testimony but does not name the narrator. Acts 1:1 addresses the same Theophilus and refers back to a first volume; it does not explicitly name Luke. Irenaeus identifies Luke, Paul's companion, as the Gospel's writer, an attribution preserved in church tradition. Raymond Brown discusses the Gospel's sources and composition date; the 'we' passages in Acts do not settle every authorship question.",
+        "text": "Luke 1:1–4 claims careful investigation from earlier accounts and eyewitness testimony but does not name the narrator. Acts 1:1 addresses the same Theophilus and refers back to a first volume; it does not explicitly name Luke. Irenaeus identifies Luke, Paul's companion, as the Gospel's writer, an attribution preserved in church tradition. Jamieson, Fausset and Brown (1871) identify the writer as Luke the physician (Colossians 4:14), who joins Paul where Acts shifts to 'we' (Acts 16:10), and date the Gospel between AD 50 and 60, before Acts, which calls it a 'former treatise' (Acts 1:1). Raymond Brown discusses the Gospel's sources and composition date; the 'we' passages in Acts do not settle every authorship question.",
         "refs": [
           {
             "label": "Luke 1:1",
@@ -3707,6 +3763,14 @@
           {
             "label": "Acts 1:1",
             "ref": "44.1.1"
+          },
+          {
+            "label": "Colossians 4:14",
+            "ref": "51.4.14"
+          },
+          {
+            "label": "Acts 16:10",
+            "ref": "44.16.10"
           }
         ]
       },
@@ -3728,7 +3792,7 @@
         "url": "./#42.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Luke introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Luke introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.iii.i.html"
       },
@@ -3738,7 +3802,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3855,7 +3919,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Acts 1:1 links this work to the account addressed to Theophilus and follows the witness from Jerusalem toward Rome (Acts 1:8). Paul's letters independently name coworkers, but they do not explicitly identify the writer of Acts. Irenaeus attributes Acts to Luke, Paul's companion; the church received Luke and Acts together. Raymond Brown discusses authorship and date, and historians compare the 'we' passages and speeches with the letters of Paul.",
+        "text": "Acts 1:1 links this work to the account addressed to Theophilus and follows the witness from Jerusalem toward Rome (Acts 1:8). Paul's letters independently name coworkers, but they do not explicitly identify the writer of Acts. Irenaeus attributes Acts to Luke, Paul's companion; the church received Luke and Acts together. Jamieson, Fausset and Brown (1871) accept the early church's unanimous attribution to Luke, explain the ending at Rome by the book's plan of tracing the gospel from Jerusalem to the imperial capital, and defend its historical reliability against De Wette's criticisms. Raymond Brown discusses authorship and date, and historians compare the 'we' passages and speeches with the letters of Paul.",
         "refs": [
           {
             "label": "Acts 1:1",
@@ -3885,7 +3949,7 @@
         "url": "./#44.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Acts introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Acts introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.v.i.html"
       },
@@ -3895,7 +3959,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3917,7 +3981,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Romans 1:1 names Paul; 16:22 names Tertius as the one who wrote the letter down, and the address is to Rome (Romans 1:7). Peter refers to Paul's letters as writings that require careful interpretation (2 Peter 3:15–16), though he does not name Romans. The historic church received Romans as a Pauline letter and read its account of justification at the heart of Christian teaching. E. P. Sanders challenged older readings of Paul's Jewish context; scholars debate how Romans relates justification, Israel, and the law.",
+        "text": "Romans 1:1 names Paul; 16:22 names Tertius as the one who wrote the letter down, and the address is to Rome (Romans 1:7). Peter refers to Paul's letters as writings that require careful interpretation (2 Peter 3:15–16), though he does not name Romans. The historic church received Romans as a Pauline letter and read its account of justification at the heart of Christian teaching. Jamieson, Fausset and Brown (1871) treat Paul's authorship as attested by all antiquity, place the writing at Corinth about AD 58, and name Phoebe of Cenchrea as its bearer (Romans 16:1); they describe its theme as the sinner's relation to God reversed through faith in Christ. E. P. Sanders challenged older readings of Paul's Jewish context; scholars debate how Romans relates justification, Israel, and the law.",
         "refs": [
           {
             "label": "Romans 1:1",
@@ -3934,6 +3998,10 @@
           {
             "label": "Romans 16:22",
             "ref": "45.16.22"
+          },
+          {
+            "label": "Romans 16:1",
+            "ref": "45.16.1"
           }
         ]
       },
@@ -3973,7 +4041,7 @@
         "url": "./#45.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Romans introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Romans introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.vi.i.html"
       },
@@ -3983,7 +4051,7 @@
         "url": "https://books.google.com/books?q=E.%20P.%20Sanders%20Paul%20and%20Palestinian%20Judaism%201977"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4005,7 +4073,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Paul names himself and Sosthenes and addresses God's church at Corinth (1 Corinthians 1:1–2). Peter refers generally to Paul's letters in 2 Peter 3:15–16, without identifying this letter by name. The historic church received 1 Corinthians as Paul's instruction to a divided congregation. E. P. Interpreters debate the social and Jewish setting of Paul's arguments; individual questions in Corinth must be inferred from Paul's replies.",
+        "text": "Paul names himself and Sosthenes and addresses God's church at Corinth (1 Corinthians 1:1–2). Peter refers generally to Paul's letters in 2 Peter 3:15–16, without identifying this letter by name. The historic church received 1 Corinthians as Paul's instruction to a divided congregation. Jamieson, Fausset and Brown (1871) note that Clement of Rome, Polycarp and Irenaeus attest the letter, and date it to about AD 57 from Ephesus (1 Corinthians 16:8), prompted by reports from Chloe's household (1 Corinthians 1:11) and questions the church sent Paul. Interpreters debate the social and Jewish setting of Paul's arguments; individual questions in Corinth must be inferred from Paul's replies.",
         "refs": [
           {
             "label": "1 Corinthians 1:1",
@@ -4014,6 +4082,14 @@
           {
             "label": "2 Peter 3:15",
             "ref": "61.3.15"
+          },
+          {
+            "label": "1 Corinthians 16:8",
+            "ref": "46.16.8"
+          },
+          {
+            "label": "1 Corinthians 1:11",
+            "ref": "46.1.11"
           }
         ]
       },
@@ -4035,12 +4111,12 @@
         "url": "./#46.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Corinthians introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Corinthians introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.vii.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4062,7 +4138,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Paul and Timothy address the church at Corinth, and the letter discusses suffering, reconciliation, and a collection (2 Corinthians 1:1; 8:1–4). Peter's reference to Paul's letters in 2 Peter 3:15–16 does not specify this one. The historic church received the book as a Pauline letter about apostolic ministry. Hans Dieter Betz argued that chapters 8 and 9 began as two separate administrative letters about the collection; other scholars propose that chapters 10–13 come from a separate letter, though the book presents a unified address.",
+        "text": "Paul and Timothy address the church at Corinth, and the letter discusses suffering, reconciliation, and a collection (2 Corinthians 1:1; 8:1–4). Peter's reference to Paul's letters in 2 Peter 3:15–16 does not specify this one. The historic church received the book as a Pauline letter about apostolic ministry. Jamieson, Fausset and Brown (1871) accept Paul's authorship on early testimony such as Irenaeus and Tertullian, date the letter to about AD 57 from Macedonia (2 Corinthians 7:5), and explain its changes of tone by its address to a repentant majority and a resisting minority. Hans Dieter Betz argued that chapters 8 and 9 began as two separate administrative letters about the collection; other scholars propose that chapters 10–13 come from a separate letter, though the book presents a unified address.",
         "refs": [
           {
             "label": "2 Corinthians 1:1",
@@ -4075,6 +4151,10 @@
           {
             "label": "2 Corinthians 8:1–4",
             "ref": "47.8.1"
+          },
+          {
+            "label": "2 Corinthians 7:5",
+            "ref": "47.7.5"
           }
         ]
       },
@@ -4101,12 +4181,12 @@
         "url": "https://books.google.com/books?q=Hans%20Dieter%20Betz%2C%202%20Corinthians%208%20and%209%20(1985)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Corinthians introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Corinthians introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.viii.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4128,7 +4208,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Galatians 1:1–2 names Paul and addresses churches of Galatia; chapter 2 recounts his encounter with other apostles. Peter acknowledges Paul's letters in 2 Peter 3:15–16; Acts 15 also records an apostolic dispute over Gentiles and the law. The historic church received Galatians as Paul's defense of the gospel of grace. E. P. Sanders's account of Second Temple Judaism prompted renewed debate over Paul's use of 'works of the law'; the exact destination and date remain disputed.",
+        "text": "Galatians 1:1–2 names Paul and addresses churches of Galatia; chapter 2 recounts his encounter with other apostles. Peter acknowledges Paul's letters in 2 Peter 3:15–16; Acts 15 also records an apostolic dispute over Gentiles and the law. The historic church received Galatians as Paul's defense of the gospel of grace. Jamieson, Fausset and Brown (1871) call the evidence for Paul's authorship conclusive, date the letter after the council of Acts 15, probably from Ephesus about AD 54–57, and state its theme as justification by faith alone, not by the law, against Judaizing teachers (Galatians 2:16). E. P. Sanders's account of Second Temple Judaism prompted renewed debate over Paul's use of 'works of the law'; the exact destination and date remain disputed.",
         "refs": [
           {
             "label": "Galatians 1:1",
@@ -4137,6 +4217,10 @@
           {
             "label": "2 Peter 3:15",
             "ref": "61.3.15"
+          },
+          {
+            "label": "Galatians 2:16",
+            "ref": "48.2.16"
           }
         ]
       },
@@ -4177,12 +4261,12 @@
         "url": "https://books.google.com/books?q=E.%20P.%20Sanders%2C%20Paul%20and%20Palestinian%20Judaism%20(1977)"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Galatians introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Galatians introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.ix.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4270,7 +4354,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Philippians 1:1 names Paul and Timothy and addresses saints in Philippi; the letter refers to Paul's imprisonment (Philippians 1:7, 13). Peter's mention of Paul's letters in 2 Peter 3:15–16 does not name Philippians. The historic church received Philippians as Paul's letter and read its hymn about Christ as central testimony. Raymond Brown notes that Rome, Caesarea, and Ephesus have all been proposed as the prison location; the letter does not identify it conclusively.",
+        "text": "Philippians 1:1 names Paul and Timothy and addresses saints in Philippi; the letter refers to Paul's imprisonment (Philippians 1:7, 13). Peter's mention of Paul's letters in 2 Peter 3:15–16 does not name Philippians. The historic church received Philippians as Paul's letter and read its hymn about Christ as central testimony. Jamieson, Fausset and Brown (1871) hold that Paul wrote from his first Roman imprisonment, about AD 63, pointing to the greetings from Caesar's household (Philippians 4:22), and cite Polycarp's own letter to the Philippians among the early witnesses. Raymond Brown notes that Rome, Caesarea, and Ephesus have all been proposed as the prison location; the letter does not identify it conclusively.",
         "refs": [
           {
             "label": "Philippians 1:1",
@@ -4287,6 +4371,10 @@
           {
             "label": "Philippians 1:13",
             "ref": "50.1.13"
+          },
+          {
+            "label": "Philippians 4:22",
+            "ref": "50.4.22"
           }
         ]
       },
@@ -4308,7 +4396,7 @@
         "url": "./#50.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Philippians introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Philippians introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xi.i.html"
       },
@@ -4318,7 +4406,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4340,7 +4428,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Colossians 1:1–2 names Paul and Timothy and addresses believers at Colossae; 4:18 includes a closing greeting in Paul's name. Peter mentions Paul's letters generally in 2 Peter 3:15–16. Christian tradition received the letter as Paul's teaching about Christ's supremacy. Raymond Brown discusses disputed Pauline authorship on stylistic grounds; the rival teaching addressed in chapter 2 is only partially recoverable.",
+        "text": "Colossians 1:1–2 names Paul and Timothy and addresses believers at Colossae; 4:18 includes a closing greeting in Paul's name. Peter mentions Paul's letters generally in 2 Peter 3:15–16. Christian tradition received the letter as Paul's teaching about Christ's supremacy. Jamieson, Fausset and Brown (1871) treat the letter as genuine on the testimony of Justin Martyr and Irenaeus, place it in Paul's first Roman imprisonment alongside Ephesians and Philemon, carried by Tychicus (Colossians 4:7), and describe the false teaching as Judaizing mixed with angel-worship and asceticism. Raymond Brown discusses disputed Pauline authorship on stylistic grounds; the rival teaching addressed in chapter 2 is only partially recoverable.",
         "refs": [
           {
             "label": "Colossians 1:1",
@@ -4353,6 +4441,10 @@
           {
             "label": "Colossians 4:18",
             "ref": "51.4.18"
+          },
+          {
+            "label": "Colossians 4:7",
+            "ref": "51.4.7"
           }
         ]
       },
@@ -4374,7 +4466,7 @@
         "url": "./#51.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Colossians introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Colossians introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xii.i.html"
       },
@@ -4384,7 +4476,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4406,7 +4498,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Paul, Silvanus, and Timothy address the church in Thessalonica and speak of their recent visit (1 Thessalonians 1:1; 2:1–2). Acts 17:1–9 narrates Paul's visit to Thessalonica, giving a second apostolic account of the setting. The historic church received this as an early Pauline letter about faith, endurance, and Christ's return. Raymond Brown discusses the letter's date and the relationship between Acts and Paul's own recollections; its exact chronology remains reconstructed.",
+        "text": "Paul, Silvanus, and Timothy address the church in Thessalonica and speak of their recent visit (1 Thessalonians 1:1; 2:1–2). Acts 17:1–9 narrates Paul's visit to Thessalonica, giving a second apostolic account of the setting. The historic church received this as an early Pauline letter about faith, endurance, and Christ's return. Jamieson, Fausset and Brown (1871) accept the letter on the testimony of Irenaeus and Tertullian and place it at Corinth about AD 52–53, soon after Timothy rejoined Paul there (Acts 18:5; 1 Thessalonians 3:6). Raymond Brown discusses the letter's date and the relationship between Acts and Paul's own recollections; its exact chronology remains reconstructed.",
         "refs": [
           {
             "label": "1 Thessalonians 1:1",
@@ -4419,6 +4511,14 @@
           {
             "label": "1 Thessalonians 2:1–2",
             "ref": "52.2.1"
+          },
+          {
+            "label": "Acts 18:5",
+            "ref": "44.18.5"
+          },
+          {
+            "label": "1 Thessalonians 3:6",
+            "ref": "52.3.6"
           }
         ]
       },
@@ -4440,7 +4540,7 @@
         "url": "./#52.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Thessalonians introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Thessalonians introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xiii.i.html"
       },
@@ -4450,7 +4550,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4472,7 +4572,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The opening names Paul, Silvanus, and Timothy and addresses the Thessalonians (2 Thessalonians 1:1). Acts 17:1–9 records Paul's ministry in that city but does not mention a second letter. Christian tradition received both Thessalonian letters as Pauline counsel about perseverance and the day of the Lord. Raymond Brown discusses disputed authorship and sequence because of differences in eschatological emphasis and the letter's reliance on 1 Thessalonians.",
+        "text": "The opening names Paul, Silvanus, and Timothy and addresses the Thessalonians (2 Thessalonians 1:1). Acts 17:1–9 records Paul's ministry in that city but does not mention a second letter. Christian tradition received both Thessalonian letters as Pauline counsel about perseverance and the day of the Lord. Jamieson, Fausset and Brown (1871) accept the letter on the testimony of Polycarp, Justin Martyr and Irenaeus, date it about six months after 1 Thessalonians, and read chapter 2 as Paul correcting the belief that Christ's coming was immediately at hand (2 Thessalonians 2:1–5). Raymond Brown discusses disputed authorship and sequence because of differences in eschatological emphasis and the letter's reliance on 1 Thessalonians.",
         "refs": [
           {
             "label": "2 Thessalonians 1:1",
@@ -4481,6 +4581,10 @@
           {
             "label": "Acts 17:1",
             "ref": "44.17.1"
+          },
+          {
+            "label": "2 Thessalonians 2:1–5",
+            "ref": "53.2.1"
           }
         ]
       },
@@ -4502,7 +4606,7 @@
         "url": "./#53.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Thessalonians introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Thessalonians introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xiv.i.html"
       },
@@ -4512,7 +4616,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4596,7 +4700,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "2 Timothy 1:1–2 names Paul and Timothy and speaks of chains and approaching death (2 Timothy 1:16; 4:6–8). Acts ends with Paul under house arrest and does not narrate the final imprisonment implied by this letter (Acts 28:30–31). Christian tradition received 2 Timothy as Paul's final counsel to his coworker. Raymond Brown discusses disputed authorship of the Pastorals; the exact imprisonment and chronology cannot be fixed from Acts.",
+        "text": "2 Timothy 1:1–2 names Paul and Timothy and speaks of chains and approaching death (2 Timothy 1:16; 4:6–8). Acts ends with Paul under house arrest and does not narrate the final imprisonment implied by this letter (Acts 28:30–31). Christian tradition received 2 Timothy as Paul's final counsel to his coworker. Jamieson, Fausset and Brown (1871) place the letter in a second, harsher Roman imprisonment shortly before Paul's martyrdom, about AD 67–68, pointing to details such as Trophimus left sick at Miletus (2 Timothy 4:20) that do not fit the first imprisonment of Acts 28. Raymond Brown discusses disputed authorship of the Pastorals; the exact imprisonment and chronology cannot be fixed from Acts.",
         "refs": [
           {
             "label": "2 Timothy 1:1",
@@ -4613,6 +4717,10 @@
           {
             "label": "2 Timothy 4:6–8",
             "ref": "55.4.6"
+          },
+          {
+            "label": "2 Timothy 4:20",
+            "ref": "55.4.20"
           }
         ]
       },
@@ -4634,7 +4742,7 @@
         "url": "./#55.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Timothy introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Timothy introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xvi.i.html"
       },
@@ -4644,7 +4752,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4666,7 +4774,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Titus 1:1–5 names Paul and Titus and says Titus was left in Crete to appoint elders. Acts mentions Crete on Paul's voyage but does not narrate the commission described here (Acts 27:7–13). The historic church received Titus among Paul's pastoral letters. Raymond Brown discusses vocabulary and church structures as arguments for later composition; the Crete assignment is stated by the letter itself.",
+        "text": "Titus 1:1–5 names Paul and Titus and says Titus was left in Crete to appoint elders. Acts mentions Crete on Paul's voyage but does not narrate the commission described here (Acts 27:7–13). The historic church received Titus among Paul's pastoral letters. Jamieson, Fausset and Brown (1871) accept Paul's authorship on the testimony of Clement of Rome, Irenaeus and Theophilus of Antioch, and place the letter after Paul's release from his first Roman imprisonment, as he headed for Nicopolis (Titus 3:12). Raymond Brown discusses vocabulary and church structures as arguments for later composition; the Crete assignment is stated by the letter itself.",
         "refs": [
           {
             "label": "Titus 1:1",
@@ -4675,6 +4783,10 @@
           {
             "label": "Acts 27:7",
             "ref": "44.27.7"
+          },
+          {
+            "label": "Titus 3:12",
+            "ref": "56.3.12"
           }
         ]
       },
@@ -4696,7 +4808,7 @@
         "url": "./#56.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Titus introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Titus introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xvii.i.html"
       },
@@ -4706,7 +4818,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4728,7 +4840,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Paul names himself and Timothy and appeals to Philemon concerning Onesimus while writing as a prisoner (Philemon 1:1, 10). Colossians 4:9 names Onesimus, providing another apostolic text relevant to the same name. Christian tradition received Philemon as a personal Pauline letter calling for changed relations in Christ. Raymond Brown discusses possible prison settings such as Rome or Ephesus; the letter gives no city.",
+        "text": "Paul names himself and Timothy and appeals to Philemon concerning Onesimus while writing as a prisoner (Philemon 1:1, 10). Colossians 4:9 names Onesimus, providing another apostolic text relevant to the same name. Christian tradition received Philemon as a personal Pauline letter calling for changed relations in Christ. Jamieson, Fausset and Brown (1871) accept the letter on the testimony of Origen, Tertullian and Eusebius, place it at Rome during Paul's first imprisonment, about AD 61–62, and tie it closely to Colossians, which also mentions Onesimus (Colossians 4:9). Raymond Brown discusses possible prison settings such as Rome or Ephesus; the letter gives no city.",
         "refs": [
           {
             "label": "Philemon 1:1",
@@ -4762,7 +4874,7 @@
         "url": "./#57.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Philemon introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Philemon introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xviii.i.html"
       },
@@ -4772,7 +4884,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4794,7 +4906,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Hebrews opens with God's speech through the Son and never names its human writer (Hebrews 1:1–2; 13:22–25). The apostles do not identify its author elsewhere in the New Testament; Hebrews itself interprets Psalm 110 in relation to Christ (Hebrews 5:5–6). The church received Hebrews as Scripture, while Origen famously acknowledged uncertainty about its human author. Raymond Brown discusses proposals including Paul, Apollos, and others; none is named in the text.",
+        "text": "Hebrews opens with God's speech through the Son and never names its human writer (Hebrews 1:1–2; 13:22–25). The apostles do not identify its author elsewhere in the New Testament; Hebrews itself interprets Psalm 110 in relation to Christ (Hebrews 5:5–6). The church received Hebrews as Scripture, while Origen famously acknowledged uncertainty about its human author. Jamieson, Fausset and Brown (1871) favor Paul as the author, while reporting the early range of opinion: Clement of Alexandria credited Paul with Luke as translator, Origen said that God alone knows who wrote it, and Tertullian named Barnabas; they date it before AD 70. Raymond Brown discusses proposals including Paul, Apollos, and others; none is named in the text.",
         "refs": [
           {
             "label": "Hebrews 1:1",
@@ -4846,7 +4958,7 @@
         "url": "./#58.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Hebrews introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Hebrews introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xix.i.html"
       },
@@ -4856,7 +4968,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4878,7 +4990,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "James 1:1 names James, servant of God and of the Lord Jesus Christ, writing to twelve tribes in the dispersion. Galatians 1:19 names James the Lord's brother and Acts 15 records a leader James, but neither verse explicitly identifies this letter's writer. The historic church commonly associated the letter with James of Jerusalem. Raymond Brown discusses arguments about Greek style and dating; identification with the Lord's brother remains a historical inference.",
+        "text": "James 1:1 names James, servant of God and of the Lord Jesus Christ, writing to twelve tribes in the dispersion. Galatians 1:19 names James the Lord's brother and Acts 15 records a leader James, but neither verse explicitly identifies this letter's writer. The historic church commonly associated the letter with James of Jerusalem. Jamieson, Fausset and Brown (1871) attribute the letter to James the Lord's brother, leader of the Jerusalem church (Galatians 1:19; Acts 15:13), and argue that James and Paul agree: Paul speaks of justification before God, James of faith shown to be genuine by works (James 2:18–24). Raymond Brown discusses arguments about Greek style and dating; identification with the Lord's brother remains a historical inference.",
         "refs": [
           {
             "label": "James 1:1",
@@ -4887,6 +4999,14 @@
           {
             "label": "Galatians 1:19",
             "ref": "48.1.19"
+          },
+          {
+            "label": "Acts 15:13",
+            "ref": "44.15.13"
+          },
+          {
+            "label": "James 2:18–24",
+            "ref": "59.2.18"
           }
         ]
       },
@@ -4908,7 +5028,7 @@
         "url": "./#59.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), James introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), James introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xx.i.html"
       },
@@ -4918,7 +5038,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4940,7 +5060,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "1 Peter 1:1 names Peter and addresses believers across several provinces of Asia Minor; 5:13 sends greetings from 'Babylon'. Acts 2:14–36 depicts Peter preaching Jesus' death and resurrection, consonant with the letter's confession. The historic church received the letter as Peter's and often understood 'Babylon' as Rome. Raymond Brown discusses Greek style and possible help from Silvanus (1 Peter 5:12); the location and literary role of that coworker remain debated.",
+        "text": "1 Peter 1:1 names Peter and addresses believers across several provinces of Asia Minor; 5:13 sends greetings from 'Babylon'. Acts 2:14–36 depicts Peter preaching Jesus' death and resurrection, consonant with the letter's confession. The historic church received the letter as Peter's and often understood 'Babylon' as Rome. Jamieson, Fausset and Brown (1871) accept Peter as the author, who calls himself an elder (1 Peter 5:1); they read 'Babylon' (1 Peter 5:13) literally as the city on the Euphrates rather than a name for Rome, and identify Silvanus as the letter's carrier (1 Peter 5:12). Raymond Brown discusses Greek style and possible help from Silvanus (1 Peter 5:12); the location and literary role of that coworker remain debated.",
         "refs": [
           {
             "label": "1 Peter 1:1",
@@ -4957,6 +5077,10 @@
           {
             "label": "1 Peter 5:13",
             "ref": "60.5.13"
+          },
+          {
+            "label": "1 Peter 5:1",
+            "ref": "60.5.1"
           }
         ]
       },
@@ -4978,7 +5102,7 @@
         "url": "./#60.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Peter introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Peter introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxi.i.html"
       },
@@ -4988,7 +5112,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -5084,7 +5208,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The letter opens with eyewitness testimony about the word of life and does not give an author's personal name (1 John 1:1–4). John 20:31 and 1 John 5:13 both state an aim that readers believe in the Son of God, without proving identical authorship. The historic church associated the letter with John and read it alongside the Fourth Gospel. Raymond Brown discusses Johannine community conflicts and the relation of this letter to the Gospel; details of the opponents are inferred from its arguments.",
+        "text": "The letter opens with eyewitness testimony about the word of life and does not give an author's personal name (1 John 1:1–4). John 20:31 and 1 John 5:13 both state an aim that readers believe in the Son of God, without proving identical authorship. The historic church associated the letter with John and read it alongside the Fourth Gospel. Jamieson, Fausset and Brown (1871) hold that the apostle John wrote the letter in old age, perhaps about AD 90, after the Gospel, which it shares in style and thought, and that it opposes early teachers who denied that Christ came in the flesh (1 John 4:2–3). Raymond Brown discusses Johannine community conflicts and the relation of this letter to the Gospel; details of the opponents are inferred from its arguments.",
         "refs": [
           {
             "label": "1 John 1:1",
@@ -5097,6 +5221,10 @@
           {
             "label": "1 John 5:13",
             "ref": "62.5.13"
+          },
+          {
+            "label": "1 John 4:2–3",
+            "ref": "62.4.2"
           }
         ]
       },
@@ -5118,7 +5246,7 @@
         "url": "./#62.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 John introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 John introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxiii.i.html"
       },
@@ -5128,7 +5256,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -5150,7 +5278,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The sender calls himself 'the elder' and writes to 'the elect lady and her children' (2 John 1:1). The New Testament gives no separate apostolic identification of this elder; the letter's insistence on Jesus Christ come in flesh echoes 1 John 4:2. Christian tradition commonly connected the elder to John, while discussing whether the addressee is an individual or congregation. Raymond Brown reads the address in its Johannine setting; the recipient's identity and the writer's relation to the apostle remain debated.",
+        "text": "The sender calls himself 'the elder' and writes to 'the elect lady and her children' (2 John 1:1). The New Testament gives no separate apostolic identification of this elder; the letter's insistence on Jesus Christ come in flesh echoes 1 John 4:2. Christian tradition commonly connected the elder to John, while discussing whether the addressee is an individual or congregation. Jamieson, Fausset and Brown (1871) hold that the apostle John wrote both short letters, calling himself 'the elder' as Peter also did (1 Peter 5:1), and they take 'the elect lady' (2 John 1) to be a church rather than an individual woman. Raymond Brown reads the address in its Johannine setting; the recipient's identity and the writer's relation to the apostle remain debated.",
         "refs": [
           {
             "label": "2 John 1:1",
@@ -5159,6 +5287,10 @@
           {
             "label": "1 John 4:2",
             "ref": "62.4.2"
+          },
+          {
+            "label": "1 Peter 5:1",
+            "ref": "60.5.1"
           }
         ]
       },
@@ -5180,7 +5312,7 @@
         "url": "./#63.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 John introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 John introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxiv.i.html"
       },
@@ -5190,7 +5322,7 @@
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -5212,7 +5344,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "An elder writes to Gaius about hospitality, Diotrephes, and Demetrius (3 John 1:1, 5–12). No other New Testament passage unambiguously identifies this Gaius or the letter's elder. The historic church received the letter with the Johannine writings. Raymond Brown discusses local authority and hospitality in the Johannine community; the letter gives only one side of the dispute.",
+        "text": "An elder writes to Gaius about hospitality, Diotrephes, and Demetrius (3 John 1:1, 5–12). No other New Testament passage unambiguously identifies this Gaius or the letter's elder. The historic church received the letter with the Johannine writings. Jamieson, Fausset and Brown (1871) treat 3 John together with 2 John as the apostle John's work, and describe Diotrephes as an ambitious leader who loved preeminence and refused the traveling brethren (3 John 9–10). Raymond Brown discusses local authority and hospitality in the Johannine community; the letter gives only one side of the dispute.",
         "refs": [
           {
             "label": "3 John 1:1",
@@ -5242,7 +5374,7 @@
         "url": "./#64.1.1"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 3 John introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 3 John introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxv.i.html"
       },
@@ -5250,9 +5382,14 @@
         "label": "Raymond E. Brown, An Introduction to the New Testament (Anchor Bible Reference Library; Doubleday, 1997) (not yet checked against the text)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%20An%20Introduction%20to%20the%20New%20Testament%201997"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown (1871), introduction to 2 John, which covers both short letters (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxiv.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -5274,7 +5411,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Jude 1:1 calls the sender Jude, brother of James, and warns against intruders; verses 14–15 cite Enochic tradition. Matthew 13:55 names Jude among Jesus' brothers, but does not explicitly identify him as this letter's writer. The historic church commonly associated Jude with the Lord's family while noting his use of noncanonical traditions. Richard Bauckham studies the letter's relation to 2 Peter and Jewish traditions; priority and exact date remain disputed.",
+        "text": "Jude 1:1 calls the sender Jude, brother of James, and warns against intruders; verses 14–15 cite Enochic tradition. Matthew 13:55 names Jude among Jesus' brothers, but does not explicitly identify him as this letter's writer. The historic church commonly associated Jude with the Lord's family while noting his use of noncanonical traditions. Jamieson, Fausset and Brown (1871) identify the writer as Jude the brother of James (Jude 1), lean toward a date after Jerusalem's fall, hold that Jude wrote after 2 Peter (compare Jude 17–18 with 2 Peter 3:2–3), and say that quoting Enoch (Jude 14) endorses only that saying, not the whole book of Enoch. Richard Bauckham studies the letter's relation to 2 Peter and Jewish traditions; priority and exact date remain disputed.",
         "refs": [
           {
             "label": "Jude 1:1",
@@ -5283,6 +5420,10 @@
           {
             "label": "Matthew 13:55",
             "ref": "40.13.55"
+          },
+          {
+            "label": "2 Peter 3:2–3",
+            "ref": "61.3.2"
           }
         ]
       },
@@ -5309,12 +5450,12 @@
         "url": "https://books.google.com/books?q=Richard%20Bauckham%20Jude%202%20Peter%20Word%20Biblical%20Commentary%2050"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Jude introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Jude introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxvi.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -5336,7 +5477,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Revelation names John and addresses seven churches in Asia, locating the vision on Patmos (Revelation 1:1, 4, 9). Jesus is represented as speaking to the churches (Revelation 2–3), but the text does not identify John as the son of Zebedee. Irenaeus associated the visionary John with the apostle; the church has read the work as prophecy and worship. Richard Bauckham distinguishes its apocalyptic literary form and discusses its Roman imperial setting; authorship and dating are debated.",
+        "text": "Revelation names John and addresses seven churches in Asia, locating the vision on Patmos (Revelation 1:1, 4, 9). Jesus is represented as speaking to the churches (Revelation 2–3), but the text does not identify John as the son of Zebedee. Irenaeus associated the visionary John with the apostle; the church has read the work as prophecy and worship. Jamieson, Fausset and Brown (1871) hold that the apostle John received the visions on Patmos (Revelation 1:9), citing Justin Martyr and Irenaeus, and follow Irenaeus in dating them near the end of Domitian's reign, about AD 95, while noting arguments for an earlier date under Nero. Richard Bauckham distinguishes its apocalyptic literary form and discusses its Roman imperial setting; authorship and dating are debated.",
         "refs": [
           {
             "label": "Revelation 1:1",
@@ -5375,12 +5516,12 @@
         "url": "https://books.google.com/books?q=Richard%20Bauckham%20The%20Theology%20of%20the%20Book%20of%20Revelation%201993"
       },
       {
-        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Revelation introduction",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Revelation introduction (checked 2026-11-26)",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.xi.xxvii.i.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · JFB checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   }
 ]

@@ -83,3 +83,7 @@ The book introductions named modern scholars for views their cited books do not 
 - Every introduction now links its own JFB (1871) page on CCEL instead of the table of contents. Genesis–Esther link to the verse-by-verse commentary because this CCEL edition has no separate introduction for those books.
 - JFB's actual position was read and summarized into the authorship section of Daniel, Isaiah, Jonah, 2 Peter, John, Ephesians, 1 Timothy and Matthew. Their status reads "JFB checked 2026-11-26 · other sources not yet verified".
 - Every modern scholar named in an introduction now has a listed source; 19 books gained Raymond E. Brown's *An Introduction to the New Testament* (1997). Two attributions that did not match the scholar's known work were rewritten without the name: Sanders on 1 Corinthians and Duhm on Zechariah 9–14.
+
+## JFB checks complete — November 26, 2026 (cache v96)
+
+All 49 books with a JFB (1871) introduction on CCEL (Job–Malachi and Matthew–Revelation) now state JFB's actual position, read from the CCEL page on 2026-11-26. Their status reads "JFB checked 2026-11-26 · other sources not yet verified". Genesis–Esther (17 books) have no separate JFB introduction in this edition and keep "sources listed, not yet verified"; they need another free conservative source, such as ISBE 1915, for authorship. JFB is quoted as a historic 1871 source; some of its dates, such as Nineveh's fall, are now superseded and are noted where they appear.
