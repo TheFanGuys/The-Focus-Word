@@ -34,6 +34,7 @@
    const title=document.createElement('h1');title.textContent=entry.title;
    const summary=document.createElement('p');summary.textContent=entry.summary||'';card.append(back,type,title,summary);
    if(entry.detail){const detail=document.createElement('p');detail.textContent=entry.detail;card.append(detail)}
+   if(entry.sourceTrail){const trail=document.createElement('p');trail.className='reference-evidence';trail.textContent='Source trail: '+entry.sourceTrail;card.append(trail)}
    if(entry.id.startsWith('step-')&&!entry.detail&&!entry.historical?.length){const notice=document.createElement('p');notice.textContent='This distinct identity needs a full explanatory article. The passages below are direct biblical evidence.';card.append(notice)}
    if(entry.placeContext){const p=document.createElement('p');p.textContent=`In the biblical account: ${entry.placeContext}`;card.append(p)}
    if(entry.modern){const p=document.createElement('p');p.textContent=`Proposed modern identification: ${entry.modern}. ${entry.placeUncertainty}`;card.append(p)}
