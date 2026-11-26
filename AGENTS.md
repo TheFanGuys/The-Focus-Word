@@ -37,3 +37,7 @@ Read `RESOURCE-REGISTER.md` before adding research sources. Its **Online** label
 ## November 2026 audit gates
 
 The formal audit response and ordered acceptance criteria are in PROJECT-PLAN.md under “Formal audit response.” Treat its critical confession, dictionary rights, and public sources corrections as the first work. Indexed names and historic dictionary excerpts are not reviewed articles. Publish separate, measured counts for indexed and substantively reviewed content. Real iPhone Safari, VoiceOver, offline Wall/map, import failure, and update checks require recorded results before declaring research-grade quality. The audited build contains NEUU transcriptions whose exact reuse permission is unresolved; follow the register's remediation decision before further distribution. Ensure all 66 reader introduction routes work. Never treat a visitor-local reviewed marker as editorial sign-off.
+
+## Separate-chat execution
+
+The owner is running audit work in separate chats. Read `WORKSTREAMS.md` before making changes. Use its numbered assignments, dedicated branches, draft PRs, shared-file boundaries and handoff format; the integration chat merges and verifies the authorized GitHub Pages updates. Read current repository state each turn; do not overwrite changes from another chat. The ordered audit acceptance criteria are in `PROJECT-PLAN.md`. Do not let administrative coordination prevent implementation within an assigned stream.
