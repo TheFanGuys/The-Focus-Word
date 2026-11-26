@@ -105,3 +105,7 @@ PR #3 uses the [CrossWire Smith module 1.3](https://www.crosswire.org/sword/modu
 | DARE tiles, AWMC GIS, Wikimedia Commons and Library of Congress maps | Later optional layers and individual media items. | PDF lists mixed or version-dependent terms; verify the exact tile/data/file and attribution before bundling. |
 
 Priority is locally useful place cards, then optional map layers. The source list is intake evidence, not proof that any candidate is currently installed.
+
+## KJV human audio candidate — checked 2026-11-25
+
+[LibriVox Bible (KJV), Complete](https://librivox.org/bible-complete-king-james-version/) by Michael Armenta is a **candidate**, not bundled audio. The [Archive item](https://archive.org/details/bible_kjv_complete_2001_librivox) lists 127 multi-chapter MP3 sections and Public Domain Mark 1.0; [LibriVox explicitly places recordings in the US public domain](https://librivox.org/pages/public-domain/). Catalog total is 100:45:26; whole-book ZIP is listed as 2,834 MB. Source section labels, sample file URLs, approximate provider sizes, transformations and verification gaps are in `AUDIO-PHASE-1.md`. Obtain actual MP3 bytes, hashes, edition collation, chapter offsets and listening approval before bundling or claiming a usable chapter-based player. Check non-US rights separately.
