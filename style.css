@@ -40,3 +40,5 @@
 .local-source-catalog{padding:1rem 1.2rem;background:#edf3f1;border:1px solid #cad7d3;border-radius:12px}.local-source-catalog h3{margin-top:0}.local-source-catalog h4{margin:1.4rem 0 .35rem}.local-source-catalog li{margin:.65rem 0;line-height:1.55}.local-source-catalog a{white-space:nowrap}
 
 .reference-review-bar[hidden]{display:none!important}
+
+article i.supplied{font-style:italic;color:inherit}
