@@ -164,3 +164,8 @@ body.atlas-app>header{flex:none}
 .reader-map-chip.here{background:#1b4356;border-color:#1b4356;color:#fff}
 .reader-map-note,.reader-map-pop{font:13px/1.45 'Source Sans 3',system-ui,sans-serif;color:#4d6269;margin:.4rem 0}.reader-map-pop{color:#1b2f38;font-size:14px}
 .reader-map-map{height:300px;margin-top:8px;border:1px solid #d6dedd;border-radius:6px;overflow:hidden;touch-action:none}.reader-map-map[hidden]{display:none}.reader-map-map .map-place{touch-action:none}
+.era-strip{display:flex;gap:8px;overflow-x:auto;padding:2px 14px 10px;flex:none;scrollbar-width:none}.era-strip::-webkit-scrollbar{display:none}
+.era-chip{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:1px;min-height:48px;padding:6px 12px;border:1px solid #cbd5d5;border-left:5px solid var(--era);border-radius:8px;background:#fff;text-align:left}
+.era-chip strong{font:600 14px 'Source Sans 3',system-ui,sans-serif;color:#172c39}.era-chip small{font:12px 'Source Sans 3',system-ui,sans-serif;color:#4d6269}
+.era-chip.on{background:var(--era);border-color:var(--era)}.era-chip.on strong,.era-chip.on small{color:#fff}
+.era-city{font:700 12px 'Source Sans 3',system-ui,sans-serif;color:#1b2f38;text-decoration:none;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap}
