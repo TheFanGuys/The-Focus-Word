@@ -83,11 +83,11 @@ for meta in index:
 # Second pass: explicit roles and relationships in singly linked KJV positions.
 # Do not infer a biography, political territory, or a Smith article from the phrase.
 role_patterns = [
-    ('king', re.compile(r'^(?: the | was | is )king of ([A-Z][a-z]+)\b(?!-))'),
-    ('brother', re.compile(r'^(?: the | was | is )brother of ([A-Z][a-z]+)\b(?!-))'),
-    ('father', re.compile(r'^(?: the | was | is )father of ([A-Z][a-z]+)\b(?!-))'),
-    ('wife', re.compile(r'^(?: the | was | is )wife of ([A-Z][a-z]+)\b(?!-))'),
-    ('mother', re.compile(r'^(?: the | was | is )mother of ([A-Z][a-z]+)\b(?!-))'),
+    ('king', re.compile(r'^(?: the | was | is )king of ([A-Z][a-z]+)\b(?!-)'),
+    ('brother', re.compile(r'^(?: the | was | is )brother of ([A-Z][a-z]+)\b(?!-)'),
+    ('father', re.compile(r'^(?: the | was | is )father of ([A-Z][a-z]+)\b(?!-)'),
+    ('wife', re.compile(r'^(?: the | was | is )wife of ([A-Z][a-z]+)\b(?!-)'),
+    ('mother', re.compile(r'^(?: the | was | is )mother of ([A-Z][a-z]+)\b(?!-)'),
 ]
 for meta in index:
     if meta['category'] != 'Person' or meta['id'] in editorial or meta['id'] in drafts:
