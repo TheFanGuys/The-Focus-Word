@@ -49,3 +49,7 @@ Host exact, documented editions of Josephus, Tacitus, the Didache, Ignatius, Pol
 ## Reference navigation
 
 Keep one Reference Library at `reference.html`. It contains the offline people/place/word/dictionary browser and the online-only Research sources directory at `#research-sources`. `resources.html` is only a legacy redirect. `sources.html` remains the separate provenance and editorial-method disclosure. Update navigation and offline caching together; do not recreate a competing reference page.
+
+## Local source intake guide
+
+The Reference Library contains a source intake guide listing already bundled material separately from open-license and public-domain candidates. Never label a candidate as installed until full source files are pinned, imported, attributed, checked, and covered by offline download. Preserve the distinction between source text, editorial article, and external research link.

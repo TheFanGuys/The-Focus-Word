@@ -163,3 +163,7 @@ Make the full original historical text navigable by book/chapter/section and cit
 ## Reference navigation consolidation
 
 The research links directory now lives under the existing Reference Library at `reference.html#research-sources`. The old `resources.html` URL redirects there. The offline entry browser and historic dictionary remain on `reference.html`; `sources.html` retains source provenance and editorial standards. Verify the anchor, old bookmark redirect, mobile layout, and offline load on deployment.
+
+## Reference source intake guide
+
+The Reference Library now lists 13 sources or source families by deployed status and full-local-import potential. Four entries describe currently bundled KJV, STEP names, selected OpenBible locations, and Smith; the others are candidates/evaluation items only. Next imports: full BSB text with edition/verse collation, original-language word data, cross-references, then exact public-domain encyclopedia editions. Track actual imported bytes and coverage in the release ledger; the intake guide is not a claim that those candidates are already installed.
