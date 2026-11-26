@@ -31,7 +31,7 @@ window.ScriptureCards = (() => {
     return dictionaryLetters.get(letter);
   }
   function dictionaryIndex(){return dictionaryPromise ||= Promise.all([...'abcdefghijklmnopqrstuvwxyz'].map(dictionaryLetter)).then(parts=>parts.flat())}
-  function atlasPlaces(){return placesPromise ||= fetch('data/atlas-places.json?v=35').then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[])}
+  function atlasPlaces(){return placesPromise ||= fetch('data/atlas-places.json?v=36').then(r=>r.ok?r.json():{places:[]}).then(d=>d.places||[])}
   async function enriched(entry){
     if(entry.id.startsWith('dict-'))return entry;
     editorialPromise ||= fetch('reference/editorial.json?v=32').then(r=>r.json());

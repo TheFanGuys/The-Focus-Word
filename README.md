@@ -100,3 +100,10 @@ The 17 books without a JFB introduction (Genesis–Esther) now state a conservat
 - **Deuteronomy–Esther:** the Keil & Delitzsch introductions on sacred-texts.com, or the armeniancathedral.org mirror for Genesis, Judges and Ruth.
 - Note that ISBE is not uniformly conservative: its "Joshua, Book of" article (A. S. Geden) accepts the documentary analysis, so it was not used as the conservative voice for Joshua.
 Every introduction now reads "checked 2026-11-26 · other sources not yet verified". Modern scholars' books remain unread, and no human reviewer has signed off.
+
+## Tours and Walk it — November 26, 2026 (cache v103)
+
+- `tour.html?t=churches|voyage` with `tour.js` and `data/tours.json`: guided 3D map tours with numbered stops, a route line, the KJV passage for each stop, Previous/Next and a Play flyover. Stops marked `approx` (Philadelphia, and the Acts 27–28 harbours outside the atlas data) use usual identifications and are labeled approximate; route lines are reconstructions.
+- `walk.html` with `walk.js`: straight-line distance, days on foot (route assumed about 30% longer, 20–30 km a day) and an elevation profile sampled from Mapterhorn terrarium tiles (online only).
+- Atlas home: new "Tours & tools" section.
+- Atlas places: "Bethlehem 1" now shows as "Bethlehem of Judah" and "Bethlehem 2" as "Bethlehem of Zebulun". The starting view now shows Bethlehem of Judah; it had been showing the Galilee site.

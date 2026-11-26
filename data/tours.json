@@ -1,0 +1,277 @@
+{
+ "churches": {
+  "title": "The Seven Churches of Revelation",
+  "subtitle": "Revelation 2–3 · the letters to the churches of Asia, in the order John lists them",
+  "zoom": 9.2,
+  "pitch": 62,
+  "intro": "John was on the island of Patmos when he received the command to write to seven churches in the Roman province of Asia (Revelation 1:9–11). The cities lie on a loop of roads in western Turkey, and the letters follow that order.",
+  "stops": [
+   {
+    "name": "Ephesus",
+    "place": "a5feb15",
+    "at": [
+     27.3407,
+     37.93912
+    ],
+    "ref": "66.2.1-7",
+    "label": "Revelation 2:1–7",
+    "note": "The church is commended for labour and patience but rebuked for leaving its first love."
+   },
+   {
+    "name": "Smyrna",
+    "place": "a2e65fb",
+    "at": [
+     27.13778,
+     38.41889
+    ],
+    "ref": "66.2.8-11",
+    "label": "Revelation 2:8–11",
+    "note": "A suffering church: 'be thou faithful unto death, and I will give thee a crown of life.'"
+   },
+   {
+    "name": "Pergamos",
+    "place": "a75d2c1",
+    "at": [
+     27.18421,
+     39.13216
+    ],
+    "ref": "66.2.12-17",
+    "label": "Revelation 2:12–17",
+    "note": "Where 'Satan's seat is' (2:13); the church holds fast the name of Christ but tolerates false teaching."
+   },
+   {
+    "name": "Thyatira",
+    "place": "a94b661",
+    "at": [
+     27.83655,
+     38.92021
+    ],
+    "ref": "66.2.18-29",
+    "label": "Revelation 2:18–29",
+    "note": "Praised for charity and service, warned about the teacher called Jezebel."
+   },
+   {
+    "name": "Sardis",
+    "place": "aab4a5f",
+    "at": [
+     28.04028,
+     38.48833
+    ],
+    "ref": "66.3.1-6",
+    "label": "Revelation 3:1–6",
+    "note": "'Thou hast a name that thou livest, and art dead' (3:1)."
+   },
+   {
+    "name": "Philadelphia",
+    "at": [
+     28.521,
+     38.35
+    ],
+    "approx": true,
+    "ref": "66.3.7-13",
+    "label": "Revelation 3:7–13",
+    "note": "Given 'an open door' (3:8); no rebuke is recorded. Point is modern Alaşehir (approximate)."
+   },
+   {
+    "name": "Laodicea",
+    "place": "a83fb1e",
+    "at": [
+     29.1075,
+     37.83583
+    ],
+    "ref": "66.3.14-22",
+    "label": "Revelation 3:14–22",
+    "note": "'Thou art lukewarm' (3:16); Christ stands at the door and knocks (3:20)."
+   }
+  ]
+ },
+ "voyage": {
+  "title": "Paul's Voyage to Rome",
+  "subtitle": "Acts 27–28 · from Caesarea through the storm and shipwreck to Rome",
+  "zoom": 7,
+  "pitch": 45,
+  "intro": "Paul appealed to Caesar and was sent to Rome as a prisoner under a centurion named Julius (Acts 25:11–12; 27:1). Luke, writing as 'we', describes the voyage in detail. Ancient harbours are placed at their usual identifications; the sea route between them is approximate.",
+  "stops": [
+   {
+    "name": "Caesarea",
+    "place": "a58735e",
+    "at": [
+     34.89167,
+     32.5
+    ],
+    "ref": "44.27.1-2",
+    "label": "Acts 27:1–2",
+    "note": "Paul had been held at Caesarea (Acts 25:4); the party boards a ship of Adramyttium."
+   },
+   {
+    "name": "Sidon",
+    "place": "a98e4d7",
+    "at": [
+     35.37194,
+     33.56099
+    ],
+    "ref": "44.27.3",
+    "label": "Acts 27:3",
+    "note": "Julius courteously lets Paul visit his friends."
+   },
+   {
+    "name": "Under Cyprus",
+    "at": [
+     33.9,
+     35.95
+    ],
+    "approx": true,
+    "waypoint": true,
+    "ref": "44.27.4",
+    "label": "Acts 27:4",
+    "note": "Contrary winds force them to sail 'under Cyprus', in its shelter."
+   },
+   {
+    "name": "Myra in Lycia",
+    "at": [
+     29.985,
+     36.259
+    ],
+    "approx": true,
+    "ref": "44.27.5-6",
+    "label": "Acts 27:5–6",
+    "note": "They change to an Alexandrian grain ship bound for Italy."
+   },
+   {
+    "name": "Cnidus",
+    "at": [
+     27.374,
+     36.686
+    ],
+    "approx": true,
+    "ref": "44.27.7",
+    "label": "Acts 27:7",
+    "note": "Slow progress against the wind."
+   },
+   {
+    "name": "Off Salmone",
+    "at": [
+     26.31,
+     35.31
+    ],
+    "approx": true,
+    "waypoint": true,
+    "ref": "44.27.7",
+    "label": "Acts 27:7",
+    "note": "They sail 'under Crete, over against Salmone' (Cape Sideros)."
+   },
+   {
+    "name": "Fair Havens, near Lasea",
+    "at": [
+     24.81,
+     34.93
+    ],
+    "approx": true,
+    "ref": "44.27.8-12",
+    "label": "Acts 27:8–12",
+    "note": "Paul warns against sailing on so late in the season; the master and owner prefer to winter at Phenice."
+   },
+   {
+    "name": "Clauda",
+    "at": [
+     24.08,
+     34.84
+    ],
+    "approx": true,
+    "ref": "44.27.13-17",
+    "label": "Acts 27:13–17",
+    "note": "The tempestuous wind Euroclydon drives the ship; they undergird it and let it drive."
+   },
+   {
+    "name": "Driven across Adria",
+    "at": [
+     18.5,
+     35.6
+    ],
+    "approx": true,
+    "waypoint": true,
+    "ref": "44.27.18-38",
+    "label": "Acts 27:18–38",
+    "note": "Fourteen days without sun or stars; an angel promises Paul that all 276 aboard will live (27:24, 37)."
+   },
+   {
+    "name": "Melita (Malta)",
+    "at": [
+     14.4,
+     35.95
+    ],
+    "approx": true,
+    "ref": "44.27.39-44",
+    "label": "Acts 27:39–44",
+    "note": "The ship runs aground and breaks up; everyone reaches land safely."
+   },
+   {
+    "name": "Three months on Melita",
+    "at": [
+     14.42,
+     35.92
+    ],
+    "approx": true,
+    "waypoint": true,
+    "ref": "44.28.1-10",
+    "label": "Acts 28:1–10",
+    "note": "The viper does Paul no harm; Publius' father and many others are healed."
+   },
+   {
+    "name": "Syracuse",
+    "at": [
+     15.29,
+     37.07
+    ],
+    "approx": true,
+    "ref": "44.28.11-12",
+    "label": "Acts 28:11–12",
+    "note": "They sail on a ship 'whose sign was Castor and Pollux' and stay three days."
+   },
+   {
+    "name": "Rhegium",
+    "at": [
+     15.65,
+     38.11
+    ],
+    "approx": true,
+    "ref": "44.28.13",
+    "label": "Acts 28:13",
+    "note": "A south wind carries them north."
+   },
+   {
+    "name": "Puteoli",
+    "at": [
+     14.12,
+     40.82
+    ],
+    "approx": true,
+    "ref": "44.28.13-14",
+    "label": "Acts 28:13–14",
+    "note": "Brethren there ask them to stay seven days."
+   },
+   {
+    "name": "Appii forum and The three taverns",
+    "at": [
+     12.95,
+     41.55
+    ],
+    "approx": true,
+    "ref": "44.28.15",
+    "label": "Acts 28:15",
+    "note": "Believers from Rome come out to meet Paul; 'he thanked God, and took courage.'"
+   },
+   {
+    "name": "Rome",
+    "place": "afc8e7a",
+    "at": [
+     12.4852,
+     41.8922
+    ],
+    "ref": "44.28.16-31",
+    "label": "Acts 28:16–31",
+    "note": "Paul lives two years in his own hired house, preaching the kingdom of God 'with all confidence, no man forbidding him.'"
+   }
+  ]
+ }
+}

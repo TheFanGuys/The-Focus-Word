@@ -11,7 +11,12 @@ import re
 from pathlib import Path
 
 
+OVERRIDES = {'Bethlehem 1': 'Bethlehem of Judah', 'Bethlehem 2': 'Bethlehem of Zebulun'}
+
+
 def display_name(place):
+    if place['name'] in OVERRIDES:
+        return OVERRIDES[place['name']]
     base = re.sub(r' \d+$', '', place['name'])
     if base == place['name']:
         return None
