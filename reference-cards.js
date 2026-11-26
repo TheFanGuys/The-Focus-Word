@@ -41,6 +41,7 @@ window.ScriptureCards = (() => {
       contextualPromise ||= fetch('reference/contextual.json?v=78').then(r=>{if(!r.ok)throw Error('Contextual index unavailable');return r.json()});
       const context=(await contextualPromise)[entry.id];
       if(context)entry={...entry,...context};
+      else entry={...entry,summary:'Index only',detail:'',status:'Index only · article pending'};
     }
     // A shared spelling can name several people or places. Never silently
     // attach a historic article to one of those distinct identities.
