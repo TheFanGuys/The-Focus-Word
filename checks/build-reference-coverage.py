@@ -179,6 +179,39 @@ for meta in index:
         if meta['id'] in drafts:
             break
 
+# A reverse relationship is useful for a parent-name card, but requires both
+# names to be separately and unambiguously linked as people in the same verse.
+# State the KJV wording rather than inferring biological parentage or a full genealogy.
+for meta in index:
+    if meta['category'] != 'Person' or meta['id'] in editorial or meta['id'] in drafts:
+        continue
+    for ref, offset, surface, verse_text in confirmed[meta['id']]:
+        if surface.casefold() != meta['title'].casefold():
+            continue
+        if (offset and verse_text[offset - 1] == '-') or verse_text[offset + len(surface):].startswith('-'):
+            continue
+        prefix_start = max(0, offset - 100)
+        match = re.search(r'([A-Z][A-Za-zæÆ-]+) (?:the )?(son|daughter) of $',
+                          verse_text[prefix_start:offset])
+        if not match:
+            continue
+        child_start = prefix_start + match.start(1)
+        child_end = prefix_start + match.end(1)
+        child_ids = [ids[0] for start, end, *ids in links[int(ref.split('.')[0])][ref]
+                     if start == child_start and end == child_end and len(ids) == 1
+                     and catalog[ids[0]]['category'] == 'Person']
+        if len(child_ids) != 1 or child_ids[0] == meta['id']:
+            continue
+        child = verse_text[child_start:child_end]
+        relation = match.group(2)
+        drafts[meta['id']] = {
+            'summary': f'In {ref}, the KJV calls {child} the {relation} of {meta["title"]}. This identifies a relationship named in this passage; the wider genealogy and any same-name people still need research.',
+            'evidence': [{'ref': ref, 'label': 'KJV relationship; both names linked to distinct people'}],
+            'sourceTrail': 'Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.',
+            'status': 'Passage-based contextual draft · independent review pending'
+        }
+        break
+
 # Link an atlas settlement only when its title and a singly linked KJV passage
 # identify exactly one distinct STEP place. A matching spelling alone is insufficient.
 atlas = read('data/atlas-places.json')
@@ -223,6 +256,36 @@ for meta in index:
         'status': 'Passage-based place draft · location and independent review pending'
     }
 
+# Place names without an atlas match can still have a literal geographic form
+# in the KJV. Do not invent a modern coordinate or infer that different places
+# sharing a spelling are the same site.
+place_forms = [
+    ('land', re.compile(r'\bland of $', re.I)),
+    ('wilderness', re.compile(r'\bwilderness of $', re.I)),
+    ('river', re.compile(r'\briver (?:of )?$', re.I)),
+    ('mount', re.compile(r'\bmount $', re.I)),
+]
+for meta in index:
+    if meta['category'] != 'Place' or meta['id'] in editorial or meta['id'] in drafts:
+        continue
+    for ref, offset, surface, verse_text in confirmed[meta['id']]:
+        if surface.casefold() != meta['title'].casefold():
+            continue
+        if (offset and verse_text[offset - 1] == '-') or verse_text[offset + len(surface):].startswith('-'):
+            continue
+        for form, pattern in place_forms:
+            if not pattern.search(verse_text[max(0, offset - 30):offset]):
+                continue
+            drafts[meta['id']] = {
+                'summary': f'In {ref}, the KJV names {meta["title"]} as a {form}. The verse gives a geographic description, but this card has no verified modern site identification; the wider location and any same-name places still need research.',
+                'evidence': [{'ref': ref, 'label': f'KJV geographic wording: {form}'}],
+                'sourceTrail': 'Bundled KJV verse; STEP TIPNR distinct place identity and verse index (CC BY 4.0). No modern coordinate or Smith identity attribution is asserted.',
+                'status': 'Passage-based place draft · location and independent review pending'
+            }
+            break
+        if meta['id'] in drafts:
+            break
+
 word_occurrences = Counter()
 verse_occurrences = Counter()
 total_tokens = 0
@@ -257,7 +320,7 @@ for meta in index:
         'independentlyReviewed': False})
 
 counts = Counter(x['answerLevel'] for x in identity_ledger)
-ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smith title overlap is candidate only. Person drafts require singly linked literal roles, appositions or genealogy verbs. Place drafts require one atlas record matched by title and singly linked passage; modern geography remains proposed. No independent review is inferred.',
+ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smith title overlap is candidate only. Person drafts require singly linked literal roles, appositions, genealogy verbs or two separately linked names in a son/daughter phrase. Place drafts require one atlas record matched by title and singly linked passage, or a literal KJV land, river, mount or wilderness form without a modern site claim. No independent review is inferred.',
     'indexedIdentities': len(index), 'byCategory': dict(Counter(x['category'] for x in index)),
     'linkedNamePositions': linked_positions, 'ambiguousNamePositions': ambiguous,
     'sharedSpellings': sum(len(ids) > 1 for ids in titles.values()),
