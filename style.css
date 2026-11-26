@@ -129,3 +129,6 @@ body.atlas-app>header{flex:none}
 .sa-image-viewer{max-width:96vw;max-height:92vh;padding:10px;border:0;border-radius:8px}.sa-image-viewer img{display:block;max-width:100%;max-height:78vh;margin:8px auto 0}.sa-image-viewer::backdrop{background:#000c}
 .atlas-menu-link{display:flex;align-items:center;min-height:44px;padding:0 .85rem;font:600 15px 'Source Sans 3',system-ui,sans-serif;color:#1b4356;text-decoration:none;border:1px solid #bac4bf;border-radius:8px}
 .atlas-toast{top:72px}
+/* Map gestures: a pinch or drag that starts on the map or on a place pin moves the map; Safari must not zoom the page. */
+.atlas-shell #terrain-map,.atlas-shell .maplibregl-canvas-container,.atlas-shell .map-place{touch-action:none}
+.atlas-error{background:#fff3e8;border:1px solid #d9a36a;border-radius:8px;padding:8px 10px;color:#6a3a12;font:14px/1.4 "Source Sans 3",system-ui,sans-serif}
