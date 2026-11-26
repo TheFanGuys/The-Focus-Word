@@ -213,6 +213,31 @@ for meta in index:
         break
 
 # Link an atlas settlement only when its title and a singly linked KJV passage
+# Sweep every remaining person for an immediate, literal KJV office or role.
+# Keep the assertion at the level of the verse; "chief" without a named
+# constituency is especially limited and is not treated as a biography.
+office_pattern = re.compile(r'^,? (?:the |a |an )?(captain|servant|judge|disciple|apostle|governor|queen|concubine|sister|prince|chief|prophetess|centurion|publican|Pharisee|Sadducee|Levite|scribe|priest|deacon|soldier|eunuch)\b', re.I)
+for meta in index:
+    if meta['category'] != 'Person' or meta['id'] in editorial or meta['id'] in drafts:
+        continue
+    for ref, offset, surface, verse_text in confirmed[meta['id']]:
+        if surface.casefold() != meta['title'].casefold():
+            continue
+        if (offset and verse_text[offset - 1] == '-') or verse_text[offset + len(surface):].startswith('-'):
+            continue
+        match = office_pattern.match(verse_text[offset + len(surface):])
+        if not match:
+            continue
+        role = match.group(1).lower()
+        drafts[meta['id']] = {
+            'summary': f'In {ref}, the KJV calls {meta["title"]} {"an" if role[0] in "aeiou" else "a"} {role}. This is the role stated in this passage; its scope and any same-name people need further research.',
+            'evidence': [{'ref': ref, 'label': f'KJV passage naming the {role}'}],
+            'sourceTrail': 'Bundled KJV verse; STEP TIPNR distinct person identity and verse index (CC BY 4.0). No historic Smith record is assigned by spelling.',
+            'status': 'Passage-based contextual draft · independent review pending'
+        }
+        break
+
+# Link an atlas settlement only when its title and a singly linked KJV passage
 # identify exactly one distinct STEP place. A matching spelling alone is insufficient.
 atlas = read('data/atlas-places.json')
 atlas_titles = defaultdict(list)
@@ -337,3 +362,4 @@ ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smit
 write('reference/contextual.json', drafts)
 write('reference/coverage-ledger.json', ledger, compact=True)
 print({k: v for k, v in ledger.items() if k not in ('identityLedger', 'glossaryLedger', 'termInventory')})
+
