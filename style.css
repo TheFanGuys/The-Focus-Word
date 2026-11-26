@@ -132,3 +132,9 @@ body.atlas-app>header{flex:none}
 /* Map gestures: a pinch or drag that starts on the map or on a place pin moves the map; Safari must not zoom the page. */
 .atlas-shell #terrain-map,.atlas-shell .maplibregl-canvas-container,.atlas-shell .map-place{touch-action:none}
 .atlas-error{background:#fff3e8;border:1px solid #d9a36a;border-radius:8px;padding:8px 10px;color:#6a3a12;font:14px/1.4 "Source Sans 3",system-ui,sans-serif}
+.atlas-resources{margin-top:38px;padding-top:22px;border-top:1px solid #cbd5d5}.atlas-resources h2{font-size:1.5rem;margin:.2rem 0 .4rem}.atlas-resources h3{font-size:1.1rem;margin:1.4rem 0 .4rem}
+.atlas-resources-note{font:14px/1.5 'Source Sans 3',system-ui,sans-serif;color:#4d6269}
+.atlas-resource-list{list-style:none;padding:0;margin:0}.atlas-resource-list li{background:#fff;border:1px solid #d6dedd;border-radius:6px;padding:12px 14px;margin:0 0 10px;line-height:1.5}
+.atlas-resource-list a{font-weight:600}.atlas-resource-list small{color:#4d6269;font:13px/1.45 'Source Sans 3',system-ui,sans-serif}
+.atlas-resource-label{display:inline-block;margin-left:6px;padding:1px 8px;border-radius:10px;background:#eef2ef;border:1px solid #cdd8d4;font:600 12px 'Source Sans 3',system-ui,sans-serif;color:#31545f;vertical-align:1px}
+.atlas-home-art{height:240px}
