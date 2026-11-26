@@ -1,0 +1,36 @@
+# Scripture Atlas — separate-chat workstreams
+
+Use this with AGENTS.md, PROJECT-PLAN.md, and RESOURCE-REGISTER.md. Goal: several chats may work independently while one integration chat maintains a coherent live site. The user has authorized iterative updates to Scripture Atlas GitHub Pages. Preserve FocusWord.
+
+## Coordination rules
+
+1. At the start, read current repository AGENTS.md, PROJECT-PLAN.md, RESOURCE-REGISTER.md, and relevant code. Fetch current main SHA; never assume a prior conversation's snapshot is current. Read this file.
+2. Each workstream creates a dedicated branch (suggested `audit/<stream>`) from current main, commits only its scoped files, and opens a draft PR with a checklist and evidence. A chat can use a separate worktree when shell access is available. Never push a workstream directly to main while another stream is active.
+3. Shared files (`AGENTS.md`, `PROJECT-PLAN.md`, `RESOURCE-REGISTER.md`, `sources.html`, `sw.js`, shared navigation/CSS, and data manifests) belong to the integration chat for final edits. If a workstream needs one, change it on its branch and call out the overlap in its handoff. The integration chat resolves it against current main.
+4. Do not mark another workstream complete. Do not claim scholarly review, permission, device tests, or offline behavior without evidence. Use exact counts and cite the build SHA.
+5. Each workstream checks local syntax/build and relevant functionality. If a phone or VoiceOver cannot be operated, record it as an open field test. Integration tests interactions, bumps the service worker version for deployed asset/code changes, verifies deployment, and records regression evidence.
+6. Integrate in dependency order: publication foundation → reference engine → content and atlas → navigation/search → field verification. Independent work may proceed concurrently. Rebase or recreate a branch from current main before integration; resolve conflicts deliberately. Do not overwrite another chat's changes with stale files.
+
+## Workstream assignments
+
+| Chat | Primary ownership | Coordination boundary | Acceptance |
+|---|---|---|---|
+| 1 — Foundation | Editorial confession, Jesus article, source disclosures and rights/provenance inventory | Dictionary replacement lives in chat 2; integration owns shared public sources/standards final merge | Full confession in site's own voice with John 1:1–3 and 1 Cor. 15:3–4; provider claims accurate; exact source status documented |
+| 2 — Dictionary and reference engine | NEUU input assessment or independently documented replacement; dictionary shards/lookup, identity aliases and disambiguation, reader/Wall popups | Coordinate article schema with chat 3; do not represent imported excerpts as reviewed articles | Offline entry count and provenance measured; correct identity by verse; no silent 5,000-character truncation; no all-26-shard lookup |
+| 3 — Book introductions and articles | All 66 introductions, original sourced people/places/words articles, evidence and review state, coverage ledger | Chat 4 owns atlas UI; coordinate place schema and IDs; no fictional reviewer sign-off | All introductions receive book-specific review; coverage counts separate index, short answer, full article and reviewed |
+| 4 — Atlas and geography | Site-specific evidence cards, proposed IDs/alternatives, terrain/imagery labels, offline geographic fallback, map engine packaging | Shared sources page and service worker go through integration | Exact verses, sourced identifications, uncertainty; modern imagery and 1.3× exaggeration labeled; graceful offline behavior |
+| 5 — Reader, search, UX | All 66 introduction links, truthful search wording/full-text index and pagination, shared passage picker/navigation, mobile type, Wall zoom | Shared nav/CSS coordinated with integration; avoid changing article content | Every book route works; search remains responsive with all results reachable; consistent back-to-passage behavior and accessible zoom |
+| 6 — Reliability and field test | Backup import validation/recovery, offline/update test matrix, keyboard/VoiceOver/iPhone test steps, automated integrity checks | May file defects against other streams; integration owns cross-stream fixes | Recorded actual device/build results where available; malformed imports recover; no unverified test represented as pass |
+| 7 — Integration and release | Triage branches/PRs; merge and resolve overlaps; deploy and verify live site; maintain scorecard and handoffs | Does not silently waive unresolved findings | Main and Pages SHA, cache version, regression matrix, actual content counts and open issues recorded after each release |
+
+## Handoff required from each chat
+
+- Branch, base SHA, final commit SHA and draft PR link (or reason not created).
+- Files changed, behavior changed, source/rights changes and exact content counts.
+- Tests actually run with results; tests requiring real iPhone or independent review marked open.
+- Dependencies, conflicts, unfinished items, and any public claim that still needs correction.
+- No “A” or “complete” claim until integration has evidence for all six scorecard domains in PROJECT-PLAN.md.
+
+## Ready-to-paste starter
+
+“I am working on Scripture Atlas workstream [NUMBER — NAME] in TheFanGuys/Scripture-Atlas. Read current AGENTS.md, WORKSTREAMS.md, PROJECT-PLAN.md and RESOURCE-REGISTER.md, then inspect the relevant files. Implement your assigned scope end to end on a dedicated audit/[name] branch and open a draft PR; do not edit main directly. Coordinate shared files and schema changes through the handoff. Run meaningful checks and report the branch, commit, PR, files, measured coverage, tests and remaining gaps. The owner has authorized iterative deployment through the integration chat. Do not replace FocusWord. Begin now.”
