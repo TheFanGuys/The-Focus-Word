@@ -52,7 +52,7 @@
     if(s?.section!==displayedSection){displayedSection=s?.section??null;refreshOffline(s);}
     play.disabled=!s&&audio.paused;
     play.setAttribute('aria-label',audio.paused?'Play recording':'Pause recording');play.classList.toggle('is-playing',!audio.paused);play.innerHTML='<span class="audio-play-face" aria-hidden="true"></span>';
-    if(s){const name=document.querySelector('#jump-book').options[s.book-1]?.textContent||'Book';status.textContent=name+' '+s.chapterStart+'–'+s.chapterEnd+' · section '+String(s.section).padStart(3,'0')+(candidates(r).length>1?' · catalog overlap':'')+(r.chapter!==s.chapterStart?' · starts at chapter '+s.chapterStart:'');}
+    if(s){const name=document.querySelector('#jump-book').options[s.book-1]?.textContent||'Book';const bookSections=sections.filter(item=>item.book===s.book);const part=bookSections.findIndex(item=>item.section===s.section)+1;const totalChapters=Math.max(...bookSections.map(item=>item.chapterEnd));status.textContent=name+' chapter '+r.chapter+' of '+totalChapters+' · recording '+part+' of '+bookSections.length+' (chapters '+s.chapterStart+'–'+s.chapterEnd+')'+(candidates(r).length>1?' · catalog overlap':'')+'. Recording numbers are audio files, not separate books.';}
     else status.textContent=sections.length?'No catalog recording for this chapter.':'Loading audio catalog…';
     const sectionIndex=sections.findIndex(item=>item.section===s?.section);
     $('audio-prev-section').disabled=sectionIndex<=0;

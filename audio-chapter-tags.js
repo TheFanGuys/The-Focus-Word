@@ -20,7 +20,7 @@ const slot=s=>String(s.section).padStart(3,'0');
 const cmarks=s=>chapters[slot(s)]?.chapters||{};
 const vmarks=s=>verses[slot(s)]?.verses||{};
 const ref=(s,c,v)=>s.book+'.'+c+'.'+v;
-let displayed=null,loadedChapter=null,loadedBook=null,lastClock=-1,lastDuration=NaN;
+let displayed=null,loadedChapter=null,loadedBook=null,lastClock=-1,lastDuration=NaN,lastReaderRef=null;
 const markerLane=panel.querySelector("#audio-markers"),recordButtons=consoleBox.querySelector(".audio-record-buttons");
 const dockPlay=document.createElement('button');dockPlay.id='timing-dock-play';dockPlay.type='button';dockPlay.setAttribute('aria-label','Play recording');dockPlay.onclick=()=>panel.querySelector('#audio-play').click();recordButtons.prepend(dockPlay);
 function dock(){
@@ -62,10 +62,16 @@ async function verseOptions(s,c){
 function render(force=false){
  const snap=player.snapshot(),s=snap.selected;
  if(!s){live.textContent='Choose a chapter with a recording.';ids.forEach(id=>$(id).disabled=true);return}
- const id=slot(s),currentChapter=Number(location.hash.match(/^#\d+\.(\d+)\./)?.[1]);
+ const id=slot(s),readerRef=location.hash.match(/^#(\d+)\.(\d+)\./);
+ const currentChapter=Number(readerRef?.[1])===s.book?Number(readerRef[2]):NaN;
+ const readerChanged=readerRef?.[0]!==lastReaderRef;
+ lastReaderRef=readerRef?.[0]||null;
  if(displayed!==id){
   displayed=id;chapter.replaceChildren();for(let n=s.chapterStart;n<=s.chapterEnd;n++)chapter.add(new Option(String(n),String(n)));
   chapter.value=String(currentChapter>=s.chapterStart&&currentChapter<=s.chapterEnd?currentChapter:s.chapterStart);
+  loadedChapter=null;force=true;
+ }else if(readerChanged&&currentChapter>=s.chapterStart&&currentChapter<=s.chapterEnd&&Number(chapter.value)!==currentChapter){
+  chapter.value=String(currentChapter);
   loadedChapter=null;force=true;
  }
  const c=Number(chapter.value),v=Number(verse.value);
