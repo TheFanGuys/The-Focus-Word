@@ -709,6 +709,8 @@ button{font:inherit;color:inherit}
 .grab{border:0;background:none;padding:8px 0 2px;cursor:pointer;display:grid;place-items:center}
 .grab span{width:44px;height:5px;border-radius:3px;background:var(--line)}
 .head{padding:4px 16px 8px;border-bottom:1px solid var(--line)}
+.atlas-return{display:inline-flex;align-items:center;min-height:44px;margin-bottom:4px;padding:0 10px;border:1px solid var(--line);border-radius:9px;background:var(--chip);color:inherit;font:700 14px Alegreya Sans,system-ui,sans-serif;text-decoration:none}
+.atlas-return:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .per{display:flex;justify-content:space-between;gap:8px;font-size:13px;color:var(--mute)}
 #count{white-space:nowrap}
 .per b{color:var(--gold);font-weight:700}
@@ -781,7 +783,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 </style>
 </head>
 <body>
-<a href="atlas.html" style="position:fixed;z-index:10000;top:8px;left:52px;background:#182c35;color:#fff;padding:9px 12px;border-radius:9px;font:600 14px sans-serif;text-decoration:none" aria-label="Back to Scripture Atlas place atlas">← Place Atlas</a>
+
 <div id="map" aria-label="Map of Bible places"></div>
 
 <div class="top">
@@ -825,6 +827,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 <section id="panel" aria-live="polite">
   <button class="grab" id="grab" aria-label="Expand or shrink panel"><span></span></button>
   <div class="head">
+    <a class="atlas-return" href="atlas.html" aria-label="Back to Place Atlas">← Place Atlas</a>
     <div class="per"><span><b id="perName"></b> · <span id="perWhen"></span></span><span id="count"></span></div>
     <div class="ttl" id="ttl"></div>
     <div class="ctrl">
