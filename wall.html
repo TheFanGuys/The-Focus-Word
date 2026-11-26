@@ -27,8 +27,8 @@
 <body>
 <div id="root"><div id="msg">Loading the Wall\u2026</div></div>
 <a id="backBtn" href="index.html" aria-label="Back to Scripture Atlas">&#8249;</a><a href="wall-collection.html" style="position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 15px);z-index:9999;color:#f0dca2;background:#0a0818cc;padding:10px;border:1px solid #d4b87888;border-radius:6px;font:12px system-ui;text-decoration:none">My Wall collection</a>
-<div id="verTag" style="position:fixed;left:6px;bottom:5px;z-index:99999;font:600 12px system-ui;color:rgba(255,215,140,.55);letter-spacing:.5px;pointer-events:none">KJV · Wall · 9</div>
-<script src="reference-cards.js?v=78"></script><script crossorigin src="vendor/react.production.min.js"></script>
+<div id="verTag" style="position:fixed;left:6px;bottom:5px;z-index:99999;font:600 12px system-ui;color:rgba(255,215,140,.55);letter-spacing:.5px;pointer-events:none">KJV · Wall · 10</div>
+<script src="reference-cards.js?v=79"></script><script crossorigin src="vendor/react.production.min.js"></script>
 <script crossorigin src="vendor/react-dom.production.min.js"></script>
 <script>
   function showErr(t){ var r=document.getElementById("root"); if(r){r.textContent='';var d=document.createElement('div');d.id='msg';d.innerHTML=t+'<br><br><a href="wall.html?rev=9" style="color:#f0dca2">Reload latest Wall</a>';r.appendChild(d);} }
@@ -4743,7 +4743,7 @@ function BookDetail({
       zIndex: 60,
       overflowY: "scroll",
       WebkitOverflowScrolling: "touch",
-      touchAction: "pan-y",
+      touchAction: "pan-y pinch-zoom",
       overscrollBehavior: "contain",
       background: "radial-gradient(120% 100% at 50% 0%, #14163a 0%, #090a18 55%, #04050d 100%)",
       color: "#ece9f5",
@@ -5632,11 +5632,11 @@ function FocusWordBibleWall() {
       vel.current = clampV(vel.current + e.deltaY * WHEEL_IMPULSE);
     };
     const ts = e => {
-      if (openRef.current) return;
+      if (openRef.current || e.touches.length > 1) return;
       begin(e.touches[0].clientX, e.touches[0].clientY);
     };
     const tm = e => {
-      if (openRef.current) return;
+      if (openRef.current || e.touches.length > 1) return; // two fingers: let Safari pinch-zoom
       e.preventDefault();
       move(e.touches[0].clientX, e.touches[0].clientY);
     };
@@ -5728,7 +5728,7 @@ function FocusWordBibleWall() {
       userSelect: "none",
       perspective: `${PERSPECTIVE}px`,
       perspectiveOrigin: "50% 46%",
-      touchAction: "none"
+      touchAction: "pinch-zoom"
     }
   }, /*#__PURE__*/React.createElement("div", {
     ref: envRef,
