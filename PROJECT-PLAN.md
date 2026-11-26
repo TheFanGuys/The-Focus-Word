@@ -215,3 +215,8 @@ The audio timing workspace now presents two compact, dimensional, illuminated st
 ## Audio transport and timing progress — November 25, 2026
 
 The playback transport now uses a square raised Play/Pause control with a centered CSS icon; its accessible name and symbol change with playback. Adjacent controls are labeled Previous chapter and Next chapter and move Bible text only. The timing console shows per-chapter verse start counts, closed counts, chapter start status, and a selectable verse grid: unmarked, open start, or closed. These are locally saved owner draft marks, not reviewed synchronization. The final verse/chapter end may remain open until a next start or independent review. Verify iPhone Safari layout, touch targets, playback and persistence on an actual device.
+
+
+## Matched chapter controls — November 25, 2026
+
+The chapter transport now has three matching square raised controls. Last chapter and Next chapter use muted arrow faces around the red Play/Pause center. The left label is Last chapter; these two controls still navigate Bible text only until reviewed chapter audio offsets exist. The Play/Pause accessible label and icon change with playback. Check the compact layout and touch targets on actual iPhone Safari.
