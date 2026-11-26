@@ -107,3 +107,11 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 - `walk.html` with `walk.js`: straight-line distance, days on foot (route assumed about 30% longer, 20–30 km a day) and an elevation profile sampled from Mapterhorn terrarium tiles (online only).
 - Atlas home: new "Tours & tools" section.
 - Atlas places: "Bethlehem 1" now shows as "Bethlehem of Judah" and "Bethlehem 2" as "Bethlehem of Zebulun". The starting view now shows Bethlehem of Judah; it had been showing the Galilee site.
+
+## Places as you read — November 26, 2026 (cache v104)
+
+- `reader-map.js`: under each chapter in the reader, a "Places in this chapter" list (works offline). Places named in the verses on screen are highlighted. "Show map" loads a small satellite map on demand and remembers the choice.
+- `tools/build_place_links.py` builds two files:
+  - `data/place-links.json`: STEP TIPNR place identities linked to atlas records. It links 218 identities, reaching 215 of 270 atlas places. A link is made only by a unique name or a shared verse, preferring the identity's primary name; ambiguous names are left unlinked.
+  - `data/place-names.json`: a direct KJV name list of 70 well-known cities. It fills gaps in the STEP index, which has no New Testament occurrences of Jerusalem or Bethlehem. Jericho and Babylon are chosen by Testament (Herodian Jericho in the Gospels; Babylon in Revelation). Common words, frequent personal names and multi-site names are excluded.
+EOF
