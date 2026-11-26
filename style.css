@@ -157,3 +157,10 @@ body.atlas-app>header{flex:none}
 .atlas-tool-card{display:flex;gap:14px;align-items:flex-start;background:#fff;border:1px solid #cbd5d5;border-left:4px solid #c8a66e;border-radius:6px;padding:14px 16px;color:inherit;text-decoration:none}
 .atlas-tool-card:hover,.atlas-tool-card:focus-visible{border-color:#1d536b}.atlas-tool-card h3{margin:.1rem 0 .3rem;font-size:1.15rem}.atlas-tool-card p{margin:0 0 .5rem}
 .atlas-tool-icon{flex:none;display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#1b4356;color:#f1dfb6;font-size:22px}
+.reader-map{background:#fff;border:1px solid #cbd5d5;border-top:4px solid #1d536b;border-radius:6px;padding:12px 14px;margin:22px 0 0}.reader-map[hidden]{display:none}
+.reader-map-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.reader-map-head h2{font-size:1.1rem;margin:0}.reader-map-count{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:12px;background:#eef2ef;font:700 13px 'Source Sans 3',system-ui,sans-serif;color:#1b4356;vertical-align:2px}
+.reader-map-head button{min-height:40px;font:600 14px 'Source Sans 3',system-ui,sans-serif}
+.reader-map-chips{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0 4px}.reader-map-chip{display:inline-flex;align-items:center;min-height:36px;padding:0 12px;border:1px solid #becbce;border-radius:18px;text-decoration:none;color:#1b4356;font:600 14px 'Source Sans 3',system-ui,sans-serif;background:#f8faf9}
+.reader-map-chip.here{background:#1b4356;border-color:#1b4356;color:#fff}
+.reader-map-note,.reader-map-pop{font:13px/1.45 'Source Sans 3',system-ui,sans-serif;color:#4d6269;margin:.4rem 0}.reader-map-pop{color:#1b2f38;font-size:14px}
+.reader-map-map{height:300px;margin-top:8px;border:1px solid #d6dedd;border-radius:6px;overflow:hidden;touch-action:none}.reader-map-map[hidden]{display:none}.reader-map-map .map-place{touch-action:none}
