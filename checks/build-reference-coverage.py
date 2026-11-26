@@ -452,7 +452,7 @@ for meta in index:
         'independentlyReviewed': False})
 
 counts = Counter(x['answerLevel'] for x in identity_ledger)
-ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smith title overlap and exact cited-verse overlap are research candidates only. Person drafts require singly linked literal roles, appositions, genealogy verbs, two separately linked names in a relationship, or literal family-list membership. Place drafts require one atlas record matched by title and singly linked passage, or a literal KJV geographic form without a modern site claim. No independent review is inferred.',
+ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smith title overlap and exact cited-verse overlap are research candidates only. Person drafts require singly linked literal roles, appositions, genealogy verbs, two separately linked names in a relationship, or literal family-list membership. Place drafts require one atlas record matched by title and singly linked passage, or a literal KJV geographic form without a modern site claim. No independent review is inferred. Authored source-first person drafts require individually checked exact singly linked KJV verses; historic Smith citation remains a lead, not adopted content.',
     'indexedIdentities': len(index), 'byCategory': dict(Counter(x['category'] for x in index)),
     'linkedNamePositions': linked_positions, 'ambiguousNamePositions': ambiguous,
     'sharedSpellings': sum(len(ids) > 1 for ids in titles.values()),
