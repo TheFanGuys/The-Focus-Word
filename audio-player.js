@@ -10,7 +10,7 @@
   const panel=document.createElement('section');
   panel.className='resource audio-panel';
   panel.setAttribute('aria-label','KJV audio');
-  panel.innerHTML='<div class="eyebrow">HUMAN NARRATION · ONLINE AUDIO</div><h2>Listen while you read</h2><p id="audio-status" role="status" aria-live="polite">Loading audio catalog…</p><div class="audio-controls"><button id="audio-prev" type="button">← Text chapter</button><button id="audio-play" type="button" disabled>Play recording</button><button id="audio-next" type="button">Text chapter →</button><label for="audio-rate">Speed <select id="audio-rate"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div><label for="audio-seek">Recording position <input id="audio-seek" type="range" min="0" max="1000" value="0" disabled></label><div id="audio-clock">0:00 / —</div><p class="audio-note">Each recording spans several chapters. Play begins at the section start, or at your saved position. Chapter buttons move the text only: chapter audio times are not verified. Seek manually to follow along. Audio streams online and is not in the offline Bible download.</p><p class="audio-note">Michael Armenta reads for <a href="https://librivox.org/bible-complete-king-james-version/" target="_blank" rel="noopener noreferrer">LibriVox</a>; files stream from Internet Archive. US public domain.</p>';
+  panel.innerHTML='<div class="eyebrow">HUMAN NARRATION · ONLINE AUDIO</div><h2>Listen while you read</h2><p id="audio-status" role="status" aria-live="polite">Loading audio catalog…</p><div class="audio-controls"><button id="audio-prev" type="button">← Text chapter</button><button id="audio-play" type="button" disabled>Play recording</button><button id="audio-next" type="button">Text chapter →</button><button id="audio-skip" type="button" disabled>Skip ahead 30s</button><label for="audio-rate">Speed <select id="audio-rate"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div><label for="audio-seek">Recording position <input id="audio-seek" type="range" min="0" max="1000" value="0" disabled></label><div id="audio-clock">0:00 / —</div><p class="audio-note">Each recording spans several chapters. Play begins at the section start, or at your saved position. Chapter buttons move the text only: chapter audio times are not verified. Use Skip ahead 30s to pass spoken introductions or seek manually to follow along. Audio streams online and is not in the offline Bible download.</p><p class="audio-note">Michael Armenta reads for <a href="https://librivox.org/bible-complete-king-james-version/" target="_blank" rel="noopener noreferrer">LibriVox</a>; files stream from Internet Archive. US public domain.</p>';
   document.querySelector('#passage').before(panel);
   const $=id=>panel.querySelector('#'+id), audio=new Audio();
   audio.preload='none';
@@ -29,6 +29,7 @@
     play.textContent=audio.paused?'Play recording':'Pause';
     if(s){const name=document.querySelector('#jump-book').options[s.book-1]?.textContent||'Book';status.textContent=name+' '+s.chapterStart+'–'+s.chapterEnd+' · section '+String(s.section).padStart(3,'0')+(candidates(r).length>1?' · catalog overlap':'')+(r.chapter!==s.chapterStart?' · starts at chapter '+s.chapterStart:'');}
     else status.textContent=sections.length?'No catalog recording for this chapter.':'Loading audio catalog…';
+    $('audio-skip').disabled=!current||!Number.isFinite(audio.duration);
     seek.disabled=!current||!Number.isFinite(audio.duration);
     seek.value=seek.disabled?'0':String(Math.round(1000*audio.currentTime/audio.duration));
     $('audio-clock').textContent=fmt(audio.currentTime)+' / '+fmt(audio.duration);
@@ -48,6 +49,7 @@
     try{await audio.play();}catch{status.textContent='Playback failed. Check your connection and tap Play again.';}
     update();
   };
+  $('audio-skip').onclick=()=>{if(current&&Number.isFinite(audio.duration)){audio.currentTime=Math.min(audio.duration-1,audio.currentTime+30);persist();update();}};
   $('audio-rate').onchange=e=>{audio.playbackRate=Number(e.target.value);persist();};
   seek.oninput=e=>{if(Number.isFinite(audio.duration))audio.currentTime=audio.duration*Number(e.target.value)/1000;persist();};
   function textChapter(delta){
