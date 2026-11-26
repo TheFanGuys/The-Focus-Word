@@ -60,7 +60,7 @@ for offset in range(0, len(index), 6):
     start, size = struct.unpack_from('<IH', index, offset)
     if not size or start + size > len(data):
         raise SystemExit('Invalid RawLD record offset')
-    raw = data[start:start + size].decode('latin-1')
+    raw = data[start:start + size].decode('cp1252')
     heading, separator, body = raw.partition('\n')
     if not separator:
         raise SystemExit('Record without heading and body')
