@@ -4552,5 +4552,1545 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Zuriel is described as the son of Abihail in this passage (4.3.35). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-03137": {
+    "summary": "Abel-meholah is a place named in the KJV. In 7.7.22, the passage says “and the host fled to Beth-shittah in Zererath, and to the border of Abel-meholah, unto Tabbath.” The atlas’s proposed map location is Tell Abu Sus. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "7.7.22",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a5a1bdd. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03144": {
+    "summary": "Achshaph is a place named in the KJV. In 6.11.1, the passage says “And it came to pass, when Jabin king of Hazor had heard those things, that he sent to Jobab king of Madon, and to the king of Shimron, and to the king of Achshaph.” The atlas’s proposed map location is Tel Regev. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.11.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a8ce5c4. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03154": {
+    "summary": "Admah is a place named in the KJV. In 1.10.19, the passage says “as thou goest, unto Sodom, and Gomorrah, and Admah, and Zeboim, even unto Lasha.” The atlas’s proposed map location is south of the Lisan. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.10.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a41a054. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03158": {
+    "summary": "Adullam is a place named in the KJV. In 6.12.15, the passage says “the king of Adullam, one.” The atlas’s proposed map location is Khirbet esh Sheikh Madhkur. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.12.15",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record af82614. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03161": {
+    "summary": "Ahava is a place named in the KJV. In 15.8.15, the passage says “And I gathered them together to the river that runneth to Ahava.” The atlas’s proposed map location is Babylon. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "15.8.15",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6c3859. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03171": {
+    "summary": "Alexandria is a place named in the KJV. In 44.27.6, the passage says “And there the centurion found a ship of Alexandria sailing into Italy.” The atlas’s proposed map location is Alexandria. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.27.6",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aee7248. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03187": {
+    "summary": "Anathoth is a place named in the KJV. In 6.21.18, the passage says “Anathoth with her suburbs, and Almon with her suburbs.” The atlas’s proposed map location is Ras el Kharruba. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.21.18",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ab34789. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03197": {
+    "summary": "Ar is a place named in the KJV. In 4.21.15, the passage says “And at the stream of the brooks that goeth down to the dwelling of Ar, and lieth upon the border of Moab.” The atlas’s proposed map location is Khirbet al Balua. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.21.15",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a38ad07. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03212": {
+    "summary": "Arpad is a place named in the KJV. In 12.18.34, the passage says “Where are the gods of Hamath, and of Arpad? where are the gods of Sepharvaim, Hena, and Ivah? have they delivered Samaria out of mine hand?.” The atlas’s proposed map location is Tell Rifat. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "12.18.34",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a173c40. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03216": {
+    "summary": "Ashan is a place named in the KJV. In 6.15.42, the passage says “Libnah, and Ether, and Ashan.” The atlas’s proposed map location is Khirbet Asan. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.42",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ab5175f. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03217": {
+    "summary": "Ashdod is a place named in the KJV. In 6.11.22, the passage says “only in Gaza, in Gath, and in Ashdod, there remained.” The atlas’s proposed map location is Tel Ashdod. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.11.22",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a30c937. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03218": {
+    "summary": "Ashkelon is a place named in the KJV. In 7.14.19, the passage says “And the Spirit of the LORD came upon him, and he went down to Ashkelon, and slew thirty men of them, and took their spoil, and gave change of garments unto them which expounded….” The atlas’s proposed map location is Tel Ashkelon. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "7.14.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ac87d4c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03221": {
+    "summary": "Ashtaroth is a place named in the KJV. In 6.9.10, the passage says “And all that he did to the two kings of the Amorites, that were beyond Jordan, to Sihon king of Heshbon, and to Og king of Bashan, which was at Ashtaroth.” The atlas’s proposed map location is Tell Ashtara. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.9.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6fea11. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03232": {
+    "summary": "Athens is a place named in the KJV. In 44.17.15, the passage says “And they that conducted Paul brought him unto Athens.” The atlas’s proposed map location is Athens. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.17.15",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a1fe6e7. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03240": {
+    "summary": "Azekah is a place named in the KJV. In 6.10.10, the passage says “And the LORD discomfited them before Israel, and slew them with a great slaughter at Gibeon, and chased them along the way that goeth up to Beth-horon, and smote them to Azekah, and unto Makkedah.” The atlas’s proposed map location is Tel Azekah. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.10.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record af2ca0c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03241": {
+    "summary": "Azmon is a place named in the KJV. In 4.34.4, the passage says “and the going forth thereof shall be from the south to Kadesh-barnea, and shall go on to Hazar-addar, and pass on to Azmon.” The atlas’s proposed map location is Ain Muweileh. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.34.4",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a8f6a28. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03255": {
+    "summary": "Bahurim is a place named in the KJV. In 10.3.16, the passage says “And her husband went with her along weeping behind her to Bahurim. Then said Abner unto him, Go, return. And he returned.” The atlas’s proposed map location is Ras Tumeim. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "10.3.16",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a9ed5a4. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03273": {
+    "summary": "Berea is a place named in the KJV. In 44.17.10, the passage says “And the brethren immediately sent away Paul and Silas by night unto Berea.” The atlas’s proposed map location is Veria. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.17.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a62fe31. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03282": {
+    "summary": "Beth-arabah is a place named in the KJV. In 6.15.6, the passage says “And the border went up to Beth-hogla, and passed along by the north of Beth-arabah.” The atlas’s proposed map location is Ain el Gharabeh. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.6",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a3f8916. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03287": {
+    "summary": "Azmaveth is a place named in the KJV. In 15.2.24, the passage says “The children of Azmaveth, forty and two.” The atlas’s proposed map location is Hizma. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "15.2.24",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a3d7871. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03306": {
+    "summary": "Beth-hoglah is a place named in the KJV. In 6.18.19, the passage says “And the border passed along to the side of Beth-hoglah northward.” The atlas’s proposed map location is Deir Hajla. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.18.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aabd0ba. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03307": {
+    "summary": "Beth-horon is a place named in the KJV. In 6.10.10, the passage says “And the LORD discomfited them before Israel, and slew them with a great slaughter at Gibeon, and chased them along the way that goeth up to Beth-horon, and smote them to Azekah, and unto Makkedah.” The atlas’s proposed map location is Beit Ur al Tahta. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.10.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a75b45e. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03309": {
+    "summary": "Beth-jeshimoth is a place named in the KJV. In 6.12.3, the passage says “And from the plain to the sea of Chinneroth on the east, and unto the sea of the plain, even the salt sea on the east, the way to Beth-jeshimoth.” The atlas’s proposed map location is Tell Azeimeh. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.12.3",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a30f37b. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03318": {
+    "summary": "Beth-peor is a place named in the KJV. In 5.3.29, the passage says “So we abode in the valley over against Beth-peor.” The atlas’s proposed map location is Khirbet Ayun Musa. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "5.3.29",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record af3ce34. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03319": {
+    "summary": "Bethphage is a place named in the KJV. In 40.21.1, the passage says “And when they drew nigh unto Jerusalem, and were come to Bethphage, unto the mount of Olives, then sent Jesus two disciples.” The atlas’s proposed map location is Et Tur. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "40.21.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abff59d. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03322": {
+    "summary": "Beth-shan is a place named in the KJV. In 9.31.10, the passage says “and they fastened his body to the wall of Beth-shan.” The atlas’s proposed map location is Tel Bet Shean. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "9.31.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a2a8df0. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03329": {
+    "summary": "Beth-zur is a place named in the KJV. In 6.15.58, the passage says “Halhul, Beth-zur, and Gedor.” The atlas’s proposed map location is Khirbet et Tubeiqa. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.15.58",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record addba2a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03333": {
+    "summary": "Bezer is a place named in the KJV. In 5.4.43, the passage says “Namely, Bezer in the wilderness, in the plain country, of the Reubenites.” The atlas’s proposed map location is Umm el Amad. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "5.4.43",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a0cd098. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03356": {
+    "summary": "Capernaum is a place named in the KJV. In 40.4.13, the passage says “And leaving Nazareth, he came and dwelt in Capernaum, which is upon the sea coast, in the borders of Zabulon and Nephthalim.” The atlas’s proposed map location is Tell Hum. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "40.4.13",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record af2161c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03359": {
+    "summary": "Carchemish is a place named in the KJV. In 14.35.20, the passage says “After all this, when Josiah had prepared the temple, Necho king of Egypt came up to fight against Carchemish by Euphrates.” The atlas’s proposed map location is Jerabis. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "14.35.20",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record af6c730. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03368": {
+    "summary": "Chephirah is a place named in the KJV. In 6.9.17, the passage says “And the children of Israel journeyed, and came unto their cities on the third day. Now their cities were Gibeon, and Chephirah, and Beeroth, and Kirjath-jearim.” The atlas’s proposed map location is Khirbet el Kefireh. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.9.17",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a2e5054. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03384": {
+    "summary": "Corinth is a place named in the KJV. In 44.18.1, the passage says “After these things Paul departed from Athens, and came to Corinth.” The atlas’s proposed map location is Corinth. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.18.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6f437a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03391": {
+    "summary": "Cyrene is a place named in the KJV. In 40.27.32, the passage says “And as they came out, they found a man of Cyrene, Simon by name.” The atlas’s proposed map location is Cyrene. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "40.27.32",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a81cdb5. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03393": {
+    "summary": "Daberath is a place named in the KJV. In 6.19.12, the passage says “And turned from Sarid eastward toward the sunrising unto the border of Chisloth-tabor, and then goeth out to Daberath, and goeth up to Japhia.” The atlas’s proposed map location is Horvat Devora. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.19.12",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6a5e97. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03395": {
+    "summary": "Damascus is a place named in the KJV. In 1.14.15, the passage says “And he divided himself against them, he and his servants, by night, and smote them, and pursued them unto Hobah, which is on the left hand of Damascus.” The atlas’s proposed map location is Damascus. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "1.14.15",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a69c1d4. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03396": {
+    "summary": "Dan is a place named in the KJV. In 1.14.14, the passage says “And when Abram heard that his brother was taken captive, he armed his trained servants, born in his own house, three hundred and eighteen, and pursued them unto Dan.” The atlas’s proposed map location is Tel Dan. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "1.14.14",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a513646. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03401": {
+    "summary": "Dedan is a place named in the KJV. In 24.25.23, the passage says “Dedan, and Tema, and Buz, and all that are in the utmost corners.” The atlas’s proposed map location is Al Khuraybah. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "24.25.23",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a3a2a75. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03413": {
+    "summary": "Dor is a place named in the KJV. In 6.12.23, the passage says “The king of Dor in the coast of Dor, one.” The atlas’s proposed map location is Tel Dor. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.12.23",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a70c56b. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03433": {
+    "summary": "Eglon is a place named in the KJV. In 6.10.3, the passage says “Wherefore Adoni-zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying.” The atlas’s proposed map location is Tell Eton. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.10.3",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a244d8f. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03436": {
+    "summary": "Ekron is a place named in the KJV. In 6.13.3, the passage says “From Sihor, which is before Egypt, even unto the borders of Ekron northward, which is counted to the Canaanite.” The atlas’s proposed map location is Tel Miqne. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.13.3",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a3fc47a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03439": {
+    "summary": "Elath is a place named in the KJV. In 5.2.8, the passage says “And when we passed by from our brethren the children of Esau, which dwelt in Seir, through the way of the plain from Elath, and from Ezion-gaber, we turned and passed by the way of the wilderness of Moab.” The atlas’s proposed map location is Aqaba. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "5.2.8",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record af0ac29. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03440": {
+    "summary": "Elealeh is a place named in the KJV. In 4.32.3, the passage says “Ataroth, and Dibon, and Jazer, and Nimrah, and Heshbon, and Elealeh, and Shebam, and Nebo, and Beon.” The atlas’s proposed map location is Al ‘Al. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "4.32.3",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a5ccd34. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03441": {
+    "summary": "Elim is a place named in the KJV. In 2.15.27, the passage says “And they came to Elim, where were twelve wells of water, and threescore and ten palm trees.” The atlas’s proposed map location is Wadi Gharandal. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "2.15.27",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a2410c1. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03449": {
+    "summary": "Eltolad is a place named in the KJV. In 6.15.30, the passage says “And Eltolad, and Chesil, and Hormah.” The atlas’s proposed map location is Tel Beer Sheva. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.30",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a5709da. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03451": {
+    "summary": "Emmaus is a place named in the KJV. In 42.24.13, the passage says “And, behold, two of them went that same day to a village called Emmaus, which was from Jerusalem about threescore furlongs.” The atlas’s proposed map location is Qalunya. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "42.24.13",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae7274b. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03466": {
+    "summary": "Ephesus is a place named in the KJV. In 44.18.19, the passage says “And he came to Ephesus, and left them there.” The atlas’s proposed map location is Ephesus. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.18.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a5feb15. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03475": {
+    "summary": "Eshtaol is a place named in the KJV. In 6.15.33, the passage says “And in the valley, Eshtaol, and Zoreah, and Ashnah.” The atlas’s proposed map location is Khirbet Deir Shubeib. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.33",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a355b6e. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03476": {
+    "summary": "Eshtemoa is a place named in the KJV. In 6.21.14, the passage says “And Jattir with her suburbs, and Eshtemoa with her suburbs.” The atlas’s proposed map location is As Samu. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.21.14",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ad68510. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03480": {
+    "summary": "Etham is a place named in the KJV. In 2.13.20, the passage says “And they took their journey from Succoth, and encamped in Etham, in the edge of the wilderness.” The atlas’s proposed map location is Tell Abu Sefeh. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "2.13.20",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a27d0e0. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03485": {
+    "summary": "Ezem is a place named in the KJV. In 13.4.29, the passage says “And at Bilhah, and at Ezem, and at Tolad.” The atlas’s proposed map location is Khirbet Asan. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "13.4.29",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a573b95. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03486": {
+    "summary": "Ezion-geber is a place named in the KJV. In 11.9.26, the passage says “And king Solomon made a navy of ships in Ezion-geber, which is beside Eloth, on the shore of the Red sea, in the land of Edom.” The atlas’s proposed map location is Jezirat Faraun. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "11.9.26",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a8e53d5. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03503": {
+    "summary": "Gaza is a place named in the KJV. In 1.10.19, the passage says “And the border of the Canaanites was from Sidon, as thou comest to Gerar, unto Gaza.” The atlas’s proposed map location is Tell Harube. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "1.10.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aa8edd2. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03513": {
+    "summary": "Gerar is a place named in the KJV. In 1.10.19, the passage says “And the border of the Canaanites was from Sidon, as thou comest to Gerar, unto Gaza.” The atlas’s proposed map location is Tel Haror. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.10.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a3f5814. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03521": {
+    "summary": "Gibbethon is a place named in the KJV. In 6.19.44, the passage says “And Eltekeh, and Gibbethon, and Baalath.” The atlas’s proposed map location is Tell Melat. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.19.44",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6f048c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03533": {
+    "summary": "Giloh is a place named in the KJV. In 6.15.51, the passage says “And Goshen, and Holon, and Giloh.” The atlas’s proposed map location is Khirbet Rabud. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.51",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6df20a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03538": {
+    "summary": "Golan is a place named in the KJV. In 5.4.43, the passage says “and Golan in Bashan, of the Manassites.” The atlas’s proposed map location is Saham al Jawlan. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "5.4.43",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abb5c1e. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03540": {
+    "summary": "Gomorrah is a place named in the KJV. In 1.10.19, the passage says “as thou goest, unto Sodom, and Gomorrah, and Admah, and Zeboim, even unto Lasha.” The atlas’s proposed map location is south of the Lisan. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.10.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aa572e2. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03543": {
+    "summary": "Gozan is a place named in the KJV. In 12.17.6, the passage says “In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away into Assyria, and placed them in Halah and in Habor by the river of Gozan, and in the cities of the Medes.” The atlas’s proposed map location is Tell Halaf. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "12.17.6",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a924b16. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03550": {
+    "summary": "Hachilah is a place named in the KJV. In 9.23.19, the passage says “Then came up the Ziphites to Saul to Gibeah, saying, Doth not David hide himself with us in strong holds in the wood, in the hill of Hachilah, which is on the south of Jeshimon?.” The atlas’s proposed map location is Zahrat al Kula. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "9.23.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a28a7df. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03553": {
+    "summary": "Hadid is a place named in the KJV. In 15.2.33, the passage says “The children of Lod, Hadid, and Ono, seven hundred twenty and five.” The atlas’s proposed map location is Al Haditha. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "15.2.33",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a044272. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03556": {
+    "summary": "Halah is a place named in the KJV. In 12.17.6, the passage says “In the ninth year of Hoshea the king of Assyria took Samaria, and carried Israel away into Assyria, and placed them in Halah and in Habor by the river of Gozan, and in the cities of the Medes.” The atlas’s proposed map location is Al Abbasiyah. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "12.17.6",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abf176f. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03572": {
+    "summary": "Haran is a place named in the KJV. In 1.11.32, the passage says “and Terah died in Haran.” The atlas’s proposed map location is Harran. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "1.11.32",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6d9af3. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03582": {
+    "summary": "Hazar-enan is a place named in the KJV. In 4.34.9, the passage says “And the border shall go on to Ziphron, and the goings out of it shall be at Hazar-enan.” The atlas’s proposed map location is Al Qaryatayn. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.34.9",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a1ce1b7. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03584": {
+    "summary": "Hazar-shual is a place named in the KJV. In 6.15.28, the passage says “And Hazar-shual, and Beer-sheba, and Bizjothjah.” The atlas’s proposed map location is Tel Beer Sheva. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.28",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a89005a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03589": {
+    "summary": "Hazeroth is a place named in the KJV. In 4.11.35, the passage says “And the people journeyed from Kibroth-hattaavah unto Hazeroth.” The atlas’s proposed map location is Ain el Khadra. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.11.35",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a1b6474. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03596": {
+    "summary": "Hebron is a place named in the KJV. In 1.13.18, the passage says “Then Abram removed his tent, and came and dwelt in the plain of Mamre, which is in Hebron, and built there an altar unto the LORD.” The atlas’s proposed map location is Tel Rumeida. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "1.13.18",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a85151a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03605": {
+    "summary": "Hena is a place named in the KJV. In 12.18.34, the passage says “Where are the gods of Hamath, and of Arpad? where are the gods of Sepharvaim, Hena, and Ivah? have they delivered Samaria out of mine hand?.” The atlas’s proposed map location is Anah. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "12.18.34",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aab9a5e. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03610": {
+    "summary": "Heshbon is a place named in the KJV. In 4.21.25, the passage says “and Israel dwelt in all the cities of the Amorites, in Heshbon, and in all the villages thereof.” The atlas’s proposed map location is Tell Hesban. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.21.25",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abf2fc1. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03622": {
+    "summary": "Hormah is a place named in the KJV. In 4.14.45, the passage says “Then the Amalekites came down, and the Canaanites which dwelt in that hill, and smote them, and discomfited them, even unto Hormah.” The atlas’s proposed map location is Tel Masos. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.14.45",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ada25df. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03629": {
+    "summary": "Ibleam is a place named in the KJV. In 6.17.11, the passage says “…Manasseh had in Issachar and in Asher Beth-shean and her towns, and Ibleam and her towns, and the inhabitants of Dor and her towns, and the inhabitants of Endor and her towns….” The atlas’s proposed map location is Khirbet Belameh. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.17.11",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a878d66. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03630": {
+    "summary": "Iconium is a place named in the KJV. In 44.13.51, the passage says “But they shook off the dust of their feet against them, and came unto Iconium.” The atlas’s proposed map location is Konya. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.13.51",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae425aa. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03634": {
+    "summary": "Ijon is a place named in the KJV. In 11.15.20, the passage says “So Ben-hadad hearkened unto king Asa, and sent the captains of the hosts which he had against the cities of Israel, and smote Ijon, and Dan, and Abel-beth-maachah, and all Cinneroth, with all the land of Naphtali.” The atlas’s proposed map location is Tell Dibbine. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "11.15.20",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a062b95. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03663": {
+    "summary": "Jattir is a place named in the KJV. In 6.15.48, the passage says “And in the mountains, Shamir, and Jattir, and Socoh.” The atlas’s proposed map location is Khirbet Attir. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.15.48",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ad6eb0b. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03664": {
+    "summary": "Jazer is a place named in the KJV. In 4.32.1, the passage says “and when they saw the land of Jazer, and the land of Gilead, that, behold, the place was a place for cattle.” The atlas’s proposed map location is Khirbet Sara. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.32.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a095b6e. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03672": {
+    "summary": "Jebus is a place named in the KJV. In 7.19.10, the passage says “But the man would not tarry that night, but he rose up and departed, and came over against Jebus, which is Jerusalem.” The atlas’s proposed map location is Jerusalem. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "7.19.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a403c45. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03684": {
+    "summary": "Joppa is a place named in the KJV. In 14.2.16, the passage says “and we will bring it to thee in floats by sea to Joppa.” The atlas’s proposed map location is Jaffa. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "14.2.16",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae023a9. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03687": {
+    "summary": "Jotbathah is a place named in the KJV. In 4.33.33, the passage says “And they went from Hor-hagidgad, and pitched in Jotbathah.” The atlas’s proposed map location is Taba. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.33.33",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a7384d7. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03689": {
+    "summary": "Juttah is a place named in the KJV. In 6.15.55, the passage says “Maon, Carmel, and Ziph, and Juttah.” The atlas’s proposed map location is Yatta. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.15.55",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record acc7184. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03690": {
+    "summary": "Kabzeel is a place named in the KJV. In 6.15.21, the passage says “And the uttermost cities of the tribe of the children of Judah toward the coast of Edom southward were Kabzeel, and Eder, and Jagur.” The atlas’s proposed map location is Khirbet Hora. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.21",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a2715db. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03700": {
+    "summary": "Kedemoth is a place named in the KJV. In 5.2.26, the passage says “And I sent messengers out of the wilderness of Kedemoth unto Sihon king of Heshbon with words of peace, saying.” The atlas’s proposed map location is Aleiyan. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "5.2.26",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a416b43. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03703": {
+    "summary": "Keilah is a place named in the KJV. In 6.15.44, the passage says “And Keilah, and Achzib, and Mareshah.” The atlas’s proposed map location is Khirbet Qila. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.15.44",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ad9df93. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03706": {
+    "summary": "Kibroth-hattaavah is a place named in the KJV. In 4.11.34, the passage says “And he called the name of that place Kibroth-hattaavah.” The atlas’s proposed map location is Erweis el Ebeirig. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.11.34",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae7836a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03715": {
+    "summary": "Kerioth is a place named in the KJV. In 24.48.24, the passage says “And upon Kerioth, and upon Bozrah, and upon all the cities of the land of Moab, far or near.” The atlas’s proposed map location is Al Qurayyat. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "24.48.24",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a2d84de. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03724": {
+    "summary": "Lachish is a place named in the KJV. In 6.10.3, the passage says “Wherefore Adoni-zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying.” The atlas’s proposed map location is Tell ed Duweir. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.10.3",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a3cc590. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03728": {
+    "summary": "Laodicea is a place named in the KJV. In 51.2.1, the passage says “For I would that ye knew what great conflict I have for you, and for them at Laodicea, and for as many as have not seen my face in the flesh.” The atlas’s proposed map location is Laodicea on the Lycus. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "51.2.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a83fb1e. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03737": {
+    "summary": "Lehi is a place named in the KJV. In 7.15.9, the passage says “Then the Philistines went up, and pitched in Judah, and spread themselves in Lehi.” The atlas’s proposed map location is Khirbet es Siyyagh. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "7.15.9",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aeeaca0. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03741": {
+    "summary": "Lod is a place named in the KJV. In 13.8.12, the passage says “Eber, and Misham, and Shamed, who built Ono, and Lod, with the towns thereof.” The atlas’s proposed map location is Lod. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "13.8.12",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a2c5cc7. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03747": {
+    "summary": "Lystra is a place named in the KJV. In 44.14.6, the passage says “They were ware of it, and fled unto Lystra and Derbe, cities of Lycaonia, and unto the region that lieth round about.” The atlas’s proposed map location is Tel Lystra. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.14.6",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record af0719d. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03752": {
+    "summary": "Machpelah is a place named in the KJV. In 1.23.9, the passage says “That he may give me the cave of Machpelah, which he hath, which is in the end of his field.” The atlas’s proposed map location is Cave of the Patriarchs. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "1.23.9",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae00861. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03760": {
+    "summary": "Mahanaim is a place named in the KJV. In 1.32.2, the passage says “and he called the name of that place Mahanaim.” The atlas’s proposed map location is Tell edh Dhahab el Gharbi. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.32.2",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae5bfe9. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03764": {
+    "summary": "Makkedah is a place named in the KJV. In 6.10.10, the passage says “And the LORD discomfited them before Israel, and slew them with a great slaughter at Gibeon, and chased them along the way that goeth up to Beth-horon, and smote them to Azekah, and unto Makkedah.” The atlas’s proposed map location is Khirbet el Qom. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.10.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abf8e4e. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03766": {
+    "summary": "Mamre is a place named in the KJV. In 1.23.17, the passage says “And the field of Ephron, which was in Machpelah, which was before Mamre, the field, and the cave which was therein, and all the trees that were in the field, that were in all the borders round about, were made sure.” The atlas’s proposed map location is Ramat el Khalil. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.23.17",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aeb9e97. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03771": {
+    "summary": "Mareshah is a place named in the KJV. In 6.15.44, the passage says “And Keilah, and Achzib, and Mareshah.” The atlas’s proposed map location is Tel Maresha. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.15.44",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a5cda86. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03778": {
+    "summary": "Medeba is a place named in the KJV. In 4.21.30, the passage says “Heshbon is perished even unto Dibon, and we have laid them waste even unto Nophah, which reacheth unto Medeba.” The atlas’s proposed map location is Madaba. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "4.21.30",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record af4f21c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03780": {
+    "summary": "Megiddo is a place named in the KJV. In 6.12.21, the passage says “the king of Megiddo, one.” The atlas’s proposed map location is Tel Megiddo. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.12.21",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a8554e3. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03783": {
+    "summary": "Mephaath is a place named in the KJV. In 6.13.18, the passage says “And Jahazah, and Kedemoth, and Mephaath.” The atlas’s proposed map location is Umm ar Rasas. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.13.18",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a97cb23. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03801": {
+    "summary": "Miletus is a place named in the KJV. In 44.20.15, the passage says “and the next day we came to Miletus.” The atlas’s proposed map location is Miletus. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.20.15",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a55027d. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03802": {
+    "summary": "Millo is a place named in the KJV. In 10.5.9, the passage says “So David dwelt in the fort, and called it the city of David. And David built round about from Millo and inward.” The atlas’s proposed map location is Jerusalem. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "10.5.9",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a734b66. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03816": {
+    "summary": "Moladah is a place named in the KJV. In 6.15.26, the passage says “Amam, and Shema, and Moladah.” The atlas’s proposed map location is Khirbet el Waten. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.26",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a03a5d0. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03819": {
+    "summary": "Moresheth-gath is a place named in the KJV. In 33.1.14, the passage says “Therefore shalt thou give presents to Moresheth-gath.” The atlas’s proposed map location is Tel Goded. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "33.1.14",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6ac675. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03832": {
+    "summary": "Nain is a place named in the KJV. In 42.7.11, the passage says “And it came to pass the day after, that he went into a city called Nain.” The atlas’s proposed map location is Nein. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "42.7.11",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aee679c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03833": {
+    "summary": "Naioth is a place named in the KJV. In 9.19.18, the passage says “So David fled, and escaped, and came to Samuel to Ramah, and told him all that Saul had done to him. And he and Samuel went and dwelt in Naioth.” The atlas’s proposed map location is Al Ram. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "9.19.18",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae1c9ea. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03835": {
+    "summary": "Nazareth is a place named in the KJV. In 42.4.16, the passage says “And he came to Nazareth, where he had been brought up.” The atlas’s proposed map location is Nazareth. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "42.4.16",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record af5884f. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03852": {
+    "summary": "Nineveh is a place named in the KJV. In 1.10.11, the passage says “Out of that land went forth Asshur, and builded Nineveh, and the city Rehoboth, and Calah.” The atlas’s proposed map location is Nineveh. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "1.10.11",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a70fd5d. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03853": {
+    "summary": "Nob is a place named in the KJV. In 9.21.1, the passage says “Then came David to Nob to Ahimelech the priest.” The atlas’s proposed map location is Ras el Mesharif. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "9.21.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record afdda14. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03858": {
+    "summary": "Ono is a place named in the KJV. In 13.8.12, the passage says “Eber, and Misham, and Shamed, who built Ono, and Lod, with the towns thereof.” The atlas’s proposed map location is Kafr Ana. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "13.8.12",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae6bfe2. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03860": {
+    "summary": "Ophir is a place named in the KJV. In 11.9.28, the passage says “And they came to Ophir, and fetched from thence gold, four hundred and twenty talents, and brought it to king Solomon.” The atlas’s proposed map location is southwestern Arabia. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "11.9.28",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a104820. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03867": {
+    "summary": "Paphos is a place named in the KJV. In 44.13.6, the passage says “And when they had gone through the isle unto Paphos, they found a certain sorcerer, a false prophet, a Jew, whose name was Bar-jesus.” The atlas’s proposed map location is New Paphos. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.13.6",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a314765. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03878": {
+    "summary": "Penuel is a place named in the KJV. In 1.32.31, the passage says “And as he passed over Penuel the sun rose upon him, and he halted upon his thigh.” The atlas’s proposed map location is Tell edh Dhahab esh Sherqiyeh. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.32.31",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a8a9ff9. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03883": {
+    "summary": "Perga is a place named in the KJV. In 44.13.13, the passage says “Now when Paul and his company loosed from Paphos, they came to Perga in Pamphylia.” The atlas’s proposed map location is Perga. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.13.13",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aff04b8. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03889": {
+    "summary": "Philippi is a place named in the KJV. In 44.16.12, the passage says “And from thence to Philippi, which is the chief city of that part of Macedonia, and a colony.” The atlas’s proposed map location is Philippi. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.16.12",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a49e1d0. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03895": {
+    "summary": "Pi-hahiroth is a place named in the KJV. In 2.14.2, the passage says “Speak unto the children of Israel, that they turn and encamp before Pi-hahiroth, between Migdol and the sea, over against Baal-zephon.” The atlas’s proposed map location is plain near Jabal Jinayfah. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "2.14.2",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ababfd2. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03896": {
+    "summary": "Pirathon is a place named in the KJV. In 7.12.15, the passage says “And Abdon the son of Hillel the Pirathonite died, and was buried in Pirathon in the land of Ephraim, in the mount of the Amalekites.” The atlas’s proposed map location is Farata. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "7.12.15",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a40647c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03914": {
+    "summary": "Rameses is a place named in the KJV. In 1.47.11, the passage says “And Joseph placed his father and his brethren, and gave them a possession in the land of Egypt, in the best of the land, in the land of Rameses, as Pharaoh had commanded.” The atlas’s proposed map location is Qantir. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.47.11",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a079b21. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03939": {
+    "summary": "Rome is a place named in the KJV. In 44.2.10, the passage says “Phrygia, and Pamphylia, in Egypt, and in the parts of Libya about Cyrene, and strangers of Rome, Jews and proselytes.” The atlas’s proposed map location is Rome. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.2.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record afc8e7a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03967": {
+    "summary": "Shaalbim is a place named in the KJV. In 7.1.35, the passage says “But the Amorites would dwell in mount Heres in Aijalon, and in Shaalbim.” The atlas’s proposed map location is Salbit. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "7.1.35",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae89331. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03982": {
+    "summary": "Shechem is a place named in the KJV. In 1.33.18, the passage says “And Jacob came to Shalem, a city of Shechem, which is in the land of Canaan, when he came from Padan-aram.” The atlas’s proposed map location is Tell Balatah. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "1.33.18",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record adf74d4. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03987": {
+    "summary": "Shepham is a place named in the KJV. In 4.34.10, the passage says “And ye shall point out your east border from Hazar-enan to Shepham.” The atlas’s proposed map location is Hermel. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.34.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a9ba60c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03992": {
+    "summary": "Shiloh is a place named in the KJV. In 6.18.1, the passage says “And the whole congregation of the children of Israel assembled together at Shiloh, and set up the tabernacle of the congregation there. And the land was subdued before them.” The atlas’s proposed map location is Khirbet Seilun. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.18.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aa4680a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03999": {
+    "summary": "Shunem is a place named in the KJV. In 6.19.18, the passage says “And their border was toward Jezreel, and Chesulloth, and Shunem.” The atlas’s proposed map location is Sulam. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.19.18",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ac86af5. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04000": {
+    "summary": "Shur is a place named in the KJV. In 1.16.7, the passage says “And the angel of the LORD found her by a fountain of water in the wilderness, by the fountain in the way to Shur.” The atlas’s proposed map location is Ar Ruwaysat. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.16.7",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record acdbce0. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04001": {
+    "summary": "Sibmah is a place named in the KJV. In 6.13.19, the passage says “And Kirjathaim, and Sibmah, and Zareth-shahar in the mount of the valley.” The atlas’s proposed map location is Qarn al Qubish. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.13.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aa10f27. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04004": {
+    "summary": "Sidon is a place named in the KJV. In 1.10.19, the passage says “And the border of the Canaanites was from Sidon, as thou comest to Gerar, unto Gaza.” The atlas’s proposed map location is Sandikli archaeological site in Sidon. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "1.10.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a98e4d7. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04012": {
+    "summary": "Smyrna is a place named in the KJV. In 66.1.11, the passage says “unto Ephesus, and unto Smyrna, and unto Pergamos, and unto Thyatira, and unto Sardis, and unto Philadelphia, and unto Laodicea.” The atlas’s proposed map location is Izmir. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "66.1.11",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a2e65fb. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04015": {
+    "summary": "Sodom is a place named in the KJV. In 1.10.19, the passage says “as thou goest, unto Sodom, and Gomorrah, and Admah, and Zeboim, even unto Lasha.” The atlas’s proposed map location is south of the Lisan. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.10.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a0aa664. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04027": {
+    "summary": "Syene is a place named in the KJV. In 26.29.10, the passage says “Behold, therefore I am against thee, and against thy rivers, and I will make the land of Egypt utterly waste and desolate, from the tower of Syene even unto the border of Ethiopia.” The atlas’s proposed map location is Aswan. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "26.29.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a8a6a5b. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04039": {
+    "summary": "Tahpanhes is a place named in the KJV. In 24.43.7, the passage says “thus came they even to Tahpanhes.” The atlas’s proposed map location is Tell Defenneh. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "24.43.7",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record adb008c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04045": {
+    "summary": "Tarsus is a place named in the KJV. In 44.9.30, the passage says “Which when the brethren knew, they brought him down to Cæsarea, and sent him forth to Tarsus.” The atlas’s proposed map location is Tarsus. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.9.30",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a666ea0. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04054": {
+    "summary": "Teman is a place named in the KJV. In 24.49.7, the passage says “Is wisdom no more in Teman? is counsel perished from the prudent? is their wisdom vanished?.” The atlas’s proposed map location is Tawilan. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "24.49.7",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a831506. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04058": {
+    "summary": "Thessalonica is a place named in the KJV. In 44.17.1, the passage says “Now when they had passed through Amphipolis and Apollonia, they came to Thessalonica, where was a synagogue of the Jews.” The atlas’s proposed map location is Thessaloniki. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.17.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record afa9d8e. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04060": {
+    "summary": "Thyatira is a place named in the KJV. In 44.16.14, the passage says “And a certain woman named Lydia, a seller of purple, of the city of Thyatira, which worshipped God, heard us.” The atlas’s proposed map location is Akhisar. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.16.14",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a94b661. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04068": {
+    "summary": "Tirzah is a place named in the KJV. In 6.12.24, the passage says “The king of Tirzah, one.” The atlas’s proposed map location is Tell el Farah. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.12.24",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a80d317. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04070": {
+    "summary": "Tob is a place named in the KJV. In 7.11.3, the passage says “Then Jephthah fled from his brethren, and dwelt in the land of Tob.” The atlas’s proposed map location is Et Tayibeh. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "7.11.3",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aaff3e1. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04081": {
+    "summary": "Troas is a place named in the KJV. In 44.16.8, the passage says “And they passing by Mysia came down to Troas.” The atlas’s proposed map location is Alexandria Troas. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.16.8",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a91c509. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04084": {
+    "summary": "Tyre is a place named in the KJV. In 6.19.29, the passage says “And then the coast turneth to Ramah, and to the strong city Tyre.” The atlas’s proposed map location is Tyre. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.19.29",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a160272. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04108": {
+    "summary": "Zarephath is a place named in the KJV. In 11.17.9, the passage says “Arise, get thee to Zarephath, which belongeth to Zidon, and dwell there.” The atlas’s proposed map location is Sarepta. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "11.17.9",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6fa2d3. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04110": {
+    "summary": "Zeboiim is a place named in the KJV. In 1.14.2, the passage says “That these made war with Bera king of Sodom, and with Birsha king of Gomorrah, Shinab king of Admah, and Shemeber king of Zeboiim, and the king of Bela, which is Zoar.” The atlas’s proposed map location is south of the Lisan. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.14.2",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abfbfb9. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04124": {
+    "summary": "Ziklag is a place named in the KJV. In 6.15.31, the passage says “And Ziklag, and Madmannah, and Sansannah.” The atlas’s proposed map location is Tell esh Sharia. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.31",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a0ed7ff. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04132": {
+    "summary": "Zoan is a place named in the KJV. In 4.13.22, the passage says “where Ahiman, Sheshai, and Talmai, the children of Anak, were. (Now Hebron was built seven years before Zoan in Egypt.).” The atlas’s proposed map location is Tanis. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "4.13.22",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ac31fee. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04136": {
+    "summary": "Zorah is a place named in the KJV. In 6.19.41, the passage says “And the coast of their inheritance was Zorah, and Eshtaol, and Ir-shemesh.” The atlas’s proposed map location is Tel Tzora. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.19.41",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a08174b. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
   }
 }
