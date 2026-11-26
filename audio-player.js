@@ -13,7 +13,7 @@
   const panel=document.createElement('section');
   panel.className='resource audio-panel';
   panel.setAttribute('aria-label','KJV audio');
-  panel.innerHTML='<div class="eyebrow">HUMAN NARRATION · ONLINE AUDIO</div><h2>Listen while you read</h2><p id="audio-status" role="status" aria-live="polite">Loading audio catalog…</p><div class="audio-controls"><button id="audio-prev" type="button">← Text chapter</button><button id="audio-play" type="button" disabled>Play recording</button><button id="audio-next" type="button">Text chapter →</button><button id="audio-skip" type="button" disabled>Skip ahead 30s</button><label for="audio-rate">Speed <select id="audio-rate"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div><label for="audio-seek">Recording position <input id="audio-seek" type="range" min="0" max="1000" value="0" disabled></label><div id="audio-clock">0:00 / —</div><div class="audio-controls"><button id="audio-download" type="button" disabled>Save this section offline</button><button id="audio-delete" type="button" disabled>Remove saved section</button></div><p id="audio-offline-status" role="status" aria-live="polite">Checking offline audio…</p><p class="audio-note">Each recording spans several chapters. Play begins at the section start, or at your saved position. Chapter buttons move the text only: chapter audio times are not verified. Use Skip ahead 30s to pass spoken introductions or seek manually to follow along. Audio streams online unless you save this section separately. Saved sections may use 20–70 MB each; your browser can remove stored files if storage runs low.</p><p class="audio-note">Michael Armenta reads for <a href="https://librivox.org/bible-complete-king-james-version/" target="_blank" rel="noopener noreferrer">LibriVox</a>; files stream from Internet Archive. US public domain.</p>';
+  panel.innerHTML='<div class="eyebrow">HUMAN NARRATION · ONLINE AUDIO</div><h2>Listen while you read</h2><p id="audio-status" role="status" aria-live="polite">Loading audio catalog…</p><div class="audio-controls"><button id="audio-prev" type="button">← Text chapter</button><button id="audio-play" type="button" disabled>Play recording</button><button id="audio-next" type="button">Text chapter →</button><button id="audio-skip" type="button" disabled>Skip ahead 30s</button><button id="audio-prev-section" type="button" disabled>← Recording</button><button id="audio-next-section" type="button" disabled>Recording →</button><label for="audio-rate">Speed <select id="audio-rate"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div><label for="audio-seek">Recording position <input id="audio-seek" type="range" min="0" max="1000" value="0" disabled></label><div id="audio-clock">0:00 / —</div><div class="audio-controls"><button id="audio-download" type="button" disabled>Save this section offline</button><button id="audio-delete" type="button" disabled>Remove saved section</button></div><p id="audio-offline-status" role="status" aria-live="polite">Checking offline audio…</p><p class="audio-note">Each recording spans several chapters. Play begins at the section start, or at your saved position. Chapter buttons move the text only: chapter audio times are not verified. Use Skip ahead 30s to pass spoken introductions or seek manually to follow along. Audio streams online unless you save this section separately. Saved sections may use 20–70 MB each; your browser can remove stored files if storage runs low.</p><p class="audio-note">Michael Armenta reads for <a href="https://librivox.org/bible-complete-king-james-version/" target="_blank" rel="noopener noreferrer">LibriVox</a>; files stream from Internet Archive. US public domain.</p>';
   document.querySelector('#passage').before(panel);
   const $=id=>panel.querySelector('#'+id), audio=new Audio();
   audio.preload='none';
@@ -54,6 +54,9 @@
     play.textContent=audio.paused?'Play recording':'Pause';
     if(s){const name=document.querySelector('#jump-book').options[s.book-1]?.textContent||'Book';status.textContent=name+' '+s.chapterStart+'–'+s.chapterEnd+' · section '+String(s.section).padStart(3,'0')+(candidates(r).length>1?' · catalog overlap':'')+(r.chapter!==s.chapterStart?' · starts at chapter '+s.chapterStart:'');}
     else status.textContent=sections.length?'No catalog recording for this chapter.':'Loading audio catalog…';
+    const sectionIndex=sections.findIndex(item=>item.section===s?.section);
+    $('audio-prev-section').disabled=sectionIndex<=0;
+    $('audio-next-section').disabled=sectionIndex<0||sectionIndex===sections.length-1;
     $('audio-skip').disabled=!current||!Number.isFinite(audio.duration);
     seek.disabled=!current||!Number.isFinite(audio.duration);
     seek.value=seek.disabled?'0':String(Math.round(1000*audio.currentTime/audio.duration));
@@ -115,6 +118,14 @@
     setTimeout(update,0);
   }
   $('audio-prev').onclick=()=>textChapter(-1);$('audio-next').onclick=()=>textChapter(1);
+  function sectionMove(delta){
+    const i=sections.findIndex(s=>s.section===chosen(ref())?.section),s=sections[i+delta];if(!s)return;
+    audio.pause();persist();
+    const book=document.querySelector('#jump-book'),chapter=document.querySelector('#jump-chapter');
+    book.value=String(s.book-1);book.dispatchEvent(new Event('change'));chapter.value=String(s.chapterStart-1);
+    document.querySelector('#jump-go').click();current=null;displayedSection=null;update();
+  }
+  $('audio-prev-section').onclick=()=>sectionMove(-1);$('audio-next-section').onclick=()=>sectionMove(1);
   audio.addEventListener('timeupdate',()=>{update();if(Date.now()-lastSave>4000){persist();lastSave=Date.now();}});
   for(const event of ['pause','ended','seeked','ratechange','loadedmetadata'])audio.addEventListener(event,()=>{persist();update();});
   audio.addEventListener('error',()=>{status.textContent='Recording unavailable. Check your connection and try again.';});
