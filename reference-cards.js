@@ -100,6 +100,7 @@ window.ScriptureCards = (() => {
     }
     const note=document.createElement('small');note.textContent='DuckDuckGo · requires internet · external results are not reviewed by Scripture Atlas';
     nav.append(note);container.append(nav);
+    if(window.SAImages)SAImages.attach(container,'ref:'+entry.id,entry.title);
   }
   let indexPromise;
   function catalogIndex(){return indexPromise ||= fetch('reference/catalog/index.json?v=30').then(r=>r.json())}
