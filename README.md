@@ -92,3 +92,11 @@ All 49 books with a JFB (1871) introduction on CCEL (Job–Malachi and Matthew�
 
 - `atlas-home.html` is the Atlas landing page, with two choices: Place Atlas (`atlas.html`) and Bible Journeys. The menu's Atlas item opens it, and the map and Journeys each have a "← Atlas" button back to it.
 - `user-images.js`: every atlas place card and every Library entry (wherever "Search images" appears) can hold the user's own images. Add a photo from the device (resized to 1,400 px JPEG) or paste an https image address. Images are stored only on that device, in IndexedDB. They are not in the JSON backup and are never published.
+
+## Genesis–Esther sources — November 26, 2026 (cache v98)
+
+The 17 books without a JFB introduction (Genesis–Esther) now state a conservative scholarly position, each read online on 2026-11-26:
+- **Genesis–Numbers:** the ISBE (1915) article "Pentateuch", which defends Mosaic authorship and critiques the documentary theory. Genesis also cites the Keil & Delitzsch introduction on the book's single author; their Genesis page could only be read on the armeniancathedral.org mirror.
+- **Deuteronomy–Esther:** the Keil & Delitzsch introductions on sacred-texts.com, or the armeniancathedral.org mirror for Genesis, Judges and Ruth.
+- Note that ISBE is not uniformly conservative: its "Joshua, Book of" article (A. S. Geden) accepts the documentary analysis, so it was not used as the conservative voice for Joshua.
+Every introduction now reads "checked 2026-11-26 · other sources not yet verified". Modern scholars' books remain unread, and no human reviewer has signed off.

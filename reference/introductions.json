@@ -26,7 +26,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Genesis does not name its writer; its genealogies connect creation, the flood, and the ancestors of Israel (Genesis 2:4; 11:27). Jesus speaks of Moses as a witness to him (John 5:46), while the apostles treat Abraham's promise as foundational (Galatians 3:8). Jewish and Christian tradition places Genesis within the five books associated with Moses. Julius Wellhausen argued that the Pentateuch contains strands edited across centuries; his proposed sequence is a reconstruction, not a claim made by Genesis.",
+        "text": "Genesis does not name its writer; its genealogies connect creation, the flood, and the ancestors of Israel (Genesis 2:4; 11:27). Jesus speaks of Moses as a witness to him (John 5:46), while the apostles treat Abraham's promise as foundational (Galatians 3:8). Jewish and Christian tradition places Genesis within the five books associated with Moses. The International Standard Bible Encyclopedia (1915) defends Moses' authorship of the Pentateuch apart from the closing verses of Deuteronomy, argues that the divine-name 'clue' behind the documentary theory is unreliable, and explains many alleged contradictions and doublets without separate sources; Keil and Delitzsch argue from the ten 'generations' sections (Genesis 2:4; 5:1) that Genesis is the careful work of a single author. Julius Wellhausen argued that the Pentateuch contains strands edited across centuries; his proposed sequence is a reconstruction, not a claim made by Genesis.",
         "refs": [
           {
             "label": "Genesis 1:1",
@@ -47,6 +47,10 @@
           {
             "label": "Genesis 11:27",
             "ref": "1.11.27"
+          },
+          {
+            "label": "Genesis 5:1",
+            "ref": "1.5.1"
           }
         ]
       },
@@ -116,9 +120,19 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Genesis — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.i.html"
+      },
+      {
+        "label": "International Standard Bible Encyclopedia (James Orr, general editor, 1915), article 'Pentateuch' (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://www.studylight.org/encyclopedias/eng/isb/p/pentateuch.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Genesis (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://bible.armeniancathedral.org/comments/kad/Gen_0.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -140,7 +154,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Exodus opens with Israel in Egypt and recounts Moses' call, the departure, and the covenant at Sinai (Exodus 1:1; 3:1–10; 19:1). Jesus cites the burning-bush account as the book of Moses when teaching the resurrection (Mark 12:26). Jewish and Christian tradition receives Exodus as part of the Mosaic Torah. Julius Wellhausen's source analysis proposes multiple compositional layers; neither that model nor a precise exodus date is stated by the narrative.",
+        "text": "Exodus opens with Israel in Egypt and recounts Moses' call, the departure, and the covenant at Sinai (Exodus 1:1; 3:1–10; 19:1). Jesus cites the burning-bush account as the book of Moses when teaching the resurrection (Mark 12:26). Jewish and Christian tradition receives Exodus as part of the Mosaic Torah. The International Standard Bible Encyclopedia (1915) defends Moses' authorship of the Pentateuch apart from the closing verses of Deuteronomy, and argues that apparent tensions such as Exodus 6:3 can be resolved without dividing the text into separate documents. Julius Wellhausen's source analysis proposes multiple compositional layers; neither that model nor a precise exodus date is stated by the narrative.",
         "refs": [
           {
             "label": "Exodus 1:1",
@@ -157,6 +171,10 @@
           {
             "label": "Exodus 19:1",
             "ref": "2.19.1"
+          },
+          {
+            "label": "Exodus 6:3",
+            "ref": "2.6.3"
           }
         ]
       },
@@ -212,9 +230,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Exodus — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.ii.html"
+      },
+      {
+        "label": "International Standard Bible Encyclopedia (James Orr, general editor, 1915), article 'Pentateuch' (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://www.studylight.org/encyclopedias/eng/isb/p/pentateuch.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -236,7 +259,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Leviticus places the LORD's speech to Moses at the tabernacle and gives laws about sacrifices, purity, and holiness (Leviticus 1:1; 19:2). Jesus cites Leviticus 19:18 in teaching the command to love one's neighbor (Mark 12:31). The historic church read Leviticus within the Mosaic law and interpreted its sacrifices in light of Christ. Julius Wellhausen dated much priestly material later than the wilderness setting; that dating concerns composition, not the setting claimed by the book.",
+        "text": "Leviticus places the LORD's speech to Moses at the tabernacle and gives laws about sacrifices, purity, and holiness (Leviticus 1:1; 19:2). Jesus cites Leviticus 19:18 in teaching the command to love one's neighbor (Mark 12:31). The historic church read Leviticus within the Mosaic law and interpreted its sacrifices in light of Christ. The International Standard Bible Encyclopedia (1915) defends Moses' authorship of the Pentateuch apart from the closing verses of Deuteronomy, and argues that the documentary theory's starting point, the alternation of divine names, is an unreliable guide to sources. Julius Wellhausen dated much priestly material later than the wilderness setting; that dating concerns composition, not the setting claimed by the book.",
         "refs": [
           {
             "label": "Leviticus 1:1",
@@ -304,9 +327,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Leviticus — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.iii.html"
+      },
+      {
+        "label": "International Standard Bible Encyclopedia (James Orr, general editor, 1915), article 'Pentateuch' (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://www.studylight.org/encyclopedias/eng/isb/p/pentateuch.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -328,7 +356,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Numbers begins with a census in the wilderness of Sinai and ends on the plains of Moab (Numbers 1:1; 36:13). Jesus compares the lifted serpent in the wilderness with his own lifting up (John 3:14–15). Jewish and Christian tradition counts Numbers among the books of Moses. Julius Wellhausen's compositional model separates priestly and other materials; the precise locations of many wilderness stops remain disputed.",
+        "text": "Numbers begins with a census in the wilderness of Sinai and ends on the plains of Moab (Numbers 1:1; 36:13). Jesus compares the lifted serpent in the wilderness with his own lifting up (John 3:14–15). Jewish and Christian tradition counts Numbers among the books of Moses. The International Standard Bible Encyclopedia (1915) defends Moses' authorship of the Pentateuch apart from the closing verses of Deuteronomy; Numbers itself says that Moses wrote down the stages of the journey (Numbers 33:2). Julius Wellhausen's compositional model separates priestly and other materials; the precise locations of many wilderness stops remain disputed.",
         "refs": [
           {
             "label": "Numbers 1:1",
@@ -341,6 +369,10 @@
           {
             "label": "Numbers 36:13",
             "ref": "4.36.13"
+          },
+          {
+            "label": "Numbers 33:2",
+            "ref": "4.33.2"
           }
         ]
       },
@@ -392,9 +424,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Numbers — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.iv.html"
+      },
+      {
+        "label": "International Standard Bible Encyclopedia (James Orr, general editor, 1915), article 'Pentateuch' (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://www.studylight.org/encyclopedias/eng/isb/p/pentateuch.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -416,7 +453,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Deuteronomy presents Moses speaking east of Jordan, rehearsing the law and covenant before Israel enters the land (Deuteronomy 1:1–5). Jesus quotes Deuteronomy when resisting temptation and names Moses in discussion of its divorce law (Matthew 4:4; Mark 10:3–5). The historic church received the book as Moses' covenant instruction, while recognizing its account of his death in chapter 34. Martin Noth connected the book's theology to a later history of Israel; the dating and extent of later editing remain contested.",
+        "text": "Deuteronomy presents Moses speaking east of Jordan, rehearsing the law and covenant before Israel enters the land (Deuteronomy 1:1–5). Jesus quotes Deuteronomy when resisting temptation and names Moses in discussion of its divorce law (Matthew 4:4; Mark 10:3–5). The historic church received the book as Moses' covenant instruction, while recognizing its account of his death in chapter 34. Keil and Delitzsch treat Deuteronomy as Moses' own addresses in Moab shortly before his death, pointing to its heading (Deuteronomy 1:1–5) and noting that it never refers to Jerusalem, the temple or the monarchy; the International Standard Bible Encyclopedia (1915) likewise defends Mosaic authorship apart from the account of Moses' death. Martin Noth connected the book's theology to a later history of Israel; the dating and extent of later editing remain contested.",
         "refs": [
           {
             "label": "Deuteronomy 1:1",
@@ -484,9 +521,19 @@
         "label": "Martin Noth, The Deuteronomistic History (1943; English translation, JSOT Supplement 15, 1981) (not yet checked against the text)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Martin%20Noth%20The%20Deuteronomistic%20History%201981"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Deuteronomy (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/deu000.htm"
+      },
+      {
+        "label": "International Standard Bible Encyclopedia (James Orr, general editor, 1915), article 'Pentateuch' (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://www.studylight.org/encyclopedias/eng/isb/p/pentateuch.html"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -508,7 +555,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Joshua names Joshua as Moses' successor and narrates the crossing of Jordan and settlement in Canaan (Joshua 1:1–2; 24:26). Hebrews 4:8 names Joshua when distinguishing Israel's entry from the rest still promised to God's people. The historic church treated the conquest narrative as part of Israel's history after Moses. Martin Noth placed Joshua within a Deuteronomistic history shaped by later editors; archaeology and the chronology of individual sites remain disputed.",
+        "text": "Joshua names Joshua as Moses' successor and narrates the crossing of Jordan and settlement in Canaan (Joshua 1:1–2; 24:26). Hebrews 4:8 names Joshua when distinguishing Israel's entry from the rest still promised to God's people. The historic church treated the conquest narrative as part of Israel's history after Moses. Keil and Delitzsch judge that the writer was not Joshua himself but an eyewitness, probably one of the elders who crossed the Jordan, writing within about twenty-five years of Joshua's death; they read 'unto this day' (Joshua 6:25) as consistent with that, and reject the theory of a later Deuteronomistic compiler. Martin Noth placed Joshua within a Deuteronomistic history shaped by later editors; archaeology and the chronology of individual sites remain disputed.",
         "refs": [
           {
             "label": "Joshua 1:1",
@@ -521,6 +568,10 @@
           {
             "label": "Joshua 24:26",
             "ref": "6.24.26"
+          },
+          {
+            "label": "Joshua 6:25",
+            "ref": "6.6.25"
           }
         ]
       },
@@ -572,9 +623,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Joshua — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.vi.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Joshua (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/jos000.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -596,7 +652,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Judges describes Israel after Joshua, recurring oppression and deliverance, and the absence of a king (Judges 2:16–19; 21:25). Hebrews 11:32 names Gideon, Barak, Samson, and Jephthah among examples of faith. Christian tradition reads these accounts as Israel's troubled period before the monarchy; the book does not identify its final compiler. Martin Noth argued that Judges was shaped as part of a later Deuteronomistic history; its cycles should not be treated as a complete dated chronology.",
+        "text": "Judges describes Israel after Joshua, recurring oppression and deliverance, and the absence of a king (Judges 2:16–19; 21:25). Hebrews 11:32 names Gideon, Barak, Samson, and Jephthah among examples of faith. Christian tradition reads these accounts as Israel's troubled period before the monarchy; the book does not identify its final compiler. Keil and Delitzsch hold that a prophet, perhaps Samuel as the Talmud says, wrote the book before David took Jerusalem, since the Jebusites still lived there 'unto this day' (Judges 1:21); the refrain 'no king in Israel' (Judges 21:25) places the closing chapters after the monarchy began. Martin Noth argued that Judges was shaped as part of a later Deuteronomistic history; its cycles should not be treated as a complete dated chronology.",
         "refs": [
           {
             "label": "Judges 1:1",
@@ -613,6 +669,10 @@
           {
             "label": "Judges 21:25",
             "ref": "7.21.25"
+          },
+          {
+            "label": "Judges 1:21",
+            "ref": "7.1.21"
           }
         ]
       },
@@ -664,9 +724,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Judges — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.vii.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Judges (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://bible.armeniancathedral.org/comments/kad/Judg_0.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -688,7 +753,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Ruth is set in the days of the judges and follows a Moabite widow who joins Naomi's family in Bethlehem (Ruth 1:1–4; 4:13–17). Matthew 1:5 includes Ruth in Jesus' genealogy. The historic church received Ruth as a witness to providence and to David's family line. Robert Alter discusses the book's literary shaping; its narrator does not identify an author or date the composition.",
+        "text": "Ruth is set in the days of the judges and follows a Moabite widow who joins Naomi's family in Bethlehem (Ruth 1:1–4; 4:13–17). Matthew 1:5 includes Ruth in Jesus' genealogy. The historic church received Ruth as a witness to providence and to David's family line. Keil and Delitzsch date the book to David's reign, because its genealogy ends with David (Ruth 4:17–22), and read it as a true family history from the time of the judges. Robert Alter discusses the book's literary shaping; its narrator does not identify an author or date the composition.",
         "refs": [
           {
             "label": "Ruth 1:1",
@@ -701,6 +766,10 @@
           {
             "label": "Ruth 4:13–17",
             "ref": "8.4.13"
+          },
+          {
+            "label": "Ruth 4:17–22",
+            "ref": "8.4.17"
           }
         ]
       },
@@ -752,9 +821,14 @@
         "label": "Robert Alter, Strong as Death Is Love: The Song of Songs, Ruth, Esther, Jonah, and Daniel (Norton, 2015) (not yet checked against the text)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Robert%20Alter%20Strong%20as%20Death%20Is%20Love%20Ruth%202015"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Ruth (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://bible.armeniancathedral.org/comments/kad/Ruth_0.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -776,7 +850,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The narrative opens with Samuel's birth and follows Saul's kingship and David's rise (1 Samuel 1:1; 8:5; 16:13). Acts 13:20–22 recalls Samuel, Saul, and David as part of Israel's history. Christian tradition reads Samuel as historical narrative; Samuel cannot have written the entire account because his death occurs in 1 Samuel 25:1. Martin Noth proposed later editorial shaping of the royal histories; individual source layers and dates remain debated.",
+        "text": "The narrative opens with Samuel's birth and follows Saul's kingship and David's rise (1 Samuel 1:1; 8:5; 16:13). Acts 13:20–22 recalls Samuel, Saul, and David as part of Israel's history. Christian tradition reads Samuel as historical narrative; Samuel cannot have written the entire account because his death occurs in 1 Samuel 25:1. Keil and Delitzsch hold that the writer was probably a prophet of Judah after the kingdom divided, since 'Ziklag pertaineth unto the kings of Judah unto this day' (1 Samuel 27:6), using the prophetic records of Samuel, Nathan and Gad (1 Chronicles 29:29); they defend the books' historical fidelity. Martin Noth proposed later editorial shaping of the royal histories; individual source layers and dates remain debated.",
         "refs": [
           {
             "label": "1 Samuel 1:1",
@@ -797,6 +871,14 @@
           {
             "label": "1 Samuel 16:13",
             "ref": "9.16.13"
+          },
+          {
+            "label": "1 Samuel 27:6",
+            "ref": "9.27.6"
+          },
+          {
+            "label": "1 Chronicles 29:29",
+            "ref": "13.29.29"
           }
         ]
       },
@@ -848,9 +930,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Samuel — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.ix.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Samuel (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/sa1000.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -872,7 +959,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The book opens after Saul's death and narrates David's reign, covenant promise, and household crises (2 Samuel 1:1; 7:12–16). Luke 1:32–33 connects Jesus' promised throne with David's house. The historic church reads David's covenant as central to the royal narrative and messianic expectation. Martin Noth argued that the present Samuel–Kings narrative was shaped by later theological editing; its compiler is unnamed.",
+        "text": "The book opens after Saul's death and narrates David's reign, covenant promise, and household crises (2 Samuel 1:1; 7:12–16). Luke 1:32–33 connects Jesus' promised throne with David's house. The historic church reads David's covenant as central to the royal narrative and messianic expectation. Keil and Delitzsch treat 1 and 2 Samuel as one work by a prophet of Judah writing after the kingdom divided (1 Samuel 27:6), drawing on the records of Samuel, Nathan and Gad (1 Chronicles 29:29), and explain apparent contradictions as misreadings of Hebrew historical writing. Martin Noth argued that the present Samuel–Kings narrative was shaped by later theological editing; its compiler is unnamed.",
         "refs": [
           {
             "label": "2 Samuel 1:1",
@@ -885,6 +972,14 @@
           {
             "label": "2 Samuel 7:12–16",
             "ref": "10.7.12"
+          },
+          {
+            "label": "1 Samuel 27:6",
+            "ref": "9.27.6"
+          },
+          {
+            "label": "1 Chronicles 29:29",
+            "ref": "13.29.29"
           }
         ]
       },
@@ -936,9 +1031,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Samuel — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.x.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Samuel (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/sa1000.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -960,7 +1060,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Kings moves from David's succession through Solomon's temple and the division of the kingdom (1 Kings 1:1; 6:1; 12:16–20). Jesus refers to Solomon's glory and the queen of the south who came to hear him (Matthew 6:29; 12:42). Christian tradition received Kings as Israel's royal history and a warning about covenant unfaithfulness. Martin Noth proposed a Deuteronomistic editor or school for Kings; its regnal chronology involves modern reconstruction.",
+        "text": "Kings moves from David's succession through Solomon's temple and the division of the kingdom (1 Kings 1:1; 6:1; 12:16–20). Jesus refers to Solomon's glory and the queen of the south who came to hear him (Matthew 6:29; 12:42). Christian tradition received Kings as Israel's royal history and a warning about covenant unfaithfulness. Keil and Delitzsch place the writer among the exiles in Babylon before the return, not Jeremiah, since the history closes with Jehoiachin's release (2 Kings 25:27–30); they note that he repeatedly cites the royal annals of Israel and Judah (1 Kings 14:19, 29) and used them faithfully. Martin Noth proposed a Deuteronomistic editor or school for Kings; its regnal chronology involves modern reconstruction.",
         "refs": [
           {
             "label": "1 Kings 1:1",
@@ -981,6 +1081,14 @@
           {
             "label": "Matthew 12:42",
             "ref": "40.12.42"
+          },
+          {
+            "label": "2 Kings 25:27–30",
+            "ref": "12.25.27"
+          },
+          {
+            "label": "1 Kings 14:19, 29",
+            "ref": "11.14.19"
           }
         ]
       },
@@ -1036,9 +1144,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Kings — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xi.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Kings (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/kg1000.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1060,7 +1173,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The account continues the divided monarchies through the falls of Samaria and Jerusalem and ends in Babylon (2 Kings 17:6; 25:8–12, 27–30). Luke 4:25–27 recalls Elijah and Elisha, whose ministries are narrated in Kings. The historic church read the exiles as part of the covenant history narrated by the prophets. Martin Noth argued for exilic editorial shaping; comparing the text with Assyrian and Babylonian records requires care with dates and perspective.",
+        "text": "The account continues the divided monarchies through the falls of Samaria and Jerusalem and ends in Babylon (2 Kings 17:6; 25:8–12, 27–30). Luke 4:25–27 recalls Elijah and Elisha, whose ministries are narrated in Kings. The historic church read the exiles as part of the covenant history narrated by the prophets. Keil and Delitzsch hold that a prophet living in the Babylonian exile completed the history, ending with Jehoiachin's release (2 Kings 25:27–30) and never mentioning the return; they regard his use of the cited royal annals as faithful. Martin Noth argued for exilic editorial shaping; comparing the text with Assyrian and Babylonian records requires care with dates and perspective.",
         "refs": [
           {
             "label": "2 Kings 1:1",
@@ -1077,6 +1190,10 @@
           {
             "label": "2 Kings 25:8–12, 27–30",
             "ref": "12.25.8"
+          },
+          {
+            "label": "2 Kings 25:27–30",
+            "ref": "12.25.27"
           }
         ]
       },
@@ -1132,9 +1249,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Kings — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xii.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Kings (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/kg1000.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1156,7 +1278,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Chronicles opens with genealogies and retells David's reign with sustained attention to worship and the temple (1 Chronicles 1:1; 22:1–5). Matthew 1:1 traces Jesus to David and Abraham, connecting to the genealogical concern of Chronicles. The historic church received Chronicles as Scripture alongside Samuel–Kings; its author is not named in the book. Martin Noth investigated the Chronicler as a later historian; the narrator's perspective is commonly placed after the exile.",
+        "text": "Chronicles opens with genealogies and retells David's reign with sustained attention to worship and the temple (1 Chronicles 1:1; 22:1–5). Matthew 1:1 traces Jesus to David and Abraham, connecting to the genealogical concern of Chronicles. The historic church received Chronicles as Scripture alongside Samuel–Kings; its author is not named in the book. Keil and Delitzsch date the book after the exile, since it ends with Cyrus's decree (2 Chronicles 36:22–23), think it probable that Ezra wrote both Chronicles and Ezra, and hold that the chronicler wrote from his sources throughout; its differences from Samuel–Kings reflect its purpose, not altered facts. Martin Noth investigated the Chronicler as a later historian; the narrator's perspective is commonly placed after the exile.",
         "refs": [
           {
             "label": "1 Chronicles 1:1",
@@ -1169,6 +1291,10 @@
           {
             "label": "1 Chronicles 22:1–5",
             "ref": "13.22.1"
+          },
+          {
+            "label": "2 Chronicles 36:22–23",
+            "ref": "14.36.22"
           }
         ]
       },
@@ -1220,9 +1346,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 1 Chronicles — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xiii.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Chronicles (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/ch1000.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1244,7 +1375,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "The book begins with Solomon and his temple and ends with Cyrus's decree after Judah's exile (2 Chronicles 1:1; 36:22–23). Jesus refers to Solomon's temple and speaks of its greater significance in Matthew 12:6. Christian tradition reads this as a complementary account of Judah's kings and temple worship. Martin Noth's study of the Chronicler treats the history as a later retelling; the precise date and relationship to Ezra–Nehemiah remain debated.",
+        "text": "The book begins with Solomon and his temple and ends with Cyrus's decree after Judah's exile (2 Chronicles 1:1; 36:22–23). Jesus refers to Solomon's temple and speaks of its greater significance in Matthew 12:6. Christian tradition reads this as a complementary account of Judah's kings and temple worship. Keil and Delitzsch hold that the chronicler, probably Ezra, wrote after the exile (2 Chronicles 36:22–23) from written authorities, and that his differences from Samuel–Kings serve his teaching purpose rather than distort the history. Martin Noth's study of the Chronicler treats the history as a later retelling; the precise date and relationship to Ezra–Nehemiah remain debated.",
         "refs": [
           {
             "label": "2 Chronicles 1:1",
@@ -1308,9 +1439,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), 2 Chronicles — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xiv.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Chronicles (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/ch1000.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1332,7 +1468,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Ezra begins with Cyrus's decree and recounts return, temple rebuilding, and Ezra's teaching of the law (Ezra 1:1–4; 7:6, 10). The New Testament does not name Ezra as this book's author; John 2:20 presupposes the later temple setting. The historic church received Ezra with the postexilic accounts, often alongside Nehemiah. H. G. M. Williamson argues for layered source material and discusses the disputed sequence of Ezra's and Nehemiah's missions.",
+        "text": "Ezra begins with Cyrus's decree and recounts return, temple rebuilding, and Ezra's teaching of the law (Ezra 1:1–4; 7:6, 10). The New Testament does not name Ezra as this book's author; John 2:20 presupposes the later temple setting. The historic church received Ezra with the postexilic accounts, often alongside Nehemiah. H. G. M. Keil and Delitzsch hold that Ezra the priest and scribe wrote the book, narrating in the first person (Ezra 7:27–9:15) and including an eyewitness Aramaic account with authentic Persian documents (Ezra 4:8–6:18). Williamson argues for layered source material and discusses the disputed sequence of Ezra's and Nehemiah's missions.",
         "refs": [
           {
             "label": "Ezra 1:1",
@@ -1345,6 +1481,14 @@
           {
             "label": "Ezra 7:6, 10",
             "ref": "15.7.6"
+          },
+          {
+            "label": "Ezra 7:27–9",
+            "ref": "15.7.27"
+          },
+          {
+            "label": "Ezra 4:8–6",
+            "ref": "15.4.8"
           }
         ]
       },
@@ -1396,9 +1540,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Ezra — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xv.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Ezra (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/ezr000.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1420,7 +1569,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Nehemiah's first-person account begins at the Persian court and follows Jerusalem's wall rebuilding and covenant renewal (Nehemiah 1:1–4; 6:15). The New Testament does not identify its compiler; the temple and city form the setting of Jesus' ministry in the Gospels. Christian tradition commonly grouped Nehemiah with Ezra as an account of restoration. H. G. M. Williamson distinguishes memoir passages from other materials and discusses the chronology of the two leaders.",
+        "text": "Nehemiah's first-person account begins at the Persian court and follows Jerusalem's wall rebuilding and covenant renewal (Nehemiah 1:1–4; 6:15). The New Testament does not identify its compiler; the temple and city form the setting of Jesus' ministry in the Gospels. Christian tradition commonly grouped Nehemiah with Ezra as an account of restoration. H. G. M. Keil and Delitzsch hold that Nehemiah wrote the book himself as a first-person record (Nehemiah 1:1), about 415 BC, and argue that its priestly lists, including Jaddua (Nehemiah 12:11, 22), do not run past his lifetime. Williamson distinguishes memoir passages from other materials and discusses the chronology of the two leaders.",
         "refs": [
           {
             "label": "Nehemiah 1:1",
@@ -1429,6 +1578,10 @@
           {
             "label": "Nehemiah 6:15",
             "ref": "16.6.15"
+          },
+          {
+            "label": "Nehemiah 12:11, 22",
+            "ref": "16.12.11"
           }
         ]
       },
@@ -1480,9 +1633,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Nehemiah — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xvi.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Nehemiah (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/neh000.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1504,7 +1662,7 @@
       },
       {
         "heading": "Authorship and setting",
-        "text": "Esther locates its narrative at the Persian court under Ahasuerus and recounts a threat to the Jews and the origin of Purim (Esther 1:1–2; 9:20–28). The New Testament does not cite Esther by name or identify its author. The historic church received its story of deliverance in the biblical canon, though its reception history varies among traditions. Adele Berlin treats the book's literary form and Persian setting critically; its unnamed author and historical detail remain debated.",
+        "text": "Esther locates its narrative at the Persian court under Ahasuerus and recounts a threat to the Jews and the origin of Purim (Esther 1:1–2; 9:20–28). The New Testament does not cite Esther by name or identify its author. The historic church received its story of deliverance in the biblical canon, though its reception history varies among traditions. Keil and Delitzsch leave the author unknown, perhaps a Jew of Susa writing about 400 BC; they identify Ahasuerus with Xerxes, defend the book as genuine history, and see God's unseen providence in the fasting and in Mordecai's hope of help 'from another place' (Esther 4:14). Adele Berlin treats the book's literary form and Persian setting critically; its unnamed author and historical detail remain debated.",
         "refs": [
           {
             "label": "Esther 1:1",
@@ -1513,6 +1671,10 @@
           {
             "label": "Esther 9:20–28",
             "ref": "17.9.20"
+          },
+          {
+            "label": "Esther 4:14",
+            "ref": "17.4.14"
           }
         ]
       },
@@ -1564,9 +1726,14 @@
         "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Esther — verse-by-verse commentary; this edition has no separate book introduction",
         "kind": "online only",
         "url": "https://www.ccel.org/ccel/jamieson/jfb.x.xvii.html"
+      },
+      {
+        "label": "C. F. Keil and F. Delitzsch, Biblical Commentary on the Old Testament (English translation 1866–1878), introduction to Esther (checked 2026-11-26)",
+        "kind": "online only",
+        "url": "https://sacred-texts.com/bib/cmt/kad/est000.htm"
       }
     ],
-    "status": "Draft · sources listed, not yet verified",
+    "status": "Draft · ISBE / Keil–Delitzsch checked 2026-11-26 · other sources not yet verified",
     "checked": "2026-11-26"
   },
   {
