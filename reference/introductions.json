@@ -82,8 +82,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Egypt and Sinai; precise route and the date of the exodus remain disputed.",
+        "heading": "Authorship, date and setting",
+        "text": "Egypt and Sinai; precise route and the date of the exodus remain disputed. Exodus does not identify a final compiler; Mosaic association rests on the narrative's portrayal of Moses writing particular words (24:4), not a signature for every chapter.",
         "refs": []
       },
       {
@@ -102,9 +102,14 @@
         "label": "Exodus (KJV), local text",
         "kind": "local",
         "url": "./#2.1.1"
+      },
+      {
+        "label": "USCCB, Exodus: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/exodus/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -125,8 +130,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Israel camped at Sinai; priestly instruction is framed within the wilderness journey.",
+        "heading": "Authorship, date and setting",
+        "text": "Israel camped at Sinai; priestly instruction is framed within the wilderness journey. Leviticus places divine speeches to Moses at Sinai (1:1); its priestly laws and narrative frame do not supply a date for the finished book.",
         "refs": []
       },
       {
@@ -147,7 +152,7 @@
         "url": "./#3.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -168,8 +173,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Sinai, wilderness routes and plains of Moab; many stops cannot be fixed confidently on a modern map.",
+        "heading": "Authorship, date and setting",
+        "text": "Sinai, wilderness routes and plains of Moab; many stops cannot be fixed confidently on a modern map. Numbers attributes particular records to Moses (33:2), while its present narrative includes later-looking notices; the extent and date of editing are debated.",
         "refs": []
       },
       {
@@ -190,7 +195,7 @@
         "url": "./#4.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -211,8 +216,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Speeches are set east of the Jordan; the formation of Deuteronomy is a major scholarly debate.",
+        "heading": "Authorship, date and setting",
+        "text": "Speeches are set east of the Jordan; the formation of Deuteronomy is a major scholarly debate. Deuteronomy presents Moses' speeches and the writing of the law (31:9), yet recounts his death in chapter 34; interpreters differ over composition and later framing.",
         "refs": []
       },
       {
@@ -231,9 +236,14 @@
         "label": "Deuteronomy (KJV), local text",
         "kind": "local",
         "url": "./#5.1.1"
+      },
+      {
+        "label": "USCCB, Deuteronomy: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/deuteronomy/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -254,8 +264,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Canaan and the Jordan valley; archaeological and historical interpretations of conquest differ.",
+        "heading": "Authorship, date and setting",
+        "text": "Canaan and the Jordan valley; archaeological and historical interpretations of conquest differ. Joshua names Joshua as writing words in the book of the law (24:26), but the whole narrative is anonymous and its final composition is debated.",
         "refs": []
       },
       {
@@ -276,7 +286,7 @@
         "url": "./#6.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -297,8 +307,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Tribal Israel before the monarchy; individual judges’ dates are uncertain.",
+        "heading": "Authorship, date and setting",
+        "text": "Tribal Israel before the monarchy; individual judges’ dates are uncertain. Judges is anonymous; its repeated reference to the absence of a king (17:6; 21:25) frames the stories from a later perspective.",
         "refs": []
       },
       {
@@ -319,7 +329,7 @@
         "url": "./#7.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -340,8 +350,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Set in the days of the judges, around Bethlehem; composition may be later than the narrated events.",
+        "heading": "Authorship, date and setting",
+        "text": "Set in the days of the judges, around Bethlehem; composition may be later than the narrated events. Ruth names no writer; its closing genealogy leading to David (4:18–22) distinguishes the narrated judges period from the perspective of its ending.",
         "refs": []
       },
       {
@@ -360,9 +370,14 @@
         "label": "Ruth (KJV), local text",
         "kind": "local",
         "url": "./#8.1.1"
+      },
+      {
+        "label": "USCCB, Ruth: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/ruth/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -383,8 +398,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Transition from tribal confederation to monarchy; chronology is debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Transition from tribal confederation to monarchy; chronology is debated. 1 Samuel names no final author; material about Samuel, Saul and David spans generations, including Samuel's death in chapter 25.",
         "refs": []
       },
       {
@@ -403,9 +418,14 @@
         "label": "1 Samuel (KJV), local text",
         "kind": "local",
         "url": "./#9.1.1"
+      },
+      {
+        "label": "USCCB, 1 Samuel: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/1samuel/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -426,8 +446,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Jerusalem and the united monarchy; accounts invite comparison with Chronicles.",
+        "heading": "Authorship, date and setting",
+        "text": "Jerusalem and the united monarchy; accounts invite comparison with Chronicles. 2 Samuel is anonymous; its account of David's reign includes royal traditions and should not be equated with a diary by David.",
         "refs": []
       },
       {
@@ -448,7 +468,7 @@
         "url": "./#10.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -469,8 +489,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Israel and Judah; regnal chronology is complex and often reconstructed.",
+        "heading": "Authorship, date and setting",
+        "text": "Israel and Judah; regnal chronology is complex and often reconstructed. 1 Kings is anonymous; the narrative cites earlier royal records (11:41; 14:19), which are sources named by the book rather than surviving copies.",
         "refs": []
       },
       {
@@ -491,7 +511,7 @@
         "url": "./#11.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -512,8 +532,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Assyrian and Babylonian expansion; compare biblical explanations with imperial records.",
+        "heading": "Authorship, date and setting",
+        "text": "Assyrian and Babylonian expansion; compare biblical explanations with imperial records. 2 Kings is anonymous; its account reaches Judah's exile and Jehoiachin's release (25:27–30), a terminus for the narrative's final horizon.",
         "refs": []
       },
       {
@@ -534,7 +554,7 @@
         "url": "./#12.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -555,8 +575,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Looks back on David from a later perspective, often associated with postexilic Judah.",
+        "heading": "Authorship, date and setting",
+        "text": "Looks back on David from a later perspective, often associated with postexilic Judah. 1 Chronicles names no author; its genealogy and account of David present material from a later communal perspective, not a contemporary royal memoir.",
         "refs": []
       },
       {
@@ -577,7 +597,7 @@
         "url": "./#13.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -598,8 +618,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "From Solomon to the Persian decree; narrated era and final composition differ.",
+        "heading": "Authorship, date and setting",
+        "text": "From Solomon to the Persian decree; narrated era and final composition differ. 2 Chronicles names no author; its ending mentions Cyrus's decree (36:22–23), so its finished form looks back across the exile.",
         "refs": []
       },
       {
@@ -620,7 +640,7 @@
         "url": "./#14.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -641,8 +661,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Persian-period Judah; the sequence of Ezra and Nehemiah is debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Persian-period Judah; the sequence of Ezra and Nehemiah is debated. Ezra contains first-person material (7:27 onward) alongside other narratives and documents; the relationship of these layers to final authorship is debated.",
         "refs": []
       },
       {
@@ -661,9 +681,14 @@
         "label": "Ezra (KJV), local text",
         "kind": "local",
         "url": "./#15.1.1"
+      },
+      {
+        "label": "USCCB, Ezra: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/ezra/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -684,8 +709,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Persian-period Jerusalem; first-person memoir material is combined with other records.",
+        "heading": "Authorship, date and setting",
+        "text": "Persian-period Jerusalem; first-person memoir material is combined with other records. Nehemiah includes first-person memoir passages (1:1 onward); the present book also incorporates lists and other material.",
         "refs": []
       },
       {
@@ -706,7 +731,7 @@
         "url": "./#16.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -727,8 +752,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Set in the Persian court; historicity and literary shaping are discussed.",
+        "heading": "Authorship, date and setting",
+        "text": "Set in the Persian court; historicity and literary shaping are discussed. Esther names no author; its Persian court setting and the later transmission of its text should be distinguished from a secure date of composition.",
         "refs": []
       },
       {
@@ -749,7 +774,7 @@
         "url": "./#17.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -770,8 +795,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Wisdom literature with an intentionally unspecific setting; dating is uncertain.",
+        "heading": "Authorship, date and setting",
+        "text": "Wisdom literature with an intentionally unspecific setting; dating is uncertain. Job gives no author or date; its prose frame and extended poetic debate make a historical date for Job different from a date for the book.",
         "refs": []
       },
       {
@@ -792,7 +817,7 @@
         "url": "./#18.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -813,8 +838,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Composed and collected over many periods; individual headings require interpretation.",
+        "heading": "Authorship, date and setting",
+        "text": "Composed and collected over many periods; individual headings require interpretation. Psalms is an anthology, not a single author's work: headings associate different psalms with David, Asaph, the sons of Korah and others.",
         "refs": []
       },
       {
@@ -835,7 +860,7 @@
         "url": "./#19.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -856,8 +881,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "A multi-collection wisdom book; headings attribute different sections to different figures.",
+        "heading": "Authorship, date and setting",
+        "text": "A multi-collection wisdom book; headings attribute different sections to different figures. Proverbs attributes collections to Solomon and others (1:1; 25:1; 30:1; 31:1); chapter 25 describes copying in Hezekiah's time.",
         "refs": []
       },
       {
@@ -876,9 +901,14 @@
         "label": "Proverbs (KJV), local text",
         "kind": "local",
         "url": "./#20.1.1"
+      },
+      {
+        "label": "USCCB, Proverbs: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/proverbs/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -899,8 +929,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "The speaker is presented as a son of David; the identity and framing are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "The speaker is presented as a son of David; the identity and framing are debated. Ecclesiastes gives its speaker a Davidic royal persona (1:1, 12) without explicitly naming Solomon; authorship and linguistic dating remain debated.",
         "refs": []
       },
       {
@@ -921,7 +951,7 @@
         "url": "./#21.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -942,8 +972,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Poetic setting is elusive; Solomonic attribution and dramatic structure are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Poetic setting is elusive; Solomonic attribution and dramatic structure are debated. Song of Solomon opens with a Solomonic title (1:1), but its poetic voices and the title's relationship to authorship remain disputed.",
         "refs": []
       },
       {
@@ -964,7 +994,7 @@
         "url": "./#22.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -985,8 +1015,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Multiple historical horizons; scholars debate whether the book preserves several prophetic voices.",
+        "heading": "Authorship, date and setting",
+        "text": "Multiple historical horizons; scholars debate whether the book preserves several prophetic voices. Isaiah names Isaiah son of Amoz (1:1); chapters addressing exile and restoration have prompted disagreement about later prophetic transmission and final form.",
         "refs": []
       },
       {
@@ -1005,9 +1035,14 @@
         "label": "Isaiah (KJV), local text",
         "kind": "local",
         "url": "./#23.1.1"
+      },
+      {
+        "label": "USCCB, Isaiah: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/isaiah/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1028,8 +1063,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Late monarchy and exile; Hebrew and Greek editions differ in length and arrangement.",
+        "heading": "Authorship, date and setting",
+        "text": "Late monarchy and exile; Hebrew and Greek editions differ in length and arrangement. Jeremiah identifies Baruch as writing dictated words (36:4) and recounts a rewritten scroll (36:32); this is evidence of textual production within the book.",
         "refs": []
       },
       {
@@ -1050,7 +1085,7 @@
         "url": "./#24.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1071,8 +1106,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "After the Babylonian destruction of Jerusalem; traditional attribution to Jeremiah is unconfirmed.",
+        "heading": "Authorship, date and setting",
+        "text": "After the Babylonian destruction of Jerusalem; traditional attribution to Jeremiah is unconfirmed. Lamentations is anonymous in its Hebrew text; its five poems respond to Jerusalem's devastation without identifying Jeremiah as their writer.",
         "refs": []
       },
       {
@@ -1091,9 +1126,14 @@
         "label": "Lamentations (KJV), local text",
         "kind": "local",
         "url": "./#25.1.1"
+      },
+      {
+        "label": "USCCB, Lamentations: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/lamentations/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1114,8 +1154,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Babylonian exile; many visions use symbolic imagery and should be read with their setting.",
+        "heading": "Authorship, date and setting",
+        "text": "Babylonian exile; many visions use symbolic imagery and should be read with their setting. Ezekiel dates several visions and names the priest Ezekiel (1:1–3); those internal dates do not settle every question about the book's transmission.",
         "refs": []
       },
       {
@@ -1136,7 +1176,7 @@
         "url": "./#26.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1157,8 +1197,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Set in Babylonian and Persian courts; historical-critical dating differs from traditional views.",
+        "heading": "Authorship, date and setting",
+        "text": "Set in Babylonian and Persian courts; historical-critical dating differs from traditional views. Daniel names Daniel within its court narratives and visions; traditional and critical proposals differ markedly on the date of the final composition.",
         "refs": []
       },
       {
@@ -1177,9 +1217,14 @@
         "label": "Daniel (KJV), local text",
         "kind": "local",
         "url": "./#27.1.1"
+      },
+      {
+        "label": "USCCB, Daniel: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/daniel/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1200,8 +1245,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Eighth-century northern kingdom before Samaria fell; biographical details are sparse.",
+        "heading": "Authorship, date and setting",
+        "text": "Eighth-century northern kingdom before Samaria fell; biographical details are sparse. Hosea names Hosea son of Beeri and reigns of kings (1:1); the superscription anchors a prophetic setting but not every stage of collection.",
         "refs": []
       },
       {
@@ -1222,7 +1267,7 @@
         "url": "./#28.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1243,8 +1288,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Judah; the book gives few chronological anchors and its date is debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Judah; the book gives few chronological anchors and its date is debated. Joel names Joel son of Pethuel (1:1), while giving no kings; proposed dates range widely because internal chronological clues are sparse.",
         "refs": []
       },
       {
@@ -1263,9 +1308,14 @@
         "label": "Joel (KJV), local text",
         "kind": "local",
         "url": "./#29.1.1"
+      },
+      {
+        "label": "USCCB, Joel: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/joel/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1286,8 +1336,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Eighth-century northern Israel during relative prosperity.",
+        "heading": "Authorship, date and setting",
+        "text": "Eighth-century northern Israel during relative prosperity. Amos identifies a shepherd from Tekoa and the reigns of Uzziah and Jeroboam II (1:1); later collection of the oracles remains possible.",
         "refs": []
       },
       {
@@ -1308,7 +1358,7 @@
         "url": "./#30.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1329,8 +1379,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Linked to violence against Jerusalem; the exact event and date are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Linked to violence against Jerusalem; the exact event and date are debated. Obadiah supplies only the prophet's name (1:1); dating depends largely on which assault on Jerusalem is in view.",
         "refs": []
       },
       {
@@ -1351,7 +1401,7 @@
         "url": "./#31.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1372,8 +1422,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Nineveh is an Assyrian city; the narrative’s literary form and composition are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Nineveh is an Assyrian city; the narrative’s literary form and composition are debated. Jonah speaks about Jonah in the third person; the prophet named in 2 Kings 14:25 does not by itself date the book's composition.",
         "refs": []
       },
       {
@@ -1394,7 +1444,7 @@
         "url": "./#32.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1415,8 +1465,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Eighth-century Judah; sections may preserve material from more than one setting.",
+        "heading": "Authorship, date and setting",
+        "text": "Eighth-century Judah; sections may preserve material from more than one setting. Micah identifies the prophet and three Judean kings (1:1); the book's judgment and restoration units may have distinct transmission histories.",
         "refs": []
       },
       {
@@ -1437,7 +1487,7 @@
         "url": "./#33.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1458,8 +1508,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Before Nineveh fell in 612 BCE; compare the book’s rhetoric with Assyrian history.",
+        "heading": "Authorship, date and setting",
+        "text": "Before Nineveh fell in 612 BCE; compare the book’s rhetoric with Assyrian history. Nahum names Nahum (1:1); the fall of Thebes (3:8–10) and anticipated fall of Nineveh narrow the setting of its oracle.",
         "refs": []
       },
       {
@@ -1480,7 +1530,7 @@
         "url": "./#34.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1501,8 +1551,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Around the Babylonian threat to Judah; the precise date is uncertain.",
+        "heading": "Authorship, date and setting",
+        "text": "Around the Babylonian threat to Judah; the precise date is uncertain. Habakkuk names the prophet (1:1); the rise of the Chaldeans (1:6) is an internal clue, though the precise occasion is debated.",
         "refs": []
       },
       {
@@ -1523,7 +1573,7 @@
         "url": "./#35.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1544,8 +1594,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Placed during Josiah’s reign in Judah; relationship to his reforms is debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Placed during Josiah’s reign in Judah; relationship to his reforms is debated. Zephaniah gives a genealogy and places its prophet under Josiah (1:1); attribution of individual layers remains a separate question.",
         "refs": []
       },
       {
@@ -1566,7 +1616,7 @@
         "url": "./#36.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1587,8 +1637,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Persian-period Jerusalem, 520 BCE; dated oracles anchor the setting unusually well.",
+        "heading": "Authorship, date and setting",
+        "text": "Persian-period Jerusalem, 520 BCE; dated oracles anchor the setting unusually well. Haggai identifies dated messages delivered through the prophet in Darius's second year (1:1; 2:10), around 520 BCE.",
         "refs": []
       },
       {
@@ -1609,7 +1659,7 @@
         "url": "./#37.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1630,8 +1680,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Begins in Persian-period Judah; authorship and date of chapters 9–14 are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Begins in Persian-period Judah; authorship and date of chapters 9–14 are debated. Zechariah dates early visions to Darius's reign (1:1, 7); chapters 9–14 have no comparable dated superscription and are often discussed separately.",
         "refs": []
       },
       {
@@ -1652,7 +1702,7 @@
         "url": "./#38.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1673,8 +1723,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Postexilic Judah; “Malachi” may be a name or a title meaning messenger.",
+        "heading": "Authorship, date and setting",
+        "text": "Postexilic Judah; “Malachi” may be a name or a title meaning messenger. Malachi's opening calls its bearer 'Malachi' (1:1), which may function as a proper name or 'my messenger'; the text names no king.",
         "refs": []
       },
       {
@@ -1695,7 +1745,7 @@
         "url": "./#39.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1716,8 +1766,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "First-century Jewish setting; traditional attribution to Matthew and final composition are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "First-century Jewish setting; traditional attribution to Matthew and final composition are debated. Matthew is anonymous within its narrative; the title reflects early church attribution to Matthew, while literary dependence and final dating are debated.",
         "refs": []
       },
       {
@@ -1738,7 +1788,7 @@
         "url": "./#40.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1759,8 +1809,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "First-century Roman world; the earliest recoverable ending at 16:8 deserves a note.",
+        "heading": "Authorship, date and setting",
+        "text": "First-century Roman world; the earliest recoverable ending at 16:8 deserves a note. Mark is anonymous in its narrative; early tradition connects it with Mark and Peter, while the text itself supplies no author's signature.",
         "refs": []
       },
       {
@@ -1781,7 +1831,7 @@
         "url": "./#41.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1802,8 +1852,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "First-century Jewish and Roman settings; author and composition date are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "First-century Jewish and Roman settings; author and composition date are debated. Luke's preface describes a writer investigating earlier accounts (1:1–4), but does not name Luke; the traditional identification rests on reception and the link to Acts.",
         "refs": []
       },
       {
@@ -1824,7 +1874,7 @@
         "url": "./#42.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1918,8 +1968,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "First-century eastern Mediterranean; “we” passages and historical precision are discussed.",
+        "heading": "Authorship, date and setting",
+        "text": "First-century eastern Mediterranean; “we” passages and historical precision are discussed. Acts likewise does not name its author, but its preface addresses Theophilus and refers to a former book (1:1), connecting it to Luke.",
         "refs": []
       },
       {
@@ -1940,7 +1990,7 @@
         "url": "./#44.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -1961,8 +2011,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Paul writes to believers in Rome, likely in the late 50s CE.",
+        "heading": "Authorship, date and setting",
+        "text": "Paul writes to believers in Rome, likely in the late 50s CE. Romans names Paul and includes Tertius's note as the one who wrote the letter (16:22); distinguish the sender from the amanuensis.",
         "refs": []
       },
       {
@@ -1983,7 +2033,7 @@
         "url": "./#45.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2004,8 +2054,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Mid-first-century Corinth, a Roman colonial city.",
+        "heading": "Authorship, date and setting",
+        "text": "Mid-first-century Corinth, a Roman colonial city. 1 Corinthians names Paul and Sosthenes (1:1); its response to reports and questions (1:11; 7:1) provides unusually concrete context.",
         "refs": []
       },
       {
@@ -2024,9 +2074,14 @@
         "label": "1 Corinthians (KJV), local text",
         "kind": "local",
         "url": "./#46.1.1"
+      },
+      {
+        "label": "USCCB, 1 Corinthians: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/1corinthians/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2047,8 +2102,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Mid-first-century Corinth; some scholars debate whether the present book combines letters.",
+        "heading": "Authorship, date and setting",
+        "text": "Mid-first-century Corinth; some scholars debate whether the present book combines letters. 2 Corinthians names Paul and Timothy (1:1); its abrupt changes of tone have led to competing proposals about composition.",
         "refs": []
       },
       {
@@ -2069,7 +2124,7 @@
         "url": "./#47.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2090,8 +2145,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Addressed to churches in Galatia; location and date depend on debated reconstructions.",
+        "heading": "Authorship, date and setting",
+        "text": "Addressed to churches in Galatia; location and date depend on debated reconstructions. Galatians names Paul (1:1); the identity of the Galatian churches affects proposed chronology but is not specified beyond the address.",
         "refs": []
       },
       {
@@ -2112,7 +2167,7 @@
         "url": "./#48.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2133,8 +2188,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Traditionally Pauline; authorship and original audience are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Traditionally Pauline; authorship and original audience are debated. Ephesians names Paul (1:1); differences in style and manuscript evidence about the destination keep authorship and circulation under discussion.",
         "refs": []
       },
       {
@@ -2155,7 +2210,7 @@
         "url": "./#49.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2176,8 +2231,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Philippi was a Roman colony; location of Paul’s imprisonment is disputed.",
+        "heading": "Authorship, date and setting",
+        "text": "Philippi was a Roman colony; location of Paul’s imprisonment is disputed. Philippians names Paul and Timothy (1:1); no prison city is stated, so Rome, Ephesus and Caesarea are argued as settings.",
         "refs": []
       },
       {
@@ -2198,7 +2253,7 @@
         "url": "./#50.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2219,8 +2274,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Addressed to Colossae; authorship and the rival teaching’s nature are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Addressed to Colossae; authorship and the rival teaching’s nature are debated. Colossians names Paul and Timothy (1:1); debated style and the nature of the teaching opposed in chapter 2 affect interpretation.",
         "refs": []
       },
       {
@@ -2241,7 +2296,7 @@
         "url": "./#51.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2262,8 +2317,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Mid-first-century Thessalonica under Roman rule.",
+        "heading": "Authorship, date and setting",
+        "text": "Mid-first-century Thessalonica under Roman rule. 1 Thessalonians names Paul, Silvanus and Timothy (1:1); its references to Timothy's visit (3:1–6) situate the correspondence.",
         "refs": []
       },
       {
@@ -2284,7 +2339,7 @@
         "url": "./#52.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2305,8 +2360,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Related to 1 Thessalonians; Pauline authorship and sequence are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Related to 1 Thessalonians; Pauline authorship and sequence are debated. 2 Thessalonians names the same three senders (1:1); similarities and differences with the first letter underlie authorship debate.",
         "refs": []
       },
       {
@@ -2327,7 +2382,7 @@
         "url": "./#53.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2348,8 +2403,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Set in Ephesus; Pauline authorship and date are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Set in Ephesus; Pauline authorship and date are debated. 1 Timothy names Paul addressing Timothy (1:1–3); its church organization and style are central to disputed authorship and dating.",
         "refs": []
       },
       {
@@ -2370,7 +2425,7 @@
         "url": "./#54.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2391,8 +2446,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Presented as Paul’s final imprisonment; authorship and date are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Presented as Paul’s final imprisonment; authorship and date are debated. 2 Timothy presents Paul addressing Timothy (1:1–2) and anticipating death (4:6–8); its historical setting is debated.",
         "refs": []
       },
       {
@@ -2413,7 +2468,7 @@
         "url": "./#55.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2434,8 +2489,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Set on Crete; Pauline authorship and chronology are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Set on Crete; Pauline authorship and chronology are debated. Titus names Paul and addresses Titus in Crete (1:1–5); the proposed ministry sequence and authorship remain debated.",
         "refs": []
       },
       {
@@ -2456,7 +2511,7 @@
         "url": "./#56.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2477,8 +2532,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "A Pauline prison letter; place of imprisonment is disputed.",
+        "heading": "Authorship, date and setting",
+        "text": "A Pauline prison letter; place of imprisonment is disputed. Philemon names Paul and Timothy (1–2) and concerns Onesimus; the text gives no certain location for Paul's captivity.",
         "refs": []
       },
       {
@@ -2499,7 +2554,7 @@
         "url": "./#57.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2520,8 +2575,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Audience faces pressure; writer is unnamed and the exact community is unknown.",
+        "heading": "Authorship, date and setting",
+        "text": "Audience faces pressure; writer is unnamed and the exact community is unknown. Hebrews does not identify its writer; 2:3 suggests a relation to earlier hearers, and 13:23 mentions Timothy without proving Pauline authorship.",
         "refs": []
       },
       {
@@ -2542,7 +2597,7 @@
         "url": "./#58.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2563,8 +2618,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Addressed to “twelve tribes” in dispersion; identification of James and date are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Addressed to “twelve tribes” in dispersion; identification of James and date are debated. James identifies its sender as James (1:1), without specifying which James; proposed dates depend on that identification and the letter's setting.",
         "refs": []
       },
       {
@@ -2585,7 +2640,7 @@
         "url": "./#59.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2606,8 +2661,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Communities in Asia Minor; authorship, setting and date are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Communities in Asia Minor; authorship, setting and date are debated. 1 Peter names Peter (1:1) and mentions Silvanus (5:12); how much the latter contributed to the writing is debated.",
         "refs": []
       },
       {
@@ -2628,7 +2683,7 @@
         "url": "./#60.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2649,8 +2704,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Claims Petrine authority; authorship and late composition are widely debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Claims Petrine authority; authorship and late composition are widely debated. 2 Peter names Simon Peter (1:1) and refers to an earlier letter (3:1); its date, literary relationship to Jude and authorship are disputed.",
         "refs": []
       },
       {
@@ -2671,7 +2726,7 @@
         "url": "./#61.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2692,8 +2747,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Connected to Johannine communities; author, opponents and date are debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Connected to Johannine communities; author, opponents and date are debated. 1 John has no opening author name; its language recalls John's Gospel, but that relationship does not by itself establish identical authorship.",
         "refs": []
       },
       {
@@ -2714,7 +2769,7 @@
         "url": "./#62.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2735,8 +2790,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Recipient may be a person or a church; identification remains debated.",
+        "heading": "Authorship, date and setting",
+        "text": "Recipient may be a person or a church; identification remains debated. 2 John identifies its sender as 'the elder' (1), not John by name; the recipient 'elect lady' may be an individual or congregation.",
         "refs": []
       },
       {
@@ -2757,7 +2812,7 @@
         "url": "./#63.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2778,8 +2833,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "An elder writes to Gaius; the local dispute is only partly visible.",
+        "heading": "Authorship, date and setting",
+        "text": "An elder writes to Gaius; the local dispute is only partly visible. 3 John likewise comes from 'the elder' (1); its named recipients and dispute offer a local glimpse without a secure date.",
         "refs": []
       },
       {
@@ -2800,7 +2855,7 @@
         "url": "./#64.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2821,8 +2876,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Author identifies himself as Jude; use of 1 Enoch and relation to 2 Peter matter.",
+        "heading": "Authorship, date and setting",
+        "text": "Author identifies himself as Jude; use of 1 Enoch and relation to 2 Peter matter. Jude identifies its sender as brother of James (1); its citation of Enoch (14–15) and relationship to 2 Peter complicate chronology.",
         "refs": []
       },
       {
@@ -2843,7 +2898,7 @@
         "url": "./#65.1.1"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   },
   {
@@ -2864,8 +2919,8 @@
         ]
       },
       {
-        "heading": "Historical and literary setting",
-        "text": "Written for seven churches in Roman Asia; date and symbol interpretations vary.",
+        "heading": "Authorship, date and setting",
+        "text": "Written for seven churches in Roman Asia; date and symbol interpretations vary. Revelation identifies John as its visionary (1:1, 4, 9), but does not identify him explicitly as the Gospel's author; reign and date are debated.",
         "refs": []
       },
       {
@@ -2884,9 +2939,14 @@
         "label": "Revelation (KJV), local text",
         "kind": "local",
         "url": "./#66.1.1"
+      },
+      {
+        "label": "USCCB, Revelation: Introduction",
+        "kind": "online only",
+        "url": "https://bible.usccb.org/bible/revelation/0"
       }
     ],
-    "status": "Editorial draft — source review pending",
+    "status": "Expanded editorial draft — independent review pending",
     "checked": "2026-11-25"
   }
 ]
