@@ -5,9 +5,18 @@ if(!player)return;
 const key='scripture-atlas-audio-chapter-tags-v1';
 let marks={};try{marks=JSON.parse(localStorage.getItem(key)||'{}')}catch{}
 const host=document.createElement('section');host.className='audio-tags';host.setAttribute('aria-label','Chapter timing workspace');
-host.innerHTML='<details><summary>Mark chapter starts while listening</summary><p>Choose a chapter and tap Mark start now when you hear it begin. Marks save on this device. Export a JSON backup and upload it to this chat for review. These draft marks do not change public playback.</p><div class="audio-controls"><label for="tag-chapter">Chapter <select id="tag-chapter"></select></label><button id="tag-now" type="button">Mark start now</button><button id="tag-remove" type="button">Remove mark</button></div><p id="tag-clock"></p><p id="tag-progress" role="status" aria-live="polite"></p><ol id="tag-list"></ol><button id="tag-export" type="button">Export all chapter marks</button><label class="import" for="tag-import">Restore exported marks <input id="tag-import" type="file" accept="application/json,.json"></label><p class="audio-note">Export regularly. Clearing site data can erase marks that have not been exported.</p></details>';
+host.innerHTML='<details><summary>Saved chapter marks · export & restore</summary><p>Tap a saved mark to return to that recording position. Export your JSON backup and upload it here for review. Draft marks do not change public playback.</p><div class="audio-controls"><label for="tag-chapter">Chapter <select id="tag-chapter"></select></label><button id="tag-now" type="button">Mark start now</button><button id="tag-remove" type="button">Remove mark</button></div><p id="tag-clock"></p><p id="tag-progress" role="status" aria-live="polite"></p><ol id="tag-list"></ol><button id="tag-export" type="button">Export all chapter marks</button><label class="import" for="tag-import">Restore exported marks <input id="tag-import" type="file" accept="application/json,.json"></label><p class="audio-note">Export regularly. Clearing site data can erase marks that have not been exported.</p></details>';
 document.querySelector('.audio-panel').append(host);
-const $=id=>host.querySelector('#'+id),select=$('tag-chapter'),progress=$('tag-progress');
+const $=id=>document.getElementById(id),select=$('tag-chapter'),progress=$('tag-progress');
+const main=document.querySelector('.audio-panel > .audio-controls');
+const chapterLabel=host.querySelector('label[for="tag-chapter"]');
+main.querySelector('#audio-play').after(chapterLabel,$('tag-now'));
+const secondary=document.createElement('div');secondary.className='audio-controls audio-secondary';
+$('audio-clock').after(secondary);
+for(const id of ['audio-prev','audio-next','audio-prev-section','audio-next-section'])secondary.append($(id));
+secondary.append(main.querySelector('label[for="audio-rate"]'));
+const live=document.createElement('div');live.className='audio-tag-live';main.after(live);live.append($('tag-clock'),progress);
+
 const sid=s=>String(s.section).padStart(3,'0');
 const times=s=>marks[sid(s)]?.chapters||{};
 const fmt=n=>Math.floor(n/60)+':'+String((n%60).toFixed(2)).padStart(5,'0');
