@@ -5,67 +5,89 @@
    "Jerusalem",
    "a15257a",
    35.234,
-   31.777
+   31.777,
+   "",
+   1
   ],
   [
    "Rome",
    "afc8e7a",
    12.485,
-   41.892
+   41.892,
+   "left",
+   1
   ],
   [
    "Babylon",
    "a217d18",
    44.422,
-   32.543
+   32.543,
+   "up",
+   1
   ],
   [
    "Shushan (Susa)",
    "a033b84",
    48.258,
-   32.189
+   32.189,
+   "",
+   1
   ],
   [
    "Alexandria",
    "aee7248",
    29.897,
-   31.183
+   31.183,
+   "left",
+   1
   ],
   [
    "Athens",
    "a1fe6e7",
    23.727,
-   37.972
+   37.972,
+   "",
+   1
   ],
   [
    "Antioch",
    "ae41ab4",
    36.172,
-   36.227
+   36.227,
+   "",
+   0
   ],
   [
    "Damascus",
    "a69c1d4",
    36.306,
-   33.511
+   33.511,
+   "",
+   0
   ],
   [
    "Nineveh",
    "a70fd5d",
    43.153,
-   36.359
+   36.359,
+   "",
+   0
   ],
   [
    "Ephesus",
    "a5feb15",
    27.341,
-   37.939
+   37.939,
+   "",
+   0
   ],
   [
    "Tarsus",
    "a666ea0",
    34.892,
-   36.913
+   36.913,
+   "",
+   0
   ]
  ],
  "eras": [
@@ -317,5 +339,14 @@
    ]
   }
  ],
- "missing": "Outlines marked “drawn by hand” are rough sketches based on standard Bible atlases, not survey data. The Persian to Roman borders come from the Ancient World Mapping Center."
+ "missing": "Outlines marked “drawn by hand” are rough sketches based on standard Bible atlases, not survey data. The Persian to Roman borders come from the Ancient World Mapping Center.",
+ "mainzoom": 5,
+ "maxzoom": 7.5,
+ "view": {
+  "center": [
+   35,
+   33
+  ],
+  "zoom": 3.6
+ }
 }

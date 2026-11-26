@@ -170,3 +170,4 @@ body.atlas-app>header{flex:none}
 .era-chip.on{background:var(--era);border-color:var(--era)}.era-chip.on strong,.era-chip.on small{color:#fff}
 .era-city{font:700 12px 'Source Sans 3',system-ui,sans-serif;color:#1b2f38;text-decoration:none;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap}
 .era-part{font:700 11px 'Source Sans 3',system-ui,sans-serif;text-shadow:0 0 3px #fff,0 0 3px #fff,0 0 3px #fff;white-space:nowrap;pointer-events:none}
+.era-valley{font:italic 600 11px 'Source Sans 3',system-ui,sans-serif;color:#2f5f73;text-shadow:0 0 3px #fff,0 0 3px #fff;white-space:nowrap;pointer-events:none}

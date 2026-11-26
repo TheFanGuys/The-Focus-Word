@@ -1,0 +1,221 @@
+{
+ "credit": "Wall outlines drawn by hand for Scripture Atlas from published archaeological plans; approximate. Gate and landmark positions from Wikipedia coordinates. Satellite: EOxCloudless (CC BY 4.0).",
+ "missing": "Ancient wall lines are partly known from excavation and partly reconstructed; scholars disagree, especially on Nehemiah’s wall and the line of the second wall in Jesus’ day.",
+ "view": {
+  "center": [
+   35.233,
+   31.7765
+  ],
+  "zoom": 14.6
+ },
+ "maxzoom": 16.5,
+ "mainzoom": 15.5,
+ "cities": [
+  [
+   "Temple Mount",
+   "a15257a",
+   35.2354,
+   31.778,
+   "",
+   1
+  ],
+  [
+   "Gihon Spring",
+   "",
+   35.2365,
+   31.7732,
+   "",
+   1
+  ],
+  [
+   "Pool of Siloam",
+   "",
+   35.2352,
+   31.7703,
+   "left",
+   1
+  ],
+  [
+   "Holy Sepulchre (traditional Golgotha)",
+   "",
+   35.22972,
+   31.77833,
+   "left",
+   1
+  ],
+  [
+   "Gethsemane",
+   "",
+   35.240197,
+   31.779402,
+   "",
+   1
+  ],
+  [
+   "Pool of Bethesda",
+   "",
+   35.23583,
+   31.78139,
+   "up",
+   1
+  ],
+  [
+   "Tower of David",
+   "",
+   35.22778,
+   31.77611,
+   "left",
+   0
+  ],
+  [
+   "Mount of Olives",
+   "",
+   35.2446,
+   31.7784,
+   "",
+   0
+  ]
+ ],
+ "eras": [
+  {
+   "era": "david",
+   "title": "The City of David",
+   "when": "c. 1000 BC",
+   "color": "#b8860b",
+   "text": "David took the Jebusite stronghold of Zion on a narrow ridge above the Gihon spring and made it his capital. The whole city covered only about ten acres, south of where the temple would stand.",
+   "note": "Drawn by hand and approximate. The ridge and spring are certain; the exact wall line is not.",
+   "refs": [
+    [
+     "2 Samuel 5:7",
+     "10.5.7"
+    ],
+    [
+     "2 Samuel 5:9",
+     "10.5.9"
+    ]
+   ]
+  },
+  {
+   "era": "solomon",
+   "title": "Solomon’s Jerusalem",
+   "when": "c. 950 BC",
+   "color": "#8a4f9e",
+   "text": "Solomon extended the city north over the Ophel to mount Moriah, where he built the temple and his palace, and he built the wall of Jerusalem.",
+   "note": "Drawn by hand and approximate. ",
+   "refs": [
+    [
+     "2 Chronicles 3:1",
+     "14.3.1"
+    ],
+    [
+     "1 Kings 6:1",
+     "11.6.1"
+    ],
+    [
+     "1 Kings 9:15",
+     "11.9.15"
+    ]
+   ]
+  },
+  {
+   "era": "hezekiah",
+   "title": "Hezekiah’s Jerusalem",
+   "when": "c. 700 BC",
+   "color": "#2e7d5b",
+   "text": "Facing Assyria, Hezekiah built “another wall without” around the growing western hill, and cut a tunnel to bring the Gihon spring’s water inside the city to the pool of Siloam.",
+   "note": "Drawn by hand and approximate. Part of this wall, the “Broad Wall,” has been excavated in the Jewish Quarter.",
+   "refs": [
+    [
+     "2 Chronicles 32:5",
+     "14.32.5"
+    ],
+    [
+     "2 Chronicles 32:30",
+     "14.32.30"
+    ],
+    [
+     "2 Kings 20:20",
+     "12.20.20"
+    ]
+   ]
+  },
+  {
+   "era": "nehemiah",
+   "title": "Nehemiah’s wall",
+   "when": "c. 445 BC",
+   "color": "#c0392b",
+   "text": "After the exile Nehemiah rebuilt the broken walls and burned gates in fifty-two days. Many scholars think the smaller returned community walled only the eastern ridge and temple, as shown here.",
+   "note": "Drawn by hand and approximate. Some scholars include the western hill.",
+   "refs": [
+    [
+     "Nehemiah 2:17",
+     "16.2.17"
+    ],
+    [
+     "Nehemiah 3:15",
+     "16.3.15"
+    ],
+    [
+     "Nehemiah 6:15",
+     "16.6.15"
+    ]
+   ]
+  },
+  {
+   "era": "jesus",
+   "title": "Jerusalem in the time of Jesus",
+   "when": "c. AD 30",
+   "color": "#1f6f8b",
+   "text": "Herod the Great doubled the temple courts and fortified the city. Jesus healed at the pools of Bethesda and Siloam, prayed in Gethsemane across the Kidron, and was crucified outside the gate, close to the city. Jesus foretold its fall, which came in AD 70.",
+   "note": "Drawn by hand and approximate. Golgotha is shown at its traditional site, the Church of the Holy Sepulchre.",
+   "refs": [
+    [
+     "John 5:2",
+     "43.5.2"
+    ],
+    [
+     "John 9:7",
+     "43.9.7"
+    ],
+    [
+     "Matthew 26:36",
+     "40.26.36"
+    ],
+    [
+     "John 19:20",
+     "43.19.20"
+    ],
+    [
+     "Hebrews 13:12",
+     "58.13.12"
+    ],
+    [
+     "Luke 19:43–44",
+     "42.19.43"
+    ]
+   ]
+  },
+  {
+   "era": "today",
+   "title": "The Old City today",
+   "when": "walls built AD 1537–1541",
+   "color": "#5d6d7e",
+   "text": "The walls standing today were built by the Ottoman sultan Suleiman. The Temple Mount platform is still Herod’s, and the City of David lies outside the walls to the south.",
+   "note": "Wall line traced from known gate positions; approximate.",
+   "refs": [
+    [
+     "Psalm 125:2",
+     "19.125.2"
+    ],
+    [
+     "Psalm 122:6",
+     "19.122.6"
+    ],
+    [
+     "Luke 19:41",
+     "42.19.41"
+    ]
+   ]
+  }
+ ]
+}
