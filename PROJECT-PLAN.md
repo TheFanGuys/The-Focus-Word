@@ -181,3 +181,7 @@ Merged workstream 4 PR #9 (atlas merge SHA `852670b4625f22ce81b5af727bdc40ba0c98
 ## City imagery handoff — November 25, 2026
 
 The atlas now offers direct online Google Earth and Google Maps satellite links for every one of the 270 proposed points. These provide modern city close-ups without claiming Google's imagery is an ancient reconstruction or bundling it offline. The in-app 10 m Sentinel mosaic stays as-is. Check the links on iPhone Safari and assess any future high-resolution in-app provider's access terms, attribution, key/billing needs and offline restrictions before adoption.
+
+## CAWM Ancient World layer — November 25, 2026
+
+An online-only reconstructed ancient map style was added using the official CAWM XYZ tile endpoint and CC BY 4.0 attribution. It supplements the modern satellite and street modes; it does not sharpen satellite photography. Source availability is an open release risk: a Jerusalem tile request returned HTTP 503 in the development environment and a cloud browser reported a protocol error. Test at least one tile and map switch on iPhone Safari; keep the offline schematic and place cards. Do not claim CAWM tiles are available offline or identify a site solely from a historical label.
