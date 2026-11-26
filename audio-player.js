@@ -4,13 +4,16 @@
   const sourceId='librivox-armenta-kjv-original-128k';
   const root='https://archive.org/download/bible_kjv_complete_2001_librivox/';
   const key='scripture-atlas-audio-v1';
+  const offlineCache='scripture-atlas-audio-sections-v1';
+  const audioUrl=s=>root+encodeURIComponent(s.file);
+  let prepared=null,preparedUrl=null,prepareTicket=0,downloading=false;
   let sections=[], current=null, lastSave=0;
   let saved={};
   try { saved=JSON.parse(localStorage.getItem(key)||'{}'); } catch {}
   const panel=document.createElement('section');
   panel.className='resource audio-panel';
   panel.setAttribute('aria-label','KJV audio');
-  panel.innerHTML='<div class="eyebrow">HUMAN NARRATION · ONLINE AUDIO</div><h2>Listen while you read</h2><p id="audio-status" role="status" aria-live="polite">Loading audio catalog…</p><div class="audio-controls"><button id="audio-prev" type="button">← Text chapter</button><button id="audio-play" type="button" disabled>Play recording</button><button id="audio-next" type="button">Text chapter →</button><button id="audio-skip" type="button" disabled>Skip ahead 30s</button><label for="audio-rate">Speed <select id="audio-rate"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div><label for="audio-seek">Recording position <input id="audio-seek" type="range" min="0" max="1000" value="0" disabled></label><div id="audio-clock">0:00 / —</div><p class="audio-note">Each recording spans several chapters. Play begins at the section start, or at your saved position. Chapter buttons move the text only: chapter audio times are not verified. Use Skip ahead 30s to pass spoken introductions or seek manually to follow along. Audio streams online and is not in the offline Bible download.</p><p class="audio-note">Michael Armenta reads for <a href="https://librivox.org/bible-complete-king-james-version/" target="_blank" rel="noopener noreferrer">LibriVox</a>; files stream from Internet Archive. US public domain.</p>';
+  panel.innerHTML='<div class="eyebrow">HUMAN NARRATION · ONLINE AUDIO</div><h2>Listen while you read</h2><p id="audio-status" role="status" aria-live="polite">Loading audio catalog…</p><div class="audio-controls"><button id="audio-prev" type="button">← Text chapter</button><button id="audio-play" type="button" disabled>Play recording</button><button id="audio-next" type="button">Text chapter →</button><button id="audio-skip" type="button" disabled>Skip ahead 30s</button><label for="audio-rate">Speed <select id="audio-rate"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div><label for="audio-seek">Recording position <input id="audio-seek" type="range" min="0" max="1000" value="0" disabled></label><div id="audio-clock">0:00 / —</div><div class="audio-controls"><button id="audio-download" type="button" disabled>Save this section offline</button><button id="audio-delete" type="button" disabled>Remove saved section</button></div><p id="audio-offline-status" role="status" aria-live="polite">Checking offline audio…</p><p class="audio-note">Each recording spans several chapters. Play begins at the section start, or at your saved position. Chapter buttons move the text only: chapter audio times are not verified. Use Skip ahead 30s to pass spoken introductions or seek manually to follow along. Audio streams online unless you save this section separately. Saved sections may use 20–70 MB each; your browser can remove stored files if storage runs low.</p><p class="audio-note">Michael Armenta reads for <a href="https://librivox.org/bible-complete-king-james-version/" target="_blank" rel="noopener noreferrer">LibriVox</a>; files stream from Internet Archive. US public domain.</p>';
   document.querySelector('#passage').before(panel);
   const $=id=>panel.querySelector('#'+id), audio=new Audio();
   audio.preload='none';
@@ -20,11 +23,33 @@
   const ref=()=>{const m=location.hash.match(/^#(\d+)\.(\d+)\.\d+$/);return m?{book:Number(m[1]),chapter:Number(m[2])}:null};
   const candidates=r=>sections.filter(s=>r&&s.book===r.book&&r.chapter>=s.chapterStart&&r.chapter<=s.chapterEnd);
   const chosen=r=>{const matches=candidates(r);return matches.find(s=>s.section===current?.section)||matches[0]||null};
+  const offlineStatus=$('audio-offline-status');
   const fmt=t=>Number.isFinite(t)?Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0'):'—';
   const persist=()=>{if(!current)return;try{localStorage.setItem(key,JSON.stringify({sourceId,section:current.section,file:current.file,time:audio.currentTime||0,rate:audio.playbackRate}));}catch{}};
+  async function refreshOffline(s){
+    const ticket=++prepareTicket;
+    if(!s){$('audio-download').disabled=true;$('audio-delete').disabled=true;offlineStatus.textContent='Choose a chapter to manage its recording.';return;}
+    if(!('caches' in window)){offlineStatus.textContent='Offline audio storage is unavailable in this browser.';return;}
+    try{
+      const cache=await caches.open(offlineCache),response=await cache.match(audioUrl(s));
+      if(ticket!==prepareTicket)return;
+      const stored=!!response;
+      $('audio-download').disabled=stored||downloading;
+      $('audio-delete').disabled=!stored||downloading;
+      offlineStatus.textContent=stored?'Saved on this device · '+(s.bytes/1048576).toFixed(1)+' MB':'Online only · download about '+(s.bytes/1048576).toFixed(1)+' MB';
+      if(stored&&prepared?.section!==s.section){
+        const blob=await response.blob();
+        if(ticket!==prepareTicket)return;
+        if(preparedUrl)URL.revokeObjectURL(preparedUrl);
+        preparedUrl=URL.createObjectURL(blob);prepared=s;
+      }
+    }catch(e){offlineStatus.textContent='Offline storage unavailable: '+e.message;}
+  }
+  let displayedSection=null;
   function update(){
     const r=ref(),s=chosen(r);
     if(current&&!audio.paused&&!candidates(r).some(item=>item.section===current.section)){audio.pause();persist();}
+    if(s?.section!==displayedSection){displayedSection=s?.section??null;refreshOffline(s);}
     play.disabled=!s&&audio.paused;
     play.textContent=audio.paused?'Play recording':'Pause';
     if(s){const name=document.querySelector('#jump-book').options[s.book-1]?.textContent||'Book';status.textContent=name+' '+s.chapterStart+'–'+s.chapterEnd+' · section '+String(s.section).padStart(3,'0')+(candidates(r).length>1?' · catalog overlap':'')+(r.chapter!==s.chapterStart?' · starts at chapter '+s.chapterStart:'');}
@@ -36,7 +61,7 @@
   }
   function load(s){
     if(current?.section===s.section)return;
-    audio.pause();current=s;audio.src=root+encodeURIComponent(s.file);audio.load();
+    audio.pause();current=s;audio.src=prepared?.section===s.section?preparedUrl:audioUrl(s);audio.load();
     if(saved.sourceId===sourceId&&saved.section===s.section&&saved.file===s.file&&Number.isFinite(saved.time)&&saved.time>0){
       audio.addEventListener('loadedmetadata',function restore(){if(saved.time<audio.duration-1)audio.currentTime=saved.time;update();},{once:true});
     }
@@ -48,6 +73,32 @@
     load(s);
     try{await audio.play();}catch{status.textContent='Playback failed. Check your connection and tap Play again.';}
     update();
+  };
+  $('audio-download').onclick=async()=>{
+    const s=chosen(ref());if(!s||downloading)return;
+    downloading=true;$('audio-download').disabled=true;$('audio-delete').disabled=true;
+    offlineStatus.textContent='Downloading '+(s.bytes/1048576).toFixed(1)+' MB… keep this page open.';
+    try{
+      if(!('caches' in window)||!crypto?.subtle)throw Error('Secure offline storage is unavailable');
+      const estimate=await navigator.storage?.estimate?.();
+      if(Number.isFinite(estimate?.quota)&&Number.isFinite(estimate?.usage)&&estimate.quota-estimate.usage<s.bytes*1.1)throw Error('Not enough available browser storage');
+      const response=await fetch(audioUrl(s),{mode:'cors',cache:'no-store'});
+      if(!response.ok)throw Error('Download failed (HTTP '+response.status+')');
+      const buffer=await response.arrayBuffer();
+      if(buffer.byteLength!==s.bytes)throw Error('Incomplete download: expected '+s.bytes+' bytes');
+      const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-1',buffer)),x=>x.toString(16).padStart(2,'0')).join('');
+      if(hash!==s.sha1)throw Error('Recording checksum did not match source inventory');
+      const cache=await caches.open(offlineCache);
+      await cache.put(audioUrl(s),new Response(buffer,{headers:{'Content-Type':'audio/mpeg'}}));
+      offlineStatus.textContent='Recording verified and saved for offline playback.';
+      displayedSection=null;update();
+    }catch(e){offlineStatus.textContent='Could not save recording: '+e.message;}
+    finally{downloading=false;refreshOffline(chosen(ref()));}
+  };
+  $('audio-delete').onclick=async()=>{
+    const s=chosen(ref());if(!s||downloading)return;
+    try{const cache=await caches.open(offlineCache);await cache.delete(audioUrl(s));if(prepared?.section===s.section){if(current?.section===s.section){audio.pause();audio.removeAttribute('src');audio.load();current=null;}URL.revokeObjectURL(preparedUrl);preparedUrl=null;prepared=null;}displayedSection=null;update();offlineStatus.textContent='Saved recording removed from this device.';}
+    catch(e){offlineStatus.textContent='Could not remove recording: '+e.message;}
   };
   $('audio-skip').onclick=()=>{if(current&&Number.isFinite(audio.duration)){audio.currentTime=Math.min(audio.duration-1,audio.currentTime+30);persist();update();}};
   $('audio-rate').onchange=e=>{audio.playbackRate=Number(e.target.value);persist();};
