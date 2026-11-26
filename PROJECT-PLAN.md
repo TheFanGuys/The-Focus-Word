@@ -210,3 +210,8 @@ The audio player now has a single manual timing console with four actions: Start
 ## Compact recorder controls — November 25, 2026
 
 The audio timing workspace now presents two compact, dimensional, illuminated start controls beside playback: Chapter start and Verse start. Capturing a later start in the same source section automatically closes the latest earlier open mark of that kind at the exact same millisecond. Existing explicit end times remain in the saved and exported draft data; the import schema is unchanged. A start for verse 1 of a new chapter can close the prior open verse in that recording. The next selected chapter/verse advances after capture. These marks remain owner drafts and do not activate public chapter seeking, verse highlighting or tap-to-seek. Verify the visual and touch behavior on an actual iPhone Safari; reconcile shared index.html and sw.js with integration and phase 3 PR #17.
+
+
+## Audio transport and timing progress — November 25, 2026
+
+The playback transport now uses a square raised Play/Pause control with a centered CSS icon; its accessible name and symbol change with playback. Adjacent controls are labeled Previous chapter and Next chapter and move Bible text only. The timing console shows per-chapter verse start counts, closed counts, chapter start status, and a selectable verse grid: unmarked, open start, or closed. These are locally saved owner draft marks, not reviewed synchronization. The final verse/chapter end may remain open until a next start or independent review. Verify iPhone Safari layout, touch targets, playback and persistence on an actual device.
