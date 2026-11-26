@@ -778,13 +778,16 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .pulse{width:26px;height:26px;border-radius:50%;background:var(--red);border:3px solid #fff;box-shadow:0 0 0 0 color-mix(in srgb,var(--red) 60%,transparent);animation:pl 1.8s infinite}
 @keyframes pl{to{box-shadow:0 0 0 16px transparent}}
 @media (prefers-reduced-motion:reduce){.pulse{animation:none}#panel{transition:none}}
+.atlas-return{display:inline-flex;align-items:center;min-height:44px;padding:5px 10px;border-radius:9px;background:#182c35;color:#fff;font:600 13px/1.1 system-ui,sans-serif;text-decoration:none;white-space:nowrap}
+@media(max-width:600px){.atlas-return{position:fixed;top:calc(env(safe-area-inset-top, 0px) + 68px);right:10px;min-height:38px;font-size:12px}.top .brand{margin-left:0}}
 </style>
 </head>
 <body>
-<a href="atlas.html" style="position:fixed;z-index:10000;top:8px;left:52px;background:#182c35;color:#fff;padding:9px 12px;border-radius:9px;font:600 14px sans-serif;text-decoration:none" aria-label="Back to Scripture Atlas place atlas">← Place Atlas</a>
+
 <div id="map" aria-label="Map of Bible places"></div>
 
 <div class="top">
+  <a class="atlas-return" href="atlas.html" aria-label="Back to Scripture Atlas place atlas">← Place Atlas</a>
   <div class="brand"><h1>Bible Journeys</h1><button class="jbtn" id="bJourney" aria-haspopup="true" aria-label="Choose a journey"><span id="jName">Jesus</span> <svg viewBox="0 0 24 24" width="14" height="14" fill="currentColor" aria-hidden="true"><path d="M6 9l6 6 6-6z"/></svg></button></div>
   <div class="sp"></div>
   <button class="city-btn" id="bCity" aria-label="Show first-century Jerusalem">Jerusalem</button>
