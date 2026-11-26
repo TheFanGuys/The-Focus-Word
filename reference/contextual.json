@@ -76,12 +76,34 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Abidan is described as the son of Gideoni in this passage (4.1.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00021": {
+    "summary": "In 13.8.33, the KJV says Ner begat Kish. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.8.33",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00025": {
     "summary": "Abigail is called the wife of Nabal in this passage (9.30.5). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
       {
         "ref": "9.30.5",
         "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-00026": {
+    "summary": "In 13.2.17, the KJV says Abigail bare Amasa. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.17",
+        "label": "KJV relationship in this passage"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
@@ -175,6 +197,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending"
   },
+  "step-00057": {
+    "summary": "In 40.1.13, the KJV says Abiud begat Eliakim. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "40.1.13",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00058": {
     "evidence": [
       {
@@ -219,6 +252,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Abdon is described as the son of Micah in this passage (14.34.20). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00065": {
+    "summary": "In 40.1.14, the KJV says Achim begat Eliud. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "40.1.14",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00066": {
     "summary": "Achish is called king of Gath in this passage (9.21.10). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
@@ -240,6 +284,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Adah is described as the daughter of Elon in this passage (1.36.2). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00070": {
+    "summary": "In 1.4.20, the KJV says Adah bare Jabal. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.4.20",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00072": {
     "evidence": [
@@ -372,6 +427,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Aharhel is described as the son of Harum in this passage (13.4.8). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00118": {
+    "summary": "In 13.8.36, the KJV says Ahaz begat Jehoadah. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.8.36",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00119": {
     "evidence": [
@@ -538,6 +604,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ahira is described as the son of Enan in this passage (4.1.15). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00163": {
+    "summary": "In 13.6.12, the KJV says Ahitub begat Zadok. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.6.12",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-00165": {
+    "summary": "In 13.6.8, the KJV says Ahitub begat Zadok. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.6.8",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00185": {
     "summary": "Allon is called the son of Jedaiah in this passage (13.4.37). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
@@ -555,6 +643,17 @@
       {
         "ref": "15.7.3",
         "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-00194": {
+    "summary": "In 13.6.7, the KJV says Amariah begat Ahitub. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.6.7",
+        "label": "KJV relationship in this passage"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
@@ -665,6 +764,17 @@
       {
         "ref": "13.9.4",
         "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-00223": {
+    "summary": "In 8.4.20, the KJV says Amminadab begat Nahshon. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "8.4.20",
+        "label": "KJV relationship in this passage"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
@@ -857,12 +967,34 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Athaliah is described as the daughter of Omri in this passage (14.22.2). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00356": {
+    "summary": "In 13.2.36, the KJV says Attai begat Nathan. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.36",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00360": {
     "summary": "Azaliah is called the son of Meshullam in this passage (12.22.3). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
       {
         "ref": "12.22.3",
         "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-00366": {
+    "summary": "In 13.2.39, the KJV says Azariah begat Helez. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.39",
+        "label": "KJV relationship in this passage"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
@@ -977,6 +1109,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Azmaveth is described as the son of Adiel in this passage (13.27.25). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00399": {
+    "summary": "In 40.1.14, the KJV says Azor begat Sadoc. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "40.1.14",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00405": {
     "summary": "Azrikam is called the son of Hashabiah in this passage (13.9.14). This identifies what the KJV says here; the wider life and any same-name people still need research.",
@@ -1297,6 +1440,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Bithiah is described as the daughter of Pharaoh in this passage (13.4.18). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00570": {
+    "summary": "In 8.4.21, the KJV says Boaz begat Obed. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "8.4.21",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00572": {
     "evidence": [
       {
@@ -1307,6 +1461,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Bohan is described as the son of Reuben in this passage (6.15.6). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00573": {
+    "summary": "In 13.6.5, the KJV says Bukki begat Uzzi. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.6.5",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00574": {
     "evidence": [
@@ -1329,6 +1494,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Caleb is described as the son of Jephunneh in this passage (4.13.6). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00591": {
+    "summary": "In 1.10.15, the KJV says Canaan begat Sidon. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.10.15",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00596": {
     "summary": "Carmi is called the son of Zabdi in this passage (6.7.1). This identifies what the KJV says here; the wider life and any same-name people still need research.",
@@ -1380,6 +1556,17 @@
       {
         "ref": "4.25.15",
         "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-00629": {
+    "summary": "In 1.10.8, the KJV says Cush begat Nimrod. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.10.8",
+        "label": "KJV relationship in this passage"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
@@ -1572,6 +1759,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Elasah is described as the son of Shaphan in this passage (24.29.3). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00720": {
+    "summary": "In 13.2.40, the KJV says Eleasah begat Sisamai. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.40",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00724": {
     "evidence": [
       {
@@ -1604,6 +1802,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Eleazar is described as the son of Phinehas in this passage (15.8.33). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00728": {
+    "summary": "In 40.1.15, the KJV says Eleazar begat Matthan. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "40.1.15",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00730": {
     "evidence": [
@@ -1682,6 +1891,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Eliakim is described as the son of Hilkiah in this passage (12.18.18). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-00744": {
+    "summary": "In 40.1.13, the KJV says Eliakim begat Azor. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "40.1.13",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00747": {
     "evidence": [
       {
@@ -1714,6 +1934,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Eliasaph is described as the son of Lael in this passage (4.3.24). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00756": {
+    "summary": "In 16.12.10, the KJV says Eliashib begat Joiada. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "16.12.10",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00757": {
     "evidence": [
@@ -1880,6 +2111,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending"
   },
+  "step-00821": {
+    "summary": "In 40.1.15, the KJV says Eliud begat Eleazar. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "40.1.15",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00823": {
     "evidence": [
       {
@@ -1956,6 +2198,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Elnathan is described as the son of Achbor in this passage (24.26.22). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-00864": {
+    "summary": "In 13.2.37, the KJV says Ephlal begat Obed. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.37",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-00868": {
     "evidence": [
@@ -2221,6 +2474,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending"
   },
+  "step-00967": {
+    "summary": "In 7.11.1, the KJV says Gilead begat Jephthah. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "7.11.1",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00968": {
     "summary": "Gilead is called the son of Machir in this passage (4.27.1). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
@@ -2276,6 +2540,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending"
   },
+  "step-00998": {
+    "summary": "In 1.16.16, the KJV says Hagar bare Ishmael. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.16.16",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-00999": {
     "evidence": [
       {
@@ -2286,6 +2561,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Haggai is called a prophet in this passage (37.1.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01011": {
+    "summary": "In 1.9.18, the KJV says Ham is the father of Canaan. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.9.18",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01012": {
     "evidence": [
@@ -2397,6 +2683,28 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Hanun is described as the son of Nahash in this passage (10.10.2). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01061": {
+    "summary": "In 13.2.46, the KJV says Haran begat Gazez. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.46",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-01063": {
+    "summary": "In 1.11.27, the KJV says Haran begat Lot. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.11.27",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01085": {
     "evidence": [
       {
@@ -2496,6 +2804,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending"
   },
+  "step-01126": {
+    "summary": "In 13.7.32, the KJV says Heber begat Japhlet. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.7.32",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01134": {
     "evidence": [
       {
@@ -2506,6 +2825,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Heled is described as the son of Baanah in this passage (13.11.30). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01136": {
+    "summary": "In 13.2.39, the KJV says Helez begat Eleasah. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.39",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01143": {
     "evidence": [
@@ -2539,6 +2869,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Hezekiah is described as the son of Ahaz in this passage (12.18.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01172": {
+    "summary": "In 8.4.19, the KJV says Hezron begat Ram. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "8.4.19",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01179": {
     "evidence": [
@@ -2650,6 +2991,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Hoshea is described as the son of Elah in this passage (12.17.1). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01227": {
+    "summary": "In 13.2.20, the KJV says Hur begat Uri. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.20",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01230": {
     "summary": "Huri is called the son of Jaroah in this passage (13.5.14). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
@@ -2760,6 +3112,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ira is described as the son of Ikkesh in this passage (10.23.26). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01274": {
+    "summary": "In 1.4.18, the KJV says Irad begat Mehujael. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.4.18",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01277": {
     "summary": "Irijah is called the son of Shelemiah in this passage (24.37.13). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
@@ -2825,6 +3188,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Ishmaiah is described as the son of Obadiah in this passage (13.27.19). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01306": {
+    "summary": "In 40.1.2, the KJV says Jacob begat Judas. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "40.1.2",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01314": {
     "evidence": [
@@ -2936,6 +3310,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending"
   },
+  "step-01350": {
+    "summary": "In 40.1.16, the KJV says Jacob begat Joseph. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "40.1.16",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01351": {
     "summary": "Jada is called the brother of Shammai in this passage (13.2.32). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
@@ -2953,6 +3338,17 @@
       {
         "ref": "7.4.17",
         "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-01359": {
+    "summary": "In 13.4.2, the KJV says Jahath begat Ahumai. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.2",
+        "label": "KJV relationship in this passage"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
@@ -3178,6 +3574,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jehizkiah is described as the son of Shallum in this passage (14.28.12). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01447": {
+    "summary": "In 13.9.42, the KJV says Jarah begat Alemeth. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.9.42",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01449": {
     "summary": "Jehoahaz is called the son of Jehu in this passage (12.14.8). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
@@ -3310,6 +3717,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jehozabad is described as the son of Shomer in this passage (12.12.21). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01481": {
+    "summary": "In 13.2.38, the KJV says Jehu begat Azariah. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.38",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01482": {
     "evidence": [
       {
@@ -3386,6 +3804,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jeiel is called a scribe in this passage (14.26.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01498": {
+    "summary": "In 13.2.41, the KJV says Jekamiah begat Elishama. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.41",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01500": {
     "summary": "Jekuthiel is called the father of Zanoah in this passage (13.4.18). This identifies what the KJV says here; the wider life and any same-name people still need research.",
@@ -3573,6 +4002,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Jeshua is described as the son of Kadmiel in this passage (16.12.24). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01565": {
+    "summary": "In 8.4.22, the KJV says Jesse begat David. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "8.4.22",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01566": {
     "summary": "Jesus is called the son of Joseph in this passage (43.6.42). This identifies what the KJV says here; the wider life and any same-name people still need research.",
@@ -3783,6 +4223,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Joel is described as the son of Zichri in this passage (16.11.9). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-01643": {
+    "summary": "In 13.6.10, the KJV says Johanan begat Azariah. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.6.10",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01645": {
     "evidence": [
       {
@@ -3855,6 +4306,28 @@
       {
         "ref": "16.11.5",
         "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-01659": {
+    "summary": "In 1.25.3, the KJV says Jokshan begat Sheba. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.25.3",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-01660": {
+    "summary": "In 1.10.26, the KJV says Joktan begat Almodad. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.10.26",
+        "label": "KJV relationship in this passage"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
@@ -4542,12 +5015,34 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending"
   },
+  "step-01952": {
+    "summary": "In 40.1.15, the KJV says Matthan begat Jacob. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "40.1.15",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-01964": {
     "summary": "Mehetabel is called the daughter of Matred in this passage (1.36.39). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
       {
         "ref": "1.36.39",
         "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-01969": {
+    "summary": "In 1.4.18, the KJV says Mehujael begat Methusael. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.4.18",
+        "label": "KJV relationship in this passage"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
@@ -4574,6 +5069,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Menahem is described as the son of Gadi in this passage (12.15.14). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-01982": {
+    "summary": "In 13.4.14, the KJV says Meonothai begat Ophrah. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.14",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-01984": {
+    "summary": "In 13.8.34, the KJV says Merib-baal begat Micah. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.8.34",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-01987": {
     "summary": "Meraioth is called the son of Ahitub in this passage (13.9.11). This identifies what the KJV says here; the wider life and any same-name people still need research.",
@@ -4751,6 +5268,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Michal is described as the daughter of Saul in this passage (10.6.20). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02067": {
+    "summary": "In 13.8.32, the KJV says Mikloth begat Shimeah. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.8.32",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02070": {
     "summary": "Milcah is called the daughter of Haran in this passage (1.11.29). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
@@ -4768,6 +5296,17 @@
       {
         "ref": "17.2.5",
         "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-02097": {
+    "summary": "In 13.8.37, the KJV says Moza begat Binea. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.8.37",
+        "label": "KJV relationship in this passage"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
@@ -4827,6 +5366,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Nahshon is described as the son of Amminadab in this passage (4.1.7). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02138": {
+    "summary": "In 13.2.36, the KJV says Nathan begat Zabad. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.36",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02141": {
     "evidence": [
@@ -4916,6 +5466,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Noadiah is described as the son of Binnui in this passage (15.8.33). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02198": {
+    "summary": "In 1.5.32, the KJV says Noah begat Shem. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.5.32",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02209": {
     "evidence": [
       {
@@ -4937,6 +5498,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Obadiah is described as the son of Jehiel in this passage (15.8.9). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02218": {
+    "summary": "In 13.2.38, the KJV says Obed begat Jehu. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.38",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-02221": {
+    "summary": "In 8.4.22, the KJV says Obed begat Jesse. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "8.4.22",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02225": {
     "evidence": [
@@ -5268,6 +5851,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Rachel is described as the daughter of Laban in this passage (1.29.10). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02393": {
+    "summary": "In 8.4.19, the KJV says Ram begat Amminadab. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "8.4.19",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02412": {
     "evidence": [
       {
@@ -5289,6 +5883,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Rehum is described as the son of Bani in this passage (16.3.17). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02418": {
+    "summary": "In 13.2.44, the KJV says Rekem begat Shammai. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.44",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02420": {
     "summary": "Remaliah is called king of Israel in this passage (12.16.5). This identifies what the KJV says here; the wider life and any same-name people still need research.",
@@ -5411,12 +6016,34 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Saul is described as the son of Kish in this passage (9.10.21). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02478": {
+    "summary": "In 13.2.22, the KJV says Segub begat Jair. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.22",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02484": {
     "summary": "Sargon is called king of Assyria in this passage (23.20.1). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
       {
         "ref": "23.20.1",
         "label": "KJV identification in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
+  "step-02487": {
+    "summary": "In 13.4.14, the KJV says Seraiah begat Joab. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.14",
+        "label": "KJV relationship in this passage"
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
@@ -5509,6 +6136,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shabbethai is called a Levite in this passage (15.10.15). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02507": {
+    "summary": "In 13.2.41, the KJV says Shallum begat Jekamiah. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.41",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02510": {
     "summary": "Shallum is called the son of Zadok in this passage (15.7.2). This identifies what the KJV says here; the wider life and any same-name people still need research.",
@@ -5675,6 +6313,17 @@
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shechem is described as the son of Hamor in this passage (1.34.2). This identifies what the KJV says here; the wider life and any same-name people still need research."
   },
+  "step-02587": {
+    "summary": "In 13.1.18, the KJV says Shelah begat Eber. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.1.18",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02588": {
     "evidence": [
       {
@@ -5751,6 +6400,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Shelumiel is described as the son of Zurishaddai in this passage (4.1.6). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02609": {
+    "summary": "In 13.2.44, the KJV says Shema begat Raham. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.44",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02610": {
     "summary": "Shema is called the son of Joel in this passage (13.5.8). This identifies what the KJV says here; the wider life and any same-name people still need research.",
@@ -6016,6 +6676,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending"
   },
+  "step-02719": {
+    "summary": "In 13.4.2, the KJV says Shobal begat Jahath. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.4.2",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-02722": {
     "evidence": [
       {
@@ -6081,6 +6752,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Taphath is described as the daughter of Solomon in this passage (11.4.11). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02813": {
+    "summary": "In 1.11.27, the KJV says Terah begat Abram. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "1.11.27",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02821": {
     "evidence": [
@@ -6279,6 +6961,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending",
     "summary": "Zabad is described as the son of Ahlai in this passage (13.11.41). This identifies what the KJV says here; the wider life and any same-name people still need research."
+  },
+  "step-02910": {
+    "summary": "In 13.2.37, the KJV says Zabad begat Ephlal. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.2.37",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
   },
   "step-02922": {
     "evidence": [
@@ -6654,6 +7347,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
     "status": "Passage-based contextual draft · independent review pending"
   },
+  "step-03054": {
+    "summary": "In 13.8.36, the KJV says Zimri begat Moza. This identifies one relationship in this passage; the wider genealogy and any same-name people still need research.",
+    "evidence": [
+      {
+        "ref": "13.8.36",
+        "label": "KJV relationship in this passage"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0). No Smith identity attribution is asserted.",
+    "status": "Passage-based contextual draft · independent review pending"
+  },
   "step-03056": {
     "summary": "Zimri is called the son of Salu in this passage (4.25.14). This identifies what the KJV says here; the wider life and any same-name people still need research.",
     "evidence": [
@@ -6742,6 +7446,39 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6c3859. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03163": {
+    "summary": "Ai is a place named in the KJV. In 6.7.2, the passage says “And Joshua sent men from Jericho to Ai, which is beside Beth-aven, on the east side of Beth-el, and spake unto them, saying, Go up and view the country. And the men went up and viewed Ai.” The atlas’s proposed map location is Et Tell. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.7.2",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a7e13e1. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03165": {
+    "summary": "Aijalon is a place named in the KJV. In 6.21.24, the passage says “Aijalon with her suburbs, Gath-rimmon with her suburbs.” The atlas’s proposed map location is Yalo. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.21.24",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a1c600b. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03166": {
+    "summary": "Ain is a place named in the KJV. In 6.15.32, the passage says “And Lebaoth, and Shilhim, and Ain, and Rimmon.” The atlas’s proposed map location is Tel Halif. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.32",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record afb265c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03171": {
     "summary": "Alexandria is a place named in the KJV. In 44.27.6, the passage says “And there the centurion found a ship of Alexandria sailing into Italy.” The atlas’s proposed map location is Alexandria. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -6751,6 +7488,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aee7248. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03182": {
+    "summary": "Rabbah is a place named in the KJV. In 6.13.25, the passage says “And their coast was Jazer, and all the cities of Gilead, and half the land of the children of Ammon, unto Aroer that is before Rabbah.” The atlas’s proposed map location is Amman. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.13.25",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae067b5. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03187": {
@@ -6764,6 +7512,50 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ab34789. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03190": {
+    "summary": "Antioch is a place named in the KJV. In 44.13.14, the passage says “But when they departed from Perga, they came to Antioch in Pisidia, and went into the synagogue on the sabbath day, and sat down.” The atlas’s proposed map location is Antioch in Pisidia. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.13.14",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6c704a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03191": {
+    "summary": "Antioch is a place named in the KJV. In 44.11.19, the passage says “Now they which were scattered abroad upon the persecution that arose about Stephen travelled as far as Phenice, and Cyprus, and Antioch, preaching the word to none but unto the Jews only.” The atlas’s proposed map location is Antioch on the Orontes. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "44.11.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae41ab4. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03193": {
+    "summary": "Aphek is a place named in the KJV. In 11.20.26, the passage says “And it came to pass at the return of the year, that Ben-hadad numbered the Syrians, and went up to Aphek, to fight against Israel.” The atlas’s proposed map location is Tel Ein Gev. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "11.20.26",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6fc60d. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03194": {
+    "summary": "Aphek is a place named in the KJV. In 6.12.18, the passage says “The king of Aphek, one.” The atlas’s proposed map location is Tell Ras el Ain. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.12.18",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a7b2e63. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03197": {
     "summary": "Ar is a place named in the KJV. In 4.21.15, the passage says “And at the stream of the brooks that goeth down to the dwelling of Ar, and lieth upon the border of Moab.” The atlas’s proposed map location is Khirbet al Balua. Alternative proposed sites are recorded in the atlas.",
     "evidence": [
@@ -6773,6 +7565,39 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a38ad07. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03201": {
+    "summary": "Arad is a place named in the KJV. In 4.21.1, the passage says “And when king Arad the Canaanite, which dwelt in the south, heard tell that Israel came by the way of the spies.” The atlas’s proposed map location is Tel Arad. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.21.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abc358b. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03210": {
+    "summary": "Aroer is a place named in the KJV. In 5.2.36, the passage says “From Aroer, which is by the brink of the river of Arnon, and from the city that is by the river, even unto Gilead, there was not one city too strong for us.” The atlas’s proposed map location is Arair. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "5.2.36",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae46f2e. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03211": {
+    "summary": "Aroer is a place named in the KJV. In 4.32.34, the passage says “And the children of Gad built Dibon, and Ataroth, and Aroer.” The atlas’s proposed map location is Arair. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "4.32.34",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae46f2e. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03212": {
@@ -6885,6 +7710,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a62fe31. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03281": {
+    "summary": "Bethany is a place named in the KJV. In 40.21.17, the passage says “And he left them, and went out of the city into Bethany.” The atlas’s proposed map location is Al Eizariya. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "40.21.17",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a4f35bc. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03282": {
     "summary": "Beth-arabah is a place named in the KJV. In 6.15.6, the passage says “And the border went up to Beth-hogla, and passed along by the north of Beth-arabah.” The atlas’s proposed map location is Ain el Gharabeh. Alternative proposed sites are recorded in the atlas.",
     "evidence": [
@@ -6905,6 +7741,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a3d7871. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03295": {
+    "summary": "Luz is a place named in the KJV. In 1.28.19, the passage says “but the name of that city was called Luz at the first.” The atlas’s proposed map location is Beitin. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.28.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a397042. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03306": {
@@ -6973,6 +7820,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a2a8df0. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03323": {
+    "summary": "Beth-shemesh is a place named in the KJV. In 6.15.10, the passage says “And the border compassed from Baalah westward unto mount Seir, and passed along unto the side of mount Jearim, which is Chesalon, on the north side, and went down to Beth-shemesh, and passed on to Timnah.” The atlas’s proposed map location is Tel Bet Shemesh. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.15.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a3b5b53. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03329": {
     "summary": "Beth-zur is a place named in the KJV. In 6.15.58, the passage says “Halhul, Beth-zur, and Gedor.” The atlas’s proposed map location is Khirbet et Tubeiqa. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -6993,6 +7851,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a0cd098. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03341": {
+    "summary": "Bozrah is a place named in the KJV. In 1.36.33, the passage says “And Bela died, and Jobab the son of Zerah of Bozrah reigned in his stead.” The atlas’s proposed map location is Buseira. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "1.36.33",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a871210. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03356": {
@@ -7083,6 +7952,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a513646. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03398": {
+    "summary": "Debir is a place named in the KJV. In 6.10.38, the passage says “And Joshua returned, and all Israel with him, to Debir.” The atlas’s proposed map location is Khirbet Rabud. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.10.38",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ad2048e. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03401": {
     "summary": "Dedan is a place named in the KJV. In 24.25.23, the passage says “Dedan, and Tema, and Buz, and all that are in the utmost corners.” The atlas’s proposed map location is Al Khuraybah. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -7094,6 +7974,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a3a2a75. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03405": {
+    "summary": "Dibon is a place named in the KJV. In 4.21.30, the passage says “Heshbon is perished even unto Dibon, and we have laid them waste even unto Nophah, which reacheth unto Medeba.” The atlas’s proposed map location is Tall Dhiban. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "4.21.30",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a0d784a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03413": {
     "summary": "Dor is a place named in the KJV. In 6.12.23, the passage says “The king of Dor in the coast of Dor, one.” The atlas’s proposed map location is Tel Dor. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -7103,6 +7994,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a70c56b. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03430": {
+    "summary": "Edrei is a place named in the KJV. In 4.21.33, the passage says “and Og the king of Bashan went out against them, he, and all his people, to the battle at Edrei.” The atlas’s proposed map location is Daraa. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "4.21.33",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aaa6f7a. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03433": {
@@ -7248,6 +8150,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a8e53d5. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03500": {
+    "summary": "Gath is a place named in the KJV. In 6.11.22, the passage says “only in Gaza, in Gath, and in Ashdod, there remained.” The atlas’s proposed map location is Tell es Safi. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.11.22",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a18873f. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03502": {
+    "summary": "Gath-rimmon is a place named in the KJV. In 6.19.45, the passage says “And Jehud, and Bene-berak, and Gath-rimmon.” The atlas’s proposed map location is Tel Gerisa. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.19.45",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a046c70. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03503": {
     "summary": "Gaza is a place named in the KJV. In 1.10.19, the passage says “And the border of the Canaanites was from Sidon, as thou comest to Gerar, unto Gaza.” The atlas’s proposed map location is Tell Harube. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -7257,6 +8181,28 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aa8edd2. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03504": {
+    "summary": "Geba is a place named in the KJV. In 9.13.3, the passage says “And Jonathan smote the garrison of the Philistines that was in Geba, and the Philistines heard of it. And Saul blew the trumpet throughout all the land, saying, Let the Hebrews hear.” The atlas’s proposed map location is Jaba. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "9.13.3",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a264254. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03505": {
+    "summary": "Gebal is a place named in the KJV. In 26.27.9, the passage says “The ancients of Gebal and the wise men thereof were in thee thy calkers.” The atlas’s proposed map location is Byblos. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "26.27.9",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a9a2541. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03513": {
@@ -7279,6 +8225,28 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6f048c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03523": {
+    "summary": "Gibeah is a place named in the KJV. In 7.19.12, the passage says “we will pass over to Gibeah.” The atlas’s proposed map location is Tel el Ful. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "7.19.12",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ac24f5f. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03532": {
+    "summary": "Gilgal is a place named in the KJV. In 6.4.19, the passage says “And the people came up out of Jordan on the tenth day of the first month, and encamped in Gilgal, in the east border of Jericho.” The atlas’s proposed map location is Khirbet el Mefjir. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.4.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ab94aea. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03533": {
@@ -7358,6 +8326,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abf176f. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03564": {
+    "summary": "Hamath is a place named in the KJV. In 10.8.9, the passage says “When Toi king of Hamath heard that David had smitten all the host of Hadadezer.” The atlas’s proposed map location is Hama. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "10.8.9",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ac62cbc. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03572": {
     "summary": "Haran is a place named in the KJV. In 1.11.32, the passage says “and Terah died in Haran.” The atlas’s proposed map location is Harran. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -7400,6 +8379,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a1b6474. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03591": {
+    "summary": "Hazor is a place named in the KJV. In 6.11.1, the passage says “And it came to pass, when Jabin king of Hazor had heard those things, that he sent to Jobab king of Madon, and to the king of Shimron, and to the king of Achshaph.” The atlas’s proposed map location is Tel Hazor. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.11.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6f33c5. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03596": {
@@ -7446,6 +8436,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ada25df. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03623": {
+    "summary": "Horonaim is a place named in the KJV. In 23.15.5, the passage says “for in the way of Horonaim they shall raise up a cry of destruction.” The atlas’s proposed map location is El Iraq. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "23.15.5",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a9dd823. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03629": {
     "summary": "Ibleam is a place named in the KJV. In 6.17.11, the passage says “…Manasseh had in Issachar and in Asher Beth-shean and her towns, and Ibleam and her towns, and the inhabitants of Dor and her towns, and the inhabitants of Endor and her towns….” The atlas’s proposed map location is Khirbet Belameh. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -7479,6 +8480,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a062b95. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03661": {
+    "summary": "Jarmuth is a place named in the KJV. In 6.10.3, the passage says “Wherefore Adoni-zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying.” The atlas’s proposed map location is Tel Yarmuth. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.10.3",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a539e01. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03663": {
     "summary": "Jattir is a place named in the KJV. In 6.15.48, the passage says “And in the mountains, Shamir, and Jattir, and Socoh.” The atlas’s proposed map location is Khirbet Attir. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -7501,6 +8513,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a095b6e. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03669": {
+    "summary": "Jericho is a place named in the KJV. In 4.22.1, the passage says “And the children of Israel set forward, and pitched in the plains of Moab on this side Jordan by Jericho.” The atlas’s proposed map location is Tell es Sultan. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "4.22.1",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a231f80. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03672": {
     "summary": "Jebus is a place named in the KJV. In 7.19.10, the passage says “But the man would not tarry that night, but he rose up and departed, and came over against Jebus, which is Jerusalem.” The atlas’s proposed map location is Jerusalem. Alternative proposed sites are recorded in the atlas.",
     "evidence": [
@@ -7510,6 +8533,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a403c45. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03678": {
+    "summary": "Jezreel is a place named in the KJV. In 6.19.18, the passage says “And their border was toward Jezreel, and Chesulloth, and Shunem.” The atlas’s proposed map location is Tel Yizre’el. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.19.18",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae0bf4a. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03684": {
@@ -7589,6 +8623,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ae7836a. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03713": {
+    "summary": "Kir is a place named in the KJV. In 12.16.9, the passage says “for the king of Assyria went up against Damascus, and took it, and carried the people of it captive to Kir, and slew Rezin.” The atlas’s proposed map location is Der. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "12.16.9",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ab92800. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03715": {
     "summary": "Kerioth is a place named in the KJV. In 24.48.24, the passage says “And upon Kerioth, and upon Bozrah, and upon all the cities of the land of Moab, far or near.” The atlas’s proposed map location is Al Qurayyat. Alternative proposed sites are recorded in the atlas.",
     "evidence": [
@@ -7631,6 +8676,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aeeaca0. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03738": {
+    "summary": "Libnah is a place named in the KJV. In 6.10.29, the passage says “Then Joshua passed from Makkedah, and all Israel with him, unto Libnah, and fought against Libnah.” The atlas’s proposed map location is Tell Bornat. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.10.29",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a97b595. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03741": {
@@ -7743,6 +8799,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a97cb23. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03785": {
+    "summary": "Meribah is a place named in the KJV. In 4.20.13, the passage says “This is the water of Meribah.” The atlas’s proposed map location is Ain el Qudeirat. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.20.13",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a505743. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03801": {
     "summary": "Miletus is a place named in the KJV. In 44.20.15, the passage says “and the next day we came to Miletus.” The atlas’s proposed map location is Miletus. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -7763,6 +8830,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a734b66. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03811": {
+    "summary": "Ramah is a place named in the KJV. In 9.1.19, the passage says “And they rose up in the morning early, and worshipped before the LORD, and returned, and came to their house to Ramah.” The atlas’s proposed map location is Al Ram. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "9.1.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a90f6e1. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03816": {
@@ -7820,6 +8898,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record af5884f. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03840": {
+    "summary": "Nebo is a place named in the KJV. In 4.32.3, the passage says “Ataroth, and Dibon, and Jazer, and Nimrah, and Heshbon, and Elealeh, and Shebam, and Nebo, and Beon.” The atlas’s proposed map location is Khirbet al Mukhayyat. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "4.32.3",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ab5bd29. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03852": {
     "summary": "Nineveh is a place named in the KJV. In 1.10.11, the passage says “Out of that land went forth Asshur, and builded Nineveh, and the city Rehoboth, and Calah.” The atlas’s proposed map location is Nineveh. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -7862,6 +8951,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a104820. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03863": {
+    "summary": "Ophrah is a place named in the KJV. In 7.6.11, the passage says “And there came an angel of the LORD, and sat under an oak which was in Ophrah, that pertained unto Joash the Abi-ezrite.” The atlas’s proposed map location is Afula. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "7.6.11",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record abd637f. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03867": {
@@ -7930,6 +9030,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a40647c. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03910": {
+    "summary": "Ramah is a place named in the KJV. In 6.18.25, the passage says “Gibeon, and Ramah, and Beeroth.” The atlas’s proposed map location is Al Ram. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.18.25",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6d57ed. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03914": {
     "summary": "Rameses is a place named in the KJV. In 1.47.11, the passage says “And Joseph placed his father and his brethren, and gave them a possession in the land of Egypt, in the best of the land, in the land of Rameses, as Pharaoh had commanded.” The atlas’s proposed map location is Qantir. Alternative proposed sites are recorded in the atlas.",
     "evidence": [
@@ -7941,6 +9052,39 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a079b21. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-03919": {
+    "summary": "Rehob is a place named in the KJV. In 6.19.30, the passage says “Ummah also, and Aphek, and Rehob.” The atlas’s proposed map location is Tell Bir el Gharbi. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.19.30",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ab71288. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03930": {
+    "summary": "Riblah is a place named in the KJV. In 12.23.33, the passage says “And Pharaoh-nechoh put him in bands at Riblah in the land of Hamath, that he might not reign in Jerusalem.” The atlas’s proposed map location is Rableh. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "12.23.33",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record ab2bde8. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03933": {
+    "summary": "Rimmon is a place named in the KJV. In 6.15.32, the passage says “And Lebaoth, and Shilhim, and Ain, and Rimmon.” The atlas’s proposed map location is Tel Halif. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.32",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a8da370. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-03939": {
     "summary": "Rome is a place named in the KJV. In 44.2.10, the passage says “Phrygia, and Pamphylia, in Egypt, and in the parts of Libya about Cyrene, and strangers of Rome, Jews and proselytes.” The atlas’s proposed map location is Rome. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -7950,6 +9094,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record afc8e7a. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-03947": {
+    "summary": "Samaria is a place named in the KJV. In 11.13.32, the passage says “For the saying which he cried by the word of the LORD against the altar in Beth-el, and against all the houses of the high places which are in the cities of Samaria, shall surely come to pass.” The atlas’s proposed map location is Samaria. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "11.13.32",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a041bb3. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-03967": {
@@ -8062,6 +9217,28 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a0aa664. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-04020": {
+    "summary": "Succoth is a place named in the KJV. In 2.12.37, the passage says “And the children of Israel journeyed from Rameses to Succoth, about six hundred thousand on foot that were men, beside children.” The atlas’s proposed map location is Tell el Maskhuta. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "2.12.37",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record aa28709. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04021": {
+    "summary": "Succoth is a place named in the KJV. In 1.33.17, the passage says “And Jacob journeyed to Succoth, and built him an house, and made booths for his cattle.” The atlas’s proposed map location is Tell Deir Alla. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.33.17",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a0905b5. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-04027": {
     "summary": "Syene is a place named in the KJV. In 26.29.10, the passage says “Behold, therefore I am against thee, and against thy rivers, and I will make the land of Egypt utterly waste and desolate, from the tower of Syene even unto the border of Ethiopia.” The atlas’s proposed map location is Aswan. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -8082,6 +9259,28 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record adb008c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04040": {
+    "summary": "Tamar is a place named in the KJV. In 26.47.19, the passage says “And the south side southward, from Tamar even to the waters of strife in Kadesh, the river to the great sea. And this is the south side southward.” The atlas’s proposed map location is En Hazeva. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "26.47.19",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a5947d7. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04044": {
+    "summary": "Tarshish is a place named in the KJV. In 14.9.21, the passage says “For the king’s ships went to Tarshish with the servants of Huram.” The atlas’s proposed map location is Huelva. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "14.9.21",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a5f43dd. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-04045": {
@@ -8128,6 +9327,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a94b661. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-04063": {
+    "summary": "Timnah is a place named in the KJV. In 6.15.10, the passage says “And the border compassed from Baalah westward unto mount Seir, and passed along unto the side of mount Jearim, which is Chesalon, on the north side, and went down to Beth-shemesh, and passed on to Timnah.” The atlas’s proposed map location is Tel Batash. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "6.15.10",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a21f909. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-04068": {
     "summary": "Tirzah is a place named in the KJV. In 6.12.24, the passage says “The king of Tirzah, one.” The atlas’s proposed map location is Tell el Farah. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -8172,6 +9382,17 @@
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a160272. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
+  "step-04088": {
+    "summary": "Ur is a place named in the KJV. In 1.11.28, the passage says “And Haran died before his father Terah in the land of his nativity, in Ur of the Chaldees.” The atlas’s proposed map location is Tell el Muqayyar. Alternative proposed sites are recorded in the atlas.",
+    "evidence": [
+      {
+        "ref": "1.11.28",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a6cf75c. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
   "step-04108": {
     "summary": "Zarephath is a place named in the KJV. In 11.17.9, the passage says “Arise, get thee to Zarephath, which belongeth to Zidon, and dwell there.” The atlas’s proposed map location is Sarepta. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
     "evidence": [
@@ -8203,6 +9424,17 @@
       }
     ],
     "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a0ed7ff. Proposed point and site alternatives require independent review.",
+    "status": "Passage-based place draft · location and independent review pending"
+  },
+  "step-04129": {
+    "summary": "Ziph is a place named in the KJV. In 6.15.55, the passage says “Maon, Carmel, and Ziph, and Juttah.” The atlas’s proposed map location is Tell Zif. The atlas lists one proposed point; the biblical passage does not prove the modern site.",
+    "evidence": [
+      {
+        "ref": "6.15.55",
+        "label": "KJV passage naming this distinct place"
+      }
+    ],
+    "sourceTrail": "Bundled KJV verse; STEP TIPNR identity and verse index (CC BY 4.0); OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f (CC BY 4.0), atlas record a9b852f. Proposed point and site alternatives require independent review.",
     "status": "Passage-based place draft · location and independent review pending"
   },
   "step-04132": {
