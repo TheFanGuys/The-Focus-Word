@@ -119,4 +119,4 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 - `empires.html` / `empires.js`: six eras (Persia c. 500 BC to Rome AD 117) with KJV passages, on an offline base map.
 - Borders: Ancient World Mapping Center geodata (ODbL 1.0, derived from the Barrington Atlas), simplified by `tools/build_maps.py` into `data/empires.geojson`. Under ODbL this derived database stays open under the same license.
 - Base map: Natural Earth 10m land, lakes and rivers (public domain) in `data/base-land.geojson` and `data/base-water.geojson`.
-- Not yet shown (no open border data found): Egypt, the twelve tribes, David and Solomon, the divided kingdoms, Assyria, Babylon.
+- Egypt, the twelve tribes, David and Solomon, Israel and Judah, Assyria and Babylon (v106): no open dataset exists, so these are hand-drawn approximate outlines in `tools/approx_shapes.py`, shown with dashed borders and labelled approximate in the app.

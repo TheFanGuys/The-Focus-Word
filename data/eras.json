@@ -1,11 +1,321 @@
-{"credit":"Borders: Ancient World Mapping Center, University of North Carolina (AWMC geodata, ODbL 1.0; derived from the Barrington Atlas of the Greek and Roman World). Land and water: Natural Earth (public domain).",
- "cities":[["Jerusalem","a15257a",35.234,31.777],["Rome","afc8e7a",12.485,41.892],["Babylon","a217d18",44.422,32.543],["Shushan (Susa)","a033b84",48.258,32.189],["Alexandria","aee7248",29.897,31.183],["Athens","a1fe6e7",23.727,37.972],["Antioch","ae41ab4",36.172,36.227],["Damascus","a69c1d4",36.306,33.511],["Nineveh","a70fd5d",43.153,36.359],["Ephesus","a5feb15",27.341,37.939],["Tarsus","a666ea0",34.892,36.913]],
- "eras":[
-  {"era":"persian","title":"Persian Empire","when":"c. 539–331 BC","color":"#8a4f9e","text":"Cyrus of Persia conquered Babylon and allowed the Jews to return and rebuild the temple. Isaiah names Cyrus beforehand, and Esther is set at the Persian court in Shushan, ruling 127 provinces “from India even unto Ethiopia.”","refs":[["Ezra 1:1–4","15.1.1"],["Isaiah 45:1","23.45.1"],["Esther 1:1","17.1.1"],["Nehemiah 2:1","16.2.1"]]},
-  {"era":"alexander","title":"Alexander's empire","when":"336–323 BC","color":"#b5562a","text":"Alexander the Great overthrew Persia and reached India; after his death the empire was divided among his generals. Many Christians have read the he-goat with a notable horn in Daniel 8 as Greece, as verse 21 names it.","refs":[["Daniel 8:5–8","27.8.5"],["Daniel 8:21–22","27.8.21"]],"note":"Reading Daniel 8 as Alexander is an interpretation; the verse itself names “the king of Grecia.”"},
-  {"era":"hasmonean","title":"Hasmonean kingdom","when":"c. 140–63 BC","color":"#2f7d5b","text":"After the Maccabean revolt against the Seleucid king Antiochus IV, Jewish Hasmonean rulers governed an independent kingdom. The temple's rededication is remembered at the feast of dedication that Jesus attended in Jerusalem.","refs":[["John 10:22–23","43.10.22"]],"note":"This period falls between the Testaments; its history is told in 1 Maccabees (Apocrypha), which is not part of this KJV text."},
-  {"era":"rome60","title":"Roman Republic","when":"c. 60 BC","color":"#9c2f2f","text":"Rome's general Pompey took Jerusalem in 63 BC, ending Hasmonean independence and bringing Judea under Roman control.","refs":[]},
-  {"era":"herod","title":"Herod's kingdom","when":"37–4 BC","color":"#c08a2c","text":"Herod the Great ruled Judea, Galilee and neighbouring lands as Rome's client king and rebuilt the temple on a grand scale. Jesus was born “in the days of Herod the king.”","refs":[["Matthew 2:1","40.2.1"],["Luke 1:5","42.1.5"],["John 2:20","43.2.20"]]},
-  {"era":"rome117","title":"Roman Empire at its height","when":"AD 117","color":"#6b1f1f","text":"The empire reached its greatest extent under Trajan, a few decades after the New Testament was written. The Gospels and Acts are set in this Roman world: Caesar Augustus' census, Paul's appeal to Caesar, and the gospel reaching Rome.","refs":[["Luke 2:1","42.2.1"],["Acts 25:11","44.25.11"],["Acts 28:16","44.28.16"]]}
+{
+ "credit": "Borders: Ancient World Mapping Center, University of North Carolina (AWMC geodata, ODbL 1.0; derived from the Barrington Atlas of the Greek and Roman World). Land and water: Natural Earth (public domain). Egypt to Babylon outlines drawn by hand for Scripture Atlas (approximate).",
+ "cities": [
+  [
+   "Jerusalem",
+   "a15257a",
+   35.234,
+   31.777
+  ],
+  [
+   "Rome",
+   "afc8e7a",
+   12.485,
+   41.892
+  ],
+  [
+   "Babylon",
+   "a217d18",
+   44.422,
+   32.543
+  ],
+  [
+   "Shushan (Susa)",
+   "a033b84",
+   48.258,
+   32.189
+  ],
+  [
+   "Alexandria",
+   "aee7248",
+   29.897,
+   31.183
+  ],
+  [
+   "Athens",
+   "a1fe6e7",
+   23.727,
+   37.972
+  ],
+  [
+   "Antioch",
+   "ae41ab4",
+   36.172,
+   36.227
+  ],
+  [
+   "Damascus",
+   "a69c1d4",
+   36.306,
+   33.511
+  ],
+  [
+   "Nineveh",
+   "a70fd5d",
+   43.153,
+   36.359
+  ],
+  [
+   "Ephesus",
+   "a5feb15",
+   27.341,
+   37.939
+  ],
+  [
+   "Tarsus",
+   "a666ea0",
+   34.892,
+   36.913
+  ]
  ],
- "missing":"Not shown yet: Egypt of the Exodus, the twelve tribes, the kingdom of David and Solomon, the divided kingdoms of Israel and Judah, Assyria and Babylon. No open border data for these eras has been found; they will be added if a reliable licensed source is found."}
+ "eras": [
+  {
+   "era": "egypt",
+   "title": "Egypt in the time of Moses",
+   "when": "c. 1450 BC",
+   "color": "#c08a1e",
+   "text": "Jacob’s family went down to Egypt in Joseph’s day, and a later king “which knew not Joseph” made them slaves. Moses led them out. At its height Egypt’s New Kingdom ruled the Nile valley and held Canaan as far as the Euphrates.",
+   "note": "Drawn by hand and approximate. The date of the Exodus is debated (often c. 1446 BC or c. 1270 BC).",
+   "refs": [
+    [
+     "Genesis 46:3",
+     "1.46.3"
+    ],
+    [
+     "Exodus 1:8",
+     "2.1.8"
+    ],
+    [
+     "Exodus 12:41",
+     "2.12.41"
+    ]
+   ]
+  },
+  {
+   "era": "tribes",
+   "title": "The twelve tribes",
+   "when": "c. 1400–1050 BC",
+   "color": "#6b5b3e",
+   "text": "Joshua divided the land among the tribes by lot at Shiloh. Levi received cities instead of a territory, and Joseph’s share went to two tribes, Ephraim and Manasseh. Dan later moved north to Laish and renamed it Dan.",
+   "note": "Drawn by hand from Joshua 13–19 and approximate; scholars disagree on many tribal borders.",
+   "refs": [
+    [
+     "Joshua 13:7",
+     "6.13.7"
+    ],
+    [
+     "Joshua 14:3–4",
+     "6.14.3"
+    ],
+    [
+     "Joshua 18:10",
+     "6.18.10"
+    ],
+    [
+     "Judges 18:29",
+     "7.18.29"
+    ]
+   ]
+  },
+  {
+   "era": "david",
+   "title": "David and Solomon",
+   "when": "c. 1010–930 BC",
+   "color": "#b8860b",
+   "text": "David took Zion and made Jerusalem his capital, and Solomon built the temple. Solomon reigned “from the river unto the land of the Philistines, and unto the border of Egypt,” though much of that was tribute from other kings rather than direct rule.",
+   "note": "Drawn by hand and approximate, showing the widest reach described in 1 Kings 4.",
+   "refs": [
+    [
+     "2 Samuel 5:4–7",
+     "10.5.4"
+    ],
+    [
+     "1 Kings 4:21",
+     "11.4.21"
+    ],
+    [
+     "1 Kings 6:1",
+     "11.6.1"
+    ]
+   ]
+  },
+  {
+   "era": "divided",
+   "title": "Israel and Judah",
+   "when": "c. 930–722 BC",
+   "color": "#1f6f8b",
+   "text": "After Solomon the kingdom split. The northern tribes made Jeroboam king of Israel, later ruling from Samaria, while Judah kept Jerusalem and David’s line. Assyria took Samaria and carried Israel away in 722 BC.",
+   "note": "Drawn by hand and approximate. Borders shifted often in this period.",
+   "refs": [
+    [
+     "1 Kings 12:16–20",
+     "11.12.16"
+    ],
+    [
+     "1 Kings 16:24",
+     "11.16.24"
+    ],
+    [
+     "2 Kings 17:6",
+     "12.17.6"
+    ]
+   ]
+  },
+  {
+   "era": "assyria",
+   "title": "Assyrian Empire",
+   "when": "c. 745–612 BC",
+   "color": "#7a3b2e",
+   "text": "Assyria carried Israel into exile and attacked the fenced cities of Judah in Hezekiah’s day. Jonah preached in its great city Nineveh, and Nahum foretold its fall, which came in 612 BC.",
+   "note": "Drawn by hand and approximate, at its greatest extent c. 670 BC, when it briefly held Egypt.",
+   "refs": [
+    [
+     "2 Kings 18:13",
+     "12.18.13"
+    ],
+    [
+     "Jonah 3:3",
+     "32.3.3"
+    ],
+    [
+     "Nahum 3:7",
+     "34.3.7"
+    ]
+   ]
+  },
+  {
+   "era": "babylon",
+   "title": "Babylonian Empire",
+   "when": "c. 605–539 BC",
+   "color": "#2d5d8a",
+   "text": "Nebuchadnezzar besieged Jerusalem and took Daniel and others to Babylon. In 586 BC he burnt the temple. Jeremiah promised a return after seventy years, and Babylon fell to the Medes and Persians in a single night.",
+   "note": "Drawn by hand and approximate, shown c. 580 BC.",
+   "refs": [
+    [
+     "Daniel 1:1",
+     "27.1.1"
+    ],
+    [
+     "2 Kings 25:9",
+     "12.25.9"
+    ],
+    [
+     "Jeremiah 29:10",
+     "24.29.10"
+    ],
+    [
+     "Daniel 5:30",
+     "27.5.30"
+    ]
+   ]
+  },
+  {
+   "era": "persian",
+   "title": "Persian Empire",
+   "when": "c. 539–331 BC",
+   "color": "#8a4f9e",
+   "text": "Cyrus of Persia conquered Babylon and allowed the Jews to return and rebuild the temple. Isaiah names Cyrus beforehand, and Esther is set at the Persian court in Shushan, ruling 127 provinces “from India even unto Ethiopia.”",
+   "refs": [
+    [
+     "Ezra 1:1–4",
+     "15.1.1"
+    ],
+    [
+     "Isaiah 45:1",
+     "23.45.1"
+    ],
+    [
+     "Esther 1:1",
+     "17.1.1"
+    ],
+    [
+     "Nehemiah 2:1",
+     "16.2.1"
+    ]
+   ]
+  },
+  {
+   "era": "alexander",
+   "title": "Alexander's empire",
+   "when": "336–323 BC",
+   "color": "#b5562a",
+   "text": "Alexander the Great overthrew Persia and reached India; after his death the empire was divided among his generals. Many Christians have read the he-goat with a notable horn in Daniel 8 as Greece, as verse 21 names it.",
+   "refs": [
+    [
+     "Daniel 8:5–8",
+     "27.8.5"
+    ],
+    [
+     "Daniel 8:21–22",
+     "27.8.21"
+    ]
+   ],
+   "note": "Reading Daniel 8 as Alexander is an interpretation; the verse itself names “the king of Grecia.”"
+  },
+  {
+   "era": "hasmonean",
+   "title": "Hasmonean kingdom",
+   "when": "c. 140–63 BC",
+   "color": "#2f7d5b",
+   "text": "After the Maccabean revolt against the Seleucid king Antiochus IV, Jewish Hasmonean rulers governed an independent kingdom. The temple's rededication is remembered at the feast of dedication that Jesus attended in Jerusalem.",
+   "refs": [
+    [
+     "John 10:22–23",
+     "43.10.22"
+    ]
+   ],
+   "note": "This period falls between the Testaments; its history is told in 1 Maccabees (Apocrypha), which is not part of this KJV text."
+  },
+  {
+   "era": "rome60",
+   "title": "Roman Republic",
+   "when": "c. 60 BC",
+   "color": "#9c2f2f",
+   "text": "Rome's general Pompey took Jerusalem in 63 BC, ending Hasmonean independence and bringing Judea under Roman control.",
+   "refs": []
+  },
+  {
+   "era": "herod",
+   "title": "Herod's kingdom",
+   "when": "37–4 BC",
+   "color": "#c08a2c",
+   "text": "Herod the Great ruled Judea, Galilee and neighbouring lands as Rome's client king and rebuilt the temple on a grand scale. Jesus was born “in the days of Herod the king.”",
+   "refs": [
+    [
+     "Matthew 2:1",
+     "40.2.1"
+    ],
+    [
+     "Luke 1:5",
+     "42.1.5"
+    ],
+    [
+     "John 2:20",
+     "43.2.20"
+    ]
+   ]
+  },
+  {
+   "era": "rome117",
+   "title": "Roman Empire at its height",
+   "when": "AD 117",
+   "color": "#6b1f1f",
+   "text": "The empire reached its greatest extent under Trajan, a few decades after the New Testament was written. The Gospels and Acts are set in this Roman world: Caesar Augustus' census, Paul's appeal to Caesar, and the gospel reaching Rome.",
+   "refs": [
+    [
+     "Luke 2:1",
+     "42.2.1"
+    ],
+    [
+     "Acts 25:11",
+     "44.25.11"
+    ],
+    [
+     "Acts 28:16",
+     "44.28.16"
+    ]
+   ]
+  }
+ ],
+ "missing": "Outlines marked “drawn by hand” are rough sketches based on standard Bible atlases, not survey data. The Persian to Roman borders come from the Ancient World Mapping Center."
+}
