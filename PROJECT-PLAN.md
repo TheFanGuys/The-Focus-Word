@@ -185,3 +185,7 @@ The atlas now offers direct online Google Earth and Google Maps satellite links 
 ## CAWM Ancient World layer — November 25, 2026
 
 An online-only reconstructed ancient map style was added using the official CAWM XYZ tile endpoint and CC BY 4.0 attribution. It supplements the modern satellite and street modes; it does not sharpen satellite photography. Source availability is an open release risk: a Jerusalem tile request returned HTTP 503 in the development environment and a cloud browser reported a protocol error. Test at least one tile and map switch on iPhone Safari; keep the offline schematic and place cards. Do not claim CAWM tiles are available offline or identify a site solely from a historical label.
+
+## Audio listening feedback — November 25, 2026
+
+The owner listened to the live Michael Armenta narration and approved the voice. On Genesis section 001 the owner observed about 29–30 seconds of introductory speech before the Bible text begins. This is a user observation, not a measured chapter or verse timestamp; do not apply it automatically to other sections. The audio player offers a manual 30-second skip. Phase 3 must determine and verify the actual scripture start and chapter/verse boundaries for every section before automatic skipping, highlighting, or tap-to-seek. Confirm audio behavior on an actual iPhone separately.
