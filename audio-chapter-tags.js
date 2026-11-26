@@ -11,7 +11,7 @@ try{verses=JSON.parse(localStorage.getItem(VERSE_KEY)||'{}')?.sections||{}}catch
 const panel=document.querySelector('.audio-panel');
 const consoleBox=document.createElement('section');consoleBox.id='audio-timing-studio';consoleBox.className='audio-timing-studio';
 consoleBox.setAttribute('aria-label','Audio timing recorder');
-consoleBox.innerHTML='<div class="audio-timing-heading"><strong>Timing recorder</strong><span>Draft marks save on this device</span></div><div class="audio-timing-selectors"><label for="timing-chapter">Chapter <select id="timing-chapter"></select></label><label for="timing-verse">Verse <select id="timing-verse"></select></label></div><div class="audio-record-buttons"><button type="button" id="mark-chapter-start" aria-label="Start chapter"><span class="record-icon" aria-hidden="true">REC</span><span>Chapter start</span></button><button type="button" id="mark-verse-start" aria-label="Start verse"><span class="record-icon" aria-hidden="true">REC</span><span>Verse start</span></button></div><p id="timing-live" role="status" aria-live="polite">Load a recording to mark its timing.</p><p id="timing-progress"></p><div class="audio-timing-actions"><button id="timing-export" type="button">Export all timing marks</button><label class="import" for="timing-import">Restore timing marks <input id="timing-import" type="file" accept=".json,application/json"></label></div><details><summary>View and correct saved times</summary><div id="timing-list"></div></details><p class="audio-note">Tap a start as the reader begins. The next start closes the previous chapter or verse at that same time. Rewind and replace a mark to correct it. Export regularly; marks remain unreviewed.</p>';
+consoleBox.innerHTML='<div class="audio-timing-heading"><strong>Timing recorder</strong><span>Draft marks save on this device</span></div><div class="audio-timing-selectors"><label for="timing-chapter">Chapter <select id="timing-chapter"></select></label><label for="timing-verse">Verse <select id="timing-verse"></select></label></div><div class="audio-record-buttons"><button type="button" id="mark-chapter-start" aria-label="Start chapter"><span class="record-icon" aria-hidden="true">REC</span><span>Chapter start</span></button><button type="button" id="mark-verse-start" aria-label="Start verse"><span class="record-icon" aria-hidden="true">REC</span><span>Verse start</span></button></div><p id="timing-live" role="status" aria-live="polite">Load a recording to mark its timing.</p><p id="timing-progress"></p><div id="timing-map" class="audio-timing-map" aria-label="Chapter timing progress"></div><div class="audio-timing-actions"><button id="timing-export" type="button">Export all timing marks</button><label class="import" for="timing-import">Restore timing marks <input id="timing-import" type="file" accept=".json,application/json"></label></div><details><summary>View and correct saved times</summary><div id="timing-list"></div></details><p class="audio-note">Tap a start as the reader begins. The next start closes the previous chapter or verse at that same time. Rewind and replace a mark to correct it. Export regularly; marks remain unreviewed.</p>';
 panel.querySelector('#audio-clock').after(consoleBox);
 const $=id=>consoleBox.querySelector('#'+id),chapter=$('timing-chapter'),verse=$('timing-verse'),live=$('timing-live');
 const ids=['mark-chapter-start','mark-verse-start'];
@@ -44,7 +44,7 @@ async function verseOptions(s,c){
   const count=loadedBook.data[c-1]?.length;
   if(!Number.isInteger(count)||count<1)throw Error('Chapter text unavailable');
   verse.replaceChildren();for(let n=1;n<=count;n++)verse.add(new Option(String(n),String(n)));
-  verse.value=String(Array.from(verse.options).find(o=>!vmarks(s)[ref(s,c,o.value)]?.startMs)?.value||1);
+  verse.value=String(Array.from(verse.options).find(o=>!Number.isSafeInteger(vmarks(s)[ref(s,c,o.value)]?.startMs))?.value||1);
   render(true);
  }catch{if(loadedChapter!==key)return;verse.replaceChildren();verse.add(new Option('Unavailable',''));live.textContent='Download the Bible text while online to mark verses.'}
 }
@@ -70,6 +70,28 @@ function render(force=false){
  if(!force)return;
  const chapterCount=Object.keys(cmarks(s)).length,verseCount=Object.keys(vmarks(s)).length;
  $('timing-progress').textContent='Section '+id+' · '+chapterCount+' chapter marks · '+verseCount+' verse marks';
+ const mapBox=$('timing-map');mapBox.replaceChildren();
+ const options=Array.from(verse.options).filter(o=>Number.isInteger(Number(o.value))&&Number(o.value)>0);
+ if(options.length){
+  const marked=options.filter(o=>Number.isSafeInteger(vmarks(s)[ref(s,c,Number(o.value))]?.startMs)).length;
+  const closed=options.filter(o=>Number.isSafeInteger(vmarks(s)[ref(s,c,Number(o.value))]?.endMs)).length;
+  const chapterMark=cmarks(s)[c];
+  const summary=document.createElement('strong');
+  summary.textContent='Chapter '+c+': '+marked+' / '+options.length+' verse starts marked · '+closed+' closed · chapter start '+(Number.isSafeInteger(chapterMark?.startMs)?fmt(chapterMark.startMs):'pending');
+  const grid=document.createElement('div');grid.className='audio-timing-grid';
+  for(const o of options){
+   const n=Number(o.value),m=vmarks(s)[ref(s,c,n)],button=document.createElement('button');
+   button.type='button';button.textContent=String(n);
+   button.setAttribute('aria-label','Verse '+n+': '+(Number.isSafeInteger(m?.startMs)?'marked at '+fmt(m.startMs)+(Number.isSafeInteger(m.endMs)?', closed at '+fmt(m.endMs):', end pending'):'not marked'));
+   button.setAttribute('aria-current',String(n===v));
+   button.className=Number.isSafeInteger(m?.endMs)?'is-closed':Number.isSafeInteger(m?.startMs)?'is-open':'';
+   button.onclick=()=>{verse.value=String(n);render(true)};
+   grid.append(button);
+  }
+  const legend=document.createElement('p');legend.className='timing-legend';legend.textContent='White: unmarked · amber: start marked, end open · green: closed. Tap a number to select that verse.';
+  mapBox.append(summary,grid,legend);
+ }else mapBox.textContent='Verse progress loads with the Bible text.';
+
  const list=$('timing-list');list.replaceChildren();
  const rows=[];
  for(const [n,m] of Object.entries(cmarks(s)))rows.push({label:'Chapter '+n,mark:m,kind:'chapter',key:n});
