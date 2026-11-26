@@ -253,3 +253,6 @@ body.atlas-app>header{flex:none}
 #listen-slot .audio-transport .audio-play-button.is-playing .audio-play-face::after{background:#ff3b2f;box-shadow:0 0 6px 2px #ff3b2f99}
 #listen-slot .audio-play-button:disabled{opacity:.55}
 #listen-slot .audio-transport .audio-play-face{position:relative!important}
+/* follow-along while the audio plays */
+.verse.verse-playing{background:#eaf3e2;box-shadow:0 0 0 4px #eaf3e2;border-radius:3px;transition:background .3s}
+::highlight(sa-word){background-color:#ffd96a;color:#111}

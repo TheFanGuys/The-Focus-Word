@@ -29,7 +29,7 @@ jobs:
           path: ~/.cache/huggingface
           key: whisper-${{ inputs.model }}
       - name: Install
-        run: pip install faster-whisper==1.1.1
+        run: pip install faster-whisper==1.1.1 requests
       - name: Align
         run: python tools/align_audio.py --books "${{ inputs.books }}" --model "${{ inputs.model }}"
       - name: Open pull request

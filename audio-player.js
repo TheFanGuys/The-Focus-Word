@@ -18,6 +18,13 @@
   const $=id=>panel.querySelector('#'+id), audio=new Audio();
   {const lt=document.querySelector('#listen-toggle');if(lt){const upd=()=>{lt.textContent=audio.paused?'▶ Listen':'❚❚ Listening';lt.classList.toggle('is-playing',!audio.paused)};audio.addEventListener('play',upd);audio.addEventListener('pause',upd);audio.addEventListener('ended',upd)}}
   audio.preload='none';
+  /* Verse timing from data/audio-timing/NN.json (tools/align_audio.py). Without it the player works as before. */
+  const timing={},timingReq={};
+  const loadTiming=book=>timingReq[book]||(timingReq[book]=fetch('data/audio-timing/'+String(book).padStart(2,'0')+'.json').then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{timing[book]=d;return d}));
+  const chapterTiming=(book,chapter,section)=>{const c=timing[book]?.chapters?.[chapter];return c&&c.section===section?.section&&c.match>=0.6&&Number.isFinite(c.start)?c:null};
+  const covers=r=>!!(r&&sections.some(x=>x.book===r.book&&r.chapter>=x.chapterStart&&r.chapter<=x.chapterEnd&&chapterTiming(r.book,String(r.chapter),x)));
+  const seekWhenReady=t=>{if(audio.readyState>=1)audio.currentTime=t;else audio.addEventListener('loadedmetadata',()=>{audio.currentTime=t},{once:true})};
+  const chapterBounds=(book,chapter,section)=>{const c=chapterTiming(book,String(chapter),section);if(!c)return null;const n=chapterTiming(book,String(chapter+1),section);return [c.start,n?n.start:Infinity]};
   const play=$('audio-play'),seek=$('audio-seek'),status=$('audio-status');
   const rate=[.75,1,1.25,1.5,2].includes(saved.rate)?saved.rate:1;
   audio.playbackRate=rate;$('audio-rate').value=String(rate);
@@ -49,7 +56,7 @@
   let displayedSection=null;
   function update(){
     const r=ref(),s=chosen(r);
-    if(current&&!audio.paused&&!candidates(r).some(item=>item.section===current.section)){audio.pause();persist();}
+    if(current&&!audio.paused&&!candidates(r).some(item=>item.section===current.section)&&!covers(r)){audio.pause();persist();}
     if(s?.section!==displayedSection){displayedSection=s?.section??null;refreshOffline(s);}
     play.disabled=!s&&audio.paused;
     play.setAttribute('aria-label',audio.paused?'Play recording':'Pause recording');play.classList.toggle('is-playing',!audio.paused);play.innerHTML='<span class="audio-play-face" aria-hidden="true"></span>';
@@ -74,8 +81,10 @@
   }
   play.onclick=async()=>{
     if(!audio.paused){audio.pause();persist();return;}
-    const s=chosen(ref());if(!s)return;
+    const r=ref(),s=chosen(r);if(!s)return;
+    await loadTiming(s.book);
     load(s);
+    const b=chapterBounds(s.book,r.chapter,s);if(b){const pos=audio.readyState>=1?audio.currentTime:(saved.section===s.section?saved.time:0);if(!(pos>=b[0]&&pos<b[1]))seekWhenReady(b[0]);}
     try{await audio.play();}catch{status.textContent='Playback failed. Check your connection and tap Play again.';}
     update();
   };
@@ -112,11 +121,10 @@
     const r=ref();if(!r)return;
     const book=document.querySelector('#jump-book'),chapter=document.querySelector('#jump-chapter');
     let b=r.book-1,c=r.chapter-1+delta;
-    book.value=String(b);book.dispatchEvent(new Event('change'));
     if(c<0){if(b===0)return;book.value=String(--b);book.dispatchEvent(new Event('change'));c=chapter.options.length-1;}
     else if(c>=chapter.options.length){if(b===65)return;book.value=String(++b);book.dispatchEvent(new Event('change'));c=0;}
     chapter.value=String(c);document.querySelector('#jump-go').click();
-    if(current&&!candidates({book:b+1,chapter:c+1}).some(s=>s.section===current.section)){audio.pause();persist();}
+    if(current&&!candidates({book:b+1,chapter:c+1}).some(s=>s.section===current.section)&&!covers({book:b+1,chapter:c+1})){audio.pause();persist();}
     setTimeout(update,0);
   }
   $('audio-prev').onclick=()=>textChapter(-1);$('audio-next').onclick=()=>textChapter(1);
@@ -133,6 +141,45 @@
   audio.addEventListener('error',()=>{status.textContent='Recording unavailable. Check your connection and try again.';});
   document.addEventListener('visibilitychange',()=>{if(document.hidden)persist();});
   new MutationObserver(update).observe(document.querySelector('#title'),{childList:true});
+  let followNav=false,userScroll=0,lit=null,litWord='';
+  addEventListener('touchmove',()=>{userScroll=Date.now()},{passive:true});addEventListener('wheel',()=>{userScroll=Date.now()},{passive:true});
+  new MutationObserver(async()=>{
+    lit=null;if(followNav){followNav=false;return}
+    const r=ref();if(!r||!current)return;await loadTiming(r.book);
+    const target=chosen(r)||sections.find(x=>x.book===r.book&&r.chapter>=x.chapterStart&&r.chapter<=x.chapterEnd);const b=target&&chapterBounds(r.book,r.chapter,target);if(!b)return;
+    const wasPlaying=!audio.paused||playIntent;
+    if(target.section!==current.section){if(!wasPlaying)return;load(target);seekWhenReady(b[0]);audio.play().catch(()=>{});}
+    else if(!(audio.currentTime>=b[0]&&audio.currentTime<b[1]))seekWhenReady(b[0]);
+  }).observe(document.querySelector('#title'),{childList:true});
+  let playIntent=false;audio.addEventListener('play',()=>{playIntent=true});play.addEventListener('click',()=>{if(!audio.paused)playIntent=false},true);
+  const HL=window.CSS?.highlights&&window.Highlight?new Highlight():null;if(HL)CSS.highlights.set('sa-word',HL);
+  function wordRange(span,i){
+    let n=-1;const walker=document.createTreeWalker(span,NodeFilter.SHOW_TEXT,{acceptNode:x=>x.parentElement.closest('sup')?NodeFilter.FILTER_REJECT:NodeFilter.FILTER_ACCEPT});
+    let node,prevWord=false;
+    while((node=walker.nextNode())){const t=node.textContent;for(let k=0;k<t.length;k++){const w=!/\s/.test(t[k]);if(w&&!prevWord){n++;if(n===i){let e=k;while(e<t.length&&!/\s/.test(t[e]))e++;const range=document.createRange();range.setStart(node,k);range.setEnd(node,e);return range}}prevWord=w}}
+    return null;
+  }
+  function follow(){
+    if(audio.paused||!current)return;
+    const data=timing[current.book];if(!data){loadTiming(current.book);return requestAnimationFrame(follow)}
+    const t=audio.currentTime;let ch=null,cn=0;
+    for(const [k,c] of Object.entries(data.chapters))if(c.section===current.section&&c.match>=0.6&&c.start<=t&&Number(k)>=cn){ch=c;cn=Number(k)}
+    if(ch){
+      const r=ref();
+      if(r&&(r.book!==current.book||r.chapter!==cn)&&!followNav){followNav=true;const book=document.querySelector('#jump-book'),chapter=document.querySelector('#jump-chapter');if(book.value!==String(current.book-1)){book.value=String(current.book-1);book.dispatchEvent(new Event('change'))}chapter.value=String(cn-1);document.querySelector('#jump-go').click();}
+      let v=0;while(v+1<ch.verses.length&&ch.verses[v+1][0]<=t)v++;
+      const span=document.getElementById('v'+(v+1));
+      if(span){
+        if(lit!==span){lit?.classList.remove('verse-playing');span.classList.add('verse-playing');lit=span;
+          const rc=span.getBoundingClientRect();if(Date.now()-userScroll>5000&&(rc.top<130||rc.bottom>innerHeight-40))span.scrollIntoView({block:'center',behavior:'smooth'});}
+        if(HL){let w=0;const ws=ch.verses[v];while(w+1<ws.length&&ws[w+1]<=t)w++;const key=v+':'+w;if(key!==litWord){litWord=key;const range=wordRange(span,w);HL.clear();if(range)HL.add(range)}}
+      }
+      const name=document.querySelector('#jump-book').options[current.book-1]?.textContent||'';status.textContent='Playing '+name+' '+cn+':'+(v+1);
+    }
+    requestAnimationFrame(follow);
+  }
+  audio.addEventListener('play',()=>{loadTiming(current?.book);requestAnimationFrame(follow)});
+  audio.addEventListener('pause',()=>{HL?.clear();lit?.classList.remove('verse-playing');lit=null});
   fetch('audio/source-inventory.json').then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()}).then(data=>{
     if(data.schema!=='scripture-atlas-audio-source-inventory-v1'||data.sections?.length!==127||data.chapterOffsetsVerified!==false)throw Error('Unexpected audio inventory');
     sections=data.sections;update();
