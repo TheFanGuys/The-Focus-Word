@@ -12,5 +12,17 @@
     "wording_differences": 0,
     "method": "tools/audit_ebible.py; strips USFM apparatus and normalizes eight spaces after opening parentheses",
     "conventions": "Reader preserves words and punctuation but does not display USFM supplied-word italics, headings, cross references or footnotes."
+  },
+  "supplied_word_italics": {
+    "file": "data/italics.json",
+    "source_url": "https://raw.githubusercontent.com/seven1m/open-bibles/master/eng-kjv.osis.xml",
+    "source_sha256": "eeeae647fc28360ce47f9c0d5cc3b397b7fdd9913fe53dc9f44eb6deee50e253",
+    "source_description": "eBible.org KJV converted to OSIS by Haiola (2013), public domain outside the UK",
+    "retrieved": "2026-11-26",
+    "method": "tools/build_italics.py aligns each <transChange type=\"added\"> span to the bundled collated verse and keeps only spans whose words match exactly",
+    "spans_kept": 21163,
+    "spans_dropped": 12,
+    "verses_with_italics": 14109,
+    "note": "Bible wording is unchanged; italics are display ranges only."
   }
 }

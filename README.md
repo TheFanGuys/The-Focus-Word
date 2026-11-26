@@ -48,3 +48,14 @@ The Wall art was adapted from the owner's Focus Word repository. See `WALL-ASSET
 
 The Reference Library has group cards (people, places, words, historic dictionaries), subgroup and A–Z filters, a global title search, and 100-result pages with next/previous controls. All matching entries remain reachable. The bundled historical dictionary is the public-domain CrossWire Smith 1884 module with 4,639 records. Easton has not yet been restored; the former NEUU 8,449-record bundle was withdrawn. Each historic article is labeled by edition, with scripture references and any 5,000-character truncation notice. Source identity is preserved; same-name people are not silently merged. `reference/dictionaries/manifest.json` records hashes, modifications, and sizes. These old dictionary articles provide substantial offline context but do not replace contemporary editorial checks.
 The dictionary's search index is divided into 26 letter files to keep each GitHub Pages asset small and verifiable. A fresh offline download includes all 52 article shards and the 26 index shards.
+
+## Medium batch — November 26, 2026 (cache v90)
+
+- **Journeys** now reads verses from the verified `data/NN.json` files instead of its own embedded copy. That copy was an older eBible edition and differed from the collated text in 580 verses. journeys.html shrank from 5.3 MB to 1.05 MB. Journeys still uses its bundled Leaflet map engine; moving it to MapLibre is future work.
+- **MapLibre GL JS 5.17.0** (BSD-3-Clause, npm) is bundled under `vendor/maplibre-gl-5.17.0/` instead of being loaded from unpkg.
+- **Journeys fonts** (Cinzel, Alegreya, Alegreya Sans; SIL OFL, @fontsource 5.3.0) are bundled under `vendor/fonts/` instead of Google Fonts.
+- **Content-Security-Policy** on every page: scripts come only from this site, and tiles and audio stream over https.
+- **Atlas display names:** the 72 numbered OpenBible names (e.g. "Ai 1") show a reader label such as "Ai (Et Tell)" through a `display` field (`tools/atlas_display.py`). The `name` field keeps the dataset ID for matching. 11 empty passage excerpts were filled from the bundled KJV.
+- **KJV supplied-word italics:** `data/italics.json` holds 21,163 ranges from the eBible OSIS file, aligned to the collated verses (`tools/build_italics.py`). The words themselves are unchanged.
+- **One primary menu** (Read · Introductions · Doctrine · Library · Atlas · Wall · About) on the regular pages. The Wall and Journeys are full-screen and keep their back buttons.
+- **Not done:** ISBE 1915 and Keil & Delitzsch. The pinned CrossWire module downloads were not reachable from the build environment.

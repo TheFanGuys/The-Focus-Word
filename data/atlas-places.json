@@ -255,7 +255,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Ai 1 as a settlement. In Genesis 12:8, the KJV reads: “And he removed from thence unto a mountain on the east of Beth-el, and pitched his tent, having Beth-el on the west, and Hai on the east: and there he builded an altar unto the LORD, and called upon the name of the LORD.” This passage records a biblical mention; the mapped position is a modern geographic proposal. Proposed identification is disputed: et-Tell is a common identification, while Khirbet el-Maqatir has been argued as an alternative. Neither location is established by the biblical text."
+      "context": "The biblical place index identifies Ai as a settlement. In Genesis 12:8, the KJV reads: “And he removed from thence unto a mountain on the east of Beth-el, and pitched his tent, having Beth-el on the west, and Hai on the east: and there he builded an altar unto the LORD, and called upon the name of the LORD.” This passage records a biblical mention; the mapped position is a modern geographic proposal. Proposed identification is disputed: et-Tell is a common identification, while Khirbet el-Maqatir has been argued as an alternative. Neither location is established by the biblical text.",
+      "display": "Ai (Et Tell)"
     },
     {
       "id": "a1c600b",
@@ -293,7 +294,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Aijalon 1 as a settlement. In Joshua 19:42, the KJV reads: “And Shaalabbin, and Ajalon, and Jethlah,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Aijalon as a settlement. In Joshua 19:42, the KJV reads: “And Shaalabbin, and Ajalon, and Jethlah,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Aijalon (Yalo)"
     },
     {
       "id": "afb265c",
@@ -327,7 +329,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Ain 2 as a settlement. In Joshua 15:32, the KJV reads: “And Lebaoth, and Shilhim, and Ain, and Rimmon: all the cities are twenty and nine, with their villages:” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Ain as a settlement. In Joshua 15:32, the KJV reads: “And Lebaoth, and Shilhim, and Ain, and Rimmon: all the cities are twenty and nine, with their villages:” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Ain (Tel Halif)"
     },
     {
       "id": "aee7248",
@@ -435,7 +438,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Antioch 1 as a settlement. In Acts 6:5, the KJV reads: “And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas a proselyte of Antioch:” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Antioch as a settlement. In Acts 6:5, the KJV reads: “And the saying pleased the whole multitude: and they chose Stephen, a man full of faith and of the Holy Ghost, and Philip, and Prochorus, and Nicanor, and Timon, and Parmenas, and Nicolas a proselyte of Antioch:” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Antioch (Antioch on the Orontes)"
     },
     {
       "id": "a6c704a",
@@ -470,7 +474,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Antioch 2 as a settlement. In Acts 13:14, the KJV reads: “But when they departed from Perga, they came to Antioch in Pisidia, and went into the synagogue on the sabbath day, and sat down.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Antioch as a settlement. In Acts 13:14, the KJV reads: “But when they departed from Perga, they came to Antioch in Pisidia, and went into the synagogue on the sabbath day, and sat down.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Antioch (Antioch in Pisidia)"
     },
     {
       "id": "a7b2e63",
@@ -505,7 +510,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Aphek 2 as a settlement. In Joshua 12:18, the KJV reads: “The king of Aphek, one; the king of Lasharon, one;” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Aphek as a settlement. In Joshua 12:18, the KJV reads: “The king of Aphek, one; the king of Lasharon, one;” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Aphek (Tell Ras el Ain)"
     },
     {
       "id": "a6fc60d",
@@ -538,7 +544,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Aphek 3 as a settlement. In 1 Kings 20:26, the KJV reads: “And it came to pass at the return of the year, that Ben-hadad numbered the Syrians, and went up to Aphek, to fight against Israel.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Aphek as a settlement. In 1 Kings 20:26, the KJV reads: “And it came to pass at the return of the year, that Ben-hadad numbered the Syrians, and went up to Aphek, to fight against Israel.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Aphek (Tel Ein Gev)"
     },
     {
       "id": "a38ad07",
@@ -610,7 +617,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Arad 1 as a settlement. In Numbers 21:1, the KJV reads: “And when king Arad the Canaanite, which dwelt in the south, heard tell that Israel came by the way of the spies; then he fought against Israel, and took some of them prisoners.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Arad as a settlement. In Numbers 21:1, the KJV reads: “And when king Arad the Canaanite, which dwelt in the south, heard tell that Israel came by the way of the spies; then he fought against Israel, and took some of them prisoners.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Arad (Tel Arad)"
     },
     {
       "id": "a8754c4",
@@ -714,7 +722,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Aroer 1 as a settlement. In Numbers 32:34, the KJV reads: “And the children of Gad built Dibon, and Ataroth, and Aroer,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Aroer as a settlement. In Numbers 32:34, the KJV reads: “And the children of Gad built Dibon, and Ataroth, and Aroer,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Aroer (Arair)"
     },
     {
       "id": "a173c40",
@@ -1161,7 +1170,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Baalah 2 as a settlement. In Joshua 15:9, the KJV reads: “And the border was drawn from the top of the hill unto the fountain of the water of Nephtoah, and went out to the cities of mount Ephron; and the border was drawn to Baalah, which is Kirjath-jearim:” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Baalah as a settlement. In Joshua 15:9, the KJV reads: “And the border was drawn from the top of the hill unto the fountain of the water of Nephtoah, and went out to the cities of mount Ephron; and the border was drawn to Baalah, which is Kirjath-jearim:” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Baalah (Deir el Azar)"
     },
     {
       "id": "a217d18",
@@ -1196,7 +1206,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Babylon 1 as a settlement. In 2 Kings 17:24, the KJV reads: “And the king of Assyria brought men from Babylon, and from Cuthah, and from Ava, and from Hamath, and from Sepharvaim, and placed them in the cities of Samaria instead of the children of Israel: and they possessed Samaria, and dwelt in the …” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Babylon as a settlement. In 2 Kings 17:24, the KJV reads: “And the king of Assyria brought men from Babylon, and from Cuthah, and from Ava, and from Hamath, and from Sepharvaim, and placed them in the cities of Samaria instead of the children of Israel: and they possessed Samaria, and dwelt in the …” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Babylon (2 Kings)"
     },
     {
       "id": "a3f0756",
@@ -1234,7 +1245,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Babylon 3 as a settlement. In Revelation 14:8, the KJV reads: “And there followed another angel, saying, Babylon is fallen, is fallen, that great city, because she made all nations drink of the wine of the wrath of her fornication.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Babylon as a settlement. In Revelation 14:8, the KJV reads: “And there followed another angel, saying, Babylon is fallen, is fallen, that great city, because she made all nations drink of the wine of the wrath of her fornication.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Babylon (in Revelation)"
     },
     {
       "id": "a9ed5a4",
@@ -1347,7 +1359,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Beersheba 1 as a settlement. In Joshua 15:28, the KJV reads: “And Hazar-shual, and Beer-sheba, and Bizjothjah,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Beersheba as a settlement. In Joshua 15:28, the KJV reads: “And Hazar-shual, and Beer-sheba, and Bizjothjah,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Beersheba (Tel Beer Sheva, Joshua)"
     },
     {
       "id": "a075d61",
@@ -1384,7 +1397,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Beersheba 2 as a settlement. In Genesis 21:14, the KJV reads: “And Abraham rose up early in the morning, and took bread, and a bottle of water, and gave it unto Hagar, putting it on her shoulder, and the child, and sent her away: and she departed, and wandered in the wilderness of Beer-sheba.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Beersheba as a settlement. In Genesis 21:14, the KJV reads: “And Abraham rose up early in the morning, and took bread, and a bottle of water, and gave it unto Hagar, putting it on her shoulder, and the child, and sent her away: and she departed, and wandered in the wilderness of Beer-sheba.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Beersheba (Tel Beer Sheva, Genesis)"
     },
     {
       "id": "a62fe31",
@@ -1496,7 +1510,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Beth-aven 1 as a settlement. In Joshua 7:2, the KJV reads: “And Joshua sent men from Jericho to Ai, which is beside Beth-aven, on the east side of Beth-el, and spake unto them, saying, Go up and view the country. And the men went up and viewed Ai.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Beth-aven as a settlement. In Joshua 7:2, the KJV reads: “And Joshua sent men from Jericho to Ai, which is beside Beth-aven, on the east side of Beth-el, and spake unto them, saying, Go up and view the country. And the men went up and viewed Ai.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Beth-aven (Tell Maryam)"
     },
     {
       "id": "a696a95",
@@ -1529,7 +1544,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Beth-aven 2 as a settlement. In Hosea 4:15, the KJV reads: “Though thou, Israel, play the harlot, yet let not Judah offend; and come not ye unto Gilgal, neither go ye up to Beth-aven, nor swear, The LORD liveth.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Beth-aven as a settlement. In Hosea 4:15, the KJV reads: “Though thou, Israel, play the harlot, yet let not Judah offend; and come not ye unto Gilgal, neither go ye up to Beth-aven, nor swear, The LORD liveth.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Beth-aven (Beitin)"
     },
     {
       "id": "aabd0ba",
@@ -1741,7 +1757,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Beth-shemesh 1 as a settlement. In Joshua 15:10, the KJV reads: “And the border compassed from Baalah westward unto mount Seir, and passed along unto the side of mount Jearim, which is Chesalon, on the north side, and went down to Beth-shemesh, and passed on to Timnah:” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Beth-shemesh as a settlement. In Joshua 15:10, the KJV reads: “And the border compassed from Baalah westward unto mount Seir, and passed along unto the side of mount Jearim, which is Chesalon, on the north side, and went down to Beth-shemesh, and passed on to Timnah:” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Beth-shemesh (Tel Bet Shemesh)"
     },
     {
       "id": "addba2a",
@@ -1811,7 +1828,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Bethany 1 as a settlement. In Matthew 21:17, the KJV reads: “And he left them, and went out of the city into Bethany; and he lodged there.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Bethany as a settlement. In Matthew 21:17, the KJV reads: “And he left them, and went out of the city into Bethany; and he lodged there.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Bethany (Al Eizariya)"
     },
     {
       "id": "a64f355",
@@ -1849,7 +1867,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Bethel 1 as a settlement. In Genesis 12:8, the KJV reads: “And he removed from thence unto a mountain on the east of Beth-el, and pitched his tent, having Beth-el on the west, and Hai on the east: and there he builded an altar unto the LORD, and called upon the name of the LORD.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Bethel as a settlement. In Genesis 12:8, the KJV reads: “And he removed from thence unto a mountain on the east of Beth-el, and pitched his tent, having Beth-el on the west, and Hai on the east: and there he builded an altar unto the LORD, and called upon the name of the LORD.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Bethel (Beitin)"
     },
     {
       "id": "a112427",
@@ -1884,7 +1903,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Bethlehem 1 as a settlement. In Genesis 35:19, the KJV reads: “And Rachel died, and was buried in the way to Ephrath, which is Beth-lehem.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Bethlehem as a settlement. In Genesis 35:19, the KJV reads: “And Rachel died, and was buried in the way to Ephrath, which is Beth-lehem.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Bethlehem (Genesis)"
     },
     {
       "id": "a308715",
@@ -1904,7 +1924,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Bethlehem 2 as a settlement. In Joshua 19:15, the KJV reads: “And Kattath, and Nahallal, and Shimron, and Idalah, and Beth-lehem: twelve cities with their villages.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Bethlehem as a settlement. In Joshua 19:15, the KJV reads: “And Kattath, and Nahallal, and Shimron, and Idalah, and Beth-lehem: twelve cities with their villages.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Bethlehem (Beit Lahm)"
     },
     {
       "id": "abff59d",
@@ -1976,7 +1997,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Bethsaida 1 as a settlement. In Matthew 11:21, the KJV reads: “Woe unto thee, Chorazin! woe unto thee, Bethsaida! for if the mighty works, which were done in you, had been done in Tyre and Sidon, they would have repented long ago in sackcloth and ashes.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Bethsaida as a settlement. In Matthew 11:21, the KJV reads: “Woe unto thee, Chorazin! woe unto thee, Bethsaida! for if the mighty works, which were done in you, had been done in Tyre and Sidon, they would have repented long ago in sackcloth and ashes.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Bethsaida (At Tell, Matthew)"
     },
     {
       "id": "a9fc13a",
@@ -2010,7 +2032,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Bethsaida 2 as a settlement. In Mark 6:45, the KJV reads: “And straightway he constrained his disciples to get into the ship, and to go to the other side before unto Bethsaida, while he sent away the people.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Bethsaida as a settlement. In Mark 6:45, the KJV reads: “And straightway he constrained his disciples to get into the ship, and to go to the other side before unto Bethsaida, while he sent away the people.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Bethsaida (At Tell, Mark)"
     },
     {
       "id": "a0cd098",
@@ -2082,7 +2105,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Bozrah 1 as a settlement. In Genesis 36:33, the KJV reads: “And Bela died, and Jobab the son of Zerah of Bozrah reigned in his stead.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Bozrah as a settlement. In Genesis 36:33, the KJV reads: “And Bela died, and Jobab the son of Zerah of Bozrah reigned in his stead.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Bozrah (Buseira)"
     },
     {
       "id": "a58735e",
@@ -2203,7 +2227,7 @@
         {
           "label": "Mark 1:21",
           "ref": "41.1.21",
-          "excerpt": ""
+          "excerpt": "And they went into Capernaum; and straightway on the sabbath day he entered into the synagogue, and taught."
         },
         {
           "label": "Matthew 8:5",
@@ -2282,7 +2306,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Carmel 1 as a settlement. In Joshua 15:55, the KJV reads: “Maon, Carmel, and Ziph, and Juttah,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Carmel as a settlement. In Joshua 15:55, the KJV reads: “Maon, Carmel, and Ziph, and Juttah,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Carmel (Khirbet el Kirmil)"
     },
     {
       "id": "a2e5054",
@@ -2423,7 +2448,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies City of Palms 1 as a settlement. In Deuteronomy 34:3, the KJV reads: “And the south, and the plain of the valley of Jericho, the city of palm trees, unto Zoar.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies City of Palms as a settlement. In Deuteronomy 34:3, the KJV reads: “And the south, and the plain of the valley of Jericho, the city of palm trees, unto Zoar.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "City of Palms (Tell es Sultan)"
     },
     {
       "id": "a4e5a69",
@@ -2562,12 +2588,12 @@
         {
           "label": "Acts 9:2–19",
           "ref": "44.9.2",
-          "excerpt": ""
+          "excerpt": "And desired of him letters to Damascus to the synagogues, that if he found any of this way, whether they were men or women, he might bring them bound unto Jerusalem."
         },
         {
           "label": "Acts 9:19",
           "ref": "44.9.19",
-          "excerpt": ""
+          "excerpt": "And when he had received meat, he was strengthened. Then was Saul certain days with the disciples which were at Damascus."
         },
         {
           "label": "Genesis 14:15",
@@ -2654,7 +2680,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Debir 1 as a settlement. In Joshua 10:38, the KJV reads: “And Joshua returned, and all Israel with him, to Debir; and fought against it:” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Debir as a settlement. In Joshua 10:38, the KJV reads: “And Joshua returned, and all Israel with him, to Debir; and fought against it:” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Debir (Khirbet Rabud)"
     },
     {
       "id": "a3a2a75",
@@ -2762,7 +2789,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Dibon 1 as a settlement. In Numbers 21:30, the KJV reads: “We have shot at them; Heshbon is perished even unto Dibon, and we have laid them waste even unto Nophah, which reacheth unto Medeba.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Dibon as a settlement. In Numbers 21:30, the KJV reads: “We have shot at them; Heshbon is perished even unto Dibon, and we have laid them waste even unto Nophah, which reacheth unto Medeba.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Dibon (Tall Dhiban)"
     },
     {
       "id": "a70c56b",
@@ -2832,7 +2860,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Edrei 1 as a settlement. In Numbers 21:33, the KJV reads: “And they turned and went up by the way of Bashan: and Og the king of Bashan went out against them, he, and all his people, to the battle at Edrei.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Edrei as a settlement. In Numbers 21:33, the KJV reads: “And they turned and went up by the way of Bashan: and Og the king of Bashan went out against them, he, and all his people, to the battle at Edrei.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Edrei (Daraa)"
     },
     {
       "id": "a244d8f",
@@ -3462,7 +3491,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Gath 1 as a settlement. In Joshua 11:22, the KJV reads: “There was none of the Anakims left in the land of the children of Israel: only in Gaza, in Gath, and in Ashdod, there remained.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Gath as a settlement. In Joshua 11:22, the KJV reads: “There was none of the Anakims left in the land of the children of Israel: only in Gaza, in Gath, and in Ashdod, there remained.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Gath (Tell es Safi)"
     },
     {
       "id": "a046c70",
@@ -3495,7 +3525,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Gath-rimmon 1 as a settlement. In Joshua 19:45, the KJV reads: “And Jehud, and Bene-berak, and Gath-rimmon,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Gath-rimmon as a settlement. In Joshua 19:45, the KJV reads: “And Jehud, and Bene-berak, and Gath-rimmon,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Gath-rimmon (Tel Gerisa)"
     },
     {
       "id": "aa8edd2",
@@ -3567,7 +3598,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Geba 1 as a settlement. In Joshua 21:17, the KJV reads: “And out of the tribe of Benjamin, Gibeon with her suburbs, Geba with her suburbs,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Geba as a settlement. In Joshua 21:17, the KJV reads: “And out of the tribe of Benjamin, Gibeon with her suburbs, Geba with her suburbs,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Geba (Jaba)"
     },
     {
       "id": "a9a2541",
@@ -3597,7 +3629,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Gebal 1 as a settlement. In Joshua 13:5, the KJV reads: “And the land of the Giblites, and all Lebanon, toward the sunrising, from Baal-gad under mount Hermon unto the entering into Hamath.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Gebal as a settlement. In Joshua 13:5, the KJV reads: “And the land of the Giblites, and all Lebanon, toward the sunrising, from Baal-gad under mount Hermon unto the entering into Hamath.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Gebal (Byblos)"
     },
     {
       "id": "a0c9a06",
@@ -3811,7 +3844,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Gibeah 1 as a settlement. In Judges 19:12, the KJV reads: “And his master said unto him, We will not turn aside hither into the city of a stranger, that is not of the children of Israel; we will pass over to Gibeah.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Gibeah as a settlement. In Judges 19:12, the KJV reads: “And his master said unto him, We will not turn aside hither into the city of a stranger, that is not of the children of Israel; we will pass over to Gibeah.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Gibeah (Tel el Ful)"
     },
     {
       "id": "aede336",
@@ -3885,7 +3919,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Gilgal 1 as a settlement. In Joshua 4:19, the KJV reads: “And the people came up out of Jordan on the tenth day of the first month, and encamped in Gilgal, in the east border of Jericho.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Gilgal as a settlement. In Joshua 4:19, the KJV reads: “And the people came up out of Jordan on the tenth day of the first month, and encamped in Gilgal, in the east border of Jericho.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Gilgal (Khirbet el Mefjir)"
     },
     {
       "id": "a6df20a",
@@ -4162,7 +4197,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Hamath 1 as a settlement. In 2 Samuel 8:9, the KJV reads: “When Toi king of Hamath heard that David had smitten all the host of Hadadezer,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Hamath as a settlement. In 2 Samuel 8:9, the KJV reads: “When Toi king of Hamath heard that David had smitten all the host of Hadadezer,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Hamath (Hama)"
     },
     {
       "id": "a6d9af3",
@@ -4345,7 +4381,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Hazor 1 as a settlement. In Joshua 11:1, the KJV reads: “And it came to pass, when Jabin king of Hazor had heard those things, that he sent to Jobab king of Madon, and to the king of Shimron, and to the king of Achshaph,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Hazor as a settlement. In Joshua 11:1, the KJV reads: “And it came to pass, when Jabin king of Hazor had heard those things, that he sent to Jobab king of Madon, and to the king of Shimron, and to the king of Achshaph,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Hazor (Tel Hazor)"
     },
     {
       "id": "a85151a",
@@ -4518,7 +4555,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Holon 1 as a settlement. In Joshua 15:51, the KJV reads: “And Goshen, and Holon, and Giloh; eleven cities with their villages:” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Holon as a settlement. In Joshua 15:51, the KJV reads: “And Goshen, and Holon, and Giloh; eleven cities with their villages:” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Holon (Khirbet Alin)"
     },
     {
       "id": "ada25df",
@@ -4596,7 +4634,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Horonaim 1 as a settlement. In Isaiah 15:5, the KJV reads: “My heart shall cry out for Moab; his fugitives shall flee unto Zoar, an heifer of three years old: for by the mounting up of Luhith with weeping shall they go it up; for in the way of Horonaim they shall raise up a cry of destruction.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Horonaim as a settlement. In Isaiah 15:5, the KJV reads: “My heart shall cry out for Moab; his fugitives shall flee unto Zoar, an heifer of three years old: for by the mounting up of Luhith with weeping shall they go it up; for in the way of Horonaim they shall raise up a cry of destruction.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Horonaim (El Iraq)"
     },
     {
       "id": "a54fdd6",
@@ -4879,7 +4918,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Jarmuth 1 as a settlement. In Joshua 10:3, the KJV reads: “Wherefore Adoni-zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Jarmuth as a settlement. In Joshua 10:3, the KJV reads: “Wherefore Adoni-zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Jarmuth (Tel Yarmuth)"
     },
     {
       "id": "ad6eb0b",
@@ -5026,7 +5066,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Jericho 1 as a settlement. In Numbers 22:1, the KJV reads: “And the children of Israel set forward, and pitched in the plains of Moab on this side Jordan by Jericho.” This passage records a biblical mention; the mapped position is a modern geographic proposal. The date of the destruction layers is debated: Kathleen Kenyon's Middle Bronze Age dating differs from Bryant Wood's proposed Late Bronze Age interpretation. The excavation debate does not establish a single Exodus chronology."
+      "context": "The biblical place index identifies Jericho as a settlement. In Numbers 22:1, the KJV reads: “And the children of Israel set forward, and pitched in the plains of Moab on this side Jordan by Jericho.” This passage records a biblical mention; the mapped position is a modern geographic proposal. The date of the destruction layers is debated: Kathleen Kenyon's Middle Bronze Age dating differs from Bryant Wood's proposed Late Bronze Age interpretation. The excavation debate does not establish a single Exodus chronology.",
+      "display": "Jericho (Tell es Sultan)"
     },
     {
       "id": "aaf03fa",
@@ -5061,7 +5102,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Jericho 2 as a settlement. In Matthew 20:29, the KJV reads: “And as they departed from Jericho, a great multitude followed him.” This passage records a biblical mention; the mapped position is a modern geographic proposal. The date of the destruction layers is debated: Kathleen Kenyon's Middle Bronze Age dating differs from Bryant Wood's proposed Late Bronze Age interpretation. The excavation debate does not establish a single Exodus chronology."
+      "context": "The biblical place index identifies Jericho as a settlement. In Matthew 20:29, the KJV reads: “And as they departed from Jericho, a great multitude followed him.” This passage records a biblical mention; the mapped position is a modern geographic proposal. The date of the destruction layers is debated: Kathleen Kenyon's Middle Bronze Age dating differs from Bryant Wood's proposed Late Bronze Age interpretation. The excavation debate does not establish a single Exodus chronology.",
+      "display": "Jericho (Tell el Alayiq)"
     },
     {
       "id": "a15257a",
@@ -5077,12 +5119,12 @@
         {
           "label": "Matthew 21:10",
           "ref": "40.21.10",
-          "excerpt": ""
+          "excerpt": "And when he was come into Jerusalem, all the city was moved, saying, Who is this?"
         },
         {
           "label": "Acts 2:5",
           "ref": "44.2.5",
-          "excerpt": ""
+          "excerpt": "And there were dwelling at Jerusalem Jews, devout men, out of every nation under heaven."
         },
         {
           "label": "Joshua 10:1",
@@ -5131,7 +5173,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Jezreel 2 as a settlement. In Joshua 19:18, the KJV reads: “And their border was toward Jezreel, and Chesulloth, and Shunem,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Jezreel as a settlement. In Joshua 19:18, the KJV reads: “And their border was toward Jezreel, and Chesulloth, and Shunem,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Jezreel (Tel Yizre’el)"
     },
     {
       "id": "ac644e9",
@@ -5170,7 +5213,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Jezreel 3 as a settlement. In 1 Samuel 25:43, the KJV reads: “David also took Ahinoam of Jezreel; and they were also both of them his wives.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Jezreel as a settlement. In 1 Samuel 25:43, the KJV reads: “David also took Ahinoam of Jezreel; and they were also both of them his wives.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Jezreel (Yatta)"
     },
     {
       "id": "a5c92e1",
@@ -5221,12 +5265,12 @@
         {
           "label": "Acts 9:36",
           "ref": "44.9.36",
-          "excerpt": ""
+          "excerpt": "Now there was at Joppa a certain disciple named Tabitha, which by interpretation is called Dorcas: this woman was full of good works and almsdeeds which she did."
         },
         {
           "label": "Acts 9:43",
           "ref": "44.9.43",
-          "excerpt": ""
+          "excerpt": "And it came to pass, that he tarried many days in Joppa with one Simon a tanner."
         },
         {
           "label": "Joshua 19:46",
@@ -5456,7 +5500,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Kedesh 1 as a settlement. In Joshua 12:22, the KJV reads: “The king of Kedesh, one; the king of Jokneam of Carmel, one;” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Kedesh as a settlement. In Joshua 12:22, the KJV reads: “The king of Kedesh, one; the king of Jokneam of Carmel, one;” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Kedesh (Tel Kedesh)"
     },
     {
       "id": "ad74690",
@@ -5490,7 +5535,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Kedesh 4 as a settlement. In Judges 4:9, the KJV reads: “And she said, I will surely go with thee: notwithstanding the journey that thou takest shall not be for thine honour; for the LORD shall sell Sisera into the hand of a woman. And Deborah arose, and went with Barak to Kedesh.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Kedesh as a settlement. In Judges 4:9, the KJV reads: “And she said, I will surely go with thee: notwithstanding the journey that thou takest shall not be for thine honour; for the LORD shall sell Sisera into the hand of a woman. And Deborah arose, and went with Barak to Kedesh.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Kedesh (Khirbet Qedish)"
     },
     {
       "id": "ad9df93",
@@ -5637,7 +5683,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Kir 1 as a settlement. In 2 Kings 16:9, the KJV reads: “And the king of Assyria hearkened unto him: for the king of Assyria went up against Damascus, and took it, and carried the people of it captive to Kir, and slew Rezin.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Kir as a settlement. In 2 Kings 16:9, the KJV reads: “And the king of Assyria hearkened unto him: for the king of Assyria went up against Damascus, and took it, and carried the people of it captive to Kir, and slew Rezin.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Kir (Der)"
     },
     {
       "id": "ab55371",
@@ -5746,7 +5793,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Kiriathaim 1 as a settlement. In Numbers 32:37, the KJV reads: “And the children of Reuben built Heshbon, and Elealeh, and Kirjathaim,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Kiriathaim as a settlement. In Numbers 32:37, the KJV reads: “And the children of Reuben built Heshbon, and Elealeh, and Kirjathaim,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Kiriathaim (Khirbet al Mukhayyat)"
     },
     {
       "id": "a3cc590",
@@ -5931,7 +5979,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Libnah 1 as a settlement. In Joshua 10:29, the KJV reads: “Then Joshua passed from Makkedah, and all Israel with him, unto Libnah, and fought against Libnah:” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Libnah as a settlement. In Joshua 10:29, the KJV reads: “Then Joshua passed from Makkedah, and all Israel with him, unto Libnah, and fought against Libnah:” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Libnah (Tell Bornat)"
     },
     {
       "id": "a376eed",
@@ -6078,7 +6127,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Luz 1 as a settlement. In Genesis 28:19, the KJV reads: “And he called the name of that place Beth-el: but the name of that city was called Luz at the first.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Luz as a settlement. In Genesis 28:19, the KJV reads: “And he called the name of that place Beth-el: but the name of that city was called Luz at the first.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Luz (Beitin)"
     },
     {
       "id": "af0719d",
@@ -6509,7 +6559,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Meribah 1 as a settlement. In Numbers 20:13, the KJV reads: “This is the water of Meribah; because the children of Israel strove with the LORD, and he was sanctified in them.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Meribah as a settlement. In Numbers 20:13, the KJV reads: “This is the water of Meribah; because the children of Israel strove with the LORD, and he was sanctified in them.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Meribah (Ain el Qudeirat)"
     },
     {
       "id": "adea06c",
@@ -6686,7 +6737,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Mizpah 1 as a settlement. In Judges 10:17, the KJV reads: “Then the children of Ammon were gathered together, and encamped in Gilead. And the children of Israel assembled themselves together, and encamped in Mizpeh.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Mizpah as a settlement. In Judges 10:17, the KJV reads: “Then the children of Ammon were gathered together, and encamped in Gilead. And the children of Israel assembled themselves together, and encamped in Mizpeh.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Mizpah (Jel‘ad)"
     },
     {
       "id": "a736f6c",
@@ -6723,7 +6775,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Mizpah 3 as a settlement. In Judges 20:1, the KJV reads: “Then all the children of Israel went out, and the congregation was gathered together as one man, from Dan even to Beer-sheba, with the land of Gilead, unto the LORD in Mizpeh.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Mizpah as a settlement. In Judges 20:1, the KJV reads: “Then all the children of Israel went out, and the congregation was gathered together as one man, from Dan even to Beer-sheba, with the land of Gilead, unto the LORD in Mizpeh.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Mizpah (Tell en Nasbeh)"
     },
     {
       "id": "a03a5d0",
@@ -6811,11 +6864,13 @@
       "passages": [
         {
           "label": "Exodus 19:2",
-          "ref": "2.19.2"
+          "ref": "2.19.2",
+          "excerpt": "For they were departed from Rephidim, and were come to the desert of Sinai, and had pitched in the wilderness; and there Israel camped before the mount."
         },
         {
           "label": "Exodus 19:11",
-          "ref": "2.19.11"
+          "ref": "2.19.11",
+          "excerpt": "And be ready against the third day: for the third day the LORD will come down in the sight of all the people upon mount Sinai."
         }
       ]
     },
@@ -6855,7 +6910,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Naamah 2 as a settlement. In Job 2:11, the KJV reads: “Now when Job’s three friends heard of all this evil that was come upon him, they came every one from his own place; Eliphaz the Temanite, and Bildad the Shuhite, and Zophar the Naamathite: for they had made an appointment together to come t…” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Naamah as a settlement. In Job 2:11, the KJV reads: “Now when Job’s three friends heard of all this evil that was come upon him, they came every one from his own place; Eliphaz the Temanite, and Bildad the Shuhite, and Zophar the Naamathite: for they had made an appointment together to come t…” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Naamah (Sheba)"
     },
     {
       "id": "ac69561",
@@ -6998,7 +7054,7 @@
         {
           "label": "Luke 4:16",
           "ref": "42.4.16",
-          "excerpt": ""
+          "excerpt": "And he came to Nazareth, where he had been brought up: and, as his custom was, he went into the synagogue on the sabbath day, and stood up for to read."
         },
         {
           "label": "Matthew 4:13",
@@ -7054,7 +7110,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Nebo 1 as a settlement. In Numbers 32:3, the KJV reads: “Ataroth, and Dibon, and Jazer, and Nimrah, and Heshbon, and Elealeh, and Shebam, and Nebo, and Beon,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Nebo as a settlement. In Numbers 32:3, the KJV reads: “Ataroth, and Dibon, and Jazer, and Nimrah, and Heshbon, and Elealeh, and Shebam, and Nebo, and Beon,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Nebo (Khirbet al Mukhayyat)"
     },
     {
       "id": "a9ad5ae",
@@ -7278,7 +7335,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Ophrah 2 as a settlement. In Judges 6:11, the KJV reads: “And there came an angel of the LORD, and sat under an oak which was in Ophrah, that pertained unto Joash the Abi-ezrite: and his son Gideon threshed wheat by the winepress, to hide it from the Midianites.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Ophrah as a settlement. In Judges 6:11, the KJV reads: “And there came an angel of the LORD, and sat under an oak which was in Ophrah, that pertained unto Joash the Abi-ezrite: and his son Gideon threshed wheat by the winepress, to hide it from the Midianites.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Ophrah (Afula)"
     },
     {
       "id": "a8ec7ba",
@@ -7637,7 +7695,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Rabbah 1 as a settlement. In Deuteronomy 3:11, the KJV reads: “For only Og king of Bashan remained of the remnant of giants; behold, his bedstead was a bedstead of iron; is it not in Rabbath of the children of Ammon? nine cubits was the length thereof, and four cubits the breadth of it, after the cubit…” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Rabbah as a settlement. In Deuteronomy 3:11, the KJV reads: “For only Og king of Bashan remained of the remnant of giants; behold, his bedstead was a bedstead of iron; is it not in Rabbath of the children of Ammon? nine cubits was the length thereof, and four cubits the breadth of it, after the cubit…” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Rabbah (Amman)"
     },
     {
       "id": "a6d57ed",
@@ -7675,7 +7734,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Ramah 1 as a settlement. In Joshua 18:25, the KJV reads: “Gibeon, and Ramah, and Beeroth,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Ramah as a settlement. In Joshua 18:25, the KJV reads: “Gibeon, and Ramah, and Beeroth,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Ramah (Al Ram, Joshua)"
     },
     {
       "id": "a90f6e1",
@@ -7714,7 +7774,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Ramah 4 as a settlement. In 1 Samuel 1:19, the KJV reads: “And they rose up in the morning early, and worshipped before the LORD, and returned, and came to their house to Ramah: and Elkanah knew Hannah his wife; and the LORD remembered her.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Ramah as a settlement. In 1 Samuel 1:19, the KJV reads: “And they rose up in the morning early, and worshipped before the LORD, and returned, and came to their house to Ramah: and Elkanah knew Hannah his wife; and the LORD remembered her.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Ramah (Al Ram, 1 Samuel)"
     },
     {
       "id": "a079b21",
@@ -7792,7 +7853,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Ramoth 3 as a settlement. In Deuteronomy 4:43, the KJV reads: “Namely, Bezer in the wilderness, in the plain country, of the Reubenites; and Ramoth in Gilead, of the Gadites; and Golan in Bashan, of the Manassites.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Ramoth as a settlement. In Deuteronomy 4:43, the KJV reads: “Namely, Bezer in the wilderness, in the plain country, of the Reubenites; and Ramoth in Gilead, of the Gadites; and Golan in Bashan, of the Manassites.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Ramoth (Tall er Rumeith)"
     },
     {
       "id": "a2fe63c",
@@ -7870,7 +7932,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Rehob 3 as a settlement. In Joshua 19:30, the KJV reads: “Ummah also, and Aphek, and Rehob: twenty and two cities with their villages.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Rehob as a settlement. In Joshua 19:30, the KJV reads: “Ummah also, and Aphek, and Rehob: twenty and two cities with their villages.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Rehob (Tell Bir el Gharbi)"
     },
     {
       "id": "ab2bde8",
@@ -7905,7 +7968,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Riblah 1 as a settlement. In 2 Kings 23:33, the KJV reads: “And Pharaoh-nechoh put him in bands at Riblah in the land of Hamath, that he might not reign in Jerusalem; and put the land to a tribute of an hundred talents of silver, and a talent of gold.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Riblah as a settlement. In 2 Kings 23:33, the KJV reads: “And Pharaoh-nechoh put him in bands at Riblah in the land of Hamath, that he might not reign in Jerusalem; and put the land to a tribute of an hundred talents of silver, and a talent of gold.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Riblah (Rableh)"
     },
     {
       "id": "a8da370",
@@ -7942,7 +8006,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Rimmon 2 as a settlement. In Joshua 15:32, the KJV reads: “And Lebaoth, and Shilhim, and Ain, and Rimmon: all the cities are twenty and nine, with their villages:” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Rimmon as a settlement. In Joshua 15:32, the KJV reads: “And Lebaoth, and Shilhim, and Ain, and Rimmon: all the cities are twenty and nine, with their villages:” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Rimmon (Tel Halif)"
     },
     {
       "id": "afc8e7a",
@@ -8082,7 +8147,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Samaria 1 as a settlement. In 1 Kings 13:32, the KJV reads: “For the saying which he cried by the word of the LORD against the altar in Beth-el, and against all the houses of the high places which are in the cities of Samaria, shall surely come to pass.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Samaria as a settlement. In 1 Kings 13:32, the KJV reads: “For the saying which he cried by the word of the LORD against the altar in Beth-el, and against all the houses of the high places which are in the cities of Samaria, shall surely come to pass.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Samaria (1 Kings)"
     },
     {
       "id": "aab4a5f",
@@ -8204,7 +8270,7 @@
         {
           "label": "Joshua 24:1",
           "ref": "6.24.1",
-          "excerpt": ""
+          "excerpt": "And Joshua gathered all the tribes of Israel to Shechem, and called for the elders of Israel, and for their heads, and for their judges, and for their officers; and they presented themselves before God."
         },
         {
           "label": "Genesis 12:6",
@@ -8494,7 +8560,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Socoh 1 as a settlement. In Joshua 15:35, the KJV reads: “Jarmuth, and Adullam, Socoh, and Azekah,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Socoh as a settlement. In Joshua 15:35, the KJV reads: “Jarmuth, and Adullam, Socoh, and Azekah,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Socoh (Tel Socho)"
     },
     {
       "id": "a0aa664",
@@ -8570,7 +8637,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Succoth 1 as a settlement. In Genesis 33:17, the KJV reads: “And Jacob journeyed to Succoth, and built him an house, and made booths for his cattle: therefore the name of the place is called Succoth.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Succoth as a settlement. In Genesis 33:17, the KJV reads: “And Jacob journeyed to Succoth, and built him an house, and made booths for his cattle: therefore the name of the place is called Succoth.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Succoth (Tell Deir Alla)"
     },
     {
       "id": "aa28709",
@@ -8609,7 +8677,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Succoth 2 as a settlement. In Exodus 12:37, the KJV reads: “And the children of Israel journeyed from Rameses to Succoth, about six hundred thousand on foot that were men, beside children.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Succoth as a settlement. In Exodus 12:37, the KJV reads: “And the children of Israel journeyed from Rameses to Succoth, about six hundred thousand on foot that were men, beside children.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Succoth (Tell el Maskhuta)"
     },
     {
       "id": "a033b84",
@@ -8777,7 +8846,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Tamar 2 as a settlement. In Ezekiel 47:18, the KJV reads: “And the east side ye shall measure from Hauran, and from Damascus, and from Gilead, and from the land of Israel by Jordan, from the border unto the east sea. And this is the east side.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Tamar as a settlement. In Ezekiel 47:18, the KJV reads: “And the east side ye shall measure from Hauran, and from Damascus, and from Gilead, and from the land of Israel by Jordan, from the border unto the east sea. And this is the east side.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Tamar (En Hazeva)"
     },
     {
       "id": "a5f43dd",
@@ -8816,7 +8886,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Tarshish 1 as a settlement. In 2 Chronicles 9:21, the KJV reads: “For the king’s ships went to Tarshish with the servants of Huram: every three years once came the ships of Tarshish bringing gold, and silver, ivory, and apes, and peacocks.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Tarshish as a settlement. In 2 Chronicles 9:21, the KJV reads: “For the king’s ships went to Tarshish with the servants of Huram: every three years once came the ships of Tarshish bringing gold, and silver, ivory, and apes, and peacocks.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Tarshish (Huelva)"
     },
     {
       "id": "a666ea0",
@@ -9067,7 +9138,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Timnah 1 as a settlement. In Joshua 15:10, the KJV reads: “And the border compassed from Baalah westward unto mount Seir, and passed along unto the side of mount Jearim, which is Chesalon, on the north side, and went down to Beth-shemesh, and passed on to Timnah:” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Timnah as a settlement. In Joshua 15:10, the KJV reads: “And the border compassed from Baalah westward unto mount Seir, and passed along unto the side of mount Jearim, which is Chesalon, on the north side, and went down to Beth-shemesh, and passed on to Timnah:” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Timnah (Tel Batash)"
     },
     {
       "id": "a80d317",
@@ -9248,7 +9320,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Ur 1 as a settlement. In Genesis 11:28, the KJV reads: “And Haran died before his father Terah in the land of his nativity, in Ur of the Chaldees.” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Ur as a settlement. In Genesis 11:28, the KJV reads: “And Haran died before his father Terah in the land of his nativity, in Ur of the Chaldees.” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Ur (Tell el Muqayyar)"
     },
     {
       "id": "a6fa2d3",
@@ -9431,7 +9504,8 @@
         }
       ],
       "type": "settlement",
-      "context": "The biblical place index identifies Ziph 1 as a settlement. In Joshua 15:55, the KJV reads: “Maon, Carmel, and Ziph, and Juttah,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+      "context": "The biblical place index identifies Ziph as a settlement. In Joshua 15:55, the KJV reads: “Maon, Carmel, and Ziph, and Juttah,” This passage records a biblical mention; the mapped position is a modern geographic proposal.",
+      "display": "Ziph (Tell Zif)"
     },
     {
       "id": "ac31fee",

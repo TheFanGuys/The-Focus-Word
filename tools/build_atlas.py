@@ -47,5 +47,6 @@ for p in old['places']:
 out={k:v for k,v in old.items() if k!='places'}
 out['modifications']='Selected frequently cited settlement records and the original nine places; retained proposed points, confidence and alternative site names, omitted source media and geometries. Added KJV passage excerpts and original passage-grounded card text; existing nine editorial descriptions retained.'
 out['places']=sorted(selected.values(),key=lambda p:p['name'].lower())
+import sys; sys.path.insert(0,str(root/'tools')); import atlas_display; atlas_display.apply(out,root)
 (root/'data/atlas-places.json').write_text(json.dumps(out,ensure_ascii=False,indent=2)+'\n')
 print(len(out['places']),sum(bool(p.get('context')) for p in out['places']))
