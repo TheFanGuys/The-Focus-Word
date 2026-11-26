@@ -79,7 +79,8 @@ function render(force=false){
  if(loadedChapter!==s.book+'.'+c)verseOptions(s,c);
  const active=snap.loaded&&snap.section?.section===s.section;
  if(Number.isFinite(snap.duration)&&snap.duration!==lastDuration){lastDuration=snap.duration;force=true}
- recordButtons.dataset.ref="Chapter "+c+" · Verse "+(v||"—");dock();
+ const bookName=document.querySelector('#jump-book').options[s.book-1]?.textContent||'Book';
+ recordButtons.dataset.ref=bookName+' '+c+' · Verse '+(v||'—');dock();
  const verseReady=Number.isInteger(v)&&v>0&&loadedChapter===s.book+'.'+c&&verse.value!=='';
  $('mark-chapter-start').disabled=!active;
  $('mark-chapter-start').setAttribute('aria-label','Mark chapter '+nextChapter+' start');
@@ -143,8 +144,8 @@ function render(force=false){
 for(const [id,kind] of [['mark-chapter-start','chapter'],['mark-verse-start','verse']]){
  $(id).onclick=()=>{
   const snap=player.snapshot(),s=snap.selected,readingChapter=Number(chapter.value),v=Number(verse.value);
-  const c=kind==='chapter'&&Number.isSafeInteger(cmarks(s)[readingChapter]?.startMs)&&readingChapter<s.chapterEnd?readingChapter+1:readingChapter;
   if(!s||!snap.loaded||snap.section?.section!==s.section||!Number.isFinite(snap.time)||snap.time<0||snap.time>=snap.duration)return;
+  const c=kind==='chapter'&&Number.isSafeInteger(cmarks(s)[readingChapter]?.startMs)&&readingChapter<s.chapterEnd?readingChapter+1:readingChapter;
   const ms=Math.round(snap.time*1000),name=kind==='chapter'?'chapter '+c:'verse '+ref(s,c,v);
   if(kind==='verse'&&(!Number.isInteger(v)||v<1))return;
   const key=kind==='chapter'?c:ref(s,c,v);
