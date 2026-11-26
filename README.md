@@ -120,3 +120,6 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 - Borders: Ancient World Mapping Center geodata (ODbL 1.0, derived from the Barrington Atlas), simplified by `tools/build_maps.py` into `data/empires.geojson`. Under ODbL this derived database stays open under the same license.
 - Base map: Natural Earth 10m land, lakes and rivers (public domain) in `data/base-land.geojson` and `data/base-water.geojson`.
 - Egypt, the twelve tribes, David and Solomon, Israel and Judah, Assyria and Babylon (v106): no open dataset exists, so these are hand-drawn approximate outlines in `tools/approx_shapes.py`, shown with dashed borders and labelled approximate in the app.
+
+## Offline Place Atlas map (v108)
+- The Place Atlas draws the stored Natural Earth land, seas and rivers under the satellite layer, so the interactive map (pins, search, place cards) keeps working with no signal. The old drawn overview is now only a last resort if the map engine itself cannot start.
