@@ -220,3 +220,8 @@ The playback transport now uses a square raised Play/Pause control with a center
 ## Matched chapter controls — November 25, 2026
 
 The chapter transport now has three matching square raised controls. Last chapter and Next chapter use muted arrow faces around the red Play/Pause center. The left label is Last chapter; these two controls still navigate Bible text only until reviewed chapter audio offsets exist. The Play/Pause accessible label and icon change with playback. Check the compact layout and touch targets on actual iPhone Safari.
+
+
+## Compact reading and timing view — November 25, 2026
+
+The transport uses three evenly aligned circular metal-style controls in a single trim. The center Play face is neutral at rest and lights red with a Pause symbol while playing. Existing Last/Next controls navigate Bible text only. Owner draft chapter/verse start ticks appear on the recording seek bar in source-section time (gold chapter, green verse). Untimed verses cannot be placed on a time axis; the compact chapter count shows marked versus total, and the numbered grid remains available in collapsed details. On a narrow screen while passage text is visible, the same two REC controls dock at the bottom for marking while reading; no duplicate capture controls or new timing schema. Export and corrections live in collapsed details. Verify iPhone Safari safe-area, scroll, persistence and all marker positions on device; marks remain unreviewed and do not enable highlighting.
