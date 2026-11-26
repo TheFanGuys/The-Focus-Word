@@ -10,9 +10,11 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 def read(path): return json.loads((ROOT / path).read_text())
-def write(path, data):
+def write(path, data, compact=False):
     target = ROOT / path
-    target.write_text(json.dumps(data, ensure_ascii=False, indent=2, sort_keys=True) + '\n')
+    options = {'ensure_ascii': False, 'sort_keys': True}
+    options.update(separators=(',', ':') if compact else None, indent=None if compact else 2)
+    target.write_text(json.dumps(data, **options) + '\n')
 
 index = read('reference/catalog/index.json')
 catalog = {entry['id']: entry for letter in 'abcdefghijklmnopqrstuvwxyz'
@@ -127,5 +129,5 @@ ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smit
                        'glossaryHeadword': any(g['headword'] == term for g in glossary_ledger)}
                       for term, count in sorted(word_occurrences.items())]}
 write('reference/contextual.json', drafts)
-write('reference/coverage-ledger.json', ledger)
+write('reference/coverage-ledger.json', ledger, compact=True)
 print({k: v for k, v in ledger.items() if k not in ('identityLedger', 'glossaryLedger', 'termInventory')})
