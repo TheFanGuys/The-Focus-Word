@@ -66,3 +66,14 @@ The dictionary's search index is divided into 26 letter files to keep each GitHu
 - **Citations:** a "Cite this page" line with a stable URL, revision date and Copy button on every Library entry, book introduction and doctrine article (`cite.js`).
 - **Search-engine pages:** `tools/build_static_pages.py` generates `bible/` (an index, 66 book pages and 1,189 chapter pages, with KJV italics), plus `sitemap.xml` and `robots.txt`. These pages are not in the offline download. Rebuild after any text or italics change.
 - **Search:** full-Bible search runs in `search-worker.js`, with a main-thread fallback. Results page through 100 at a time, so every match is reachable.
+
+## Source corrections — November 26, 2026 (cache v94)
+
+The book introductions named modern scholars for views their cited books do not contain. Corrected:
+- **Micah, Nahum, Habakkuk, Zephaniah, Haggai, Malachi:** removed statements attributed to John Barton's *Joel and Obadiah* commentary, which does not treat these books. Replaced them with widely agreed dating facts tied to verses.
+- **Joel, Obadiah:** the Barton citation now gives its real title.
+- **Jude, 2 Peter:** cite Bauckham's *Jude, 2 Peter* (WBC 50, 1983). **Revelation:** cites his *Theology of the Book of Revelation* (1993).
+- **2 Corinthians:** Betz's commentary concerns chapters 8–9, not 10–13.
+- **1–2 Chronicles:** cite Noth's *The Chronicler's History*, not *The Deuteronomistic History*.
+- **Wellhausen:** English translation dated 1885.
+- Every modern-scholar citation is labeled "not yet checked against the text". The JFB links still point to CCEL's table of contents rather than each book's page; book-specific links and claim-by-claim checks remain to do.
