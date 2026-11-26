@@ -17,7 +17,7 @@ window.ScriptureCards = (() => {
     if(id.startsWith('dict-')){
       const match=id.match(/^dict-(easton|smith)-([a-z])/);if(!match)return;
       const name=match[1]+'-'+match[2];
-      if(!shards.has(name))shards.set(name,fetch(`reference/dictionaries/${name}.json?v=37`).then(r=>r.json()));
+      if(!shards.has(name))shards.set(name,fetch(`reference/dictionaries/${name}.json?v=39`).then(r=>r.json()));
       return (await shards.get(name))[id];
     }
     if(!id.startsWith('step-'))return entries.find(e=>e.id===id);
