@@ -31,12 +31,24 @@
           {
             "label": "Genesis 1:1",
             "ref": "1.1.1"
+          },
+          {
+            "label": "Genesis 2:4",
+            "ref": "1.2.4"
+          },
+          {
+            "label": "John 5:46",
+            "ref": "43.5.46"
+          },
+          {
+            "label": "Galatians 3:8",
+            "ref": "48.3.8"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "The promised offspring of Abraham becomes the frame for the gospel to the nations; Paul identifies the promise's fulfillment in Christ (Genesis 12:3; Galatians 3:8, 16).",
+        "text": "The promised offspring of Abraham becomes the frame for the gospel to the nations; Paul identifies the promise's fulfillment in Christ (Genesis 12:3; Galatians 3:8, 16). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Genesis 12:3",
@@ -49,6 +61,14 @@
           {
             "label": "Galatians 3:16",
             "ref": "48.3.16"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -87,9 +107,14 @@
         "label": "Julius Wellhausen, Prolegomena to the History of Israel (1883 English translation) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Julius%20Wellhausen%2C%20Prolegomena%20to%20the%20History%20of%20Israel%20(1883%20English%20translation)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -116,12 +141,16 @@
           {
             "label": "Exodus 1:1",
             "ref": "2.1.1"
+          },
+          {
+            "label": "Mark 12:26",
+            "ref": "41.12.26"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "The Passover and deliverance from bondage become a pattern for understanding Christ's sacrifice and the church's redemption (Exodus 12:5–13; 1 Corinthians 5:7).",
+        "text": "The Passover and deliverance from bondage become a pattern for understanding Christ's sacrifice and the church's redemption (Exodus 12:5–13; 1 Corinthians 5:7). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Exodus 12:13",
@@ -130,6 +159,18 @@
           {
             "label": "1 Corinthians 5:7",
             "ref": "46.5.7"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
+          },
+          {
+            "label": "Exodus 12:5",
+            "ref": "2.12.5"
           }
         ]
       },
@@ -154,9 +195,14 @@
         "label": "Julius Wellhausen, Prolegomena to the History of Israel (1883 English translation) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Julius%20Wellhausen%2C%20Prolegomena%20to%20the%20History%20of%20Israel%20(1883%20English%20translation)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -183,12 +229,20 @@
           {
             "label": "Leviticus 1:1",
             "ref": "3.1.1"
+          },
+          {
+            "label": "Leviticus 19:18",
+            "ref": "3.19.18"
+          },
+          {
+            "label": "Mark 12:31",
+            "ref": "41.12.31"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Its sacrifices and priestly ministry frame Hebrews' account of Christ's once-for-all offering and priesthood (Leviticus 16:15–17; Hebrews 9:11–12).",
+        "text": "Its sacrifices and priestly ministry frame Hebrews' account of Christ's once-for-all offering and priesthood (Leviticus 16:15–17; Hebrews 9:11–12). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Leviticus 16:15",
@@ -197,6 +251,14 @@
           {
             "label": "Hebrews 9:11–12",
             "ref": "58.9.11"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -221,9 +283,14 @@
         "label": "Julius Wellhausen, Prolegomena to the History of Israel (1883 English translation) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Julius%20Wellhausen%2C%20Prolegomena%20to%20the%20History%20of%20Israel%20(1883%20English%20translation)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -250,12 +317,16 @@
           {
             "label": "Numbers 1:1",
             "ref": "4.1.1"
+          },
+          {
+            "label": "John 3:14",
+            "ref": "43.3.14"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Jesus applies the lifted serpent in the wilderness to his own lifting up, calling for belief and life (Numbers 21:8–9; John 3:14–15).",
+        "text": "Jesus applies the lifted serpent in the wilderness to his own lifting up, calling for belief and life (Numbers 21:8–9; John 3:14–15). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Numbers 21:8",
@@ -264,6 +335,14 @@
           {
             "label": "John 3:14–15",
             "ref": "43.3.14"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -288,9 +367,14 @@
         "label": "Julius Wellhausen, Prolegomena to the History of Israel (1883 English translation) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Julius%20Wellhausen%2C%20Prolegomena%20to%20the%20History%20of%20Israel%20(1883%20English%20translation)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -317,12 +401,20 @@
           {
             "label": "Deuteronomy 1:1",
             "ref": "5.1.1"
+          },
+          {
+            "label": "Matthew 4:4",
+            "ref": "40.4.4"
+          },
+          {
+            "label": "Mark 10:3",
+            "ref": "41.10.3"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Jesus quotes this book in temptation, while Peter applies Moses' promised prophet to him (Deuteronomy 18:15; Matthew 4:4; Acts 3:22–23).",
+        "text": "Jesus quotes this book in temptation, while Peter applies Moses' promised prophet to him (Deuteronomy 18:15; Matthew 4:4; Acts 3:22–23). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Deuteronomy 18:15",
@@ -331,6 +423,18 @@
           {
             "label": "Acts 3:22–23",
             "ref": "44.3.22"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
+          },
+          {
+            "label": "Matthew 4:4",
+            "ref": "40.4.4"
           }
         ]
       },
@@ -352,12 +456,12 @@
         "url": "./#5.1.1"
       },
       {
-        "label": "Julius Wellhausen, Prolegomena to the History of Israel (1883 English translation) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Julius%20Wellhausen%2C%20Prolegomena%20to%20the%20History%20of%20Israel%20(1883%20English%20translation)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -384,12 +488,16 @@
           {
             "label": "Joshua 1:1",
             "ref": "6.1.1"
+          },
+          {
+            "label": "Hebrews 4:8",
+            "ref": "58.4.8"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Joshua leads Israel into the land, yet Hebrews distinguishes that rest from the fuller rest still open through God's word (Joshua 1:2; Hebrews 4:8–11).",
+        "text": "Joshua leads Israel into the land, yet Hebrews distinguishes that rest from the fuller rest still open through God's word (Joshua 1:2; Hebrews 4:8–11). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Joshua 1:2",
@@ -398,6 +506,14 @@
           {
             "label": "Hebrews 4:8–11",
             "ref": "58.4.8"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -422,9 +538,14 @@
         "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -451,12 +572,20 @@
           {
             "label": "Judges 1:1",
             "ref": "7.1.1"
+          },
+          {
+            "label": "Judges 2:16",
+            "ref": "7.2.16"
+          },
+          {
+            "label": "Hebrews 11:32",
+            "ref": "58.11.32"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Israel's repeated need for deliverance anticipates a lasting king; Luke presents Jesus as the one whose reign will have no end (Judges 21:25; Luke 1:32–33).",
+        "text": "Israel's repeated need for deliverance anticipates a lasting king; Luke presents Jesus as the one whose reign will have no end (Judges 21:25; Luke 1:32–33). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Judges 21:25",
@@ -465,6 +594,14 @@
           {
             "label": "Luke 1:32–33",
             "ref": "42.1.32"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -489,9 +626,14 @@
         "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -518,12 +660,16 @@
           {
             "label": "Ruth 1:1",
             "ref": "8.1.1"
+          },
+          {
+            "label": "Matthew 1:5",
+            "ref": "40.1.5"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Ruth joins the line of David and is named in Matthew's genealogy of Jesus Christ (Ruth 4:17–22; Matthew 1:5–6).",
+        "text": "Ruth joins the line of David and is named in Matthew's genealogy of Jesus Christ (Ruth 4:17–22; Matthew 1:5–6). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Ruth 4:17",
@@ -532,6 +678,14 @@
           {
             "label": "Matthew 1:5–6",
             "ref": "40.1.5"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -553,12 +707,12 @@
         "url": "./#8.1.1"
       },
       {
-        "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -585,12 +739,20 @@
           {
             "label": "1 Samuel 1:1",
             "ref": "9.1.1"
+          },
+          {
+            "label": "Acts 13:20",
+            "ref": "44.13.20"
+          },
+          {
+            "label": "1 Samuel 25:1",
+            "ref": "9.25.1"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "David is anointed as king; Acts traces the promise to Israel's savior Jesus from David's offspring (1 Samuel 16:13; Acts 13:22–23).",
+        "text": "David is anointed as king; Acts traces the promise to Israel's savior Jesus from David's offspring (1 Samuel 16:13; Acts 13:22–23). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "1 Samuel 16:13",
@@ -599,6 +761,14 @@
           {
             "label": "Acts 13:22–23",
             "ref": "44.13.22"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -623,9 +793,14 @@
         "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -652,12 +827,16 @@
           {
             "label": "2 Samuel 1:1",
             "ref": "10.1.1"
+          },
+          {
+            "label": "Luke 1:32",
+            "ref": "42.1.32"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "God's promise of an enduring Davidic throne is invoked in Gabriel's announcement of Jesus' kingdom (2 Samuel 7:12–16; Luke 1:32–33).",
+        "text": "God's promise of an enduring Davidic throne is invoked in Gabriel's announcement of Jesus' kingdom (2 Samuel 7:12–16; Luke 1:32–33). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "2 Samuel 7:12",
@@ -666,6 +845,14 @@
           {
             "label": "Luke 1:32–33",
             "ref": "42.1.32"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -690,9 +877,14 @@
         "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -719,12 +911,16 @@
           {
             "label": "1 Kings 1:1",
             "ref": "11.1.1"
+          },
+          {
+            "label": "Matthew 6:29",
+            "ref": "40.6.29"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Solomon builds the temple, yet Jesus speaks of one greater than Solomon and of a greater presence than the temple (1 Kings 6:1; Matthew 12:6, 42).",
+        "text": "Solomon builds the temple, yet Jesus speaks of one greater than Solomon and of a greater presence than the temple (1 Kings 6:1; Matthew 12:6, 42). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "1 Kings 6:1",
@@ -737,6 +933,14 @@
           {
             "label": "Matthew 12:42",
             "ref": "40.12.42"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -761,9 +965,14 @@
         "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -790,12 +999,20 @@
           {
             "label": "2 Kings 1:1",
             "ref": "12.1.1"
+          },
+          {
+            "label": "2 Kings 17:6",
+            "ref": "12.17.6"
+          },
+          {
+            "label": "Luke 4:25",
+            "ref": "42.4.25"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "The failure of Israel's and Judah's kings points to the need for the enduring reign promised to Jesus (2 Kings 17:6; 25:8–12; Luke 1:32–33). This is a canonical reading, not an explicit prediction in those narratives.",
+        "text": "The failure of Israel's and Judah's kings points to the need for the enduring reign promised to Jesus (2 Kings 17:6; 25:8–12; Luke 1:32–33). This is a canonical reading, not an explicit prediction in those narratives. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "2 Kings 25:8",
@@ -804,6 +1021,18 @@
           {
             "label": "Luke 1:32–33",
             "ref": "42.1.32"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
+          },
+          {
+            "label": "2 Kings 17:6",
+            "ref": "12.17.6"
           }
         ]
       },
@@ -828,9 +1057,14 @@
         "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -857,12 +1091,16 @@
           {
             "label": "1 Chronicles 1:1",
             "ref": "13.1.1"
+          },
+          {
+            "label": "Matthew 1:1",
+            "ref": "40.1.1"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "David's lineage and preparation for worship carry the royal promise forward; Matthew begins Jesus' genealogy by naming him son of David (1 Chronicles 17:11–14; Matthew 1:1).",
+        "text": "David's lineage and preparation for worship carry the royal promise forward; Matthew begins Jesus' genealogy by naming him son of David (1 Chronicles 17:11–14; Matthew 1:1). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "1 Chronicles 17:11",
@@ -871,6 +1109,14 @@
           {
             "label": "Matthew 1:1",
             "ref": "40.1.1"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -895,9 +1141,14 @@
         "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -924,12 +1175,16 @@
           {
             "label": "2 Chronicles 1:1",
             "ref": "14.1.1"
+          },
+          {
+            "label": "Matthew 12:6",
+            "ref": "40.12.6"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "The temple and its later destruction make restoration a central hope; Jesus speaks of his body as the temple raised in three days (2 Chronicles 36:19–23; John 2:19–21).",
+        "text": "The temple and its later destruction make restoration a central hope; Jesus speaks of his body as the temple raised in three days (2 Chronicles 36:19–23; John 2:19–21). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "2 Chronicles 36:19",
@@ -938,6 +1193,14 @@
           {
             "label": "John 2:19–21",
             "ref": "43.2.19"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -962,9 +1225,14 @@
         "label": "Martin Noth, The Deuteronomistic History (1943; English translation 1981) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Martin%20Noth%2C%20The%20Deuteronomistic%20History%20(1943%3B%20English%20translation%201981)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -991,12 +1259,16 @@
           {
             "label": "Ezra 1:1",
             "ref": "15.1.1"
+          },
+          {
+            "label": "John 2:20",
+            "ref": "43.2.20"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "The return and rebuilding preserve a worshiping people; John identifies Jesus' body as the temple in his account of Jesus' death and resurrection (Ezra 6:14–16; John 2:19–21). This is a later canonical connection.",
+        "text": "The return and rebuilding preserve a worshiping people; John identifies Jesus' body as the temple in his account of Jesus' death and resurrection (Ezra 6:14–16; John 2:19–21). This is a later canonical connection. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Ezra 6:14",
@@ -1005,6 +1277,14 @@
           {
             "label": "John 2:19–21",
             "ref": "43.2.19"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1029,9 +1309,14 @@
         "label": "H. G. M. Williamson, Ezra, Nehemiah (Word Biblical Commentary, 1985) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=H.%20G.%20M.%20Williamson%2C%20Ezra%2C%20Nehemiah%20(Word%20Biblical%20Commentary%2C%201985)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1063,7 +1348,7 @@
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Rebuilt Jerusalem and renewed covenant life set the stage for the city where Jesus dies and rises (Nehemiah 12:27; Luke 24:46–47). This is historical continuity rather than a direct prediction.",
+        "text": "Rebuilt Jerusalem and renewed covenant life set the stage for the city where Jesus dies and rises (Nehemiah 12:27; Luke 24:46–47). This is historical continuity rather than a direct prediction. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Nehemiah 12:27",
@@ -1072,6 +1357,14 @@
           {
             "label": "Luke 24:46–47",
             "ref": "42.24.46"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1096,9 +1389,14 @@
         "label": "H. G. M. Williamson, Ezra, Nehemiah (Word Biblical Commentary, 1985) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=H.%20G.%20M.%20Williamson%2C%20Ezra%2C%20Nehemiah%20(Word%20Biblical%20Commentary%2C%201985)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1130,7 +1428,7 @@
       },
       {
         "heading": "How this book points to Christ",
-        "text": "The rescue of threatened Jews preserves the people from whom Christ comes according to the flesh (Esther 9:20–22; Romans 9:4–5). The book itself does not explicitly name a Messiah.",
+        "text": "The rescue of threatened Jews preserves the people from whom Christ comes according to the flesh (Esther 9:20–22; Romans 9:4–5). The book itself does not explicitly name a Messiah. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Esther 9:20",
@@ -1139,6 +1437,14 @@
           {
             "label": "Romans 9:4–5",
             "ref": "45.9.4"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1163,9 +1469,14 @@
         "label": "Adele Berlin, Esther (JPS Bible Commentary, 2001) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Adele%20Berlin%2C%20Esther%20(JPS%20Bible%20Commentary%2C%202001)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1192,12 +1503,16 @@
           {
             "label": "Job 1:1",
             "ref": "18.1.1"
+          },
+          {
+            "label": "James 5:11",
+            "ref": "59.5.11"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Job hopes for a living redeemer and longs for a mediator; Christians read this hope alongside Christ's living mediation (Job 19:25; 1 Timothy 2:5). Job's words should first be read in their own dialogue.",
+        "text": "Job hopes for a living redeemer and longs for a mediator; Christians read this hope alongside Christ's living mediation (Job 19:25; 1 Timothy 2:5). Job's words should first be read in their own dialogue. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Job 19:25",
@@ -1206,6 +1521,14 @@
           {
             "label": "1 Timothy 2:5",
             "ref": "54.2.5"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1227,12 +1550,12 @@
         "url": "./#18.1.1"
       },
       {
-        "label": "Carol A. Newsom, The Book of Job: A Contest of Moral Imaginations (2003) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Carol%20A.%20Newsom%2C%20The%20Book%20of%20Job%3A%20A%20Contest%20of%20Moral%20Imaginations%20(2003)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1259,12 +1582,20 @@
           {
             "label": "Psalms 1:1",
             "ref": "19.1.1"
+          },
+          {
+            "label": "Psalms 3:1",
+            "ref": "19.3.1"
+          },
+          {
+            "label": "Mark 12:35",
+            "ref": "41.12.35"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Jesus and the apostles read royal and suffering psalms in relation to his reign, death, and resurrection (Psalm 110:1; Psalm 16:10; Acts 2:25–36).",
+        "text": "Jesus and the apostles read royal and suffering psalms in relation to his reign, death, and resurrection (Psalm 110:1; Psalm 16:10; Acts 2:25–36). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Psalm 110:1",
@@ -1273,6 +1604,18 @@
           {
             "label": "Acts 2:25–36",
             "ref": "44.2.25"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
+          },
+          {
+            "label": "Psalm 16:10",
+            "ref": "19.16.10"
           }
         ]
       },
@@ -1297,9 +1640,14 @@
         "label": "Hermann Gunkel, The Psalms: A Form-Critical Introduction (English translation, 1967) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Hermann%20Gunkel%2C%20The%20Psalms%3A%20A%20Form-Critical%20Introduction%20(English%20translation%2C%201967)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1326,12 +1674,20 @@
           {
             "label": "Proverbs 1:1",
             "ref": "20.1.1"
+          },
+          {
+            "label": "Hebrews 12:5",
+            "ref": "58.12.5"
+          },
+          {
+            "label": "Proverbs 3:11",
+            "ref": "20.3.11"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Proverbs calls for wisdom and the fear of the LORD; Paul names Christ the wisdom of God (Proverbs 1:7; 1 Corinthians 1:24). This is a theological connection, not a claim that every proverb predicts Jesus.",
+        "text": "Proverbs calls for wisdom and the fear of the LORD; Paul names Christ the wisdom of God (Proverbs 1:7; 1 Corinthians 1:24). This is a theological connection, not a claim that every proverb predicts Jesus. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Proverbs 1:7",
@@ -1340,6 +1696,14 @@
           {
             "label": "1 Corinthians 1:24",
             "ref": "46.1.24"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1361,12 +1725,12 @@
         "url": "./#20.1.1"
       },
       {
-        "label": "Michael V. Fox, Proverbs / Ecclesiastes / Song of Songs studies (bibliographic lead) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Michael%20V.%20Fox%2C%20Proverbs%20%2F%20Ecclesiastes%20%2F%20Song%20of%20Songs%20studies%20(bibliographic%20lead)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1398,7 +1762,7 @@
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Its account of mortality and the limits of human toil invites comparison with Paul's claim that labor in the risen Lord is not vain (Ecclesiastes 1:2; 1 Corinthians 15:58). This is a canonical comparison.",
+        "text": "Its account of mortality and the limits of human toil invites comparison with Paul's claim that labor in the risen Lord is not vain (Ecclesiastes 1:2; 1 Corinthians 15:58). This is a canonical comparison. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Ecclesiastes 1:2",
@@ -1407,6 +1771,14 @@
           {
             "label": "1 Corinthians 15:58",
             "ref": "46.15.58"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1428,12 +1800,12 @@
         "url": "./#21.1.1"
       },
       {
-        "label": "Michael V. Fox, Proverbs / Ecclesiastes / Song of Songs studies (bibliographic lead) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Michael%20V.%20Fox%2C%20Proverbs%20%2F%20Ecclesiastes%20%2F%20Song%20of%20Songs%20studies%20(bibliographic%20lead)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1465,7 +1837,7 @@
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Its poetry celebrates committed love; Ephesians 5:25–32 uses marriage to speak of Christ and the church. The Song itself is not an explicit allegory in its own text.",
+        "text": "Its poetry celebrates committed love; Ephesians 5:25–32 uses marriage to speak of Christ and the church. The Song itself is not an explicit allegory in its own text. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Song of Solomon 2:16",
@@ -1474,6 +1846,14 @@
           {
             "label": "Ephesians 5:25–32",
             "ref": "49.5.25"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1495,12 +1875,12 @@
         "url": "./#22.1.1"
       },
       {
-        "label": "Michael V. Fox, Proverbs / Ecclesiastes / Song of Songs studies (bibliographic lead) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Michael%20V.%20Fox%2C%20Proverbs%20%2F%20Ecclesiastes%20%2F%20Song%20of%20Songs%20studies%20(bibliographic%20lead)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1527,12 +1907,20 @@
           {
             "label": "Isaiah 1:1",
             "ref": "23.1.1"
+          },
+          {
+            "label": "Luke 4:17",
+            "ref": "42.4.17"
+          },
+          {
+            "label": "John 12:38",
+            "ref": "43.12.38"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Isaiah's royal child and suffering servant are read in the New Testament as witnesses to Jesus' identity and saving work (Isaiah 9:6; 53:4–6; Matthew 8:17; Acts 8:32–35).",
+        "text": "Isaiah's royal child and suffering servant are read in the New Testament as witnesses to Jesus' identity and saving work (Isaiah 9:6; 53:4–6; Matthew 8:17; Acts 8:32–35). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Isaiah 53:4",
@@ -1541,6 +1929,22 @@
           {
             "label": "Acts 8:32–35",
             "ref": "44.8.32"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
+          },
+          {
+            "label": "Isaiah 9:6",
+            "ref": "23.9.6"
+          },
+          {
+            "label": "Matthew 8:17",
+            "ref": "40.8.17"
           }
         ]
       },
@@ -1565,9 +1969,14 @@
         "label": "Bernhard Duhm, Das Buch Jesaia (1892) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Bernhard%20Duhm%2C%20Das%20Buch%20Jesaia%20(1892)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1594,12 +2003,20 @@
           {
             "label": "Jeremiah 1:1",
             "ref": "24.1.1"
+          },
+          {
+            "label": "Matthew 2:17",
+            "ref": "40.2.17"
+          },
+          {
+            "label": "Hebrews 8:8",
+            "ref": "58.8.8"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Jeremiah promises a new covenant; Hebrews quotes that promise in explaining Christ's priestly work (Jeremiah 31:31–34; Hebrews 8:8–12).",
+        "text": "Jeremiah promises a new covenant; Hebrews quotes that promise in explaining Christ's priestly work (Jeremiah 31:31–34; Hebrews 8:8–12). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Jeremiah 31:31",
@@ -1608,6 +2025,14 @@
           {
             "label": "Hebrews 8:8–12",
             "ref": "58.8.8"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1632,9 +2057,14 @@
         "label": "Emanuel Tov, Textual Criticism of the Hebrew Bible (3rd ed., 2012) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Emanuel%20Tov%2C%20Textual%20Criticism%20of%20the%20Hebrew%20Bible%20(3rd%20ed.%2C%202012)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1661,12 +2091,16 @@
           {
             "label": "Lamentations 1:1",
             "ref": "25.1.1"
+          },
+          {
+            "label": "Luke 19:41",
+            "ref": "42.19.41"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Jerusalem's grief is not a direct prediction, but Luke records Jesus weeping over the same city (Lamentations 1:1; Luke 19:41–44). Both passages should retain their distinct historical settings.",
+        "text": "Jerusalem's grief is not a direct prediction, but Luke records Jesus weeping over the same city (Lamentations 1:1; Luke 19:41–44). Both passages should retain their distinct historical settings. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Lamentations 1:1",
@@ -1675,6 +2109,14 @@
           {
             "label": "Luke 19:41–44",
             "ref": "42.19.41"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1699,9 +2141,14 @@
         "label": "Adele Berlin, Lamentations (Old Testament Library, 2002) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Adele%20Berlin%2C%20Lamentations%20(Old%20Testament%20Library%2C%202002)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1728,12 +2175,20 @@
           {
             "label": "Ezekiel 1:1",
             "ref": "26.1.1"
+          },
+          {
+            "label": "John 10:11",
+            "ref": "43.10.11"
+          },
+          {
+            "label": "Revelation 21:22",
+            "ref": "66.21.22"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "God promises to seek his sheep and give them one shepherd; Jesus identifies himself as the good shepherd (Ezekiel 34:11, 23; John 10:11, 16).",
+        "text": "God promises to seek his sheep and give them one shepherd; Jesus identifies himself as the good shepherd (Ezekiel 34:11, 23; John 10:11, 16). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Ezekiel 34:23",
@@ -1742,6 +2197,18 @@
           {
             "label": "John 10:11",
             "ref": "43.10.11"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
+          },
+          {
+            "label": "Ezekiel 34:11",
+            "ref": "26.34.11"
           }
         ]
       },
@@ -1766,9 +2233,14 @@
         "label": "Walther Zimmerli, Ezekiel (Hermeneia, English translation, 1979–1983) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Walther%20Zimmerli%2C%20Ezekiel%20(Hermeneia%2C%20English%20translation%2C%201979%E2%80%931983)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1795,12 +2267,20 @@
           {
             "label": "Daniel 1:1",
             "ref": "27.1.1"
+          },
+          {
+            "label": "Matthew 24:15",
+            "ref": "40.24.15"
+          },
+          {
+            "label": "Mark 14:62",
+            "ref": "41.14.62"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Jesus uses Daniel's son-of-man language when speaking of his vindication and coming (Daniel 7:13–14; Mark 14:62).",
+        "text": "Jesus uses Daniel's son-of-man language when speaking of his vindication and coming (Daniel 7:13–14; Mark 14:62). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Daniel 7:13",
@@ -1809,6 +2289,14 @@
           {
             "label": "Mark 14:62",
             "ref": "41.14.62"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1833,9 +2321,14 @@
         "label": "John J. Collins, Daniel (Hermeneia, 1993) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=John%20J.%20Collins%2C%20Daniel%20(Hermeneia%2C%201993)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1862,12 +2355,20 @@
           {
             "label": "Hosea 1:1",
             "ref": "28.1.1"
+          },
+          {
+            "label": "Hosea 6:6",
+            "ref": "28.6.6"
+          },
+          {
+            "label": "Matthew 9:13",
+            "ref": "40.9.13"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "God's call of a son out of Egypt is applied by Matthew to Jesus' childhood; Matthew also reports Jesus citing Hosea's call for mercy (Hosea 11:1; Matthew 2:15; 9:13).",
+        "text": "God's call of a son out of Egypt is applied by Matthew to Jesus' childhood; Matthew also reports Jesus citing Hosea's call for mercy (Hosea 11:1; Matthew 2:15; 9:13). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Hosea 11:1",
@@ -1876,6 +2377,14 @@
           {
             "label": "Matthew 2:15",
             "ref": "40.2.15"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1897,12 +2406,12 @@
         "url": "./#28.1.1"
       },
       {
-        "label": "Francis I. Andersen and David Noel Freedman, Hosea (Anchor Bible, 1980) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Francis%20I.%20Andersen%20and%20David%20Noel%20Freedman%2C%20Hosea%20(Anchor%20Bible%2C%201980)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1929,12 +2438,16 @@
           {
             "label": "Joel 1:1",
             "ref": "29.1.1"
+          },
+          {
+            "label": "Acts 2:16",
+            "ref": "44.2.16"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Peter cites Joel's promise of the poured-out Spirit at Pentecost after Jesus' exaltation (Joel 2:28–32; Acts 2:16–33).",
+        "text": "Peter cites Joel's promise of the poured-out Spirit at Pentecost after Jesus' exaltation (Joel 2:28–32; Acts 2:16–33). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Joel 2:28",
@@ -1943,6 +2456,14 @@
           {
             "label": "Acts 2:16–33",
             "ref": "44.2.16"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -1967,9 +2488,14 @@
         "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -1996,12 +2522,16 @@
           {
             "label": "Amos 1:1",
             "ref": "30.1.1"
+          },
+          {
+            "label": "Acts 15:15",
+            "ref": "44.15.15"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "James cites Amos's promise to raise David's fallen dwelling when discussing Gentiles turning to God (Amos 9:11–12; Acts 15:15–18).",
+        "text": "James cites Amos's promise to raise David's fallen dwelling when discussing Gentiles turning to God (Amos 9:11–12; Acts 15:15–18). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Amos 9:11",
@@ -2010,6 +2540,14 @@
           {
             "label": "Acts 15:15–18",
             "ref": "44.15.15"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -2031,12 +2569,12 @@
         "url": "./#30.1.1"
       },
       {
-        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2068,7 +2606,7 @@
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Obadiah ends with the LORD's kingdom; Revelation announces the world's kingdom becoming the kingdom of the Lord and his Christ (Obadiah 1:21; Revelation 11:15). This is a canonical connection rather than a direct NT quotation of Obadiah.",
+        "text": "Obadiah ends with the LORD's kingdom; Revelation announces the world's kingdom becoming the kingdom of the Lord and his Christ (Obadiah 1:21; Revelation 11:15). This is a canonical connection rather than a direct NT quotation of Obadiah. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Obadiah 1:21",
@@ -2077,6 +2615,14 @@
           {
             "label": "Revelation 11:15",
             "ref": "66.11.15"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -2101,9 +2647,14 @@
         "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2130,12 +2681,16 @@
           {
             "label": "Jonah 1:1",
             "ref": "32.1.1"
+          },
+          {
+            "label": "Matthew 12:39",
+            "ref": "40.12.39"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Jesus explicitly calls Jonah's three days a sign of his own burial and resurrection (Jonah 1:17; Matthew 12:39–41).",
+        "text": "Jesus explicitly calls Jonah's three days a sign of his own burial and resurrection (Jonah 1:17; Matthew 12:39–41). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Jonah 1:17",
@@ -2144,6 +2699,14 @@
           {
             "label": "Matthew 12:39–41",
             "ref": "40.12.39"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -2165,12 +2728,12 @@
         "url": "./#32.1.1"
       },
       {
-        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2197,12 +2760,16 @@
           {
             "label": "Micah 1:1",
             "ref": "33.1.1"
+          },
+          {
+            "label": "Matthew 2:5",
+            "ref": "40.2.5"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Matthew cites Micah's promise that a ruler will come from Bethlehem in the account of Jesus' birth (Micah 5:2; Matthew 2:5–6).",
+        "text": "Matthew cites Micah's promise that a ruler will come from Bethlehem in the account of Jesus' birth (Micah 5:2; Matthew 2:5–6). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Micah 5:2",
@@ -2211,6 +2778,14 @@
           {
             "label": "Matthew 2:5–6",
             "ref": "40.2.5"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -2235,9 +2810,14 @@
         "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2269,7 +2849,7 @@
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Nahum announces judgment on Nineveh; Romans quotes the good-news image of Nahum 1:15 alongside Isaiah when discussing the preaching of Christ (Nahum 1:15; Romans 10:15). Romans' wording also draws on Isaiah 52:7.",
+        "text": "Nahum announces judgment on Nineveh; Romans quotes the good-news image of Nahum 1:15 alongside Isaiah when discussing the preaching of Christ (Nahum 1:15; Romans 10:15). Romans' wording also draws on Isaiah 52:7. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Nahum 1:15",
@@ -2278,6 +2858,18 @@
           {
             "label": "Romans 10:15",
             "ref": "45.10.15"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
+          },
+          {
+            "label": "Isaiah 52:7",
+            "ref": "23.52.7"
           }
         ]
       },
@@ -2302,9 +2894,14 @@
         "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2331,12 +2928,24 @@
           {
             "label": "Habakkuk 1:1",
             "ref": "35.1.1"
+          },
+          {
+            "label": "Habakkuk 2:4",
+            "ref": "35.2.4"
+          },
+          {
+            "label": "Romans 1:17",
+            "ref": "45.1.17"
+          },
+          {
+            "label": "Galatians 3:11",
+            "ref": "48.3.11"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Paul cites 'the just shall live by faith' in explaining the gospel of righteousness by faith (Habakkuk 2:4; Romans 1:17; Galatians 3:11).",
+        "text": "Paul cites 'the just shall live by faith' in explaining the gospel of righteousness by faith (Habakkuk 2:4; Romans 1:17; Galatians 3:11). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Habakkuk 2:4",
@@ -2345,6 +2954,18 @@
           {
             "label": "Romans 1:17",
             "ref": "45.1.17"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
+          },
+          {
+            "label": "Galatians 3:11",
+            "ref": "48.3.11"
           }
         ]
       },
@@ -2369,9 +2990,14 @@
         "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2398,12 +3024,16 @@
           {
             "label": "Zephaniah 1:1",
             "ref": "36.1.1"
+          },
+          {
+            "label": "1 Thessalonians 5:2",
+            "ref": "52.5.2"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "The hope of God dwelling among his people can be read alongside the New Testament promise of God's presence with the redeemed (Zephaniah 3:15–17; Revelation 21:3). This is a canonical comparison.",
+        "text": "The hope of God dwelling among his people can be read alongside the New Testament promise of God's presence with the redeemed (Zephaniah 3:15–17; Revelation 21:3). This is a canonical comparison. The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Zephaniah 3:17",
@@ -2412,6 +3042,18 @@
           {
             "label": "Revelation 21:3",
             "ref": "66.21.3"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
+          },
+          {
+            "label": "Zephaniah 3:15",
+            "ref": "36.3.15"
           }
         ]
       },
@@ -2436,9 +3078,14 @@
         "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2465,12 +3112,20 @@
           {
             "label": "Haggai 1:1",
             "ref": "37.1.1"
+          },
+          {
+            "label": "Hebrews 12:26",
+            "ref": "58.12.26"
+          },
+          {
+            "label": "Haggai 2:6",
+            "ref": "37.2.6"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Hebrews quotes Haggai's promised shaking in its account of the unshakable kingdom received through Christ (Haggai 2:6; Hebrews 12:26–28).",
+        "text": "Hebrews quotes Haggai's promised shaking in its account of the unshakable kingdom received through Christ (Haggai 2:6; Hebrews 12:26–28). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Haggai 2:6",
@@ -2479,6 +3134,14 @@
           {
             "label": "Hebrews 12:26–28",
             "ref": "58.12.26"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -2503,9 +3166,14 @@
         "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2532,12 +3200,24 @@
           {
             "label": "Zechariah 1:1",
             "ref": "38.1.1"
+          },
+          {
+            "label": "Matthew 21:4",
+            "ref": "40.21.4"
+          },
+          {
+            "label": "Zechariah 9:9",
+            "ref": "38.9.9"
+          },
+          {
+            "label": "Matthew 26:31",
+            "ref": "40.26.31"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "The Gospels apply Zechariah's humble king and struck shepherd to Jesus (Zechariah 9:9; 13:7; Matthew 21:4–5; 26:31).",
+        "text": "The Gospels apply Zechariah's humble king and struck shepherd to Jesus (Zechariah 9:9; 13:7; Matthew 21:4–5; 26:31). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Zechariah 9:9",
@@ -2546,6 +3226,14 @@
           {
             "label": "Matthew 21:4–5",
             "ref": "40.21.4"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -2567,12 +3255,12 @@
         "url": "./#38.1.1"
       },
       {
-        "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2599,12 +3287,20 @@
           {
             "label": "Malachi 1:1",
             "ref": "39.1.1"
+          },
+          {
+            "label": "Malachi 3:1",
+            "ref": "39.3.1"
+          },
+          {
+            "label": "Matthew 11:10",
+            "ref": "40.11.10"
           }
         ]
       },
       {
         "heading": "How this book points to Christ",
-        "text": "Jesus identifies John the Baptist as the messenger preparing the way; the Gospels then place Jesus at the center of that arrival (Malachi 3:1; Matthew 11:10).",
+        "text": "Jesus identifies John the Baptist as the messenger preparing the way; the Gospels then place Jesus at the center of that arrival (Malachi 3:1; Matthew 11:10). The New Testament places the Old Testament witness within the account of Jesus' saving work (Luke 24:27). This connection should be read alongside the book's own historical setting; Jesus says the Scriptures testify of him (John 5:39).",
         "refs": [
           {
             "label": "Malachi 3:1",
@@ -2613,6 +3309,14 @@
           {
             "label": "Matthew 11:10",
             "ref": "40.11.10"
+          },
+          {
+            "label": "Luke 24:27",
+            "ref": "42.24.27"
+          },
+          {
+            "label": "John 5:39",
+            "ref": "43.5.39"
           }
         ]
       },
@@ -2637,9 +3341,14 @@
         "label": "John Barton, Joel and Obadiah / prophetic books (bibliographic lead) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=John%20Barton%2C%20Joel%20and%20Obadiah%20%2F%20prophetic%20books%20(bibliographic%20lead)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), Old Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2666,6 +3375,10 @@
           {
             "label": "Matthew 1:1",
             "ref": "40.1.1"
+          },
+          {
+            "label": "Matthew 9:9",
+            "ref": "40.9.9"
           }
         ]
       },
@@ -2687,12 +3400,12 @@
         "url": "./#40.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2719,6 +3432,14 @@
           {
             "label": "Mark 1:1",
             "ref": "41.1.1"
+          },
+          {
+            "label": "Acts 10:37",
+            "ref": "44.10.37"
+          },
+          {
+            "label": "Mark 16:9",
+            "ref": "41.16.9"
           }
         ]
       },
@@ -2740,12 +3461,12 @@
         "url": "./#41.1.1"
       },
       {
-        "label": "Bruce M. Metzger, A Textual Commentary on the Greek New Testament (2nd ed., 1994) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Bruce%20M.%20Metzger%2C%20A%20Textual%20Commentary%20on%20the%20Greek%20New%20Testament%20(2nd%20ed.%2C%201994)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2772,6 +3493,10 @@
           {
             "label": "Luke 1:1",
             "ref": "42.1.1"
+          },
+          {
+            "label": "Acts 1:1",
+            "ref": "44.1.1"
           }
         ]
       },
@@ -2793,12 +3518,12 @@
         "url": "./#42.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2837,6 +3562,14 @@
           {
             "label": "John 1:1",
             "ref": "43.1.1"
+          },
+          {
+            "label": "John 21:24",
+            "ref": "43.21.24"
+          },
+          {
+            "label": "John 20:31",
+            "ref": "43.20.31"
           }
         ]
       },
@@ -2871,12 +3604,12 @@
         "url": "https://bible.usccb.org/bible/john/0"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2903,6 +3636,10 @@
           {
             "label": "Acts 1:1",
             "ref": "44.1.1"
+          },
+          {
+            "label": "Acts 1:8",
+            "ref": "44.1.8"
           }
         ]
       },
@@ -2924,12 +3661,12 @@
         "url": "./#44.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -2956,6 +3693,14 @@
           {
             "label": "Romans 1:1",
             "ref": "45.1.1"
+          },
+          {
+            "label": "Romans 1:7",
+            "ref": "45.1.7"
+          },
+          {
+            "label": "2 Peter 3:15",
+            "ref": "61.3.15"
           }
         ]
       },
@@ -2995,12 +3740,12 @@
         "url": "./#45.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3027,6 +3772,10 @@
           {
             "label": "1 Corinthians 1:1",
             "ref": "46.1.1"
+          },
+          {
+            "label": "2 Peter 3:15",
+            "ref": "61.3.15"
           }
         ]
       },
@@ -3048,12 +3797,12 @@
         "url": "./#46.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3080,6 +3829,10 @@
           {
             "label": "2 Corinthians 1:1",
             "ref": "47.1.1"
+          },
+          {
+            "label": "2 Peter 3:15",
+            "ref": "61.3.15"
           }
         ]
       },
@@ -3104,9 +3857,14 @@
         "label": "Hans Dieter Betz, 2 Corinthians 8 and 9 (1985) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Hans%20Dieter%20Betz%2C%202%20Corinthians%208%20and%209%20(1985)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3133,6 +3891,10 @@
           {
             "label": "Galatians 1:1",
             "ref": "48.1.1"
+          },
+          {
+            "label": "2 Peter 3:15",
+            "ref": "61.3.15"
           }
         ]
       },
@@ -3171,9 +3933,14 @@
         "label": "E. P. Sanders, Paul and Palestinian Judaism (1977) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=E.%20P.%20Sanders%2C%20Paul%20and%20Palestinian%20Judaism%20(1977)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3200,6 +3967,14 @@
           {
             "label": "Ephesians 1:1",
             "ref": "49.1.1"
+          },
+          {
+            "label": "Ephesians 2:11",
+            "ref": "49.2.11"
+          },
+          {
+            "label": "2 Peter 3:15",
+            "ref": "61.3.15"
           }
         ]
       },
@@ -3221,12 +3996,12 @@
         "url": "./#49.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3253,6 +4028,14 @@
           {
             "label": "Philippians 1:1",
             "ref": "50.1.1"
+          },
+          {
+            "label": "Philippians 1:7",
+            "ref": "50.1.7"
+          },
+          {
+            "label": "2 Peter 3:15",
+            "ref": "61.3.15"
           }
         ]
       },
@@ -3274,12 +4057,12 @@
         "url": "./#50.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3306,6 +4089,10 @@
           {
             "label": "Colossians 1:1",
             "ref": "51.1.1"
+          },
+          {
+            "label": "2 Peter 3:15",
+            "ref": "61.3.15"
           }
         ]
       },
@@ -3327,12 +4114,12 @@
         "url": "./#51.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3359,6 +4146,10 @@
           {
             "label": "1 Thessalonians 1:1",
             "ref": "52.1.1"
+          },
+          {
+            "label": "Acts 17:1",
+            "ref": "44.17.1"
           }
         ]
       },
@@ -3380,12 +4171,12 @@
         "url": "./#52.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3412,6 +4203,10 @@
           {
             "label": "2 Thessalonians 1:1",
             "ref": "53.1.1"
+          },
+          {
+            "label": "Acts 17:1",
+            "ref": "44.17.1"
           }
         ]
       },
@@ -3433,12 +4228,12 @@
         "url": "./#53.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3465,6 +4260,10 @@
           {
             "label": "1 Timothy 1:1",
             "ref": "54.1.1"
+          },
+          {
+            "label": "Acts 20:17",
+            "ref": "44.20.17"
           }
         ]
       },
@@ -3486,12 +4285,12 @@
         "url": "./#54.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3518,6 +4317,14 @@
           {
             "label": "2 Timothy 1:1",
             "ref": "55.1.1"
+          },
+          {
+            "label": "2 Timothy 1:16",
+            "ref": "55.1.16"
+          },
+          {
+            "label": "Acts 28:30",
+            "ref": "44.28.30"
           }
         ]
       },
@@ -3539,12 +4346,12 @@
         "url": "./#55.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3571,6 +4378,10 @@
           {
             "label": "Titus 1:1",
             "ref": "56.1.1"
+          },
+          {
+            "label": "Acts 27:7",
+            "ref": "44.27.7"
           }
         ]
       },
@@ -3592,12 +4403,12 @@
         "url": "./#56.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3624,6 +4435,10 @@
           {
             "label": "Philemon 1:1",
             "ref": "57.1.1"
+          },
+          {
+            "label": "Colossians 4:9",
+            "ref": "51.4.9"
           }
         ]
       },
@@ -3645,12 +4460,12 @@
         "url": "./#57.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3677,6 +4492,10 @@
           {
             "label": "Hebrews 1:1",
             "ref": "58.1.1"
+          },
+          {
+            "label": "Hebrews 5:5",
+            "ref": "58.5.5"
           }
         ]
       },
@@ -3716,12 +4535,12 @@
         "url": "./#58.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3748,6 +4567,10 @@
           {
             "label": "James 1:1",
             "ref": "59.1.1"
+          },
+          {
+            "label": "Galatians 1:19",
+            "ref": "48.1.19"
           }
         ]
       },
@@ -3769,12 +4592,12 @@
         "url": "./#59.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3801,6 +4624,14 @@
           {
             "label": "1 Peter 1:1",
             "ref": "60.1.1"
+          },
+          {
+            "label": "Acts 2:14",
+            "ref": "44.2.14"
+          },
+          {
+            "label": "1 Peter 5:12",
+            "ref": "60.5.12"
           }
         ]
       },
@@ -3822,12 +4653,12 @@
         "url": "./#60.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3854,6 +4685,10 @@
           {
             "label": "2 Peter 1:1",
             "ref": "61.1.1"
+          },
+          {
+            "label": "Matthew 17:1",
+            "ref": "40.17.1"
           }
         ]
       },
@@ -3875,12 +4710,12 @@
         "url": "./#61.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3907,6 +4742,14 @@
           {
             "label": "1 John 1:1",
             "ref": "62.1.1"
+          },
+          {
+            "label": "John 20:31",
+            "ref": "43.20.31"
+          },
+          {
+            "label": "1 John 5:13",
+            "ref": "62.5.13"
           }
         ]
       },
@@ -3928,12 +4771,12 @@
         "url": "./#62.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -3960,6 +4803,10 @@
           {
             "label": "2 John 1:1",
             "ref": "63.1.1"
+          },
+          {
+            "label": "1 John 4:2",
+            "ref": "62.4.2"
           }
         ]
       },
@@ -3981,12 +4828,12 @@
         "url": "./#63.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4034,12 +4881,12 @@
         "url": "./#64.1.1"
       },
       {
-        "label": "Raymond E. Brown, An Introduction to the New Testament (1997) (research lead; consult edition)",
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
         "kind": "online only",
-        "url": "https://books.google.com/books?q=Raymond%20E.%20Brown%2C%20An%20Introduction%20to%20the%20New%20Testament%20(1997)"
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4066,6 +4913,10 @@
           {
             "label": "Jude 1:1",
             "ref": "65.1.1"
+          },
+          {
+            "label": "Matthew 13:55",
+            "ref": "40.13.55"
           }
         ]
       },
@@ -4090,9 +4941,14 @@
         "label": "Richard Bauckham, Jude, 2 Peter / Theology of Revelation (bibliographic lead) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Richard%20Bauckham%2C%20Jude%2C%202%20Peter%20%2F%20Theology%20of%20Revelation%20(bibliographic%20lead)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   },
   {
@@ -4143,9 +4999,14 @@
         "label": "Richard Bauckham, Jude, 2 Peter / Theology of Revelation (bibliographic lead) (research lead; consult edition)",
         "kind": "online only",
         "url": "https://books.google.com/books?q=Richard%20Bauckham%2C%20Jude%2C%202%20Peter%20%2F%20Theology%20of%20Revelation%20(bibliographic%20lead)"
+      },
+      {
+        "label": "Jamieson, Fausset and Brown, Commentary Critical and Explanatory on the Whole Bible (1871), New Testament",
+        "kind": "online only",
+        "url": "https://www.ccel.org/ccel/jamieson/jfb.toc.html"
       }
     ],
-    "status": "Sourced draft · 2026-11-26",
+    "status": "Draft · sources listed, not yet verified",
     "checked": "2026-11-26"
   }
 ]
