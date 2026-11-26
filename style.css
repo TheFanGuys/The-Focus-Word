@@ -38,3 +38,7 @@
 .research-directory{border-top:1px solid #cbd5d5;margin-top:3rem;padding-top:1.5rem}.research-directory section{border-top:1px solid #cbd5d5;margin-top:1.5rem;padding-top:1rem}.research-directory li{margin:.7rem 0}.research-directory h2{font-weight:normal;letter-spacing:normal}.research-directory a{font-weight:600}
 
 .local-source-catalog{padding:1rem 1.2rem;background:#edf3f1;border:1px solid #cad7d3;border-radius:12px}.local-source-catalog h3{margin-top:0}.local-source-catalog h4{margin:1.4rem 0 .35rem}.local-source-catalog li{margin:.65rem 0;line-height:1.55}.local-source-catalog a{white-space:nowrap}
+
+/* Reader position remains visible while scrolling through audio and text. */
+#reading-location:not([hidden]){position:fixed;top:calc(env(safe-area-inset-top) + 10px);right:12px;z-index:1100;max-width:min(75vw,360px);min-height:44px;padding:8px 12px;border:1px solid #d6b77d;border-radius:999px;background:#182c35;color:#fff;box-shadow:0 3px 12px #0005;font:700 13px/1.25 system-ui,sans-serif;text-align:center;cursor:pointer}
+#reading-location:focus-visible{outline:3px solid #d6b77d;outline-offset:2px}
