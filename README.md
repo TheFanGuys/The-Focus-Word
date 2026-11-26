@@ -131,3 +131,7 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 ## Cleaner reading page (v110)
 - `index.html`: one sticky bar (book, chapter, ▶ Listen, Aa settings), whole chapter by default (short passages still in Aa), linked verse highlighted and scrolled to, one Previous/Next chapter row.
 - The audio timing recorder moved to `recorder.html` (linked in the Menu as "Audio timing tool"); `audio-chapter-tags.js` no longer loads on the reading page.
+
+## Follow-along audio (v113)
+- `audio-player.js` reads `data/audio-timing/NN.json` when present: Play starts at the chapter being read, Last/Next chapter move the audio, the page turns with the reader, and the current verse (and word, via the CSS Highlight API) is highlighted. Without timing data the player behaves as before.
+- Timing comes from `.github/workflows/audio-timing.yml` (manual run) using `tools/align_audio.py`.
