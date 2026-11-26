@@ -1,0 +1,506 @@
+{
+  "source": "Original Scripture Atlas geographic notes based on the linked KJV passages; proposed modern locations and alternatives derive from the pinned OpenBible.info Bible Geocoding Data source recorded in atlas-places.json.",
+  "review": "Editorial drafts; independent historical and archaeological review pending.",
+  "cards": {
+    "ae41ab4": {
+      "setting": "Acts 11:19–22 recounts the spread of the gospel and news reaching the Jerusalem church in connection with Antioch. Acts 6:5 names Nicolas as a proselyte of Antioch.",
+      "identification": "The selected site is Antioch on the Orontes, distinct from the Pisidian Antioch visited in Acts 13.",
+      "assessment": "Broad city identification; distinguish same-name cities in reader links.",
+      "evidence": [
+        {
+          "label": "Acts 6:5",
+          "ref": "44.6.5"
+        },
+        {
+          "label": "Acts 11:19",
+          "ref": "44.11.19"
+        },
+        {
+          "label": "Acts 11:20",
+          "ref": "44.11.20"
+        },
+        {
+          "label": "Acts 11:22",
+          "ref": "44.11.22"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a6c704a": {
+      "setting": "Acts 13:14 places Paul and his companions at Antioch in Pisidia; Acts 14:19–21 recalls opposition and subsequent travel in the region.",
+      "identification": "The selected location is Antioch in Pisidia, not Antioch on the Orontes.",
+      "assessment": "Broad city identification; the qualifier in Acts 13:14 resolves the name.",
+      "evidence": [
+        {
+          "label": "Acts 13:14",
+          "ref": "44.13.14"
+        },
+        {
+          "label": "Acts 14:19",
+          "ref": "44.14.19"
+        },
+        {
+          "label": "Acts 14:21",
+          "ref": "44.14.21"
+        },
+        {
+          "label": "2 Timothy 3:11",
+          "ref": "55.3.11"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a4f35bc": {
+      "setting": "Matthew 21:17 describes Jesus lodging at Bethany; Matthew 26:6 places him in the house of Simon the leper there. Mark 11 also situates it near Jerusalem.",
+      "identification": "Al Eizariya is the selected modern town identification. The pin does not determine the location of the house in Matthew 26.",
+      "assessment": "Broad town identification; a specific house is not established.",
+      "evidence": [
+        {
+          "label": "Matthew 21:17",
+          "ref": "40.21.17"
+        },
+        {
+          "label": "Matthew 26:6",
+          "ref": "40.26.6"
+        },
+        {
+          "label": "Mark 11:1",
+          "ref": "41.11.1"
+        },
+        {
+          "label": "Mark 11:11",
+          "ref": "41.11.11"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a112427": {
+      "setting": "Genesis 35:19 and 48:7 associate Ephrath with Bethlehem. The same name appears in later biblical narratives; distinguish this Judah location from Bethlehem in Zebulun.",
+      "identification": "Modern Bethlehem in Judah is the proposed city location. The pin is a city-level reference rather than a pinpoint for a birth site.",
+      "assessment": "Broad city identification; specific traditional sites require separate assessment.",
+      "evidence": [
+        {
+          "label": "Genesis 35:19",
+          "ref": "1.35.19"
+        },
+        {
+          "label": "Genesis 48:7",
+          "ref": "1.48.7"
+        },
+        {
+          "label": "Judges 17:7",
+          "ref": "7.17.7"
+        },
+        {
+          "label": "Judges 17:8",
+          "ref": "7.17.8"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a308715": {
+      "setting": "Joshua 19:15 lists this Bethlehem among towns associated with Zebulun. It is distinct from the Bethlehem associated with Ephrath in Genesis 35:19.",
+      "identification": "The selected identification is Beit Lahm in the north; the biblical passage itself does not supply modern coordinates.",
+      "assessment": "Proposed northern identification; do not conflate with Bethlehem in Judah.",
+      "evidence": [
+        {
+          "label": "Joshua 19:15",
+          "ref": "6.19.15"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a91b732": {
+      "setting": "John 1:44 calls Bethsaida the city of Andrew and Peter; Matthew 11:21 and Luke 10:13 name it in sayings addressed to cities.",
+      "identification": "At Tell is the displayed proposal. Al Araj and other alternatives remain in the source; the biblical references do not settle the archaeological debate.",
+      "assessment": "Disputed site; the numbered atlas records separate source associations rather than proving two towns.",
+      "evidence": [
+        {
+          "label": "Matthew 11:21",
+          "ref": "40.11.21"
+        },
+        {
+          "label": "Luke 10:13",
+          "ref": "42.10.13"
+        },
+        {
+          "label": "John 1:44",
+          "ref": "43.1.44"
+        },
+        {
+          "label": "John 12:21",
+          "ref": "43.12.21"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a9fc13a": {
+      "setting": "Mark 8:22 narrates arrival at Bethsaida; Luke 9:10 locates a withdrawal there. Mark 6:45 also names Bethsaida as a destination.",
+      "identification": "At Tell is the displayed proposal, with Al Araj and other sites listed as alternatives. Compare this record with Bethsaida 1 before merging identities.",
+      "assessment": "Disputed site and source association; a second record is not proof of a second city.",
+      "evidence": [
+        {
+          "label": "Mark 6:45",
+          "ref": "41.6.45"
+        },
+        {
+          "label": "Mark 8:22",
+          "ref": "41.8.22"
+        },
+        {
+          "label": "Luke 9:10",
+          "ref": "42.9.10"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a58735e": {
+      "setting": "Acts 10:1 places Cornelius at Caesarea; Acts 10:24 continues the account. Acts 8:40 and 9:30 also mention the coastal city.",
+      "identification": "Caesarea Maritima is the selected coastal identification. This is distinct from inland Caesarea Philippi.",
+      "assessment": "Broad city identification; no particular Roman building is located by these verses.",
+      "evidence": [
+        {
+          "label": "Acts 10:1",
+          "ref": "44.10.1"
+        },
+        {
+          "label": "Acts 10:24",
+          "ref": "44.10.24"
+        },
+        {
+          "label": "Acts 8:40",
+          "ref": "44.8.40"
+        },
+        {
+          "label": "Acts 9:30",
+          "ref": "44.9.30"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "ab7bf48": {
+      "setting": "Matthew 16:13 locates Jesus in the region of Caesarea Philippi; Mark 8:27 describes the surrounding villages.",
+      "identification": "Banias is the selected modern identification. The passage says region or villages, so the pin should not be read as the exact spot of the conversation.",
+      "assessment": "Regional identification; event position within the region is undetermined.",
+      "evidence": [
+        {
+          "label": "Matthew 16:13",
+          "ref": "40.16.13"
+        },
+        {
+          "label": "Mark 8:27",
+          "ref": "41.8.27"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "af2161c": {
+      "setting": "Matthew 4:13 places Jesus in Capernaum after leaving Nazareth; Mark 1:21 depicts teaching there. Matthew 8:5 and 11:23 also name the town.",
+      "identification": "Tell Hum is the selected identification on the Sea of Galilee. Khirbet Minyeh appears as an alternate in the source geocoding.",
+      "assessment": "Contested site proposal; compare Tell Hum and Khirbet Minyeh rather than treating the marker as certain.",
+      "evidence": [
+        {
+          "label": "Matthew 4:13",
+          "ref": "40.4.13"
+        },
+        {
+          "label": "Mark 1:21",
+          "ref": "41.1.21"
+        },
+        {
+          "label": "Matthew 8:5",
+          "ref": "40.8.5"
+        },
+        {
+          "label": "Matthew 11:23",
+          "ref": "40.11.23"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a6f437a": {
+      "setting": "Acts 18:1 says Paul came to Corinth from Athens; verses 8, 11 and 12 describe people, teaching, and Gallio’s proconsulship there.",
+      "identification": "The selected location is ancient Corinth, distinguishable from the modern urban center and from the port of Cenchrea.",
+      "assessment": "Broad ancient city identification; narrative events are not pinned to excavated rooms.",
+      "evidence": [
+        {
+          "label": "Acts 18:1",
+          "ref": "44.18.1"
+        },
+        {
+          "label": "Acts 18:8",
+          "ref": "44.18.8"
+        },
+        {
+          "label": "Acts 18:11",
+          "ref": "44.18.11"
+        },
+        {
+          "label": "Acts 18:12",
+          "ref": "44.18.12"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a69c1d4": {
+      "setting": "Genesis 14:15 and 15:2 name Damascus in early biblical material; Acts 9:19 places Saul with disciples in Damascus after his encounter on the road.",
+      "identification": "Modern Damascus is the selected city identification. The road encounter and the house mentioned in Acts are not located by this city pin.",
+      "assessment": "Broad city identification; narrative geography outside the city remains approximate.",
+      "evidence": [
+        {
+          "label": "Acts 9:2–19",
+          "ref": "44.9.2"
+        },
+        {
+          "label": "Acts 9:19",
+          "ref": "44.9.19"
+        },
+        {
+          "label": "Genesis 14:15",
+          "ref": "1.14.15"
+        },
+        {
+          "label": "Genesis 15:2",
+          "ref": "1.15.2"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "ae7274b": {
+      "setting": "Luke 24:13 says the village was sixty furlongs from Jerusalem and introduces the journey of two disciples; verses 28 and 35 continue their account.",
+      "identification": "Qalunya is the displayed proposal; Emmaus Nicopolis, El Qubeibeh and Artas are alternatives in the geocoding source.",
+      "assessment": "Disputed identification; distance and textual questions warrant explicit comparison of alternatives.",
+      "evidence": [
+        {
+          "label": "Luke 24:13",
+          "ref": "42.24.13"
+        },
+        {
+          "label": "Luke 24:28",
+          "ref": "42.24.28"
+        },
+        {
+          "label": "Luke 24:35",
+          "ref": "42.24.35"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a5feb15": {
+      "setting": "Acts 18:19 places Paul at Ephesus, and Acts 18:24 names Apollos arriving there. These are narrative references to the city, not to a specific excavated structure.",
+      "identification": "The ancient city site near modern Selçuk is represented in the geocoding data; the displayed name Ephesus is a historic site name.",
+      "assessment": "Broad ancient city identification; city geography changed over time.",
+      "evidence": [
+        {
+          "label": "Acts 18:19",
+          "ref": "44.18.19"
+        },
+        {
+          "label": "Acts 18:21",
+          "ref": "44.18.21"
+        },
+        {
+          "label": "Acts 18:24",
+          "ref": "44.18.24"
+        },
+        {
+          "label": "Acts 18:27",
+          "ref": "44.18.27"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a231f80": {
+      "setting": "Numbers 22:1 locates Israel on the plains of Moab opposite Jericho. Numbers 26:3 and 26:63 repeat the regional setting.",
+      "identification": "Tell es Sultan is the selected ancient settlement identification. These passages do not identify a particular wall or excavation layer.",
+      "assessment": "Ancient settlement proposal; distinguish later Jericho locations.",
+      "evidence": [
+        {
+          "label": "Numbers 22:1",
+          "ref": "4.22.1"
+        },
+        {
+          "label": "Numbers 26:3",
+          "ref": "4.26.3"
+        },
+        {
+          "label": "Numbers 26:63",
+          "ref": "4.26.63"
+        },
+        {
+          "label": "Numbers 31:12",
+          "ref": "4.31.12"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "aaf03fa": {
+      "setting": "Matthew 20:29 describes Jesus and the crowd leaving Jericho; Mark 10:46 and Luke 18:35 also place healing narratives in relation to Jericho.",
+      "identification": "The selected map point represents a later Jericho location. The gospel texts do not specify which edge of a settlement each event occupied.",
+      "assessment": "Proposed later settlement; gospel approach/departure wording should not be flattened into one route.",
+      "evidence": [
+        {
+          "label": "Matthew 20:29",
+          "ref": "40.20.29"
+        },
+        {
+          "label": "Mark 10:46",
+          "ref": "41.10.46"
+        },
+        {
+          "label": "Luke 10:30",
+          "ref": "42.10.30"
+        },
+        {
+          "label": "Luke 18:35",
+          "ref": "42.18.35"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a15257a": {
+      "setting": "The city serves as the setting for Jesus’ entry in Matthew 21 and for the gathering described at Pentecost in Acts 2. Joshua 10 also names a king of Jerusalem in an earlier setting.",
+      "identification": "The present city preserves the ancient name, but this pin denotes the city generally; it does not locate a specific biblical street or building.",
+      "assessment": "Broad city identification; passage-specific locations need separate evidence.",
+      "evidence": [
+        {
+          "label": "Matthew 21:10",
+          "ref": "40.21.10"
+        },
+        {
+          "label": "Acts 2:5",
+          "ref": "44.2.5"
+        },
+        {
+          "label": "Joshua 10:1",
+          "ref": "6.10.1"
+        },
+        {
+          "label": "Joshua 10:2",
+          "ref": "6.10.2"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "ae023a9": {
+      "setting": "Joshua 19:46 names the coastal place; Acts 9:36 places Tabitha there and Acts 9:43 says Peter stayed with Simon a tanner.",
+      "identification": "Jaffa is the selected modern coastal identification. The marker is a city reference and does not identify Simon’s house.",
+      "assessment": "Broad city identification; building-level placement is unverified.",
+      "evidence": [
+        {
+          "label": "Acts 9:36",
+          "ref": "44.9.36"
+        },
+        {
+          "label": "Acts 9:43",
+          "ref": "44.9.43"
+        },
+        {
+          "label": "Joshua 19:46",
+          "ref": "6.19.46"
+        },
+        {
+          "label": "2 Chronicles 2:16",
+          "ref": "14.2.16"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "af5884f": {
+      "setting": "Luke 4:16 calls Nazareth the place where Jesus had been brought up and describes his visit to its synagogue. Matthew 2:23 also associates his residence with the town.",
+      "identification": "The modern town carries the same name; the pin locates the town area, not the synagogue building described in Luke.",
+      "assessment": "Broad town identification; individual structures are not established by these passages.",
+      "evidence": [
+        {
+          "label": "Luke 4:16",
+          "ref": "42.4.16"
+        },
+        {
+          "label": "Matthew 4:13",
+          "ref": "40.4.13"
+        },
+        {
+          "label": "Matthew 2:23",
+          "ref": "40.2.23"
+        },
+        {
+          "label": "Matthew 13:54",
+          "ref": "40.13.54"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a49e1d0": {
+      "setting": "Acts 16:12 describes Philippi as a city of Macedonia, and Acts 20:6 later names it as a departure point. Philippians 1:1 addresses believers there.",
+      "identification": "The selected marker represents the ancient city site. Acts 16 does not itself identify the exact archaeological location of the riverside prayer gathering.",
+      "assessment": "Broad city identification; individual event sites remain open.",
+      "evidence": [
+        {
+          "label": "Acts 16:12",
+          "ref": "44.16.12"
+        },
+        {
+          "label": "Acts 20:6",
+          "ref": "44.20.6"
+        },
+        {
+          "label": "Philippians 1:1",
+          "ref": "50.1.1"
+        },
+        {
+          "label": "1 Thessalonians 2:2",
+          "ref": "52.2.2"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "afc8e7a": {
+      "setting": "Acts 19:21 records Paul’s intention to see Rome; Acts 2:10 names visitors from Rome. The city is the setting toward which later Acts narrative moves.",
+      "identification": "The marker identifies the ancient city area within modern Rome; it does not place a particular household or imprisonment site.",
+      "assessment": "Broad city identification; no precise event site inferred.",
+      "evidence": [
+        {
+          "label": "Acts 2:10",
+          "ref": "44.2.10"
+        },
+        {
+          "label": "Acts 18:2",
+          "ref": "44.18.2"
+        },
+        {
+          "label": "Acts 19:21",
+          "ref": "44.19.21"
+        },
+        {
+          "label": "Acts 19:40",
+          "ref": "44.19.40"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    },
+    "a041bb3": {
+      "setting": "1 Kings 16:24 describes Omri purchasing the hill and building Samaria; verses 28–29 associate it with the kings of Israel.",
+      "identification": "The selected identification refers to the ancient city site, not the larger region called Samaria in other passages.",
+      "assessment": "Broad ancient city identification; distinguish city from region.",
+      "evidence": [
+        {
+          "label": "1 Kings 13:32",
+          "ref": "11.13.32"
+        },
+        {
+          "label": "1 Kings 16:24",
+          "ref": "11.16.24"
+        },
+        {
+          "label": "1 Kings 16:28",
+          "ref": "11.16.28"
+        },
+        {
+          "label": "1 Kings 16:29",
+          "ref": "11.16.29"
+        }
+      ],
+      "source": "KJV passages listed here; OpenBible.info Bible Geocoding Data, commit 7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+    }
+  }
+}
