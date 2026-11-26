@@ -417,6 +417,7 @@ for entry in glossary:
 
 identity_ledger = []
 smith_citation_matches = 0
+historic_links = {}
 for meta in index:
     entry = catalog[meta['id']]
     overlay = editorial.get(meta['id']) or drafts.get(meta['id'])
@@ -427,6 +428,8 @@ for meta in index:
         citation_matches = sorted(cited.intersection(ref for ref, *_ in confirmed[meta['id']]),
                                   key=lambda ref: tuple(map(int, ref.split('.'))))
         smith_citation_matches += bool(citation_matches)
+        if citation_matches:
+            historic_links[meta['id']] = {'smithId': candidate[0], 'refs': citation_matches}
     identity_ledger.append({'id': meta['id'], 'title': meta['title'], 'category': meta['category'],
         'indexedPassages': len(entry['refs']), 'unambiguousLinkedPositions': len(confirmed[meta['id']]),
         'sameSpellingIdentities': len(titles[meta['title'].casefold()]),
@@ -453,6 +456,7 @@ ledger = {'method': 'Exact KJV tokenization and distinct STEP IDs; historic Smit
                        'glossaryHeadword': any(g['headword'] == term for g in glossary_ledger)}
                       for term, count in sorted(word_occurrences.items())]}
 write('reference/contextual.json', drafts)
+write('reference/historic-links.json', historic_links, compact=True)
 write('reference/coverage-ledger.json', ledger, compact=True)
 print({k: v for k, v in ledger.items() if k not in ('identityLedger', 'glossaryLedger', 'termInventory')})
 

@@ -286,3 +286,7 @@ PR #46 added 53 passage-bound literal person-role drafts across the whole remain
 ## Reference family and source-candidate pass — November 26, 2026
 
 The next whole-index pass adds 176 direct passage cards across family lists, explicit genealogy, and geographic forms. Regenerated coverage: 1,341/3,483 directly explained, 2,142 indexed only, zero independently reviewed; 84 glossary headwords still need sense-by-passage review. The 787 exact-cited Smith overlaps are candidate research relationships only, including 526 indexed-only identities. Continue source-specific writing and identity disambiguation; never count historic source overlap as an explanation. See REFERENCE-COVERAGE-HANDOFF.md for checks and live/device test status.
+
+## Historic exact-citation navigation — November 26, 2026
+
+A 54 KB offline mapping exposes 787 single-title Smith entries only where the historic article cites an exact KJV passage linked to the distinct STEP identity. Of these, 526 identities remain indexed-only: source visibility is useful but not a completed explanation or independent review. Reader, Wall and Library cards label the nineteenth-century source and link to the matching KJV passage. Counts remain 1,341 directly explained, 2,142 indexed only, 84 glossary headwords awaiting context review and zero independently reviewed. See REFERENCE-COVERAGE-HANDOFF.md.
