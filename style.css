@@ -337,3 +337,11 @@ body.atlas-app>header{flex:none}
 aside.rs-side{display:block;margin:0;background:#fff;padding:12px 14px}
 .rs-download{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center;margin:0 0 14px}
 .rs-button{display:inline-block;padding:10px 18px;border-radius:4px;background:#005ea2;color:#fff!important;font:700 16px 'Source Sans 3',system-ui,sans-serif;text-decoration:none}.rs-button:hover{background:#1a4480}
+.rs-cards{display:grid;grid-template-columns:1fr;gap:12px;margin:0;padding:0;list-style:none}@media(min-width:760px){.rs-cards{grid-template-columns:1fr 1fr}}
+.rs-card{padding:14px 16px;border:1px solid #dfe1e2;border-radius:4px;background:#fff}.rs-card p{margin:6px 0 0;font-size:15px;color:#3d4551}
+.rs-tag{display:block;font:700 11px 'Source Sans 3',system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#565c65}
+.rs-card-title{display:inline-block;margin-top:2px;font:700 1.1rem 'Source Sans 3',system-ui,sans-serif}
+.rs-idea{padding:8px 10px;border-left:4px solid #00bde3;background:#e7f6f8}.rs-access{font-size:13px!important;color:#565c65!important}
+.rs-shortlist li{margin:10px 0}.rs-status{display:inline-block;margin-left:4px;padding:0 8px;border-radius:2px;font:600 13px/1.7 'Source Sans 3',system-ui,sans-serif}
+.rs-status-built{background:#ecf3ec;color:#216e1f;border:1px solid #00a91c}.rs-status-partly{background:#faf3d1;color:#5c4400;border:1px solid #ffbe2e}.rs-status-todo{background:#f0f0f0;color:#565c65;border:1px solid #c6cace}
+.rs-status a{color:inherit}
