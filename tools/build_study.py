@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """Build study.html: the Study hub plus the open Bible data source list (Chris Fogarty, checked Nov 25, 2026)."""
-import html, re
+import html, re, sys
+sys.path.insert(0, str(__import__('pathlib').Path(__file__).parent))
+from study_inspiration import GROUPS, SHORTLIST
 from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 E_ = html.escape
@@ -85,6 +87,23 @@ def table(rows):
         out.append(f'<tr><th scope="row" data-label="Source">{n}</th><td data-label="What you get">{what_html}</td><td data-label="License">{E_(lic)}</td><td data-label="Label">{badge(k)}</td></tr>')
     return ''.join(out) + '</tbody></table></div>'
 
+def inspiration():
+    n = sum(len(r) for _, r in GROUPS)
+    out = [f'<section id="inspiration" class="rs-section"><h2>Interactive Bible experiences</h2><p class="rs-meta">Research snapshot · November 26, 2026 · {n} projects</p>'
+           '<div class="rs-alert rs-alert-info" role="note"><strong>Inspiration, not assets to copy.</strong> These are experiences worth studying for ideas. A public website or GitHub repository does not grant rights to its images, 3D models, map tiles or Bible text; check each license before reusing anything. Descriptions come from the creators’ own pages; not all have been tested on iPhone.</div>']
+    for title, rows in GROUPS:
+        out.append(f'<h3>{E_(title)}</h3><ul class="rs-cards">')
+        for tag, name, url, what, idea, access in rows:
+            out.append(f'<li class="rs-card"><span class="rs-tag">{E_(tag)}</span><a class="rs-card-title" href="{E_(url)}" target="_blank" rel="noopener noreferrer">{E_(name)}</a><p>{E_(what)}</p><p class="rs-idea"><strong>Idea to study:</strong> {E_(idea)}</p><p class="rs-access">{E_(access)}</p></li>')
+        out.append('</ul>')
+    out.append('<h3>Features that would fit Scripture Atlas</h3><ol class="rs-shortlist">')
+    for t, d, status, href in SHORTLIST:
+        st = f'<a href="{href}">{E_(status)}</a>' if href else E_(status)
+        cls = 'built' if status.startswith('Built') else 'partly' if status.startswith('Partly') else 'todo'
+        out.append(f'<li><strong>{E_(t)}.</strong> {E_(d)} <span class="rs-status rs-status-{cls}">{st}</span></li>')
+    out.append('</ol></section>')
+    return ''.join(out)
+
 def build():
     d = (ROOT / 'doctrine.html').read_text()
     head = d[:d.index('</head>')]
@@ -97,10 +116,10 @@ def build():
 <div class="rs-banner"><div class="rs-wrap"><p class="rs-crumb"><a href="./">Home</a> <span aria-hidden="true">›</span> Study &amp; Research</p>
 <h1>Study &amp; Research</h1><p class="rs-lede">Tools for studying the Bible in context, and a checked list of free and open Bible data: texts, original languages, places, maps, media and the rules for using them.</p></div></div>
 <div class="rs-wrap rs-layout">
-<aside class="rs-side" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#tools">Study tools</a></li><li><a href="#data">Open Bible data sources</a><ol>{toc}<li><a href="#classic-list">Public-domain classics</a></li><li><a href="#credits">Sample credit lines</a></li></ol></li></ol></aside>
+<aside class="rs-side" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#tools">Study tools</a></li><li><a href="#inspiration">Interactive Bible experiences</a></li><li><a href="#data">Open Bible data sources</a><ol>{toc}<li><a href="#classic-list">Public-domain classics</a></li><li><a href="#credits">Sample credit lines</a></li></ol></li></ol></aside>
 <div class="rs-content">
 <section id="tools" class="rs-section"><h2>Study tools</h2><ul class="rs-tiles">''' + ''.join(f'<li><a class="rs-tile" href="{h}"><span class="rs-tile-title">{E_(t)}</span><span class="rs-tile-text">{E_(x)}</span></a></li>' for h, t, x in TOOLS) + f'''</ul></section>
-<section id="data" class="rs-section"><h2>Free &amp; open Bible data sources</h2>
+''' + inspiration() + '''<section id="data" class="rs-section"><h2>Free &amp; open Bible data sources</h2>
 <p class="rs-meta">Verified license list compiled by Chris Fogarty · checked November 25, 2026 · {n} sources</p>
 <div class="rs-alert rs-alert-warn" role="note"><strong>Not legal advice.</strong> Licenses can change, and large collections mix licenses file by file. Re-check the license file before you publish anything.</div>
 <h3>How to read the labels</h3><dl class="rs-legend">''' + ''.join(f'<div><dt>{badge(k)}</dt><dd>{E_(LABEL[k][1])}</dd></div>' for k in (PD, OPEN, SA, STR, PERM)) + '''</dl>
