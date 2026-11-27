@@ -1,0 +1,443 @@
+[
+ {
+  "slug": "berakhot",
+  "title": "Berakhot",
+  "seder": "Zeraim",
+  "sections": 9,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "bikkurim",
+  "title": "Bikkurim",
+  "seder": "Zeraim",
+  "sections": 4,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "challah",
+  "title": "Challah",
+  "seder": "Zeraim",
+  "sections": 4,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "demai",
+  "title": "Demai",
+  "seder": "Zeraim",
+  "sections": 7,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "kilayim",
+  "title": "Kilayim",
+  "seder": "Zeraim",
+  "sections": 9,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "maaser-sheni",
+  "title": "Maaser Sheni",
+  "seder": "Zeraim",
+  "sections": 5,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "maasrot",
+  "title": "Maasrot",
+  "seder": "Zeraim",
+  "sections": 5,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "orlah",
+  "title": "Orlah",
+  "seder": "Zeraim",
+  "sections": 3,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "peah",
+  "title": "Peah",
+  "seder": "Zeraim",
+  "sections": 8,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "sheviit",
+  "title": "Sheviit",
+  "seder": "Zeraim",
+  "sections": 10,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "terumot",
+  "title": "Terumot",
+  "seder": "Zeraim",
+  "sections": 11,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "beitzah",
+  "title": "Beitzah",
+  "seder": "Moed",
+  "sections": 5,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "chagigah",
+  "title": "Chagigah",
+  "seder": "Moed",
+  "sections": 3,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "eruvin",
+  "title": "Eruvin",
+  "seder": "Moed",
+  "sections": 10,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "megillah",
+  "title": "Megillah",
+  "seder": "Moed",
+  "sections": 4,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "moed-katan",
+  "title": "Moed Katan",
+  "seder": "Moed",
+  "sections": 3,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "pesachim",
+  "title": "Pesachim",
+  "seder": "Moed",
+  "sections": 10,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "rosh-hashanah",
+  "title": "Rosh Hashanah",
+  "seder": "Moed",
+  "sections": 4,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "shabbat",
+  "title": "Shabbat",
+  "seder": "Moed",
+  "sections": 24,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "shekalim",
+  "title": "Shekalim",
+  "seder": "Moed",
+  "sections": 8,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "sukkah",
+  "title": "Sukkah",
+  "seder": "Moed",
+  "sections": 5,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "ta-anit",
+  "title": "Ta'anit",
+  "seder": "Moed",
+  "sections": 4,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "yoma",
+  "title": "Yoma",
+  "seder": "Moed",
+  "sections": 8,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "gittin",
+  "title": "Gittin",
+  "seder": "Nashim",
+  "sections": 9,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "ketubot",
+  "title": "Ketubot",
+  "seder": "Nashim",
+  "sections": 13,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "kiddushin",
+  "title": "Kiddushin",
+  "seder": "Nashim",
+  "sections": 4,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "nazir",
+  "title": "Nazir",
+  "seder": "Nashim",
+  "sections": 9,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "nedarim",
+  "title": "Nedarim",
+  "seder": "Nashim",
+  "sections": 11,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "sotah",
+  "title": "Sotah",
+  "seder": "Nashim",
+  "sections": 9,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "yevamot",
+  "title": "Yevamot",
+  "seder": "Nashim",
+  "sections": 16,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "avodah-zarah",
+  "title": "Avodah Zarah",
+  "seder": "Nezikin",
+  "sections": 5,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "bava-batra",
+  "title": "Bava Batra",
+  "seder": "Nezikin",
+  "sections": 10,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "bava-kamma",
+  "title": "Bava Kamma",
+  "seder": "Nezikin",
+  "sections": 10,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "bava-metzia",
+  "title": "Bava Metzia",
+  "seder": "Nezikin",
+  "sections": 10,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "eduyot",
+  "title": "Eduyot",
+  "seder": "Nezikin",
+  "sections": 8,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "horayot",
+  "title": "Horayot",
+  "seder": "Nezikin",
+  "sections": 3,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "makkot",
+  "title": "Makkot",
+  "seder": "Nezikin",
+  "sections": 3,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "sanhedrin",
+  "title": "Sanhedrin",
+  "seder": "Nezikin",
+  "sections": 11,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "shevuot",
+  "title": "Shevuot",
+  "seder": "Nezikin",
+  "sections": 8,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "pirkei-avot",
+  "title": "Pirkei Avot",
+  "seder": "Nezikin",
+  "sections": 6,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "arakhin",
+  "title": "Arakhin",
+  "seder": "Kodashim",
+  "sections": 9,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "bekhorot",
+  "title": "Bekhorot",
+  "seder": "Kodashim",
+  "sections": 9,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "chullin",
+  "title": "Chullin",
+  "seder": "Kodashim",
+  "sections": 12,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "keritot",
+  "title": "Keritot",
+  "seder": "Kodashim",
+  "sections": 6,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "kinnim",
+  "title": "Kinnim",
+  "seder": "Kodashim",
+  "sections": 3,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "meilah",
+  "title": "Meilah",
+  "seder": "Kodashim",
+  "sections": 6,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "menachot",
+  "title": "Menachot",
+  "seder": "Kodashim",
+  "sections": 13,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "middot",
+  "title": "Middot",
+  "seder": "Kodashim",
+  "sections": 5,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "tamid",
+  "title": "Tamid",
+  "seder": "Kodashim",
+  "sections": 7,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "temurah",
+  "title": "Temurah",
+  "seder": "Kodashim",
+  "sections": 7,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "zevachim",
+  "title": "Zevachim",
+  "seder": "Kodashim",
+  "sections": 14,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "kelim",
+  "title": "Kelim",
+  "seder": "Tahorot",
+  "sections": 30,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "makhshirin",
+  "title": "Makhshirin",
+  "seder": "Tahorot",
+  "sections": 6,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "mikvaot",
+  "title": "Mikvaot",
+  "seder": "Tahorot",
+  "sections": 10,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "negaim",
+  "title": "Negaim",
+  "seder": "Tahorot",
+  "sections": 14,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "niddah",
+  "title": "Niddah",
+  "seder": "Tahorot",
+  "sections": 10,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "oholot",
+  "title": "Oholot",
+  "seder": "Tahorot",
+  "sections": 18,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "oktzin",
+  "title": "Oktzin",
+  "seder": "Tahorot",
+  "sections": 3,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "parah",
+  "title": "Parah",
+  "seder": "Tahorot",
+  "sections": 12,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "tahorot",
+  "title": "Tahorot",
+  "seder": "Tahorot",
+  "sections": 10,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "tevul-yom",
+  "title": "Tevul Yom",
+  "seder": "Tahorot",
+  "sections": 4,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "yadayim",
+  "title": "Yadayim",
+  "seder": "Tahorot",
+  "sections": 4,
+  "license": "CC-BY"
+ },
+ {
+  "slug": "zavim",
+  "title": "Zavim",
+  "seder": "Tahorot",
+  "sections": 5,
+  "license": "CC-BY"
+ }
+]
