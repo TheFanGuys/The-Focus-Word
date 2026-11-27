@@ -259,3 +259,21 @@ body.atlas-app>header{flex:none}
 .sa-images-paste{font-weight:700}
 .sa-images-pastebox{margin:8px 0;padding:18px 12px;border:2px dashed #8aa3ad;border-radius:10px;background:#fff;color:#4d6269;text-align:center;font:15px 'Source Sans 3',system-ui,sans-serif;-webkit-user-select:text;user-select:text}
 .sa-images-pastebox[hidden]{display:none}
+/* Doctrine (v116) */
+.doctrine-app{max-width:760px;margin:0 auto;padding:18px 18px 40px;line-height:1.6}
+.doctrine-app h1{margin:.1em 0 .3em}.doctrine-lede{font-size:1.05rem;color:#34474f}
+.doctrine-group h2{margin:28px 0 10px;font:700 13px 'Source Sans 3',system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#a0522d}
+.doctrine-cards{display:grid;gap:10px}@media(min-width:640px){.doctrine-cards{grid-template-columns:1fr 1fr}}
+.doctrine-card{display:block;padding:14px 16px;border:1px solid #d3d9d6;border-left:4px solid #1d3a48;border-radius:10px;background:#fff;color:inherit;text-decoration:none}
+.doctrine-card strong{display:block;font:600 1.1rem 'Source Serif 4',Georgia,serif;color:#172c39}.doctrine-card span{display:block;margin-top:4px;font:14px/1.45 'Source Sans 3',system-ui,sans-serif;color:#4d6269}
+.doctrine-back{display:inline-block;margin:4px 0 14px;font:600 15px 'Source Sans 3',system-ui,sans-serif}
+.doctrine-answer{font-size:1.15rem;font-weight:600;color:#172c39;border-left:4px solid #a0522d;padding-left:14px}
+.doctrine-app section{margin-top:28px}.doctrine-app section h2{font-size:1.25rem;margin:0 0 10px}
+.doctrine-verse{margin:0 0 12px;padding:12px 14px;border-radius:10px;background:#fbf8f1;border:1px solid #e4dccb}
+.doctrine-verse p{margin:0 0 6px;font-family:'Source Serif 4',Georgia,serif}.doctrine-verse a{font:600 14px 'Source Sans 3',system-ui,sans-serif}
+.doctrine-creed{margin:0 0 12px;padding:10px 14px;border-left:3px solid #8a7f63;color:#34474f}.doctrine-creed p{margin:0 0 4px;font-style:italic}.doctrine-creed cite{font:13px 'Source Sans 3',system-ui,sans-serif;font-style:normal;color:#6b7c80}
+.doctrine-qa details{border-top:1px solid #d6dcd9;padding:10px 0}.doctrine-qa summary{cursor:pointer;font-weight:600;min-height:32px}
+.doctrine-diff{padding:10px 14px;margin-bottom:10px;border-radius:10px;background:#fff;border:1px solid #d6dcd9}.doctrine-diff h3{margin:0 0 4px;font:700 15px 'Source Sans 3',system-ui,sans-serif;color:#1d3a48}.doctrine-diff p{margin:0}
+.doctrine-related{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.doctrine-related h2{flex:0 0 100%}
+.doctrine-chip{padding:8px 14px;border:1px solid #1d3a48;border-radius:20px;text-decoration:none;font:600 14px 'Source Sans 3',system-ui,sans-serif}
+.doctrine-sources li{margin:4px 0;font-size:14px}.doctrine-status{font:13px 'Source Sans 3',system-ui,sans-serif;color:#6b7c80}
