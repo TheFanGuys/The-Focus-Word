@@ -12,6 +12,10 @@ on:
         description: 'Whisper model (tiny.en, base.en, small.en)'
         required: true
         default: 'small.en'
+      sections:
+        description: 'Optional: only these recording numbers (merges into existing timing)'
+        required: false
+        default: ''
 permissions:
   contents: write
   pull-requests: write
@@ -31,7 +35,13 @@ jobs:
       - name: Install
         run: pip install faster-whisper==1.1.1 requests
       - name: Align
-        run: python tools/align_audio.py --books "${{ inputs.books }}" --model "${{ inputs.model }}"
+        run: python tools/align_audio.py --books "${{ inputs.books }}" --model "${{ inputs.model }}" --sections "${{ inputs.sections }}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: recognised-words-${{ github.run_id }}
+          path: /tmp/audio-work/*.words.json
+          retention-days: 30
       - name: Open pull request
         env:
           GH_TOKEN: ${{ github.token }}
