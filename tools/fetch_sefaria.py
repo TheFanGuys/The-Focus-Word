@@ -21,7 +21,7 @@ def clean(t):
     return html.unescape(re.sub(r'\s+', ' ', t)).strip()
 
 def main():
-    books = get(BASE + 'books.json')['books']
+    books = get('https://raw.githubusercontent.com/Sefaria/Sefaria-Export/master/books.json')['books']  # index lives in the GitHub repo
     index = {'mishnah': [], 'talmud': []}
     for b in books:
         cats = b.get('categories', [])
