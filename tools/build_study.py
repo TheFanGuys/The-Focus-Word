@@ -87,6 +87,17 @@ def table(rows):
         out.append(f'<tr><th scope="row" data-label="Source">{n}</th><td data-label="What you get">{what_html}</td><td data-label="License">{E_(lic)}</td><td data-label="Label">{badge(k)}</td></tr>')
     return ''.join(out) + '</tbody></table></div>'
 
+STUDY_BIBLES = [
+ ('Ignatius Catholic Study Bible', 'https://ignatius.com/ignatius-catholic-study-bible-2h/', 'Ignatius Press · Old and New Testaments · RSV Second Catholic Edition',
+  'A Catholic study Bible edited by Scott Hahn and Curtis Mitch, with verse-by-verse notes, topical essays, word studies, charts and cross-references to the Catechism of the Catholic Church.',
+  'Copyrighted by Ignatius Press. Not included in Scripture Atlas; available from the publisher.')]
+
+def study_bibles():
+    out = ['<section id="study-bibles" class="rs-section"><h2>Recommended study Bibles</h2><p class="rs-meta">Print and digital study Bibles worth owning. These are copyrighted books: Scripture Atlas links to them but does not include their text or notes.</p><ul class="rs-cards">']
+    for name, url, pub, what, rights in STUDY_BIBLES:
+        out.append(f'<li class="rs-card"><span class="rs-tag">Study Bible</span><a class="rs-card-title" href="{E_(url)}" target="_blank" rel="noopener noreferrer">{E_(name)}</a><p class="rs-access">{E_(pub)}</p><p>{E_(what)}</p><p class="rs-access"><span class="lic lic-perm">Permission needed</span> {E_(rights)}</p></li>')
+    return ''.join(out) + '</ul></section>'
+
 def inspiration():
     n = sum(len(r) for _, r in GROUPS)
     out = [f'<section id="inspiration" class="rs-section"><h2>Interactive Bible experiences</h2><p class="rs-meta">Research snapshot · November 26, 2026 · {n} projects</p>'
@@ -116,10 +127,10 @@ def build():
 <div class="rs-banner"><div class="rs-wrap"><p class="rs-crumb"><a href="./">Home</a> <span aria-hidden="true">›</span> Study &amp; Research</p>
 <h1>Study &amp; Research</h1><p class="rs-lede">Tools for studying the Bible in context, and a checked list of free and open Bible data: texts, original languages, places, maps, media and the rules for using them.</p></div></div>
 <div class="rs-wrap rs-layout">
-<aside class="rs-side" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#tools">Study tools</a></li><li><a href="#inspiration">Interactive Bible experiences</a></li><li><a href="#data">Open Bible data sources</a><ol>{toc}<li><a href="#classic-list">Public-domain classics</a></li><li><a href="#credits">Sample credit lines</a></li></ol></li></ol></aside>
+<aside class="rs-side" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#tools">Study tools</a></li><li><a href="#study-bibles">Recommended study Bibles</a></li><li><a href="#inspiration">Interactive Bible experiences</a></li><li><a href="#data">Open Bible data sources</a><ol>{toc}<li><a href="#classic-list">Public-domain classics</a></li><li><a href="#credits">Sample credit lines</a></li></ol></li></ol></aside>
 <div class="rs-content">
 <section id="tools" class="rs-section"><h2>Study tools</h2><ul class="rs-tiles">''' + ''.join(f'<li><a class="rs-tile" href="{h}"><span class="rs-tile-title">{E_(t)}</span><span class="rs-tile-text">{E_(x)}</span></a></li>' for h, t, x in TOOLS) + f'''</ul></section>
-''' + inspiration() + '''<section id="data" class="rs-section"><h2>Free &amp; open Bible data sources</h2>
+''' + study_bibles() + inspiration() + '''<section id="data" class="rs-section"><h2>Free &amp; open Bible data sources</h2>
 <p class="rs-meta">Verified license list compiled by Chris Fogarty · checked November 25, 2026 · {n} sources</p>
 <div class="rs-alert rs-alert-warn" role="note"><strong>Not legal advice.</strong> Licenses can change, and large collections mix licenses file by file. Re-check the license file before you publish anything.</div>
 <h3>How to read the labels</h3><dl class="rs-legend">''' + ''.join(f'<div><dt>{badge(k)}</dt><dd>{E_(LABEL[k][1])}</dd></div>' for k in (PD, OPEN, SA, STR, PERM)) + '''</dl>
