@@ -102,7 +102,6 @@ def build():
 <section id="tools" class="rs-section"><h2>Study tools</h2><ul class="rs-tiles">''' + ''.join(f'<li><a class="rs-tile" href="{h}"><span class="rs-tile-title">{E_(t)}</span><span class="rs-tile-text">{E_(x)}</span></a></li>' for h, t, x in TOOLS) + f'''</ul></section>
 <section id="data" class="rs-section"><h2>Free &amp; open Bible data sources</h2>
 <p class="rs-meta">Verified license list compiled by Chris Fogarty · checked November 25, 2026 · {n} sources</p>
-<p class="rs-download"><a class="rs-button" href="docs/open-bible-data-sources.pdf" download>Download the full list (PDF, 9 pages)</a> <a href="docs/open-bible-data-sources.pdf" target="_blank" rel="noopener">Open in a new tab</a></p>
 <div class="rs-alert rs-alert-warn" role="note"><strong>Not legal advice.</strong> Licenses can change, and large collections mix licenses file by file. Re-check the license file before you publish anything.</div>
 <h3>How to read the labels</h3><dl class="rs-legend">''' + ''.join(f'<div><dt>{badge(k)}</dt><dd>{E_(LABEL[k][1])}</dd></div>' for k in (PD, OPEN, SA, STR, PERM)) + '''</dl>
 <p class="rs-note">“Checked” means the license page or repository was opened and confirmed on November 25, 2026. “By age” means public domain because it was published before 1931 (US rule). Anything that could not be confirmed is marked “not rechecked.”</p>
