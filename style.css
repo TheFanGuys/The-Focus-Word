@@ -277,3 +277,16 @@ body.atlas-app>header{flex:none}
 .doctrine-related{display:flex;flex-wrap:wrap;gap:8px;align-items:center}.doctrine-related h2{flex:0 0 100%}
 .doctrine-chip{padding:8px 14px;border:1px solid #1d3a48;border-radius:20px;text-decoration:none;font:600 14px 'Source Sans 3',system-ui,sans-serif}
 .doctrine-sources li{margin:4px 0;font-size:14px}.doctrine-status{font:13px 'Source Sans 3',system-ui,sans-serif;color:#6b7c80}
+/* World religions & sacred texts (v117) */
+.religion-icon{display:inline-block;min-width:1.2em;text-align:center}
+.religion-compare{margin-top:30px}.religion-table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid #d6dcd9;border-radius:10px;background:#fff}
+.religion-table{border-collapse:collapse;min-width:900px;font:14px/1.45 'Source Sans 3',system-ui,sans-serif}
+.religion-table th,.religion-table td{padding:10px 12px;border-bottom:1px solid #e3e7e5;vertical-align:top;text-align:left}
+.religion-table thead th{position:sticky;top:0;background:#1d3a48;color:#fff}.religion-table thead a{color:#fff}
+.religion-table tbody th{position:sticky;left:0;background:#f4f1ea;min-width:110px;font-weight:700;color:#1d3a48}
+.religion-facts{display:grid;grid-template-columns:1fr;gap:2px 16px;margin:18px 0}.religion-facts dt{margin-top:12px;font:700 13px 'Source Sans 3',system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#a0522d}.religion-facts dd{margin:2px 0 0}
+@media(min-width:640px){.religion-facts{grid-template-columns:170px 1fr}.religion-facts dt{margin-top:10px}}
+.texts-bar{position:sticky;top:0;z-index:5;padding:8px 0;background:var(--paper,#f4f1ea)}.texts-bar select{width:100%;min-height:44px;padding:0 10px;border:1px solid #b9c6c9;border-radius:10px;background:#fff;font:600 16px 'Source Sans 3',system-ui,sans-serif}
+.texts-body h2{margin-top:14px}.texts-item{margin:0 0 12px;font-family:'Source Serif 4',Georgia,serif;line-height:1.65}.texts-item sup{color:#a0522d;font:700 11px 'Source Sans 3',system-ui,sans-serif}
+.texts-nav{display:flex;justify-content:space-between;margin-top:20px}
+.doctrine-card .religion-icon{display:inline-block;margin:0;font-size:1.1em}
