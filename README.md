@@ -135,3 +135,6 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 ## Follow-along audio (v113)
 - `audio-player.js` reads `data/audio-timing/NN.json` when present: Play starts at the chapter being read, Last/Next chapter move the audio, the page turns with the reader, and the current verse (and word, via the CSS Highlight API) is highlighted. Without timing data the player behaves as before.
 - Timing comes from `.github/workflows/audio-timing.yml` (manual run) using `tools/align_audio.py`.
+
+## Doctrine rebuilt (v116)
+- 26 topics in 7 groups from `data/doctrine.json`, built and checked by `tools/build_doctrine.py` from `tools/doctrine_content.py`. Verse text is rendered from the bundled KJV; creed excerpts are verified word for word against public-domain texts from NonlinearFruit/Creeds.json. Positions of Catholic, Orthodox, Lutheran, Reformed, Anglican, Baptist, Methodist and Pentecostal churches are summarised and cited to their standard documents (Schaff, Creeds of Christendom). Awaiting pastoral review.
