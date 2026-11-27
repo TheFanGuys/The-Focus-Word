@@ -256,3 +256,6 @@ body.atlas-app>header{flex:none}
 /* follow-along while the audio plays */
 .verse.verse-playing{background:#eaf3e2;box-shadow:0 0 0 4px #eaf3e2;border-radius:3px;transition:background .3s}
 ::highlight(sa-word){background-color:#ffd96a;color:#111}
+.sa-images-paste{font-weight:700}
+.sa-images-pastebox{margin:8px 0;padding:18px 12px;border:2px dashed #8aa3ad;border-radius:10px;background:#fff;color:#4d6269;text-align:center;font:15px 'Source Sans 3',system-ui,sans-serif;-webkit-user-select:text;user-select:text}
+.sa-images-pastebox[hidden]{display:none}
