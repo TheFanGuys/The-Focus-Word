@@ -345,3 +345,5 @@ aside.rs-side{display:block;margin:0;background:#fff;padding:12px 14px}
 .rs-shortlist li{margin:10px 0}.rs-status{display:inline-block;margin-left:4px;padding:0 8px;border-radius:2px;font:600 13px/1.7 'Source Sans 3',system-ui,sans-serif}
 .rs-status-built{background:#ecf3ec;color:#216e1f;border:1px solid #00a91c}.rs-status-partly{background:#faf3d1;color:#5c4400;border:1px solid #ffbe2e}.rs-status-todo{background:#f0f0f0;color:#565c65;border:1px solid #c6cace}
 .rs-status a{color:inherit}
+.rs-new{display:inline-block;margin-left:4px;padding:0 6px;border-radius:2px;background:#005ea2;color:#fff;font:700 11px/1.6 'Source Sans 3',system-ui,sans-serif;vertical-align:middle}
+.rs-films li{margin:10px 0}
