@@ -1,0 +1,27 @@
+name: Religion texts
+# Manually started. Downloads the Mishnah and Talmud (English) from Sefaria's public export
+# and pushes them to a branch for review.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Fetch from Sefaria
+        run: python tools/fetch_sefaria.py
+      - name: Push branch
+        run: |
+          branch="religion-texts/run-${{ github.run_id }}"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data/religions/texts
+          git commit -m "Mishnah and Talmud texts from Sefaria"
+          git push origin "$branch"
