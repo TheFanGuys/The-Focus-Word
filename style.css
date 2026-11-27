@@ -291,3 +291,9 @@ body.atlas-app>header{flex:none}
 .texts-nav{display:flex;justify-content:space-between;margin-top:20px}
 .doctrine-card .religion-icon{display:inline-block;margin:0;font-size:1.1em}
 .texts-nav{position:static;background:none;box-shadow:none;padding-top:16px}
+/* v119: five-item menu and Study tabs */
+.topnav a.active{color:#fff}
+@media(max-width:520px){.topnav{justify-content:space-around;gap:0;font-size:13px}}
+.study-tabs{display:flex;gap:6px;overflow-x:auto;max-width:760px;margin:0 auto;padding:10px 18px 0;scrollbar-width:none}.study-tabs::-webkit-scrollbar{display:none}
+.study-tabs a,.study-tabs span{flex:none;padding:8px 14px;border:1px solid #c9d2d0;border-radius:20px;background:#fff;color:#1d3a48;text-decoration:none;font:600 14px 'Source Sans 3',system-ui,sans-serif}
+.study-tabs .on{background:#1d3a48;border-color:#1d3a48;color:#fff}

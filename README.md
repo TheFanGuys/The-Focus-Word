@@ -143,3 +143,7 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 - `religions.html`: six faith profiles (Christianity, Judaism, Islam, Hinduism, Buddhism, Taoism and Confucianism) and a side-by-side chart, from `data/religions/religions.json`. Follower figures: Pew Research Center (June 2025), 2020 estimates.
 - `texts.html`: reader for `data/religions/texts/`. Built by `tools/build_religion_texts.py` (Quran, Pickthall 1930, PD in the US; Dhammapada and SN 56.11, Sujato, CC0; Bhagavad Gita, Arnold 1885; Upanishads, Paramananda 1919; Analects, Legge 1861; Tao Te Ching, Legge 1891, via Standard Ebooks) and `tools/fetch_sefaria.py` via the Religion texts workflow (Mishnah, Kulp, CC BY; Talmud Bavli, William Davidson Edition, CC BY-NC: non-commercial use with attribution to Sefaria/Koren).
 - Religions added to the top menu on every page, including the static Bible pages.
+
+## Five-item menu and Study hub (v119)
+- Top menu on every page (and in `tools/build_static_pages.py`): Read · Study · Atlas · Wall · About.
+- `study.html` gathers Introductions, Doctrine, Library, World religions and Sacred texts; those pages share a tab row. The reader links every book to its introduction.
