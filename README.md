@@ -155,3 +155,6 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 - `tools/patch_journeys_anim.py`: a traveler (on foot or by ship) moves along each leg as the red line draws; Play waits for each leg (duration by distance).
 - `tools/build_journey_paths.py`: land legs follow UBS Bible Routes (© United Bible Societies 2023, Dr. Leen Ritmeyer, CC BY-SA 4.0) where a route passes both stops; derived path data is CC BY-SA 4.0. 185 of 225 land legs.
 - `tools/journeys_new.py` + `tools/add_journeys.py`: Joshua & the Conquest, The Judges, Ruth, Samuel & Saul, Solomon, and Kings, Assyria & Babylon (69 stops; every KJV reference checked).
+
+## Journeys: keep the journey in focus (v127)
+- `tools/patch_journeys_focus.py`: other place dots fade until zoom 10 (still tappable); stops show progress (visited filled gold, upcoming hollow, current larger); stop labels carry the stop number and "+N more" visits; a **Whole journey** button fits the entire route above the panel; tapping the stop counter lists every stop by period for jumping. No data or KJV text changed.

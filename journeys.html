@@ -756,7 +756,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .lbl.reg{font:600 12px Cinzel,Georgia,serif;letter-spacing:.12em;opacity:.8}
 .stoptip{background:var(--bg);color:var(--ink);border:1px solid var(--gold);font:600 12px "Alegreya Sans",sans-serif;padding:1px 6px;border-radius:6px;box-shadow:none}
 .stoptip::before{display:none}
-.hidetips .stoptip:not(.cur){display:none}.stoptip.cur{border-color:var(--red);border-width:2px;font-size:13px;z-index:5}
+.hidetips .stoptip:not(.cur){display:none}.stoptip small{font-weight:600;color:var(--mute)}.stoptip.ahead{opacity:.7;border-style:dashed}.countbtn{background:none;border:0;padding:6px 0;min-height:32px;color:inherit;font:inherit;cursor:pointer;white-space:nowrap;text-decoration:underline dotted;text-underline-offset:3px}.chip[aria-current=true]{border-color:var(--red);border-width:2px;font-weight:700}.leaflet-top.leaflet-left .whole-btn{margin-top:92px}@media (max-width:899px){.leaflet-top.leaflet-left .whole-btn{margin-top:58px}}.whole-btn{display:block;height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px "Alegreya Sans",sans-serif;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.15)}.whole-btn:focus-visible,.countbtn:focus-visible{outline:3px solid var(--gold);outline-offset:2px}.stoptip.cur{border-color:var(--red);border-width:2px;font-size:13px;z-index:5}
 .city-btn{height:44px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:0 12px;font:700 13px Cinzel,Georgia,serif;cursor:pointer;box-shadow:0 2px 10px #0002}
 .days{display:flex;gap:4px;margin-top:8px;overflow-x:auto}
 .day{flex:1 1 0;min-width:0;min-height:40px;border-radius:10px;border:1px solid var(--line);background:var(--chip);font-size:13px;font-weight:700;cursor:pointer;padding:2px 6px;line-height:1.1}
@@ -830,7 +830,7 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 <section id="panel" aria-live="polite">
   <button class="grab" id="grab" aria-label="Expand or shrink panel"><span></span></button>
   <div class="head">
-    <div class="per"><span><b id="perName"></b> · <span id="perWhen"></span></span><span id="count"></span></div>
+    <div class="per"><span><b id="perName"></b> · <span id="perWhen"></span></span><button id="count" class="countbtn" type="button" aria-label="Show all stops"></button></div>
     <div class="ttl" id="ttl"></div>
     <div class="ctrl">
       <button class="btn" id="bPrev" aria-label="Previous stop"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M15 5v14L5 12z"/><rect x="16" y="5" width="3" height="14"/></svg></button>
@@ -888,6 +888,11 @@ const who=k=>JR[k].name;
 /* ---- map ---- */
 const map=L.map('map',{zoomControl:false,attributionControl:true,minZoom:4,maxZoom:15,preferCanvas:true,worldCopyJump:false}).setView([32.3,35.4],8);
 L.control.zoom({position:'bottomleft'}).addTo(map);
+const WholeCtl=L.Control.extend({options:{position:'topleft'},onAdd(){const b=L.DomUtil.create('button','whole-btn');b.type='button';b.textContent='Whole journey';b.title='Show the whole route';
+  L.DomEvent.disableClickPropagation(b);b.onclick=()=>{play(false);const pts=[];STOPS.forEach((st,i)=>{pts.push([st.lat,st.lon],...(i>0?st.via:[]))});
+   const wide=innerWidth>=900,ph=wide?0:$('panel').getBoundingClientRect().height;const red=matchMedia('(prefers-reduced-motion: reduce)').matches;
+   map.flyToBounds(L.latLngBounds(pts),{paddingTopLeft:[24,90],paddingBottomRight:wide?[460,24]:[24,ph+24],animate:!red,duration:1.1,maxZoom:12})};return b}});
+new WholeCtl().addTo(map);
 map.attributionControl.setPrefix(false).addAttribution('Places: <a href="https://www.openbible.info/geo/">OpenBible.info</a> CC BY · Routes: <a href="https://github.com/ubsicap/ubs-open-license/tree/main/ubs-bible-routes">UBS Bible Routes</a> (Ritmeyer) CC BY-SA · Natural Earth');
 const cv=n=>{const d=document.createElement('i');d.style.color=`var(${n})`;document.body.appendChild(d);const c=getComputedStyle(d).color;d.remove();return c};
 const mkPane=(n,z)=>{const p=map.createPane(n);p.style.zIndex=z;p.style.pointerEvents='none';return p};
@@ -981,9 +986,13 @@ const placeLayer=L.layerGroup();
 Object.values(groups).forEach(g=>{
   const reg=g.every(p=>p.t==='region');
   const m=L.circleMarker([g[0].lat,g[0].lon],{renderer:rend,radius:reg?3:3.5,weight:1,color:cv('--bg'),fillColor:cv('--dot'),fillOpacity:reg?.45:.9});
-  m.on('click',()=>showPlaces(g));placeLayer.addLayer(m);
+  m._reg=reg;m.on('click',()=>showPlaces(g));placeLayer.addLayer(m);
 });
 placeLayer.addTo(map);
+/* keep the journey in focus: other places fade until you zoom in (they stay tappable) */
+let dotsDim=null;
+function syncPlaceDots(){const dim=map.getZoom()<10;if(dim===dotsDim)return;dotsDim=dim;
+  placeLayer.eachLayer(m=>m.setStyle(dim?{radius:m._reg?2:2.5,fillOpacity:m._reg?.15:.3,opacity:.35}:{radius:m._reg?3:3.5,fillOpacity:m._reg?.45:.9,opacity:1}))}
 
 /* jesus stops: one marker per location */
 let locs={};
@@ -997,7 +1006,7 @@ function buildMarkers(){markerLayer.clearLayers();locs={};
   STOPS.forEach(s=>{const k=s.lat+','+s.lon;(locs[k]=locs[k]||{lat:s.lat,lon:s.lon,name:s.name,stops:[]}).stops.push(s.i)});
   locMarkers=Object.values(locs).map(l=>{
   const m=L.circleMarker([l.lat,l.lon],{renderer:rend,radius:7,weight:2,color:'#fff',fillColor:cv('--gold'),fillOpacity:1});
-  m.bindTooltip(l.name,{permanent:true,direction:'right',offset:[8,0],className:'stoptip'});
+  m.bindTooltip(`${l.stops[0]+1}. ${esc(l.name)}${l.stops.length>1?` <small>+${l.stops.length-1} more</small>`:''}`,{permanent:true,direction:'right',offset:[8,0],className:'stoptip'});
   m.on('click',()=>{l.stops.length===1?go(l.stops[0]):showStopsAt(l)});
   m._ll=l.lat+','+l.lon;markerLayer.addLayer(m);return m;});}
 const here=L.marker([0,0],{icon:L.divIcon({className:'',html:'<div class="pulse"></div>',iconSize:[26,26],iconAnchor:[13,13]}),interactive:false,keyboard:false,zIndexOffset:1000}).addTo(routeLayer);
@@ -1025,7 +1034,7 @@ const totMi=()=>{let land=0,sea=0;for(let i=1;i<=cur;i++){const d=legMi(i);STOPS
 const fmt=n=>n<10?n.toFixed(1):Math.round(n).toLocaleString();
 function setPaths(){const city=map.getZoom()>=CITYZ;const segs=[];for(let i=1;i<STOPS.length;i++){const a=STOPS[i-1],b=STOPS[i];if(city&&!(inJer(a)&&inJer(b)))continue;segs.push([i,legPts(i),!!b.sea])}
   pathAll.setLatLngs(segs.map(x=>x[1]));pathDone.setLatLngs(segs.filter(x=>x[0]<=cur&&!x[2]).map(x=>x[1]));seaDone.setLatLngs(segs.filter(x=>x[0]<=cur&&x[2]).map(x=>x[1]))}
-map.on('zoomend',()=>{syncLabels();syncTips();syncCity();setPaths();syncRulers()});
+map.on('zoomend',()=>{syncLabels();syncTips();syncCity();setPaths();syncRulers();syncPlaceDots()});
 
 /* ---- scripture ---- */
 function parseRef(r){const m=r.match(/^(\d+):(\d+)(?:-(?:(\d+):)?(\d+))?$/);const c1=+m[1],v1=+m[2],c2=m[3]?+m[3]:c1,v2=m[4]?+m[4]:v1;return [c1,v1,c2,v2]}
@@ -1066,7 +1075,10 @@ function render(){
   setPaths();
   slider.style.background=bands();lastLeg.setStyle({dashArray:s.sea?'7 6':null});
   if(animNext){animNext=false;animLeg(cur)}else if(!(animRaf&&animCur===cur)){stopAnim();here.setLatLng([s.lat,s.lon]);lastLeg.setLatLngs(cur>0?legPts(cur):[])}
-  locMarkers.forEach(m=>{const e=m.getTooltip()&&m.getTooltip().getElement();if(e)e.classList.toggle('cur',m._ll===s.lat+','+s.lon)});
+  {const here_=s.lat+','+s.lon,G=cv('--gold'),BG=cv('--bg');
+   locMarkers.forEach(m=>{const at=m._ll===here_,seen=locs[m._ll].stops.some(i=>i<=cur);
+    m.setStyle(seen?{radius:at?8:6.5,color:'#fff',weight:2,fillColor:G,fillOpacity:1}:{radius:5.5,color:G,weight:2.5,fillColor:BG,fillOpacity:1});
+    const e=m.getTooltip()&&m.getTooltip().getElement();if(e){e.classList.toggle('cur',at);e.classList.toggle('ahead',!seen)}})}
   try{const hh='#'+JK+'-'+(cur+1);location.hash!==hh&&history.replaceState(null,'',hh)}catch(e){}
   store.set('jt-'+JK,cur);store.set('jt-j',JK);
 }
@@ -1097,6 +1109,11 @@ $('body').addEventListener('click',e=>{
 });
 document.addEventListener('keydown',e=>{if(e.target.tagName==='INPUT')return;if(e.key==='ArrowRight'){play(false);go(cur+1)}if(e.key==='ArrowLeft'){play(false);go(cur-1)}});
 $('grab').onclick=()=>$('panel').classList.toggle('min');
+function showStopList(){play(false);$('panel').classList.remove('min');let h=`<button class="link" id="backTrack">← Back to stop ${cur+1}</button><div class="sec"><div class="ttl">${esc(JR[JK].name)}: all ${STOPS.length} stops</div></div>`,last=null;
+  STOPS.forEach((st,i)=>{if(st.per!==last){if(last!==null)h+='</div></div>';last=st.per;const pp=PER[st.per];h+=`<div class="sec"><h3>${esc(pp.name)} · ${esc(pp.when||'')}</h3><div class="chips">`}
+    h+=`<button class="chip" data-go="${JK}:${i}"${i===cur?' aria-current="true"':''}>${i+1}. ${esc(st.t)}</button>`});
+  $('body').innerHTML=h+'</div></div>';$('body').scrollTop=0;const c=$('body').querySelector('[aria-current="true"]');if(c)c.scrollIntoView({block:'center'})}
+$('count').onclick=showStopList;
 
 /* ---- place info ---- */
 function showPlaces(g){
@@ -1172,7 +1189,7 @@ function readHash(){const m=location.hash.match(/^#([a-z]+)-(\d+)$/);if(!m)retur
 
 /* ---- start ---- */
 {const h=readHash();const sj=store.get('jt-j');setJourney(h?h[0]:(ALL[sj]?sj:'jesus'),h?Math.min(h[1],ALL[h?h[0]:'jesus'].length-1):null);}
-render();syncLabels();syncTips();syncCity();syncRulers();window.__bj={map};
+render();syncLabels();syncTips();syncCity();syncRulers();syncPlaceDots();window.__bj={map};
 {const [c0,z0]=legView(cur);map.setView(offsetLL(c0,z0),z0);}
 addEventListener('hashchange',()=>{const h=readHash();if(h&&(h[0]!==JK||h[1]!==cur))goTo(h[0]+':'+h[1])});
 matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change',()=>location.reload());
