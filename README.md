@@ -158,3 +158,7 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 
 ## Journeys: keep the journey in focus (v127)
 - `tools/patch_journeys_focus.py`: other place dots fade until zoom 10 (still tappable); stops show progress (visited filled gold, upcoming hollow, current larger); stop labels carry the stop number and "+N more" visits; a **Whole journey** button fits the entire route above the panel; tapping the stop counter lists every stop by period for jumping. No data or KJV text changed.
+
+## The Tabernacle in 3D (v128)
+- `tabernacle.html`: a three.js model of the Tabernacle built to the cubits in Exodus 25–27 and 36–38 (1 unit = 1 cubit), linked from Atlas → Tours & tools. Ten guided stops (overview, gate, brasen altar, laver, tent and coverings, table, candlestick, altar of incense, vail, ark and mercy seat); tap any piece or its label to open it. Each stop shows exact KJV passages loaded from `data/NN.json` and a separately labeled "New Testament connections" section. Where Scripture gives no size or placement (laver, candlestick shape, court spacing, cherubims), the card says so.
+- three.js 0.160.0 (MIT) bundled at `vendor/three-0.160.0/` with OrbitControls; the page and engine are in the offline CORE list.
