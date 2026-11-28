@@ -1,0 +1,322 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self'; worker-src 'self' blob:; object-src 'none'; base-uri 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>The Tabernacle in 3D — Scripture Atlas</title>
+<link rel="manifest" href="manifest.webmanifest">
+<style>
+/* VOICE: reverent, plain, Scripture first; reconstruction choices said out loud
+   IDEA: the Tabernacle built to the measurements in Exodus — 1 unit = 1 cubit — walked from the gate to the ark
+   PICTURE: full-screen 3D court in the wilderness; tap any piece to read what Scripture says
+   COLOUR and TYPE: desert sand, fine linen white, gold, brass, blue/purple/scarlet; Cinzel + Alegreya (bundled, same as Journeys)
+   LAYOUT: canvas fills the screen; guide card bottom sheet on phones, right column on wide screens */
+@font-face{font-family:Cinzel;font-weight:700;font-display:swap;src:url(vendor/fonts/cinzel-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Alegreya;font-weight:400;font-display:swap;src:url(vendor/fonts/alegreya-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:"Alegreya Sans";font-weight:500;font-display:swap;src:url(vendor/fonts/alegreya-sans-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:"Alegreya Sans";font-weight:700;font-display:swap;src:url(vendor/fonts/alegreya-sans-latin-700-normal.woff2) format('woff2')}
+:root{color-scheme:light dark;--bg:#fbf7ee;--ink:#2b2418;--mute:#6f6352;--line:#ddd0b6;--gold:#b07a10;--red:#9b2226;--chip:#efe7d6}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#16181a;--ink:#ece6d8;--mute:#a99f8c;--line:#3a3a33;--gold:#d39b2a;--chip:#24241f}}
+:root[data-theme=dark]{--bg:#16181a;--ink:#ece6d8;--mute:#a99f8c;--line:#3a3a33;--gold:#d39b2a;--chip:#24241f}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0;height:100%;overflow:hidden;background:#cdb98f;color:var(--ink);font:17px/1.55 "Alegreya Sans",system-ui,sans-serif}
+#stage{position:fixed;inset:0}
+#stage canvas{display:block;width:100%;height:100%;touch-action:none}
+.top{position:fixed;left:12px;right:12px;top:calc(env(safe-area-inset-top) + 10px);display:flex;gap:8px;align-items:flex-start;pointer-events:none}
+.top>*{pointer-events:auto}
+.back{height:44px;padding:0 14px;border-radius:12px;border:0;background:#1d2a33;color:#fff;font:700 16px "Alegreya Sans",sans-serif;text-decoration:none;display:inline-flex;align-items:center}
+.brand{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:6px 12px}
+.brand h1{margin:0;font:700 clamp(17px,2.4vw,22px)/1.1 Cinzel,Georgia,serif;letter-spacing:.02em}
+.brand small{color:var(--mute);font-size:13px}
+.tog{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto;justify-content:flex-end}
+.tog button{height:40px;padding:0 12px;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:600 14px "Alegreya Sans",sans-serif;cursor:pointer}
+.tog button[aria-pressed=true]{background:var(--gold);border-color:var(--gold);color:#1d1b16}
+#panel{position:fixed;right:0;top:0;bottom:0;width:420px;background:var(--bg);border-left:1px solid var(--line);display:flex;flex-direction:column}
+.head{padding:14px 18px 10px;border-bottom:1px solid var(--line)}
+.kick{display:flex;justify-content:space-between;gap:8px;color:var(--mute);font-size:14px}
+.kick b{color:var(--gold)}
+.ttl{font:700 21px/1.15 Cinzel,Georgia,serif;margin:4px 0 8px;text-wrap:balance}
+.ctrl{display:flex;gap:6px;align-items:center}
+.btn{height:44px;min-width:48px;border-radius:12px;border:1px solid var(--line);background:var(--chip);color:var(--ink);font:700 16px "Alegreya Sans",sans-serif;cursor:pointer;padding:0 12px}
+.btn.play{flex:1;background:var(--gold);border-color:var(--gold);color:#1d1b16}
+#body{overflow:auto;padding:12px 18px 28px;flex:1}
+.badges{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:8px}
+.badge{border:1px solid var(--line);background:var(--chip);border-radius:999px;padding:2px 10px;font-size:14px}
+.badge.m{border-color:var(--gold)}
+.sum{margin:6px 0 10px}
+.ref{font-weight:700;font-size:14px;color:var(--mute);margin:12px 0 2px}
+.kjv{font:18px/1.6 Alegreya,Georgia,serif}
+.kjv sup{color:var(--gold);font-size:.62em;font-weight:700;margin-right:2px}
+.sec{margin-top:16px;padding:10px 12px;border-left:3px solid var(--gold);background:var(--chip);border-radius:0 10px 10px 0}
+.sec h3{margin:0 0 4px;font-size:14px;color:var(--mute)}
+.note{font-size:14px;color:var(--mute);margin:12px 0 0}
+.grab{display:none}
+button:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+#hint{position:fixed;left:50%;transform:translateX(-50%);bottom:24px;background:rgba(20,20,20,.72);color:#fff;padding:8px 14px;border-radius:999px;font-size:14px;pointer-events:none;transition:opacity .6s}
+.lbl{position:fixed;left:0;top:0;transform:translate(-50%,-140%);background:rgba(251,247,238,.92);color:#2b2418;border:1px solid #c9a55a;border-radius:7px;padding:1px 7px;font:700 13px "Alegreya Sans",sans-serif;white-space:nowrap;pointer-events:auto;cursor:pointer}
+.lbl.cur{background:#9b2226;color:#fff;border-color:#9b2226}
+#err{position:fixed;inset:0;display:none;place-items:center;padding:30px;text-align:center;background:var(--bg)}
+@media (max-width:899px){
+  .wide-only{display:none}
+  #panel{left:0;right:0;top:auto;width:auto;height:46dvh;border-left:0;border-top:1px solid var(--line);border-radius:18px 18px 0 0;box-shadow:0 -10px 30px rgba(0,0,0,.18);transition:height .25s}
+  #panel.min{height:auto}#panel.min #body{display:none}
+  .grab{display:block;margin:6px auto 0;width:60px;height:22px;border:0;background:none;cursor:pointer}
+  .grab span{display:block;width:44px;height:5px;border-radius:3px;background:var(--line);margin:0 auto}
+  .head{padding-top:2px}
+  #hint{bottom:calc(46dvh + 12px)}
+  .tog{position:fixed;left:12px;top:calc(env(safe-area-inset-top) + 66px);justify-content:flex-start}
+}
+@media (min-width:900px){#stage{right:420px}.top{right:432px}#hint{left:calc(50% - 210px)}}
+@media (prefers-reduced-motion:reduce){#panel{transition:none}}
+</style>
+</head>
+<body>
+<div id="stage" aria-label="3D model of the Tabernacle. Drag to look around, pinch or scroll to zoom, tap a piece to read about it."></div>
+<div id="labels" aria-hidden="true"></div>
+<div class="top">
+  <a class="back" href="atlas-home.html">← Atlas</a>
+  <div class="brand"><h1>The Tabernacle</h1><small>Built to Exodus 25–30 · 1 cubit ≈ 18 in</small></div>
+  <div class="tog">
+    <button id="tOpen" aria-pressed="false">Open the tent</button>
+    <button id="tNames" aria-pressed="true">Names</button>
+  </div>
+</div>
+<section id="panel" aria-live="polite">
+  <button class="grab" id="grab" aria-label="Expand or shrink the guide"><span></span></button>
+  <div class="head">
+    <div class="kick"><span><b id="kind"></b></span><span id="count"></span></div>
+    <div class="ttl" id="ttl"></div>
+    <div class="ctrl">
+      <button class="btn" id="bPrev" aria-label="Previous">‹</button>
+      <button class="btn play" id="bNext">Walk in ›</button>
+      <button class="btn" id="bAll" aria-label="Back to the overview">Overview</button>
+    </div>
+  </div>
+  <div id="body"></div>
+</section>
+<div id="hint">Drag to look around · tap any piece</div>
+<div id="err"><p>This browser couldn't start 3D (WebGL). The passages are still in the Reader: Exodus 25–30 and 35–40.</p></div>
+
+<script type="module">
+import * as THREE from './vendor/three-0.160.0/three.module.min.js';
+import { OrbitControls } from './vendor/three-0.160.0/OrbitControls.js';
+{
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* ---------- the guide: every piece with its passages (book no., chapter, first verse, last verse) ---------- */
+const BOOK={2:'Exodus',3:'Leviticus',40:'Matthew',43:'John',45:'Romans',58:'Hebrews',66:'Revelation'};
+const ft=c=>{const f=c*1.5;return (Number.isInteger(f)?f:f.toFixed(1))+' ft'};
+const STOPS=[
+ {id:'all',kind:'Overview',t:'A sanctuary in the camp',m:['Court 100 × 50 cubits','about 150 × 75 ft'],
+  s:'A portable sanctuary Israel carried through the wilderness, made to the pattern God showed Moses. It faced east, with the camp of Israel pitched around it.',
+  r:[[2,25,8,9],[2,27,18,18],[2,40,34,34]],nt:[[58,9,11,11],[43,1,14,14]],
+  ntNote:'In John 1:14 "dwelt" translates a Greek word meaning "pitched his tent."',cam:[[78,52,70],[-2,0,2]]},
+ {id:'gate',kind:'The court',t:'The gate of the court',m:['20 cubits wide','about 30 ft','one way in, on the east'],
+  s:'A single entrance on the east side, hung with blue, purple and scarlet on fine twined linen. The rest of the court was white linen five cubits high on pillars of brass with silver hooks.',
+  r:[[2,27,16,16],[2,27,13,14]],nt:[[43,10,9,9]],cam:[[78,6,4],[50,3,0]]},
+ {id:'altar',kind:'The court',t:'The brasen altar',m:['5 × 5 × 3 cubits','about 7½ × 7½ × 4½ ft'],
+  s:'Shittim (acacia) wood overlaid with brass, with a horn at each corner. It stood before the door of the tabernacle, and the burnt offerings were made on it.',
+  r:[[2,27,1,2],[2,40,29,29]],nt:[[58,10,10,10]],cam:[[33,10,15],[20,2,0]]},
+ {id:'laver',kind:'The court',t:'The laver of brass',m:['Size not given in Scripture'],
+  s:'A brass basin on a brass foot, set between the tent and the altar. The priests washed their hands and feet before they ministered.',
+  r:[[2,30,18,20],[2,38,8,8]],nt:[[58,10,22,22]],
+  note:'Exodus 38:8 says it was made from the looking glasses (mirrors) of the women who assembled at the door.',cam:[[13,6,10],[4,2,0]]},
+ {id:'tent',kind:'The tent',t:'The tabernacle and its coverings',m:['30 × 10 × 10 cubits','about 45 × 15 × 15 ft (traditional reading)'],
+  s:'Boards of shittim wood ten cubits tall, overlaid with gold, covered by four layers: fine linen with cherubims, goats\' hair, rams\' skins dyed red, and an outer covering the KJV calls badgers\' skins.',
+  r:[[2,26,1,1],[2,26,7,7],[2,26,14,16]],nt:[[58,9,11,11]],
+  note:'The length and width come from counting the boards (Exodus 26:16–25). The Hebrew word behind "badgers\' skins" (tachash) is uncertain.',cam:[[6,15,24],[-25,5,0]]},
+ {id:'table',kind:'The holy place',t:'The table of shewbread',m:['2 × 1 × 1½ cubits','about 3 × 1½ × 2¼ ft'],
+  s:'A gold-covered table on the north side of the holy place, with twelve loaves set in two rows before the LORD every sabbath.',
+  r:[[2,25,23,24],[2,25,30,30],[3,24,5,6]],nt:[[43,6,35,35]],open:1,cam:[[-14.5,14,1],[-20,1,-3]]},
+ {id:'lamp',kind:'The holy place',t:'The candlestick',m:['Pure gold, one talent','Height not given'],
+  s:'A lampstand of beaten pure gold with three branches on each side and seven lamps, on the south side across from the table. The lamps burned olive oil and were tended evening and morning.',
+  r:[[2,25,31,32],[2,25,37,37],[2,27,20,20]],nt:[[43,8,12,12]],
+  note:'Scripture gives the branches, bowls and flowers but not the exact shape or height; this model is one possible drawing.',open:1,cam:[[-14.5,14,-1],[-20,1.5,3]]},
+ {id:'incense',kind:'The holy place',t:'The altar of incense',m:['1 × 1 × 2 cubits','about 1½ × 1½ × 3 ft'],
+  s:'A small gold altar with horns, set before the vail. Sweet incense was burned on it every morning and evening.',
+  r:[[2,30,1,3],[2,30,6,8]],nt:[[66,8,3,4]],open:1,cam:[[-24.5,15,4.2],[-28.5,1,0]]},
+ {id:'vail',kind:'The most holy place',t:'The vail',m:['Hung on four pillars','divides the holy place from the most holy'],
+  s:'A curtain of blue, purple and scarlet and fine twined linen, worked with cherubims. Behind it was the most holy place, where the ark stood.',
+  r:[[2,26,31,33]],nt:[[40,27,51,51],[58,10,19,20]],open:1,cam:[[-24,15,4.4],[-30,4,0]]},
+ {id:'ark',kind:'The most holy place',t:'The ark and the mercy seat',m:['2½ × 1½ × 1½ cubits','about 3¾ × 2¼ × 2¼ ft'],
+  s:'A chest of shittim wood overlaid with pure gold, carried on gold-covered staves. On it was the mercy seat of pure gold with two cherubims facing each other, their wings covering it. God said, "there I will meet with thee."',
+  r:[[2,25,10,11],[2,25,17,18],[2,25,21,22]],nt:[[58,9,4,5],[58,9,12,12],[45,3,25,25]],
+  ntNote:'"Propitiation" in Romans 3:25 is the same Greek word used for the mercy seat in Hebrews 9:5.',
+  note:'Scripture does not describe the cherubims\' faces or bodies beyond their wings, so they are drawn as simple shapes.',open:1,cam:[[-31.5,14,4.3],[-35,1,0]]}
+];
+const byId={};STOPS.forEach((s,i)=>byId[s.id]=i);
+
+/* ---------- KJV from the app's own verified files ---------- */
+const K={},PEND={};
+function book(n){if(K[n])return Promise.resolve(K[n]);return PEND[n]||(PEND[n]=fetch(`data/${String(n).padStart(2,'0')}.json`).then(r=>{if(!r.ok)throw Error(r.status);return r.json()}).then(d=>K[n]=d).catch(()=>{delete PEND[n];return null}))}
+const refText=([b,c,v1,v2])=>`${BOOK[b]} ${c}:${v1}${v2>v1?'–'+v2:''}`;
+function passageHTML(r){const d=K[r[0]];if(!d)return '<p class="note">Loading KJV…</p>';const ch=d[r[1]-1]||[];let h='';for(let v=r[2];v<=r[3];v++)h+=`<sup>${v}</sup>${esc(ch[v-1]||'')} `;return h}
+const readerLink=([b,c,v])=>`./#${b}.${c}.${v}`;
+
+/* ---------- 3D ---------- */
+let renderer;
+try{renderer=new THREE.WebGLRenderer({antialias:true});}catch(e){$('err').style.display='grid';throw e}
+renderer.setPixelRatio(Math.min(devicePixelRatio,2));renderer.outputColorSpace=THREE.SRGBColorSpace;
+renderer.shadowMap.enabled=true;renderer.shadowMap.type=THREE.PCFSoftShadowMap;
+$('stage').appendChild(renderer.domElement);
+const scene=new THREE.Scene();scene.background=new THREE.Color(0xbfd6e6);scene.fog=new THREE.Fog(0xd9cfb6,180,420);
+const camera=new THREE.PerspectiveCamera(45,1,0.3,1200);
+const controls=new OrbitControls(camera,renderer.domElement);
+controls.enableDamping=true;controls.maxPolarAngle=Math.PI*.485;controls.minDistance=4;controls.maxDistance=260;
+scene.add(new THREE.HemisphereLight(0xfff6e0,0x8a7552,1.4));scene.add(new THREE.AmbientLight(0xffffff,.35));
+const sun=new THREE.DirectionalLight(0xfff1d6,1.9);sun.position.set(60,90,40);sun.castShadow=true;sun.shadow.mapSize.set(2048,2048);
+Object.assign(sun.shadow.camera,{left:-70,right:70,top:45,bottom:-45,near:10,far:250});scene.add(sun);
+
+const mat=(c,o={})=>new THREE.MeshStandardMaterial({color:c,roughness:.6,metalness:0,...o});
+const GOLD=mat(0xe2b84a,{metalness:.35,roughness:.35,emissive:0x3a2a05}),BRASS=mat(0xb98446,{metalness:.3,roughness:.45}),SILVER=mat(0xd8dde2,{metalness:.8,roughness:.3});
+const LINEN=mat(0xf4f0e4,{roughness:.9,side:THREE.DoubleSide}),SAND=mat(0xd6c39a,{roughness:1}),SKIN=mat(0x5b4a3a,{roughness:.95}),RED=mat(0x8e2a22,{roughness:.9});
+function stripes(vertical){const c=document.createElement('canvas');c.width=256;c.height=256;const g=c.getContext('2d');
+  const cols=['#f4f0e4','#2f4f9a','#5b2c82','#b3262c'];for(let i=0;i<16;i++){g.fillStyle=cols[i%4];vertical?g.fillRect(i*16,0,16,256):g.fillRect(0,i*16,256,16)}
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;t.wrapS=t.wrapT=THREE.RepeatWrapping;return t}
+const WOVEN=new THREE.MeshStandardMaterial({map:stripes(true),roughness:.9,side:THREE.DoubleSide});
+function vailTex(){const c=document.createElement('canvas');c.width=512;c.height=512;const g=c.getContext('2d');
+  g.fillStyle='#2f4f9a';g.fillRect(0,0,512,512);g.fillStyle='#5b2c82';g.fillRect(0,0,512,40);g.fillRect(0,472,512,40);g.fillStyle='#b3262c';g.fillRect(0,40,512,14);g.fillRect(0,458,512,14);
+  g.strokeStyle='rgba(244,240,228,.75)';g.lineWidth=5;for(let i=0;i<4;i++){const x=64+i*128;g.beginPath();g.moveTo(x-40,330);g.quadraticCurveTo(x-55,200,x,170);g.quadraticCurveTo(x+55,200,x+40,330);g.moveTo(x,170);g.lineTo(x,330);g.stroke()}
+  const t=new THREE.CanvasTexture(c);t.colorSpace=THREE.SRGBColorSpace;return t}
+
+const pick=[];          // meshes you can tap, with userData.stop
+const tag={};           // label anchors
+function add(m,stop,parent=scene){m.castShadow=true;m.receiveShadow=true;if(stop){m.userData.stop=stop;pick.push(m)}parent.add(m);return m}
+const box=(w,h,d,m,x,y,z,stop,p)=>{const o=add(new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m),stop,p);o.position.set(x,y,z);return o};
+const cyl=(r,h,m,x,y,z,stop,p,seg=14)=>{const o=add(new THREE.Mesh(new THREE.CylinderGeometry(r,r,h,seg),m),stop,p);o.position.set(x,y,z);return o};
+const plane=(w,h,m,x,y,z,ry,stop,p)=>{const o=add(new THREE.Mesh(new THREE.PlaneGeometry(w,h),m),stop,p);o.position.set(x,y,z);o.rotation.y=ry||0;return o};
+
+/* wilderness ground */
+const ground=new THREE.Mesh(new THREE.CircleGeometry(600,64),SAND);ground.rotation.x=-Math.PI/2;ground.receiveShadow=true;scene.add(ground);
+const hillM=mat(0xb99f73,{roughness:1});
+[[-260,-180,90,40],[220,-240,120,55],[-300,160,110,35],[280,200,90,30],[40,-330,140,60]].forEach(([x,z,r,h])=>{const m=new THREE.Mesh(new THREE.ConeGeometry(r,h,7),hillM);m.position.set(x,h/2-2,z);scene.add(m)});
+
+/* court: 100 x 50 cubits, hangings 5 high, pillars every 5 (Exod 27:9–18) */
+const court=new THREE.Group();scene.add(court);
+for(let x=-50;x<=50;x+=5)for(const z of [-25,25]){cyl(.22,5,BRASS,x,2.5,z,'gate',court,8);cyl(.25,.12,SILVER,x,5.06,z,null,court,8)}
+for(let z=-20;z<=20;z+=5)for(const x of [-50,50]){cyl(.22,5,BRASS,x,2.5,z,'gate',court,8);cyl(.25,.12,SILVER,x,5.06,z,null,court,8)}
+plane(100,5,LINEN,0,2.5,-25,0,'gate',court);plane(100,5,LINEN,0,2.5,25,0,'gate',court);plane(50,5,LINEN,-50,2.5,0,Math.PI/2,'gate',court);
+plane(15,5,LINEN,50,2.5,-17.5,Math.PI/2,'gate',court);plane(15,5,LINEN,50,2.5,17.5,Math.PI/2,'gate',court);
+{const g=plane(20,5,WOVEN,50,2.5,0,Math.PI/2,'gate',court);g.material=WOVEN.clone();g.material.map=stripes(true);g.material.map.repeat.set(2,1);tag.gate=[51,6,0]}
+
+/* brasen altar 5x5x3 with horns (Exod 27:1–2) */
+box(5,3,5,BRASS,20,1.5,0,'altar');[[-2.3,-2.3],[2.3,-2.3],[-2.3,2.3],[2.3,2.3]].forEach(([a,b])=>box(.5,.7,.5,BRASS,20+a,3.35,b,'altar'));
+box(4.2,.15,4.2,mat(0x3a2a20),20,3.05,0,'altar');tag.altar=[20,4.5,0];
+
+/* laver between the altar and the tent (Exod 30:18) */
+cyl(.9,.3,BRASS,5,.15,0,'laver',scene,20);cyl(.25,1.6,BRASS,5,1.1,0,'laver',scene,12);
+{const bowl=add(new THREE.Mesh(new THREE.SphereGeometry(1.5,24,12,0,Math.PI*2,Math.PI/2,Math.PI/2),BRASS),'laver');bowl.position.set(5,2.4,0);bowl.scale.y=.55;
+ const water=add(new THREE.Mesh(new THREE.CircleGeometry(1.4,24),mat(0x6d8fa6,{metalness:.2,roughness:.15})),'laver');water.rotation.x=-Math.PI/2;water.position.set(5,2.35,0)}
+tag.laver=[5,3.6,0];
+
+/* tent: x -40..-10, z -5..5, 10 high; boards overlaid with gold (Exod 26:15–29) */
+const tent=new THREE.Group();scene.add(tent);
+box(30,10,.6,GOLD,-25,5,-5.3,'tent',tent);box(30,10,.6,GOLD,-25,5,5.3,'tent',tent);box(.6,10,11.2,GOLD,-40.3,5,0,'tent',tent);
+for(let x=-39;x<=-10;x+=1.5){box(.08,10.02,.62,mat(0xb8922c,{metalness:.35,roughness:.45}),x,5,-5.3,null,tent);box(.08,10.02,.62,mat(0xb8922c,{metalness:.35,roughness:.45}),x,5,5.3,null,tent)}
+for(let i=0;i<5;i++)cyl(.22,10,GOLD,-10,5,-4+i*2,'tent',tent,10);
+const door=plane(10,10,WOVEN.clone(),-9.8,5,0,Math.PI/2,'tent',tent);door.material.map=stripes(true);
+/* coverings: rams' skins dyed red under the outer covering (Exod 26:14) */
+const cover=new THREE.Group();tent.add(cover);
+box(31.4,.25,12,SKIN,-25,10.15,0,'tent',cover);box(31.4,9.6,.15,SKIN,-25,5.2,-5.75,'tent',cover);box(31.4,9.6,.15,SKIN,-25,5.2,5.75,'tent',cover);box(.15,9.6,12,SKIN,-40.75,5.2,0,'tent',cover);
+box(31.5,.35,12.1,RED,-25,9.95,0,'tent',cover);
+tag.tent=[-25,12,0];
+
+/* holy place: table north, candlestick south, incense altar before the vail */
+box(2,.12,1,GOLD,-20,1.45,-3,'table');[[-.9,-.4],[.9,-.4],[-.9,.4],[.9,.4]].forEach(([a,b])=>box(.1,1.4,.1,GOLD,-20+a,.7,-3+b,'table'));
+for(let i=0;i<6;i++){for(const dx of [-.45,.45]){const l=add(new THREE.Mesh(new THREE.CylinderGeometry(.3,.3,.08,16),mat(0xd7b483)),'table');l.position.set(-20+dx,1.56+i*.085,-3)}}
+tag.table=[-20,2.6,-3];
+cyl(.35,.12,GOLD,-20,.06,3,'lamp',scene,16);cyl(.07,3,GOLD,-20,1.5,3,'lamp',scene,8);
+for(let k=1;k<=3;k++){const r=k*.42;const arc=add(new THREE.Mesh(new THREE.TorusGeometry(r,.05,6,24,Math.PI),GOLD),'lamp');arc.position.set(-20,3-r,3);arc.rotation.z=Math.PI;
+  for(const sx of [-1,1]){cyl(.06,r,GOLD,-20+sx*r,3-r/2,3,'lamp',scene,6)}}
+const flameM=new THREE.MeshBasicMaterial({color:0xffc35a});
+[-1.26,-.84,-.42,0,.42,.84,1.26].forEach(dx=>{cyl(.1,.12,GOLD,-20+dx,3.06,3,'lamp',scene,10);const f=add(new THREE.Mesh(new THREE.SphereGeometry(.09,8,6),flameM),'lamp');f.position.set(-20+dx,3.24,3);f.castShadow=false});
+const glow=new THREE.PointLight(0xffc35a,14,12);glow.position.set(-20,3.6,3);scene.add(glow);
+tag.lamp=[-20,4,3];
+box(1,2,1,GOLD,-28.5,1,0,'incense');[[-.42,-.42],[.42,-.42],[-.42,.42],[.42,.42]].forEach(([a,b])=>box(.16,.3,.16,GOLD,-28.5+a,2.15,b,'incense'));tag.incense=[-28.5,2.8,0];
+
+/* vail at x=-30 on four pillars (Exod 26:31–33) */
+const vail=plane(10,10,new THREE.MeshStandardMaterial({map:vailTex(),roughness:.9,side:THREE.DoubleSide}),-30,5,0,Math.PI/2,'vail');
+[-3.75,-1.25,1.25,3.75].forEach(z=>cyl(.2,10,GOLD,-30.2,5,z,'vail',scene,10));tag.vail=[-30,8,0];
+
+/* ark with staves, mercy seat and two cherubims (Exod 25:10–22; staves east–west, 1 Kgs 8:8) */
+box(2.5,1.5,1.5,GOLD,-35,.75,0,'ark');box(2.6,.12,1.6,GOLD,-35,1.56,0,'ark');
+for(const z of [-.85,.85]){const st=cyl(.06,5,GOLD,-35,.5,z,'ark',scene,8);st.rotation.z=Math.PI/2}
+for(const sx of [-1,1]){const g=new THREE.Group();g.position.set(-35+sx*.95,1.62,0);scene.add(g);
+  box(.35,.75,.45,GOLD,0,.38,0,'ark',g);
+  for(const sz of [-1,1]){const w=box(.9,.06,.5,GOLD,-sx*.38,.95,sz*.3,'ark',g);w.rotation.set(sz*.5,0,sx*-.55)}}
+tag.ark=[-35,3.4,0];
+tag.all=[-6,9,0];
+
+/* ---------- labels (HTML, so they stay sharp and tappable) ---------- */
+const NAMES={gate:'Gate',altar:'Brasen altar',laver:'Laver',tent:'Tabernacle',table:'Table',lamp:'Candlestick',incense:'Altar of incense',vail:'Vail',ark:'Ark'};
+const lblEls={};
+Object.entries(NAMES).forEach(([id,n])=>{const e=document.createElement('button');e.className='lbl';e.textContent=n;e.tabIndex=-1;e.onclick=()=>go(byId[id]);$('labels').appendChild(e);lblEls[id]=e});
+const v3=new THREE.Vector3();
+function placeLabels(){const show=$('tNames').getAttribute('aria-pressed')==='true';const r=renderer.domElement.getBoundingClientRect();
+  for(const [id,e] of Object.entries(lblEls)){const inside=['table','lamp','incense','vail','ark'].includes(id);
+    if(!show||(inside&&!open)){e.style.display='none';continue}
+    v3.set(...tag[id]).project(camera);const vis=v3.z<1&&Math.abs(v3.x)<1.05&&Math.abs(v3.y)<1.05;
+    e.style.display=vis?'':'none';if(vis)e.style.transform=`translate(${r.left+(v3.x+1)/2*r.width}px,${r.top+(1-v3.y)/2*r.height}px) translate(-50%,-140%)`;}}
+
+/* ---------- open / close the tent ---------- */
+let open=false;
+function setOpen(o){open=o;cover.visible=!o;door.visible=!o;$('tOpen').setAttribute('aria-pressed',o);$('tOpen').textContent=o?'Close the tent':'Open the tent'}
+$('tOpen').onclick=()=>setOpen(!open);
+$('tNames').onclick=e=>{const b=e.currentTarget;b.setAttribute('aria-pressed',b.getAttribute('aria-pressed')!=='true')};
+
+/* ---------- camera moves ---------- */
+let anim=null;
+function fly(pos,target){const p0=camera.position.clone(),t0=controls.target.clone(),p1=new THREE.Vector3(...pos),t1=new THREE.Vector3(...target);
+  if(reduce){camera.position.copy(p1);controls.target.copy(t1);controls.update();return}
+  const start=performance.now(),dur=1300;anim=now=>{let k=Math.min(1,(now-start)/dur);k=k<.5?2*k*k:1-Math.pow(-2*k+2,2)/2;
+    camera.position.lerpVectors(p0,p1,k);controls.target.lerpVectors(t0,t1,k);if(k>=1)anim=null}}
+
+/* ---------- guide card ---------- */
+let cur=0;
+function render(){
+  const s=STOPS[cur];$('kind').textContent=s.kind;$('count').textContent=(cur+1)+' of '+STOPS.length;$('ttl').textContent=s.t;
+  $('bNext').textContent=cur===0?'Walk in ›':cur===STOPS.length-1?'Back to the gate':'Next ›';$('bPrev').disabled=cur===0;
+  const all=[...s.r,...s.nt];Promise.all([...new Set(all.map(r=>r[0]))].map(book)).then(()=>{if(STOPS[cur]===s)fill(s)});fill(s);
+  Object.entries(lblEls).forEach(([id,e])=>e.classList.toggle('cur',id===s.id));
+}
+function fill(s){
+  $('body').innerHTML=`<div class="badges">${s.m.map((x,i)=>`<span class="badge${i?'':' m'}">${esc(x)}</span>`).join('')}</div>
+   <p class="sum">${esc(s.s)}</p>
+   ${s.r.map(r=>`<div class="ref"><a href="${readerLink([r[0],r[1],r[2]])}">${refText(r)}</a> · KJV</div><div class="kjv">${passageHTML(r)}</div>`).join('')}
+   ${s.note?`<p class="note">${esc(s.note)}</p>`:''}
+   ${s.nt.length?`<div class="sec"><h3>New Testament connections</h3>${s.nt.map(r=>`<div class="ref"><a href="${readerLink([r[0],r[1],r[2]])}">${refText(r)}</a></div><div class="kjv">${passageHTML(r)}</div>`).join('')}${s.ntNote?`<p class="note">${esc(s.ntNote)}</p>`:''}</div>`:''}
+   ${cur===0?`<p class="note"><b>How this model was built:</b> sizes are in cubits from Exodus 25–27 and 36–38 (1 unit = 1 cubit; a cubit was roughly 18 inches, and estimates vary). Where Scripture gives no size or place — the laver, the candlestick's shape, the spacing inside the court, the cherubims — the model follows a common reconstruction and says so. Colors follow the text: gold, brass, silver, fine linen, blue, purple and scarlet.</p>`:''}`;
+  $('body').scrollTop=0;
+}
+function go(i){cur=(i+STOPS.length)%STOPS.length;const s=STOPS[cur];if(s.open&&!open)setOpen(true);if(!s.open&&open&&['all','gate','altar','laver','tent'].includes(s.id))setOpen(false);
+  fly(...s.cam);render();$('panel').classList.remove('min')}
+$('bNext').onclick=()=>go(cur===STOPS.length-1?1:cur+1);$('bPrev').onclick=()=>go(cur-1);$('bAll').onclick=()=>go(0);
+$('grab').onclick=()=>$('panel').classList.toggle('min');
+addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft'&&cur>0)go(cur-1)});
+
+/* tap a piece */
+const ray=new THREE.Raycaster(),ptr=new THREE.Vector2();let down=null;
+renderer.domElement.addEventListener('pointerdown',e=>{down=[e.clientX,e.clientY]});
+renderer.domElement.addEventListener('pointerup',e=>{if(!down||Math.hypot(e.clientX-down[0],e.clientY-down[1])>6)return;const r=renderer.domElement.getBoundingClientRect();
+  ptr.set((e.clientX-r.left)/r.width*2-1,-(e.clientY-r.top)/r.height*2+1);ray.setFromCamera(ptr,camera);
+  const hit=ray.intersectObjects(pick.filter(m=>{let o=m;while(o){if(!o.visible)return false;o=o.parent}return true}),false)[0];
+  if(hit)go(byId[hit.object.userData.stop])});
+
+function resize(){const r=$('stage').getBoundingClientRect();renderer.setSize(r.width,r.height,false);camera.aspect=r.width/Math.max(1,r.height);camera.updateProjectionMatrix()}
+new ResizeObserver(resize).observe($('stage'));resize();
+setTimeout(()=>$('hint').style.opacity=0,4500);
+
+camera.position.set(...STOPS[0].cam[0]);controls.target.set(...STOPS[0].cam[1]);
+{const h=location.hash.slice(1);if(byId[h]!=null){cur=byId[h];const s=STOPS[cur];if(s.open)setOpen(true);camera.position.set(...s.cam[0]);controls.target.set(...s.cam[1])}}
+render();
+const clock=new THREE.Clock();
+renderer.setAnimationLoop(now=>{const t=clock.getElapsedTime();if(anim)anim(performance.now());
+  glow.intensity=12+Math.sin(t*7)*1.2+Math.sin(t*3.1)*.8;controls.update();renderer.render(scene,camera);placeLabels()});
+addEventListener('hashchange',()=>{const h=location.hash.slice(1);if(byId[h]!=null&&byId[h]!==cur)go(byId[h])});
+}
+</script>
+</body>
+</html>
