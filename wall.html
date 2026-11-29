@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" /><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https:; media-src 'self' https: blob:; worker-src 'self' blob:; child-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>Scripture Atlas — Bible Wall</title>
+<title>The Focus Word — Bible Wall</title>
 <style>
   .verse-term{font:inherit;color:#f0dca2;background:transparent;border:0;border-bottom:1px dotted #f0dca2;padding:0;cursor:pointer}.reference-dialog{width:min(92vw,34rem);max-height:85vh;overflow:auto;border:1px solid #bca478;border-radius:12px;padding:1.5rem;background:#171c26;color:#f6edda;box-shadow:0 25px 90px #000}.reference-dialog::backdrop{background:#000b}.reference-dialog>button:first-child{float:right}.reference-dialog a{color:#f0dca2}
 
@@ -26,7 +26,7 @@
 </head>
 <body>
 <div id="root"><div id="msg">Loading the Wall\u2026</div></div>
-<a id="backBtn" href="index.html" aria-label="Back to Scripture Atlas">&#8249;</a><a href="wall-collection.html" style="position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 15px);z-index:9999;color:#f0dca2;background:#0a0818cc;padding:10px;border:1px solid #d4b87888;border-radius:6px;font:12px system-ui;text-decoration:none">My Wall collection</a>
+<a id="backBtn" href="index.html" aria-label="Back to The Focus Word">&#8249;</a><a href="wall-collection.html" style="position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 15px);z-index:9999;color:#f0dca2;background:#0a0818cc;padding:10px;border:1px solid #d4b87888;border-radius:6px;font:12px system-ui;text-decoration:none">My Wall collection</a>
 <div id="verTag" style="position:fixed;left:6px;bottom:5px;z-index:99999;font:600 12px system-ui;color:rgba(255,215,140,.55);letter-spacing:.5px;pointer-events:none">KJV · Wall · 10</div>
 <script src="user-images.js?v=2"></script><script src="reference-cards.js?v=82"></script><script crossorigin src="vendor/react.production.min.js"></script>
 <script crossorigin src="vendor/react-dom.production.min.js"></script>
@@ -4938,7 +4938,7 @@ function postToApp(target, text, ref) {
       const noteKey = `${match?.number || 1}.${chapter || 1}.${verse}`;
       data.notes[noteKey] = (data.notes[noteKey] ? data.notes[noteKey] + "\n\n" : "") + `${ref} (KJV)\n${text}`;
       localStorage.setItem(key, JSON.stringify(data));
-      alert("Saved to My notes. Open the referenced verse in Scripture Atlas to read it.");
+      alert("Saved to My notes. Open the referenced verse in The Focus Word to read it.");
     } else {
       const key = "scripture-atlas-wall-board-v1";
       const board = JSON.parse(localStorage.getItem(key) || "[]");

@@ -17,7 +17,7 @@ const safe=(node,text,isHtml)=>{ // allow only <b> and <i> from Sefaria texts
   const walk=n=>{for(const c of [...n.childNodes]){if(c.nodeType===1&&!['B','I'].includes(c.tagName))c.replaceWith(document.createTextNode(c.textContent));else if(c.nodeType===1)walk(c)}};walk(tpl.content);node.append(tpl.content)};
 async function getJSON(u){const r=await fetch(u);if(!r.ok)throw Error('not found');return r.json()}
 function home(){
-  document.title='Sacred texts — Scripture Atlas';root.replaceChildren();
+  document.title='Sacred texts — The Focus Word';root.replaceChildren();
   const back=el('a','doctrine-back','← World religions');back.href='religions.html';
   root.append(back,el('div','eyebrow','LIBRARY'),el('h1',null,'Sacred texts'),el('p','doctrine-lede','The scriptures of the world’s major religions, in free public-domain and openly licensed English translations.'));
   for(const g of LIB){const s=el('section','doctrine-group');s.append(el('h2',null,g.group));const grid=el('div','doctrine-cards');

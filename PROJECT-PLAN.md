@@ -1,6 +1,6 @@
-# Scripture Atlas — completion plan
+# The Focus Word — completion plan
 
-Working title and draft icon. Iterative Scripture Atlas GitHub Pages updates are authorized. Do not replace FocusWord without separate approval or call the encyclopedia complete before coverage and testing are complete.
+Working title and draft icon. Iterative The Focus Word GitHub Pages updates are authorized. Do not replace FocusWord without separate approval or call the encyclopedia complete before coverage and testing are complete.
 
 ## Current status
 
@@ -37,7 +37,7 @@ The prior 17-entry reference desk was inadequate for the requested encyclopedia.
 13. **Static SEO.** Generate crawlable book, chapter, and reviewed resource pages with canonical titles/descriptions and a sitemap. Keep local notes private and unindexed.
 14. **Performance and data.** Measure total offline bytes, cache strategy, search latency on older iPhones, update behavior, and storage backup/import across schema versions.
 15. **Release tests and evidence.** Automated KJV integrity and link checks; manual iPhone Safari and desktop navigation, airplane-mode install, VoiceOver and keyboard, restore from backup, search accuracy, map attribution, and citation audit. Document results and open issues.
-16. **Owner review.** Present release candidate, content coverage inventory, licensing register, size, test results, and remaining limitations. Continue authorized updates to the existing Scripture Atlas GitHub Pages site and verify each deployment. Never replace FocusWord without separate approval.
+16. **Owner review.** Present release candidate, content coverage inventory, licensing register, size, test results, and remaining limitations. Continue authorized updates to the existing The Focus Word GitHub Pages site and verify each deployment. Never replace FocusWord without separate approval.
 
 ## Expanded research intake
 
@@ -45,14 +45,14 @@ The user supplied a broad collection of texts, manuscripts, archaeology, maps, l
 
 ## Focus Word Bible Wall migration — requested
 
-Bring the existing animated and interactive Bible Wall from `TheFanGuys/FocusWord` into Scripture Atlas as a first-class visual route, preserving its imagery and usable functions while making **every displayed biblical verse KJV**. Inspect the source `wall.html`, `FocusWordBibleWall.tsx`, and `images/wall/`; do not modify or replace the Focus Word site. The source currently uses React from an online CDN and fetches `bible-api.com` with `translation=web` in its chapter reader. Neither dependency satisfies the offline KJV requirement.
+Bring the existing animated and interactive Bible Wall from `TheFanGuys/FocusWord` into The Focus Word as a first-class visual route, preserving its imagery and usable functions while making **every displayed biblical verse KJV**. Inspect the source `wall.html`, `FocusWordBibleWall.tsx`, and `images/wall/`; do not modify or replace the Focus Word site. The source currently uses React from an online CDN and fetches `bible-api.com` with `translation=web` in its chapter reader. Neither dependency satisfies the offline KJV requirement.
 
 Implementation in progress: `wall.html` now loads local React 18.3.1 and the local KJV chapter data. The app links to the Wall, and 96 Focus Word images have been resized into local WebP assets with original and transformed hashes in `WALL-ASSET-INVENTORY.json`. The chapter reader retains selection highlights and saves selections to local notes or a Wall collection; backups include both. Syntax, asset count, and verse mapping have been checked. Browser interaction, iPhone Safari, offline installation, image provenance, and independent editorial review are still open. The Wall is live as an iterative build; iPhone, offline, and feature-parity acceptance remain open.
 
 - **Visual and asset inventory:** Preserve the continuous perspective wall, 39 Old Testament and 27 New Testament book plaques, cinematic book art, section environment/panorama images, and available illustrated book maps. Inventory exact files and eliminate duplicate copies and 1-byte placeholder files. Retain intended image crops, reflections, lighting, parallax, transitions, and responsive presentation. Record authorship, license, provenance, attribution, dimensions, and file sizes before bundling. The owner's Focus Word repository contains the art, but repository ownership alone does not establish rights to any third-party artwork inside it.
 - **Navigation and interactions:** Preserve inertial wheel/swipe/drag and arrow-key traversal, focused-book highlighting, book search/type-to-find, plaque selection, book detail screens, chapter list, illustrated map hotspots, map/list switch, image pinch/double-tap zoom and pan, back navigation, chapter-to-chapter navigation, and the existing text-selection highlight colors/actions where they can be adapted. Audit the source's exact controls against an acceptance checklist before declaring feature parity.
-- **KJV integration:** Use Scripture Atlas's bundled `data/books.json` and `data/01.json`–`data/66.json` as the single reading source for the Wall. Remove the WEB API fetch and any fallback that can show a non-KJV translation. Link Wall book/chapter/verse selections into the main reader's stable reference hash (`#book.chapter.verse`). Keep chapter text, selections, copied verses, saved highlights, and study actions in KJV. Verify references and text against the original KJV source during the edition audit; label existing edition conventions accurately.
-- **Personal data:** Map Wall highlights into a documented Scripture Atlas storage namespace with export/import coverage. Replace Focus Word's journal/canvas postMessage actions with working Scripture Atlas destinations or equivalent local actions, preserving the selected KJV text and reference. Do not silently discard an action that existed in the Wall.
+- **KJV integration:** Use The Focus Word's bundled `data/books.json` and `data/01.json`–`data/66.json` as the single reading source for the Wall. Remove the WEB API fetch and any fallback that can show a non-KJV translation. Link Wall book/chapter/verse selections into the main reader's stable reference hash (`#book.chapter.verse`). Keep chapter text, selections, copied verses, saved highlights, and study actions in KJV. Verify references and text against the original KJV source during the edition audit; label existing edition conventions accurately.
+- **Personal data:** Map Wall highlights into a documented The Focus Word storage namespace with export/import coverage. Replace Focus Word's journal/canvas postMessage actions with working The Focus Word destinations or equivalent local actions, preserving the selected KJV text and reference. Do not silently discard an action that existed in the Wall.
 - **Offline and performance:** Bundle required runtime code locally or port the Wall to plain HTML/CSS/JS so it has no CDN requirement. Include essential artwork in a versioned offline download, display measured bytes and download progress, and provide an explicit optional download for large art/map sets if necessary. Test Safari touch gestures, scroll conflicts, memory, update behavior, reduced motion, keyboard access, VoiceOver names, image failure fallbacks, and airplane mode. Keep the Wall reachable from the app's primary navigation.
 - **Map accuracy:** Review each illustrated map and hotspot as artwork versus historical geography. Add dates, source references, uncertainty labels, and clear visual treatment for approximate or disputed locations before presenting a map as geographic fact. Retain decorative art when appropriate, but label it as illustrative.
 - **Acceptance:** Compare each Wall screen and interaction with Focus Word on iPhone Safari and desktop. Verify all 66 books, every accessible chapter, KJV-only displayed text, restored highlights, offline operation, and asset attribution. Document remaining gaps and obtain owner review before calling the Wall feature complete.
@@ -71,13 +71,13 @@ The reader and Wall now share a local, keyboard-accessible explanation dialog. M
 - [x] Add structured Genesis and John introduction drafts with passage links and online-only source citations. Expand coverage across the canon.
 - [x] Replace the coordinate plot with a satellite and 3D terrain view, a labeled Street detail switch, and a satellite fallback. Add local Bible context and multiple KJV links for the initial nine places. Imagery and terrain tiles require internet; city-scale satellite detail is limited by the 10 m source resolution.
 - [ ] Expand place coverage beyond nine using attributed OpenBible.info or History Globe CC BY 4.0 data; add source-specific uncertainty and verse-to-place links. Test map tilt, zoom, layer switch, and responsiveness on an actual iPhone. Plan an offline geographic basemap rather than implying streamed tiles are cached.
-- Inventory Focus Word Wall controls and assets, then implement its offline KJV chapter reader and visual navigation in Scripture Atlas.
+- Inventory Focus Word Wall controls and assets, then implement its offline KJV chapter reader and visual navigation in The Focus Word.
 - [x] Add measured offline file count/bytes and a retry control for interrupted downloads (service worker v8).
 - [ ] Verify fresh iPhone Safari download, airplane mode, update behavior, and large-art storage quota in person.
 
 ## Owner decisions still open
 
-- Final name (Scripture Atlas is provisional) and icon acceptance.
+- Final name (The Focus Word is provisional) and icon acceptance.
 - First reference emphasis: archaic words, places/maps, or historical context. Current working order: archaic words → context → maps.
 - Who may sign off scholarly articles, and whether the owner wants to review every article or approve editorial batches.
 - Whether the Apocrypha is explained in a reference article only or becomes a separate optional text collection later.
@@ -123,7 +123,7 @@ Owner-authorized iterative GitHub Pages deployment continues; verify the live de
 
 ## Execution board — audit-to-A build plan (owner direction, November 25, 2026)
 
-This board supersedes the older “Immediate next build slice” when priorities conflict. Iterate on the authorized live Scripture Atlas site in small, working deployments. No invented completion dates or fictional human sign-offs. Record actual commit, test evidence, and coverage after each slice.
+This board supersedes the older “Immediate next build slice” when priorities conflict. Iterate on the authorized live The Focus Word site in small, working deployments. No invented completion dates or fictional human sign-offs. Record actual commit, test evidence, and coverage after each slice.
 
 | Sprint | Work to ship | Done when |
 |---|---|---|
@@ -136,7 +136,7 @@ This board supersedes the older “Immediate next build slice” when priorities
 
 ### Editorial production rules
 - The index is a discovery aid, not the finished encyclopedia. For each indexed person/place and each selected KJV term, provide at minimum a direct local answer, relevant exact verses, disambiguation and a clearly labeled status. Do not claim universal term coverage until the term inventory has been audited against every verse.
-- Article layout: direct answer → biblical evidence → relevant historical/linguistic evidence → debated points → precise sources and editions → editorial status. Put original synthesis in Scripture Atlas; historic dictionary text is a clearly labeled historical source.
+- Article layout: direct answer → biblical evidence → relevant historical/linguistic evidence → debated points → precise sources and editions → editorial status. Put original synthesis in The Focus Word; historic dictionary text is a clearly labeled historical source.
 - Review queue: draft → fact checked → theological checked → publication reviewed. AI assistance is disclosed as drafting or checking, never impersonated as an independent credentialed scholar. Owner can approve publication text; outside scholarly sign-off is recorded only when it actually occurs.
 - Track counts in generated release evidence: 31,102 verses; 66 introductions (reviewed separately); indexed names and verse matches; locally explained identities; full/reviewed articles; places with evidence cards; KJV term occurrences; bundled dictionary entries; offline bytes. Automated counts never substitute for article quality.
 
@@ -241,7 +241,7 @@ The owner reported that the recorder progress and export sections occupy too muc
 
 ## Owner requirement — assisted audio timing (November 25, 2026)
 
-The owner wants AI or another automatic tool to help mark chapter and verse boundaries in the **exact Michael Armenta LibriVox KJV recordings used by Scripture Atlas**, rather than manually tapping every start. Treat assisted timing as an explicit phase 3 deliverable. Investigate an offline batch forced-alignment workflow (for example, WhisperX or Montreal Forced Aligner) against the pinned recording files and a checked transcript of what is actually spoken. The approximately 29–30 seconds of introductory speech observed by the owner must be identified per file, not assumed to be identical across all 127 sections. Preserve the original-file timebase, section identifiers, chapter mapping, and current chapter/verse draft import/export format; keep owner-entered marks and use them as review anchors rather than discarding them.
+The owner wants AI or another automatic tool to help mark chapter and verse boundaries in the **exact Michael Armenta LibriVox KJV recordings used by The Focus Word**, rather than manually tapping every start. Treat assisted timing as an explicit phase 3 deliverable. Investigate an offline batch forced-alignment workflow (for example, WhisperX or Montreal Forced Aligner) against the pinned recording files and a checked transcript of what is actually spoken. The approximately 29–30 seconds of introductory speech observed by the owner must be identified per file, not assumed to be identical across all 127 sections. Preserve the original-file timebase, section identifiers, chapter mapping, and current chapter/verse draft import/export format; keep owner-entered marks and use them as review anchors rather than discarding them.
 
 Start with one verified passage and record its source file/hash, transcript differences, proposed word/verse/chapter times, alignment method, and measured boundary error against listening review. Surface low-confidence, omitted, repeated, or extra speech for correction, then expand in batches with a review queue and coverage counts. An automatic candidate must never silently become a reviewed timestamp. Only reviewed verse intervals may enable spoken-verse highlighting and tap-to-seek; personal highlights stay separate. Report the exact chapters and verses reviewed, what remains unverified, and actual iPhone Safari results. The workflow should produce a portable timing export the owner can inspect and upload for review, while keeping manual marking available as a fallback.
 

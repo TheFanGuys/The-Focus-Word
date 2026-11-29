@@ -1,14 +1,18 @@
-# Scripture Atlas project instructions
+# The Focus Word project instructions
+
+## Name — November 28, 2026
+
+This project was renamed from **Scripture Atlas** to **The Focus Word** (tagline: “Explore Scripture in context”) because the old name was already used by another Bible app. The repository is `TheFanGuys/The-Focus-Word`. **The Focus Word** (this site) is a different product from the owner's older **FocusWord** app (`TheFanGuys/FocusWord`); keep the two distinct. Internal storage keys, cache names and backup `format` values still begin with `scripture-atlas-` on purpose so visitors keep their notes, highlights and offline data — do not rename them. A custom domain is planned; update canonical URLs, `sitemap.xml` and `robots.txt` when it is set up.
 
 ## Goal and release authority
 
-Build a credible, source-cited biblical reference work for Christian deep study and a general audience. Maintain a neutral editorial voice that distinguishes historical evidence, straightforward definitions, and differing Christian interpretations. Keep the complete, edition-verified KJV exact and separate from explanations. This is a static GitHub Pages app that works on iPhone Safari, desktop, and offline after installation; no account, paid service, or runtime API for core features. Do not replace FocusWord. The owner has authorized iterative updates to the live Scripture Atlas GitHub Pages site. Commit and deploy working improvements, verify the Pages run and live behavior, and report actual coverage and limitations. Do not call the still-growing encyclopedia complete or replace FocusWord without separate approval.
+Build a credible, source-cited biblical reference work for Christian deep study and a general audience. Maintain a neutral editorial voice that distinguishes historical evidence, straightforward definitions, and differing Christian interpretations. Keep the complete, edition-verified KJV exact and separate from explanations. This is a static GitHub Pages app that works on iPhone Safari, desktop, and offline after installation; no account, paid service, or runtime API for core features. Do not replace FocusWord. The owner has authorized iterative updates to the live The Focus Word GitHub Pages site. Commit and deploy working improvements, verify the Pages run and live behavior, and report actual coverage and limitations. Do not call the still-growing encyclopedia complete or replace FocusWord without separate approval.
 
 ## User-approved product choices
 
 - Short passage reading with swipe and Next/Previous across chapters and books; separate free reading and reading-plan positions.
 - Visible book and chapter selection; readable chapter mode; notes, highlights, bookmarks, and export/import.
-- Reference-style educational presentation. Working name Scripture Atlas and cross/open-book/research thumbnail remain provisional.
+- Reference-style educational presentation. Working name The Focus Word and cross/open-book/research thumbnail remain provisional.
 - Bring FocusWord's animated interactive Bible Wall imagery and functions into this app while using locally bundled KJV verse text. Preserve FocusWord itself.
 - Atlas: show real geographic terrain as the primary online view, with pan, zoom, tilt, and selectable proposed biblical place markers. The current 2016 EOxCloudless satellite layer has about 10 m native resolution and becomes blurry when enlarged past its detail; provide a labeled Street detail layer for close modern-city inspection. Do not imply the imagery shows ancient streets or buildings.
 - Every place card needs useful locally stored context, multiple exact KJV passage links when supported, the proposed modern identification, uncertainty, and a source trail. Expand beyond the initial nine places using licensed OpenBible.info or History Globe data with exact attribution; keep disputed identifications and alternative sites visible.
@@ -64,7 +68,7 @@ Merged workstream 4 PR #9 (atlas merge SHA `852670b4625f22ce81b5af727bdc40ba0c98
 
 ## Modern city imagery links — November 25, 2026
 
-Every place card links its proposed coordinates to Google Earth and Google Maps satellite for a sharper modern close-up when online. Google imagery opens on Google's site and is not embedded or cached in Scripture Atlas. The in-app EOxCloudless Sentinel mosaic remains about 10 m native resolution; additional zoom cannot reveal finer detail. External modern imagery does not establish a biblical identification; disputed sites remain explicitly qualified. Verify Earth/Maps behavior on iPhone Safari and continue independently sourcing any licensed high-resolution layer before adding it to the local map.
+Every place card links its proposed coordinates to Google Earth and Google Maps satellite for a sharper modern close-up when online. Google imagery opens on Google's site and is not embedded or cached in The Focus Word. The in-app EOxCloudless Sentinel mosaic remains about 10 m native resolution; additional zoom cannot reveal finer detail. External modern imagery does not establish a biblical identification; disputed sites remain explicitly qualified. Verify Earth/Maps behavior on iPhone Safari and continue independently sourcing any licensed high-resolution layer before adding it to the local map.
 
 ## Ancient World layer — November 25, 2026
 
