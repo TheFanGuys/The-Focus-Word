@@ -74,7 +74,7 @@ window.ScriptureCards = (() => {
     const section=document.createElement('section');section.className='reference-personal-edit';
     const display=document.createElement('div'),toggle=document.createElement('button');toggle.type='button';toggle.className='secondary';
     const form=document.createElement('form');form.hidden=true;
-    const intro=document.createElement('p');intro.textContent='Your correction is saved on this device and included in Scripture Atlas backup. The original reference remains below for comparison.';
+    const intro=document.createElement('p');intro.textContent='Your correction is saved on this device and included in The Focus Word backup. The original reference remains below for comparison.';
     const summaryLabel=document.createElement('label');summaryLabel.textContent='Corrected short explanation';
     const summary=document.createElement('textarea');summary.rows=3;summary.maxLength=3000;summaryLabel.append(summary);
     const detailLabel=document.createElement('label');detailLabel.textContent='Additional correction or source note';
@@ -98,7 +98,7 @@ window.ScriptureCards = (() => {
       const link=document.createElement('a');link.textContent=label+' ↗';link.href=`https://duckduckgo.com/?q=${encodeURIComponent(query)}${suffix}`;
       link.target='_blank';link.rel='noopener noreferrer';link.referrerPolicy='no-referrer';nav.append(link);
     }
-    const note=document.createElement('small');note.textContent='DuckDuckGo · requires internet · external results are not reviewed by Scripture Atlas';
+    const note=document.createElement('small');note.textContent='DuckDuckGo · requires internet · external results are not reviewed by The Focus Word';
     nav.append(note);container.append(nav);
     if(window.SAImages)SAImages.attach(container,'ref:'+entry.id,entry.title);
   }

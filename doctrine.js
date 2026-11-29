@@ -8,7 +8,7 @@ const byId=Object.fromEntries(data.articles.map(a=>[a.id,a]));
 const bookCache={};const getBook=b=>bookCache[b]||(bookCache[b]=fetch('data/'+String(b).padStart(2,'0')+'.json').then(r=>r.json()));
 const refLabel=r=>{const [b,c,v]=r.split('.');return `${books[b-1].name} ${c}:${v.replace('-','–')}`};
 function index(){
-  document.title='Doctrine — Scripture Atlas';root.replaceChildren();
+  document.title='Doctrine — The Focus Word';root.replaceChildren();
   root.append(el('div','eyebrow','WHAT CHRISTIANS BELIEVE'),el('h1',null,'Doctrine'),
     el('p','doctrine-lede','The core teachings of the Christian faith in plain English, with the Bible verses printed in full. Each topic also notes where Catholic, Orthodox and Protestant churches differ.'));
   for(const g of data.groups){
@@ -19,7 +19,7 @@ function index(){
   scrollTo(0,0);
 }
 async function article(a){
-  document.title=a.title+' — Doctrine — Scripture Atlas';root.replaceChildren();
+  document.title=a.title+' — Doctrine — The Focus Word';root.replaceChildren();
   const back=el('a','doctrine-back','← All topics');back.href='#';
   root.append(back,el('div','eyebrow',a.group.toUpperCase()),el('h1',null,a.title),el('p','doctrine-answer',a.answer),el('p',null,a.plain));
   const vs=el('section','doctrine-verses');vs.append(el('h2',null,'What the Bible says'));root.append(vs);
@@ -39,7 +39,7 @@ async function article(a){
   const src=el('section','doctrine-sources');src.append(el('h2',null,'Sources'));const ul=el('ul');
   const li0=el('li',null,'Bible text: King James Version, eBible eng-kjv2006 (bundled in this app).');ul.append(li0);
   for(const k of a.sources){const s=data.sources[k];const li=el('li');const l=el('a',null,s.title+' ↗');l.href=s.url;l.target='_blank';l.rel='noopener noreferrer';li.append(l);ul.append(li)}
-  src.append(ul,el('p','doctrine-status','Draft written for Scripture Atlas, 26 Nov 2026. Verses and creed quotes are checked automatically; the summaries of each church’s position await review by a pastor or theologian.'));root.append(src);
+  src.append(ul,el('p','doctrine-status','Draft written for The Focus Word, 26 Nov 2026. Verses and creed quotes are checked automatically; the summaries of each church’s position await review by a pastor or theologian.'));root.append(src);
   scrollTo(0,0);
 }
 const OLD={'bodily-resurrection':'resurrection','ascension-return':'second-coming','justification-faith':'justification','inspiration-scripture':'scripture','salvation-grace':'grace'};

@@ -1,4 +1,4 @@
-# Resource intake — proposed Scripture Atlas collection
+# Resource intake — proposed The Focus Word collection
 
 This is an editorial intake list, not a statement that every linked work may be redistributed. **Online** means link and describe; **candidate** means inspect exact edition/file and rights before local use. Ancient authorship does not clear copyright in modern translations, scans, photography, or maps.
 

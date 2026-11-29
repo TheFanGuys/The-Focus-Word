@@ -38,7 +38,7 @@ $('tour-prev').onclick=()=>{stop();show(i-1)};$('tour-next').onclick=()=>{stop()
 function stop(){playing=false;clearTimeout(timer);$('tour-play').textContent='▶ Play tour';$('tour-play').setAttribute('aria-pressed','false')}
 $('tour-play').onclick=()=>{if(playing){stop();return}playing=true;$('tour-play').textContent='❚❚ Pause';$('tour-play').setAttribute('aria-pressed','true');if(sheet.dataset.state==='full'||sheet.dataset.state==='hidden')setSheet('peek');const step=()=>{if(!playing)return;show(i).then(()=>{timer=setTimeout(()=>{if(!playing)return;if(i>=stops.length-1){stop();return}i++;step()},7000)})};step()};
 try{
-  const all=await fetch('data/tours.json?v=1').then(r=>r.json());tour=all[key]||all.churches;stops=tour.stops;document.title=tour.title+' — Scripture Atlas';
+  const all=await fetch('data/tours.json?v=1').then(r=>r.json());tour=all[key]||all.churches;stops=tour.stops;document.title=tour.title+' — The Focus Word';
   await show(0,false);
   if(!window.maplibregl)throw Error('Map engine unavailable');
   const style={version:8,sources:{satellite:{type:'raster',tiles:['https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg'],tileSize:256,maxzoom:14,attribution:'EOxCloudless by EOX IT Services GmbH (modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0'},elevation:{type:'raster-dem',url:'https://tiles.mapterhorn.com/tilejson.json',encoding:'terrarium'}},layers:[{id:'satellite',type:'raster',source:'satellite'}],terrain:{source:'elevation',exaggeration:1.3}};

@@ -1,6 +1,6 @@
-# Scripture Atlas — separate-chat workstreams
+# The Focus Word — separate-chat workstreams
 
-Use this with AGENTS.md, PROJECT-PLAN.md, and RESOURCE-REGISTER.md. Goal: several chats may work independently while one integration chat maintains a coherent live site. The user has authorized iterative updates to Scripture Atlas GitHub Pages. Preserve FocusWord.
+Use this with AGENTS.md, PROJECT-PLAN.md, and RESOURCE-REGISTER.md. Goal: several chats may work independently while one integration chat maintains a coherent live site. The user has authorized iterative updates to The Focus Word GitHub Pages. Preserve FocusWord.
 
 ## Coordination rules
 
@@ -33,7 +33,7 @@ Use this with AGENTS.md, PROJECT-PLAN.md, and RESOURCE-REGISTER.md. Goal: severa
 
 ## Ready-to-paste starter
 
-“I am working on Scripture Atlas workstream [NUMBER — NAME] in TheFanGuys/Scripture-Atlas. Read current AGENTS.md, WORKSTREAMS.md, PROJECT-PLAN.md and RESOURCE-REGISTER.md, then inspect the relevant files. Implement your assigned scope end to end on a dedicated audit/[name] branch and open a draft PR; do not edit main directly. Coordinate shared files and schema changes through the handoff. Run meaningful checks and report the branch, commit, PR, files, measured coverage, tests and remaining gaps. The owner has authorized iterative deployment through the integration chat. Do not replace FocusWord. Begin now.”
+“I am working on The Focus Word workstream [NUMBER — NAME] in TheFanGuys/Scripture-Atlas. Read current AGENTS.md, WORKSTREAMS.md, PROJECT-PLAN.md and RESOURCE-REGISTER.md, then inspect the relevant files. Implement your assigned scope end to end on a dedicated audit/[name] branch and open a draft PR; do not edit main directly. Coordinate shared files and schema changes through the handoff. Run meaningful checks and report the branch, commit, PR, files, measured coverage, tests and remaining gaps. The owner has authorized iterative deployment through the integration chat. Do not replace FocusWord. Begin now.”
 
 ## Workstream 2 release handoff — November 25, 2026
 

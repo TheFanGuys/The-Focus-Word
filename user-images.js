@@ -11,7 +11,7 @@ window.SAImages=(()=>{
   function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!=null)n.textContent=text;return n}
   function viewer(src,caption){let d=document.getElementById('sa-image-viewer');if(!d){d=el('dialog','sa-image-viewer');d.id='sa-image-viewer';d.addEventListener('click',e=>{if(e.target===d)d.close()});document.body.append(d)}d.replaceChildren();const close=el('button','secondary','Close');close.type='button';close.onclick=()=>d.close();const img=el('img');img.src=src;img.alt=caption||'Your image';d.append(close,img);if(caption)d.append(el('p',null,caption));d.showModal?.()}
   function attach(container,key,title){
-    const box=el('section','sa-images');const h=el('h3',null,'Your images');const note=el('p','sa-images-note','Saved on this device only, for your study. Images from search results are other people’s work and are not checked by Scripture Atlas.');
+    const box=el('section','sa-images');const h=el('h3',null,'Your images');const note=el('p','sa-images-note','Saved on this device only, for your study. Images from search results are other people’s work and are not checked by The Focus Word.');
     const grid=el('div','sa-images-grid');const status=el('p','sa-images-status');status.setAttribute('role','status');
     const pick=el('label','secondary sa-images-btn','＋ Add photo');const file=el('input');file.type='file';file.accept='image/*';file.hidden=true;pick.append(file);
     const pasteBtn=el('button','secondary sa-images-btn sa-images-paste','📋 Paste image');pasteBtn.type='button';

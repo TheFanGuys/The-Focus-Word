@@ -1,5 +1,5 @@
 {
- "note": "Fair, plain-English summaries written for Scripture Atlas. Each faith is described as its own followers would recognise it, with real differences stated plainly. Followers are 2020 estimates from Pew Research Center (2025). Awaiting review.",
+ "note": "Fair, plain-English summaries written for The Focus Word. Each faith is described as its own followers would recognise it, with real differences stated plainly. Followers are 2020 estimates from Pew Research Center (2025). Awaiting review.",
  "population": {"source": "Pew Research Center, How the Global Religious Landscape Changed From 2010 to 2020 (June 2025)", "url": "https://www.pewresearch.org/religion/2025/06/09/how-the-global-religious-landscape-changed-from-2010-to-2020/", "other": "Other religions together make up about 2.2% of the world, and people with no religion about 24.2% (1.9 billion)."},
  "rows": [["god","God"],["problem","The human problem"],["way","The way"],["afterlife","After death"],["jesus","Jesus"],["texts","Main scriptures"]],
  "religions": [

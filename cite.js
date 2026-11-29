@@ -1,9 +1,9 @@
-/* Scripture Atlas citation line: "Cite this page" with a stable URL and a Copy button. */
+/* The Focus Word citation line: "Cite this page" with a stable URL and a Copy button. */
 window.SACite=(()=>{
   const fmt=d=>d.toISOString().slice(0,10);
   function text(title,hash,revised){
     const url=new URL(location.pathname+(hash?'#'+hash:''),location.origin).href;
-    return `Scripture Atlas, “${title},”${revised?` revised ${revised},`:''} ${url} (accessed ${fmt(new Date())}).`;
+    return `The Focus Word, “${title},”${revised?` revised ${revised},`:''} ${url} (accessed ${fmt(new Date())}).`;
   }
   function element(title,hash,revised){
     const box=document.createElement('p');box.className='cite-line';

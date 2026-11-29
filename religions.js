@@ -5,7 +5,7 @@ const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=nu
 let d;try{d=await fetch('data/religions/religions.json?v=1').then(r=>r.json())}catch{root.textContent='Could not load. Check your connection.';return}
 const by=Object.fromEntries(d.religions.map(r=>[r.id,r]));
 function index(){
-  document.title='World religions — Scripture Atlas';root.replaceChildren();
+  document.title='World religions — The Focus Word';root.replaceChildren();
   root.append(el('div','eyebrow','COMPARE THE WORLD’S FAITHS'),el('h1',null,'World religions'),
     el('p','doctrine-lede','What the major religions teach about God, the human problem, the way to be made right and life after death, side by side, with their own scriptures to read.'));
   const grid=el('div','doctrine-cards');
@@ -22,7 +22,7 @@ function index(){
   scrollTo(0,0);
 }
 function profile(r){
-  document.title=r.name+' — World religions — Scripture Atlas';root.replaceChildren();
+  document.title=r.name+' — World religions — The Focus Word';root.replaceChildren();
   const back=el('a','doctrine-back','← All religions');back.href='#';
   const h=el('h1');h.append(el('span','religion-icon',r.icon),' '+r.name);
   root.append(back,el('div','eyebrow',(r.followers+' · '+r.origin).toUpperCase()),h,el('p','doctrine-answer',r.summary));
