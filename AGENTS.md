@@ -2,7 +2,7 @@
 
 ## Name — November 28, 2026
 
-This project was renamed from **The Focus Word** to **The Focus Word** (tagline: “Explore Scripture in context”) because the old name was already used by another Bible app. The repository is `TheFanGuys/The-Focus-Word`. **The Focus Word** (this site) is a different product from the owner's older **FocusWord** app (`TheFanGuys/FocusWord`); keep the two distinct. Internal storage keys, cache names and backup `format` values still begin with `scripture-atlas-` on purpose so visitors keep their notes, highlights and offline data — do not rename them. A custom domain is planned; update canonical URLs, `sitemap.xml` and `robots.txt` when it is set up.
+This project was renamed from **Scripture Atlas** to **The Focus Word** (tagline: “Explore Scripture in context”) because the old name was already used by another Bible app. The repository is `TheFanGuys/The-Focus-Word`. **The Focus Word** (this site) is a different product from the owner's older **FocusWord** app (`TheFanGuys/FocusWord`); keep the two distinct. Internal storage keys, cache names and backup `format` values still begin with `scripture-atlas-` on purpose so visitors keep their notes, highlights and offline data — do not rename them. A custom domain is planned; update canonical URLs, `sitemap.xml` and `robots.txt` when it is set up.
 
 ## Goal and release authority
 
