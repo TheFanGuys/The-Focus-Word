@@ -52,13 +52,14 @@ try{
  const satelliteStyle={version:8,sources:{satellite:{type:'raster',tiles:['https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg'],tileSize:256,maxzoom:14,attribution:'EOxCloudless by EOX IT Services GmbH (modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0'},elevation:{type:'raster-dem',url:'https://tiles.mapterhorn.com/tilejson.json',encoding:'terrarium'}},layers:[{id:'sea',type:'background',paint:{'background-color':'#a9c4cf'}},{id:'land',type:'fill',source:'land',paint:{'fill-color':'#efe6d2'}},{id:'coast',type:'line',source:'land',paint:{'line-color':'#8aa3ad','line-width':0.8}},{id:'lakes',type:'fill',source:'water',filter:['==',['get','kind'],'lake'],paint:{'fill-color':'#a9c4cf'}},{id:'rivers',type:'line',source:'water',filter:['==',['get','kind'],'river'],paint:{'line-color':'#7fa6b8','line-width':1}},{id:'satellite',type:'raster',source:'satellite'}],terrain:{source:'elevation',exaggeration:1.3}};
  /* Offline base map (Natural Earth, public domain) sits under the satellite layer, so the map stays usable when imagery can't load. */
  Object.assign(satelliteStyle.sources,{land:{type:'geojson',data:new URL('data/base-land.geojson?v=1',location.href).href},water:{type:'geojson',data:new URL('data/base-water.geojson?v=1',location.href).href}});
- if(!navigator.onLine){delete satelliteStyle.terrain;delete satelliteStyle.sources.elevation}
- map=new maplibregl.Map({container:'terrain-map',center:[35.2,31.6],zoom:7.2,pitch:55,bearing:-12,maxPitch:80,minZoom:4,maxZoom:19,attributionControl:false,style:satelliteStyle});
+ const offlineStyle={version:8,sources:{land:satelliteStyle.sources.land,water:satelliteStyle.sources.water},layers:satelliteStyle.layers.filter(layer=>layer.id!=='satellite')};
+ map=new maplibregl.Map({container:'terrain-map',center:[35.2,31.6],zoom:7.2,pitch:navigator.onLine?55:0,bearing:navigator.onLine?-12:0,maxPitch:80,minZoom:4,maxZoom:19,attributionControl:false,style:navigator.onLine?satelliteStyle:offlineStyle});
  map.addControl(new maplibregl.NavigationControl({visualizePitch:true}), 'top-right');map.addControl(new maplibregl.ScaleControl({maxWidth:100,unit:'metric'}));
- let mode='satellite';map.on('load',()=>{map.resize();status.textContent=navigator.onLine?'Satellite terrain · drag to move · pinch to zoom · two fingers to tilt':'Offline map · land, seas and rivers are stored on your phone; satellite imagery returns when you are online.';});
+ let mode=navigator.onLine?'satellite':'offline';$('offline-map').setAttribute('aria-pressed',String(mode==='offline'));map.on('load',()=>{map.resize();status.textContent=navigator.onLine?'Satellite terrain · drag to move · pinch to zoom · two fingers to tilt':'Offline overview · land, seas and rivers are stored on your phone; satellite imagery needs internet.';});
  async function setMode(next){
-   const streetButton=$('map-layer'),ancientButton=$('ancient-map');
-   streetButton.disabled=true;ancientButton.disabled=true;
+   if(next!=='offline'&&!navigator.onLine){status.textContent='This layer needs internet. The offline overview and place cards are available now.';return}
+   const streetButton=$('map-layer'),ancientButton=$('ancient-map'),offlineButton=$('offline-map');
+   streetButton.disabled=true;ancientButton.disabled=true;offlineButton.disabled=true;
    try{
      let style;
      if(next==='street'){
@@ -66,16 +67,19 @@ try{
        if(!response.ok)throw Error('English map style unavailable');
        style=await response.json();
        for(const layer of style.layers)if(layer.type==='symbol'&&layer.layout?.['text-field']&&layer.id!=='road_oneway'&&layer.id!=='road_oneway_opposite')layer.layout['text-field']=['coalesce',['get','name_en'],['get','name:en'],['get','name:latin'],['get','name']];
-     }else style=next==='ancient'?ancientStyle:satelliteStyle;
+     }else style=next==='offline'?offlineStyle:next==='ancient'?ancientStyle:satelliteStyle;
      map.setStyle(style);mode=next;
-     if(next==='ancient')map.easeTo({pitch:0,bearing:0,duration:500});
+     if(next==='ancient'||next==='offline')map.easeTo({pitch:0,bearing:0,duration:500});
      streetButton.textContent=next==='street'?'Satellite terrain':'Street detail · English labels';
      ancientButton.textContent=next==='ancient'?'Satellite terrain':'Ancient world · reconstructed';
      ancientButton.setAttribute('aria-pressed',String(next==='ancient'));
-     status.textContent=next==='ancient'?'Ancient World reconstruction · CAWM historical cartography, not satellite photography or proof of biblical boundaries · online only.':next==='street'?'Modern streets · English labels where available · online only.':'Modern satellite terrain · about 10 m source detail; use Google Earth for close city imagery.';
+     offlineButton.textContent=next==='offline'?'Satellite terrain · online':'Offline overview · stored on this device';
+     offlineButton.setAttribute('aria-pressed',String(next==='offline'));
+     status.textContent=next==='offline'?'Offline geographic overview · land, seas and rivers only; no roads or satellite detail.':next==='ancient'?'Ancient World reconstruction · CAWM historical cartography, not satellite photography or proof of biblical boundaries · online only.':next==='street'?'Modern streets · English labels where available · online only.':'Modern satellite terrain · about 10 m source detail; use Google Earth for close city imagery.';
    }catch(error){status.textContent='Map layer could not load. Check your connection and try again.'}
-   finally{streetButton.disabled=false;ancientButton.disabled=false}
+   finally{streetButton.disabled=false;ancientButton.disabled=false;offlineButton.disabled=false}
  }
+ $('offline-map').onclick=()=>setMode(mode==='offline'?'satellite':'offline');
  $('map-layer').onclick=()=>setMode(mode==='street'?'satellite':'street');
  $('ancient-map').onclick=()=>setMode(mode==='ancient'?'satellite':'ancient');
  map.on('error',event=>{if(event.error){status.textContent=mode==='ancient'?'Ancient map tiles could not load from CAWM. Try another layer or the local place list.':mode==='satellite'?'Satellite imagery could not load, so the stored offline map is showing. Place cards and passages still work.':'Map imagery could not load. Try another layer or the local place list.'}});window.addEventListener('offline',()=>{status.textContent='Connection lost · map imagery may stop loading; place cards and passages still work.'});
