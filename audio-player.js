@@ -1,4 +1,4 @@
-/* Section-level KJV audio. Chapter offsets and verse timestamps are pending review. */
+/* Section-level KJV audio. Generated times are suggestions; automatic follow-along requires reviewed intervals. */
 (() => {
   'use strict';
   const sourceId='librivox-armenta-kjv-original-128k';
@@ -21,7 +21,10 @@
   /* Verse timing from data/audio-timing/NN.json (tools/align_audio.py). Without it the player works as before. */
   const timing={},timingReq={};
   const loadTiming=book=>timingReq[book]||(timingReq[book]=fetch('data/audio-timing/'+String(book).padStart(2,'0')+'.json').then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{timing[book]=d;return d}));
-  const chapterTiming=(book,chapter,section)=>{const c=timing[book]?.chapters?.[chapter];return c&&c.section===section?.section&&c.match>=0.6&&Number.isFinite(c.start)?c:null};
+  // Recognition confidence is not editorial review. Only explicitly reviewed
+  // intervals may seek, turn the reader's chapter, or highlight spoken text.
+  const reviewed=c=>c?.review?.status==='verified'&&c.review.sourceSha1===sections.find(s=>s.section===c.section&&s.file===c.file)?.sha1;
+  const chapterTiming=(book,chapter,section)=>{const c=timing[book]?.chapters?.[chapter];return c&&c.section===section?.section&&reviewed(c)&&Number.isFinite(c.start)?c:null};
   const covers=r=>!!(r&&sections.some(x=>x.book===r.book&&r.chapter>=x.chapterStart&&r.chapter<=x.chapterEnd&&chapterTiming(r.book,String(r.chapter),x)));
   const seekWhenReady=t=>{if(audio.readyState>=1)audio.currentTime=t;else audio.addEventListener('loadedmetadata',()=>{audio.currentTime=t},{once:true})};
   const chapterBounds=(book,chapter,section)=>{const c=chapterTiming(book,String(chapter),section);if(!c)return null;const n=chapterTiming(book,String(chapter+1),section);return [c.start,n?n.start:Infinity]};
@@ -163,7 +166,7 @@
     if(audio.paused||!current)return;
     const data=timing[current.book];if(!data){loadTiming(current.book);return requestAnimationFrame(follow)}
     const t=audio.currentTime;let ch=null,cn=0;
-    for(const [k,c] of Object.entries(data.chapters))if(c.section===current.section&&c.match>=0.6&&c.start<=t&&Number(k)>=cn){ch=c;cn=Number(k)}
+    for(const [k,c] of Object.entries(data.chapters))if(c.section===current.section&&reviewed(c)&&c.start<=t&&Number(k)>=cn){ch=c;cn=Number(k)}
     if(ch){
       const r=ref();
       if(r&&(r.book!==current.book||r.chapter!==cn)&&!followNav){followNav=true;const book=document.querySelector('#jump-book'),chapter=document.querySelector('#jump-chapter');if(book.value!==String(current.book-1)){book.value=String(current.book-1);book.dispatchEvent(new Event('change'))}chapter.value=String(cn-1);document.querySelector('#jump-go').click();}
