@@ -7,7 +7,8 @@ const CHAPTER_KEY='scripture-atlas-audio-chapter-tags-v1';
 const VERSE_KEY='scripture-atlas-audio-verse-drafts-v1';
 let chapters={},verses={};
 try{chapters=JSON.parse(localStorage.getItem(CHAPTER_KEY)||'{}')}catch{}
-try{verses=JSON.parse(localStorage.getItem(VERSE_KEY)||'{}')?.sections||{}}catch{}
+// Older builds stored {schema,sections}; current saves store the section map itself. Read both.
+try{const raw=JSON.parse(localStorage.getItem(VERSE_KEY)||'{}')||{};verses=raw.sections||(raw.schema?{}:raw)}catch{}
 const panel=document.querySelector('.audio-panel');
 const consoleBox=document.createElement('section');consoleBox.id='audio-timing-studio';consoleBox.className='audio-timing-studio';
 consoleBox.setAttribute('aria-label','Audio timing recorder');
@@ -54,6 +55,27 @@ function save(){
   return true;
  }catch{live.textContent='Browser storage is full. Export your marks now.';return false}
 }
+// Shared with audio-review.js so quick-review approvals land in the same
+// draft store, export and import as REC marks (one in-memory copy, no clobbering).
+window.ScriptureAtlasTiming={
+ verse:(s,c,v)=>vmarks(s)[ref(s,c,v)]||null,
+ setVerseStart(s,c,v,ms,info){
+  verses[slot(s)]??={file:s.file,sha1:s.sha1,verses:{}};
+  const map=vmarks(s),key=ref(s,c,v),m=map[key]??={capturedAt:new Date().toISOString()};
+  Object.assign(m,info,{startMs:ms});
+  if(Number.isSafeInteger(m.endMs)&&m.endMs<=ms)delete m.endMs,delete m.endBasis;
+  const prev=map[ref(s,c,v-1)];
+  if(v>1&&Number.isSafeInteger(prev?.startMs)&&prev.startMs<ms&&(!Number.isSafeInteger(prev.endMs)||prev.endBasis==='next-start'))prev.endMs=ms,prev.endBasis='next-start';
+  const ok=save();render(true);return ok;
+ },
+ setVerseEnd(s,c,v,ms,info){
+  const m=vmarks(s)[ref(s,c,v)];
+  if(!Number.isSafeInteger(m?.startMs)||ms<=m.startMs)return false;
+  Object.assign(m,info,{endMs:ms,endBasis:'reviewed'});
+  const ok=save();render(true);return ok;
+ },
+ exportAll:()=>$('timing-export').click()
+};
 async function verseOptions(s,c){
  const key=s.book+'.'+c;if(loadedChapter===key)return;
  loadedChapter=key;verse.replaceChildren();verse.add(new Option('Loading…',''));
