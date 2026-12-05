@@ -162,3 +162,8 @@ Every introduction now reads "checked 2026-11-26 · other sources not yet verifi
 ## The Tabernacle in 3D (v128)
 - `tabernacle.html`: a three.js model of the Tabernacle built to the cubits in Exodus 25–27 and 36–38 (1 unit = 1 cubit), linked from Atlas → Tours & tools. Ten guided stops (overview, gate, brasen altar, laver, tent and coverings, table, candlestick, altar of incense, vail, ark and mercy seat); tap any piece or its label to open it. Each stop shows exact KJV passages loaded from `data/NN.json` and a separately labeled "New Testament connections" section. Where Scripture gives no size or placement (laver, candlestick shape, court spacing, cherubims), the card says so.
 - three.js 0.160.0 (MIT) bundled at `vendor/three-0.160.0/` with OrbitControls; the page and engine are in the offline CORE list.
+
+## Quick review of suggested audio times (v133)
+- `recorder.html` now opens with a **Quick review** card (`audio-review.js`). For the chapter open in the reader it plays about four seconds around each Whisper-suggested verse start from `data/audio-timing/NN.json`, lets the owner nudge it (±0.1 s / ±½ s), and saves approvals as `status: "reviewed-suggestion"` with `suggestedMs` and `adjustMs` in the same local draft store and export as REC marks. A last step reviews the chapter end. Approvals stay local drafts: publishing still means writing `review.status = "verified"` and `review.sourceSha1` into the timing file from an exported review.
+- Fixed: verse REC drafts were read back from the wrong shape on page load, so earlier verse marks could be lost at the next save. Both the old `{schema,sections}` and current shapes now load.
+- Playback in the card has not yet been tested on a real iPhone.
