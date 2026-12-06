@@ -16,7 +16,7 @@ italics = json.loads((ROOT / 'data/italics.json').read_text())
 intros = {e['book']: e for e in json.loads((ROOT / 'reference/introductions.json').read_text())}
 CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
        "font-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'")
-NAV = [('', 'Read'), ('study.html', 'Study'), ('atlas-home.html', 'Atlas'), ('wall.html?rev=13', 'Wall'), ('sources.html', 'About')]
+NAV = [('', 'Read'), ('study.html', 'Study'), ('atlas-home.html', 'Atlas'), ('generations.html', 'Generations'), ('wall.html?rev=13', 'Wall'), ('sources.html', 'About')]
 
 
 # Chapters that link to the Generations timeline (person id opened there)
