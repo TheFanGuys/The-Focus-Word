@@ -19,6 +19,11 @@ CSP = ("default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline';
 NAV = [('', 'Read'), ('study.html', 'Study'), ('atlas-home.html', 'Atlas'), ('wall.html?rev=13', 'Wall'), ('sources.html', 'About')]
 
 
+# Chapters that link to the Generations timeline (person id opened there)
+GENERATIONS = {"genesis|5": "luke/adam", "genesis|11": "luke/shem", "ruth|4": "luke/boaz", "1-chronicles|1": "luke/adam", "1-chronicles|2": "luke/judah", "1-chronicles|3": "matt/david", "matthew|1": "matt/abraham", "luke|3": "luke/jesus"}
+GENERATIONS = {(k.split('|')[0], int(k.split('|')[1])): v for k, v in GENERATIONS.items()}
+
+
 def slug(name):
     return re.sub(r'[^a-z0-9]+', '-', name.lower()).strip('-')
 
@@ -69,7 +74,8 @@ for number, book in enumerate(books, 1):
         body = (f'<div class="breadcrumb"><a href="../">THE BIBLE</a> <span>›</span> <a href="./">{html.escape(name.upper())}</a></div>'
                 f'<h1>{html.escape(name)} {c}</h1><p class="range">King James Version · {len(verses)} verses · '
                 f'<a href="../../#{number}.{c}.1">Open in the Scripture Atlas reader →</a></p>'
-                f'<article>{rows}</article><nav class="static-pager">{prev}<span></span>{nxt}</nav>'
+                + (f'<p class="range"><a href="../../generations.html#{GENERATIONS[(s, c)]}">See this family line in Generations →</a></p>' if (s, c) in GENERATIONS else '')
+                + f'<article>{rows}</article><nav class="static-pager">{prev}<span></span>{nxt}</nav>'
                 '<p class="aside-note">Text: King James Version (eBible eng-kjv2006, public domain outside the UK); '
                 'supplied words in italics. See <a href="../../sources.html">Sources &amp; method</a>.</p>')
         first = verses[0][:150]
