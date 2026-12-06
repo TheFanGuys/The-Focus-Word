@@ -3,7 +3,7 @@
   "source_commit": "7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f",
   "source_file": "data/ancient.jsonl",
   "license": "CC BY 4.0",
-  "modifications": "Selected frequently cited settlement records and the original nine places; retained proposed points, confidence and alternative site names, omitted source media and geometries. Added KJV passage excerpts and original passage-grounded card text; existing nine editorial descriptions retained.",
+  "modifications": "Selected frequently cited settlement records and the original nine places; retained proposed points, confidence and alternative site names, omitted source media and geometries. Added KJV passage excerpts and original passage-grounded card text; existing nine editorial descriptions retained. December 2026: added Egypt and Moab (region records plotted at OpenBible's representative point) and Patmos from the same pinned file, for Generations place links.",
   "places": [
     {
       "id": "abffcaa",
@@ -2901,6 +2901,39 @@
       ],
       "type": "settlement",
       "context": "The biblical place index identifies Eglon as a settlement. In Joshua 10:3, the KJV reads: “Wherefore Adoni-zedek king of Jerusalem sent unto Hoham king of Hebron, and unto Piram king of Jarmuth, and unto Japhia king of Lachish, and unto Debir king of Eglon, saying,” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+    },
+    {
+      "id": "af301ca",
+      "name": "Egypt",
+      "modern": "Egypt (region; OpenBible representative point near Ain Shams, ancient On/Heliopolis)",
+      "lon": 31.3075,
+      "lat": 30.129444,
+      "confidence_score": 1000,
+      "alternatives": 0,
+      "alternative_sites": [],
+      "ref": "1.12.10",
+      "passages": [
+        {
+          "label": "Genesis 12:10",
+          "ref": "1.12.10",
+          "excerpt": "And there was a famine in the land: and Abram went down into Egypt to sojourn there; for the famine was grievous in the land."
+        },
+        {
+          "label": "Genesis 46:6",
+          "ref": "1.46.6",
+          "excerpt": "And they took their cattle, and their goods, which they had gotten in the land of Canaan, and came into Egypt, Jacob, and all his seed with him:"
+        },
+        {
+          "label": "Exodus 12:41",
+          "ref": "2.12.41",
+          "excerpt": "And it came to pass at the end of the four hundred and thirty years, even the selfsame day it came to pass, that all the hosts of the LORD went out from the land of Egypt."
+        },
+        {
+          "label": "Matthew 2:14",
+          "ref": "40.2.14",
+          "excerpt": "When he arose, he took the young child and his mother by night, and departed into Egypt:"
+        }
+      ]
     },
     {
       "id": "a3fc47a",
@@ -6779,6 +6812,34 @@
       "display": "Mizpah (Tell en Nasbeh)"
     },
     {
+      "id": "aa0b1d6",
+      "name": "Moab",
+      "modern": "Moab (region east of the Dead Sea; OpenBible representative point near Kerak, Jordan)",
+      "lon": 35.701389,
+      "lat": 31.180556,
+      "confidence_score": 1000,
+      "alternatives": 0,
+      "alternative_sites": [],
+      "ref": "8.1.1",
+      "passages": [
+        {
+          "label": "Ruth 1:1",
+          "ref": "8.1.1",
+          "excerpt": "Now it came to pass in the days when the judges ruled, that there was a famine in the land. And a certain man of Beth-lehem-judah went to sojourn in the country of Moab, he, and his wife, and his two sons."
+        },
+        {
+          "label": "Ruth 1:4",
+          "ref": "8.1.4",
+          "excerpt": "And they took them wives of the women of Moab; the name of the one was Orpah, and the name of the other Ruth: and they dwelled there about ten years."
+        },
+        {
+          "label": "Ruth 1:22",
+          "ref": "8.1.22",
+          "excerpt": "So Naomi returned, and Ruth the Moabitess, her daughter in law, with her, which returned out of the country of Moab: and they came to Beth-lehem in the beginning of barley harvest."
+        }
+      ]
+    },
+    {
       "id": "a03a5d0",
       "name": "Moladah",
       "modern": "Khirbet el Waten",
@@ -7399,6 +7460,24 @@
       ],
       "type": "settlement",
       "context": "The biblical place index identifies Paphos as a settlement. In Acts 13:6, the KJV reads: “And when they had gone through the isle unto Paphos, they found a certain sorcerer, a false prophet, a Jew, whose name was Bar-jesus:” This passage records a biblical mention; the mapped position is a modern geographic proposal."
+    },
+    {
+      "id": "a8f60f3",
+      "name": "Patmos",
+      "modern": "Patmos, Greece",
+      "lon": 26.541667,
+      "lat": 37.325,
+      "confidence_score": 1000,
+      "alternatives": 0,
+      "alternative_sites": [],
+      "ref": "66.1.9",
+      "passages": [
+        {
+          "label": "Revelation 1:9",
+          "ref": "66.1.9",
+          "excerpt": "I John, who also am your brother, and companion in tribulation, and in the kingdom and patience of Jesus Christ, was in the isle that is called Patmos, for the word of God, and for the testimony of Jesus Christ."
+        }
+      ]
     },
     {
       "id": "a8a9ff9",
