@@ -310,3 +310,22 @@ Release caveat at handoff: PR #49 merged as 3d5781537c21d525a5cd2933e88cb261e898
 PR #51 merged as `2be4cff4ef57d27e0fbe0e7eca2bf33d98fc2ea6` from branch `audit/reference-evidence-queue`. The reproducible queue covered all 2,142 previously indexed-only identities, separated 1,587 people, 500 places and 55 other names/titles, and recorded 526 exact-passage Smith leads without promoting historic text into authored answers. A source-first pass authored 67 distinct person cards with exact singly linked KJV passages, explicit CrossWire Smith research-lead trails and pending-review status. The regenerated full ledger records 3,483 indexed identities; 1,408 directly explained (1,390 contextual plus 18 full cited drafts); 2,075 indexed only (1,520 people, 500 places, 55 other); zero independently reviewed. The remaining queue has 459 exact-passage Smith leads, 1,593 other direct KJV research cases and 23 unresolved-identity cases. Glossary remains 15 passage-sense drafts across two of 84 headwords.
 
 Direct data checks verified all 67 distinct IDs, singly linked passage references, status and source trail; no independently checked scholarly review or real iPhone test has occurred. Full Python regeneration, 24,435 offset check, citation/factual spot audit and actual owner correction export/import and offline upgrade remain open. v78 cache references are merged, with Pages SHA/live cache to be checked separately. PR #5 remains open and owns introductions and reference/entries.json. Next: prioritize researched place cards and remaining source leads, audit same-name collisions and unresolved geography, continue passage-specific KJV word senses; update counts only after a validated answer is displayed in all three card surfaces.
+
+## Living Bible Atlas — continuation notes — December 6, 2026
+
+Branch `feature/atlas-cinema` (stacked on `feature/generations-zoom`, PR #133; merge #133 first). Owner approved Phases 1 and 2 of the revised proposal; zero additional spending.
+
+**Done (Phase 1, map):** detail-limit setting and limit note; CAWM fade above zoom 12.5; imagery register `data/atlas-imagery.json` with patch support (no patches enabled); map-to-city flight.
+
+**Done (Phase 2, renderer and tools):** `atlas-cinema.js` WebGL depth-parallax renderer; `atlas-city.js` place-card block, full-screen viewer, period chips, hotspot layer, Then and Now slider (hidden until a licensed modern image exists); `data/atlas-media.json` with the three pilot cities as `awaiting-image`; researched briefs in `docs/atlas-briefs/`; `tools/depth-maker.html`; `tools/cinema-test.html`; `checks/atlas-media-check.py`; cache v139.
+
+**Test results (phone-sized Chromium, software WebGL):** depth-based motion verified on three stand-in paintings (frames compared at 0, 5 and 10 s); flat comparison shows the difference. First camera settings smeared near objects at the frame edge; dolly reduced and focus moved to 0.6, leaving a small edge streak at the end of the push-in on a tree touching the frame edge. Depth tool: 4.2 s per image in the browser here; browser and Python depth maps correlate 0.9996. Offline: new files are precached and the atlas reloads offline with no errors. Reduced motion shows the still and a Motion button.
+
+**Next, in order:**
+1. Owner makes the three stills from the briefs and depth maps with the tool; review each against its brief's avoid list; convert to WebP under 600 KB; set `review: approved`; add to `CITY_MEDIA`; run the check; bump the cache.
+2. Real iPhone Safari test: frame rate, heat and battery over 2 minutes, the flight, the viewer in portrait and landscape, VoiceOver labels, reduced motion, airplane mode after viewing.
+3. Add hotspots for documented features (with sources) once the real images exist; tune each city's camera.
+4. Then expand toward 25 cities, a few at a time.
+5. Later (needs approval or hardware): OpenAerialMap patch checks; Esri layer (account and terms); MP4 exports via DepthFlow or Blender; **true cinematic AI video** (Wan 2.2 needs a 24 GB NVIDIA GPU, FramePack 6 GB); Then and Now photos with recorded licences; time slider; offline map packs.
+
+**GitHub Pages budget (checked December 6, 2026 in GitHub Docs):** published sites up to 1 GB, soft bandwidth limit 100 GB a month, files over 100 MiB blocked (warning over 50 MiB). The whole site is about 172 MB; this branch adds about 51 MB (35 MB depth model and 15 MB runtime, both fetched only by the tool page) plus about 0.5 MB of stand-ins; each approved city adds about 0.5–1 MB.

@@ -1,0 +1,30 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:">
+<meta name="robots" content="noindex"><title>Atlas Cinema test · The Focus Word</title>
+<style>body{margin:0;background:#0d0b10;color:#eee;font:15px -apple-system,system-ui,sans-serif}main{max-width:900px;margin:auto;padding:14px}
+canvas{width:100%;aspect-ratio:16/9;display:block;border-radius:12px;background:#000}.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}button,select{font:inherit;padding:8px 12px;border-radius:20px;border:1px solid #555;background:#1d1a22;color:#eee}button.on{background:#d7b46a;color:#111}
+small{color:#aaa}#fps{font-variant-numeric:tabular-nums}</style></head><body><main>
+<h1 style="font-size:20px">Atlas Cinema · motion test</h1>
+<p><small>Stand-in test art from the Bible Wall, not city reconstructions. Depth maps by Depth Anything V2 Small. Compare depth-based motion with a flat pan-and-zoom.</small></p>
+<div class="row" id="cities"></div>
+<canvas id="c"></canvas>
+<div class="row"><select id="move"></select><button id="flat">Compare: flat pan-and-zoom</button><button id="pp">Pause</button><span id="fps"></span></div>
+<p><small id="info"></small></p>
+<script src="../atlas-cinema.js?v=1"></script>
+<script>
+const C={jerusalem:'Jerusalem stand-in (hill city)',babylon:'Babylon stand-in (fortress)',capernaum:'Capernaum stand-in (lake)'};
+let cur=null,city=location.hash.slice(1)||'jerusalem',flat=false;
+const mv=document.getElementById('move');AtlasCinema.moves.forEach(m=>mv.add(new Option(m,m)));
+document.getElementById('cities').innerHTML=Object.entries(C).map(([k,v])=>'<button data-c="'+k+'">'+v+'</button>').join('');
+async function load(){cur&&cur.destroy();const old=document.getElementById('c');const c=old.cloneNode();old.replaceWith(c);
+ document.querySelectorAll('[data-c]').forEach(b=>b.classList.toggle('on',b.dataset.c===city));
+ cur=await AtlasCinema.create(c,{still:'../images/atlas/test/'+city+'-standin.webp',depth:'../images/atlas/test/'+city+'-standin-depth.webp',camera:{move:mv.value,strength:flat?0:.034,seconds:10}});
+ if(flat){/* flat comparison: strength 0 keeps only the zoom, like CSS */}
+ window.__cin=cur;if(!AtlasCinema.reducedMotion())cur.play();document.getElementById('pp').textContent=cur.playing?'Pause':'Play'}
+document.getElementById('cities').onclick=e=>{const b=e.target.closest('[data-c]');if(b){city=b.dataset.c;load()}};
+mv.onchange=load;document.getElementById('flat').onclick=e=>{flat=!flat;e.target.classList.toggle('on',flat);load()};
+document.getElementById('pp').onclick=e=>{cur.playing?cur.pause():cur.play();e.target.textContent=cur.playing?'Pause':'Play'};
+let n=0,t=performance.now();(function f(){n++;const now=performance.now();if(now-t>1000){document.getElementById('fps').textContent=(cur&&cur.playing?n:0)+' fps · quality '+(cur?Math.round(cur.quality*100):0)+'%';n=0;t=now}requestAnimationFrame(f)})();
+document.getElementById('info').textContent=AtlasCinema.supported()?'WebGL available.':'WebGL unavailable: the atlas shows the still image instead.';
+load().catch(e=>document.getElementById('info').textContent='Error: '+e.message);
+</script></main></body></html>

@@ -1,0 +1,246 @@
+{
+  "version": 1,
+  "about": "City reconstruction media for the Place Atlas. Each city has one or more historical periods. A period shows on the live atlas only when review is 'approved'. 'standin' periods use Bible Wall test art and show only in preview mode (atlas.html?preview=1). See AGENTS.md (Atlas Cinema) and checks/atlas-media-check.py.",
+  "review_states": [
+    "awaiting-image",
+    "standin",
+    "pending",
+    "approved",
+    "rejected"
+  ],
+  "label": "AI-assisted reconstruction · illustrative",
+  "cities": {
+    "jerusalem": {
+      "place": "a15257a",
+      "name": "Jerusalem",
+      "fly": {
+        "zoom": 14.6,
+        "pitch": 74,
+        "bearing": 70
+      },
+      "now": null,
+      "periods": [
+        {
+          "id": "ad30",
+          "label": "AD 30",
+          "title": "Jerusalem in the time of Jesus",
+          "still": "images/atlas/cities/jerusalem-ad30.webp",
+          "depth": "images/atlas/cities/jerusalem-ad30-depth.webp",
+          "review": "awaiting-image",
+          "camera": {
+            "move": "push-in",
+            "strength": 0.03,
+            "focus": 0.6,
+            "seconds": 14,
+            "haze": 0.26,
+            "hazeColor": "#d6c9b0",
+            "glow": 0.14,
+            "sun": [
+              0.2,
+              0.15
+            ]
+          },
+          "brief": "docs/atlas-briefs/jerusalem-ad30.md",
+          "method": [
+            "Still: ChatGPT image generation from the research brief",
+            "Depth: Depth Anything V2 Small (Apache-2.0)",
+            "Motion: Atlas Cinema 2.5D (WebGL)"
+          ],
+          "documented": [
+            {
+              "item": "Herod began rebuilding the Temple about 20 BC; work on the complex continued until about AD 63, so in AD 30 parts of it were still being finished.",
+              "source": "https://rsc.byu.edu/sites/default/files/pub_content/pdf/4%20The%20Temple%20of%20Herod.pdf"
+            },
+            {
+              "item": "Herod extended the Temple Mount to the north, west and south. The Antonia fortress stood at its north-west corner and the Royal Stoa ran along the south side. The Kidron Valley prevented expansion east.",
+              "source": "https://www.biblicalarchaeology.org/daily/biblical-sites-places/temple-at-jerusalem/the-temple-mount-in-the-herodian-period/"
+            },
+            {
+              "item": "Double colonnades lined the north, east and west sides of the platform; the inner Temple enclosure stood near its middle.",
+              "source": "https://www.worldhistory.org/article/2487/herod-the-greats-building-program/"
+            },
+            {
+              "item": "Josephus gives the sanctuary as 100 cubits long, wide and high (about 45 to 50 m), its highest part.",
+              "source": "https://www.worldhistory.org/article/2487/herod-the-greats-building-program/"
+            },
+            {
+              "item": "Retaining walls of huge rectangular ashlar blocks with flat margins; most blocks weighed 2 to 5 tons.",
+              "source": "https://revnhill.github.io/herodian-temple/featuresmount"
+            },
+            {
+              "item": "Herod's palace stood in the north-west of the Upper City (the western hill, near today's Jaffa Gate), with three huge towers named Phasael, Hippicus and Mariamne at its northern end.",
+              "source": "https://cojs.org/?p=5981"
+            },
+            {
+              "item": "The Pool of Siloam, south of the City of David, was a large rock-cut pool with steps (excavated 2004–2007).",
+              "source": "https://biblearchaeologyreport.com/wp-content/uploads/2021/04/three-things-jesus-likely-saw-article-extract_bas-fall-2020-1.pdf"
+            }
+          ],
+          "inferred": [
+            "Exact appearance of the sanctuary facade (Josephus describes gold, but proportions and details are reconstructions).",
+            "Street layout, house details, market activity, crowd size and clothing colours.",
+            "Robinson's Arch staircase and the stepped street from Siloam may not have been finished by AD 30: recent findings suggest completion after about AD 17 and the stepped street from the 30s AD. Show them unfinished or leave them out."
+          ],
+          "hotspots": [],
+          "standin": {
+            "still": "images/atlas/test/jerusalem-standin.webp",
+            "depth": "images/atlas/test/jerusalem-standin-depth.webp",
+            "note": "Stand-in Bible Wall art for testing motion only. Not a reconstruction of Jerusalem."
+          }
+        }
+      ]
+    },
+    "babylon": {
+      "place": "a217d18",
+      "name": "Babylon",
+      "fly": {
+        "zoom": 14.2,
+        "pitch": 72,
+        "bearing": -40
+      },
+      "now": null,
+      "periods": [
+        {
+          "id": "c575bc",
+          "label": "c. 575 BC",
+          "title": "Babylon under Nebuchadnezzar II",
+          "still": "images/atlas/cities/babylon-c575bc.webp",
+          "depth": "images/atlas/cities/babylon-c575bc-depth.webp",
+          "review": "awaiting-image",
+          "camera": {
+            "move": "push-in",
+            "strength": 0.03,
+            "focus": 0.6,
+            "seconds": 14,
+            "haze": 0.32,
+            "hazeColor": "#e2cfa6",
+            "glow": 0.16,
+            "sun": [
+              0.78,
+              0.2
+            ]
+          },
+          "brief": "docs/atlas-briefs/babylon-c575bc.md",
+          "method": [
+            "Still: ChatGPT image generation from the research brief",
+            "Depth: Depth Anything V2 Small (Apache-2.0)",
+            "Motion: Atlas Cinema 2.5D (WebGL)"
+          ],
+          "documented": [
+            {
+              "item": "The Ishtar Gate was built about 575 BC of burnt brick with glazed brick reliefs of dragons and young bulls in tiers; it was more than 12 m high and was a double gate with a large antechamber.",
+              "source": "https://www.britannica.com/topic/Ishtar-Gate"
+            },
+            {
+              "item": "The Processional Way, paved with stone and brick, ran more than half a mile and was lined with brick lions (about 120).",
+              "source": "https://www.britannica.com/topic/Ishtar-Gate"
+            },
+            {
+              "item": "The background glaze is mainly a vivid blue imitating lapis lazuli; the creatures are mušḫuššu dragons and aurochs on the gate, lions on the street walls.",
+              "source": "https://isaw.nyu.edu/publications/newsletters/025/ishtar"
+            },
+            {
+              "item": "Under Nebuchadnezzar II (605–561 BC) a massive double wall with a moat enclosed about 10 km² on both sides of the Euphrates; a bridge on brick piers with stone capping crossed the river.",
+              "source": "https://www.britannica.com/place/Babylon-ancient-city-Mesopotamia-Asia"
+            },
+            {
+              "item": "The Etemenanki ziggurat had a base about 91 m square, seven stages, and a temple at the top; Esagila, the temple of Marduk, stood beside it.",
+              "source": "https://www.britannica.com/place/Babylon-ancient-city-Mesopotamia-Asia"
+            },
+            {
+              "item": "Buildings used baked clay brick, stamped with Nebuchadnezzar's name, laid with bitumen.",
+              "source": "https://isaw.nyu.edu/exhibitions/ishtar-gate/objects/brick-lion-1"
+            }
+          ],
+          "inferred": [
+            "The ziggurat's exact height, colours and stair arrangement (only its base plan survives).",
+            "Street-level detail, palace exteriors, gardens along the river, and daily activity.",
+            "The Hanging Gardens: no confirmed remains have been found and some place them at Nineveh, so they are not shown."
+          ],
+          "hotspots": [],
+          "standin": {
+            "still": "images/atlas/test/babylon-standin.webp",
+            "depth": "images/atlas/test/babylon-standin-depth.webp",
+            "note": "Stand-in Bible Wall art for testing motion only. Not a reconstruction of Babylon."
+          }
+        }
+      ]
+    },
+    "capernaum": {
+      "place": "af2161c",
+      "name": "Capernaum",
+      "fly": {
+        "zoom": 15,
+        "pitch": 70,
+        "bearing": 150
+      },
+      "now": null,
+      "periods": [
+        {
+          "id": "ad30",
+          "label": "AD 30",
+          "title": "Capernaum by the Sea of Galilee",
+          "still": "images/atlas/cities/capernaum-ad30.webp",
+          "depth": "images/atlas/cities/capernaum-ad30-depth.webp",
+          "review": "awaiting-image",
+          "camera": {
+            "move": "pan-right",
+            "strength": 0.028,
+            "focus": 0.6,
+            "seconds": 16,
+            "haze": 0.3,
+            "hazeColor": "#c4cdd0",
+            "glow": 0.1,
+            "sun": [
+              0.85,
+              0.12
+            ]
+          },
+          "brief": "docs/atlas-briefs/capernaum-ad30.md",
+          "method": [
+            "Still: ChatGPT image generation from the research brief",
+            "Depth: Depth Anything V2 Small (Apache-2.0)",
+            "Motion: Atlas Cinema 2.5D (WebGL)"
+          ],
+          "documented": [
+            {
+              "item": "A modest, unwalled village of about 10–12 acres and an estimated 1,000–1,500 people, spread along roughly 300–500 m of the north shore.",
+              "source": "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village"
+            },
+            {
+              "item": "Houses of unworked local basalt fieldstones bound with mortar, usually three or four single-storey rooms around a basalt-paved courtyard with ovens, grinding stones and olive presses; roofs of beams and reeds covered with mud or thatch, not tile.",
+              "source": "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village"
+            },
+            {
+              "item": "Houses stood in blocks (insulae) with streets between them; walls were covered with light-coloured plaster, and stairs along the walls led to the roof.",
+              "source": "https://embassies.gov.il/MFA/IsraelExperience/history/Pages/Capernaum%20-%20City%20of%20Jesus%20and%20its%20Jewish%20Synagogue.aspx"
+            },
+            {
+              "item": "Streets were unpaved packed earth and pebbles; no first-century monumental buildings, paved plazas, baths or aqueducts have been found.",
+              "source": "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village"
+            },
+            {
+              "item": "Fishing finds include lead and stone net weights, net needles, stone anchors and fishhooks; the first-century \"Galilee boat\" held about 5–7 men comfortably.",
+              "source": "https://rsc.byu.edu/ministry-peter-chief-apostle/simon-peter-capernaum-archaeological-survey-first-century-village"
+            },
+            {
+              "item": "The large white limestone synagogue visible today is not the synagogue of Jesus's time; it is dated to the 4th–5th century.",
+              "source": "https://jewishvirtuallibrary.org/history-wing/ancient-jewish-history/miscellaneous/capernaum"
+            }
+          ],
+          "inferred": [
+            "The first-century synagogue: Luke 7:5 says a centurion built one, but its appearance is unknown and any first-century building was probably small. Show at most a modest basalt building, or none.",
+            "Harbour: the basalt breakwater and piers mostly date to the 2nd–3rd century, so in AD 30 show only a simple landing.",
+            "Exact number of boats, sails and rigging, market stalls, clothing colours."
+          ],
+          "hotspots": [],
+          "standin": {
+            "still": "images/atlas/test/capernaum-standin.webp",
+            "depth": "images/atlas/test/capernaum-standin-depth.webp",
+            "note": "Stand-in Bible Wall art for testing motion only. Not a reconstruction of Capernaum."
+          }
+        }
+      ]
+    }
+  }
+}

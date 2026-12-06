@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "about": "Register of map imagery used by the Place Atlas. 'base' layers are always loaded; 'patches' are regional high-resolution supplements that draw only inside their bounds, above Sentinel-2. A patch is used only when enabled is true and its licence has been checked and recorded here. See the Living Bible Atlas proposal and checks/atlas-media-check.py.",
+  "base": [
+    {"id": "eox-s2cloudless", "name": "EOxCloudless (Sentinel-2)", "provider": "EOX IT Services GmbH", "resolution_m": 10, "native_maxzoom": 14, "licence": "CC BY 4.0 as credited for the 2016 mosaic (modified Copernicus Sentinel data); licence year still to re-verify", "account": false, "offline": false, "credit": "EOxCloudless by EOX IT Services GmbH (modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0"},
+    {"id": "mapterhorn", "name": "Mapterhorn terrain", "native_maxzoom": 14, "licence": "See https://mapterhorn.com/attribution/", "account": false, "offline": false},
+    {"id": "openfreemap", "name": "OpenFreeMap street map (vector)", "licence": "OpenStreetMap data, ODbL; OpenFreeMap terms", "account": false, "offline": false},
+    {"id": "cawm", "name": "CAWM Ancient World map", "native_maxzoom": 12, "licence": "CC BY 4.0", "account": false, "offline": false, "credit": "Consortium of Ancient World Mappers, University of Iowa Libraries · CC BY 4.0"}
+  ],
+  "patches": [],
+  "candidates": [
+    {"id": "openaerialmap", "name": "OpenAerialMap", "licence": "CC BY 4.0, attribution as contributors of Open Imagery Network", "account": false, "status": "Coverage of Jerusalem, Babylon and Capernaum not yet checked", "source": "https://openaerialmap.org/legal"},
+    {"id": "esri-world-imagery", "name": "Esri World Imagery", "licence": "Esri Master Agreement; Powered by Esri plus provider credits; no offline export", "account": true, "status": "Needs owner approval of terms and an ArcGIS account before use", "source": "https://Developers.arcgis.com/documentation/mapping-apis-and-services/deployment/basemap-attribution/"},
+    {"id": "maxar-open-data", "name": "Maxar Open Data (2023 Turkey-Syria earthquake)", "licence": "CC BY-NC 4.0, non-commercial only", "account": false, "status": "Possible Antioch patch while the site stays non-commercial", "source": "https://blog.maxar.com/for-a-better-world/2023/open-data-response-to-the-earthquakes-in-turkey-and-syria"}
+  ]
+}
