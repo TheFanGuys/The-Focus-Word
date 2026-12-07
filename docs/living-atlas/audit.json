@@ -1,0 +1,2462 @@
+{
+  "baseline": {
+    "places": 273,
+    "evidence": 22,
+    "mediaCities": 3
+  },
+  "places": [
+    {
+      "id": "abffcaa",
+      "name": "Abel-beth-maacah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a5a1bdd",
+      "name": "Abel-meholah",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "a8ce5c4",
+      "name": "Achshaph",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a41a054",
+      "name": "Admah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "af82614",
+      "name": "Adullam",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a6c3859",
+      "name": "Ahava",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "a7e13e1",
+      "name": "Ai 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "a1c600b",
+      "name": "Aijalon 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "afb265c",
+      "name": "Ain 2",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 6
+    },
+    {
+      "id": "aee7248",
+      "name": "Alexandria",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ab34789",
+      "name": "Anathoth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "ae41ab4",
+      "name": "Antioch 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a6c704a",
+      "name": "Antioch 2",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a7b2e63",
+      "name": "Aphek 2",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a6fc60d",
+      "name": "Aphek 3",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a38ad07",
+      "name": "Ar",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "abc358b",
+      "name": "Arad 1",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a8754c4",
+      "name": "Ariel",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "af3d9fc",
+      "name": "Arimathea",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 6
+    },
+    {
+      "id": "ae46f2e",
+      "name": "Aroer 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a173c40",
+      "name": "Arpad",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ab5175f",
+      "name": "Ashan",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a30c937",
+      "name": "Ashdod",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ac87d4c",
+      "name": "Ashkelon",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a6fea11",
+      "name": "Ashtaroth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a874951",
+      "name": "Asshur",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a1fe6e7",
+      "name": "Athens",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "af2ca0c",
+      "name": "Azekah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a3d7871",
+      "name": "Azmaveth",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a8f6a28",
+      "name": "Azmon",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "ae12e43",
+      "name": "Baal-gad",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "a76f7b7",
+      "name": "Baal-meon",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ac2f5ea",
+      "name": "Baalah 2",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a217d18",
+      "name": "Babylon 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": true,
+      "alternatives": 0
+    },
+    {
+      "id": "a3f0756",
+      "name": "Babylon 3",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a9ed5a4",
+      "name": "Bahurim",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a046454",
+      "name": "Beeroth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 7
+    },
+    {
+      "id": "ad2f6c2",
+      "name": "Beersheba 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a075d61",
+      "name": "Beersheba 2",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a62fe31",
+      "name": "Berea",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a3f8916",
+      "name": "Beth-arabah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a03cb21",
+      "name": "Beth-aven 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 11
+    },
+    {
+      "id": "a696a95",
+      "name": "Beth-aven 2",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "aabd0ba",
+      "name": "Beth-hoglah",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a75b45e",
+      "name": "Beth-horon",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a30f37b",
+      "name": "Beth-jeshimoth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "af3ce34",
+      "name": "Beth-peor",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a2a8df0",
+      "name": "Beth-shan",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a3b5b53",
+      "name": "Beth-shemesh 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "addba2a",
+      "name": "Beth-zur",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a4f35bc",
+      "name": "Bethany 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a64f355",
+      "name": "Bethel 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a112427",
+      "name": "Bethlehem 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a308715",
+      "name": "Bethlehem 2",
+      "type": "settlement",
+      "passages": 1,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "abff59d",
+      "name": "Bethphage",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a91b732",
+      "name": "Bethsaida 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a9fc13a",
+      "name": "Bethsaida 2",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": true,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a0cd098",
+      "name": "Bezer",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a871210",
+      "name": "Bozrah 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a58735e",
+      "name": "Caesarea",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ab7bf48",
+      "name": "Caesarea Philippi",
+      "type": "settlement",
+      "passages": 2,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a031bda",
+      "name": "Cana",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "af2161c",
+      "name": "Capernaum",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": true,
+      "alternatives": 1
+    },
+    {
+      "id": "af6c730",
+      "name": "Carchemish",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a053f15",
+      "name": "Carmel 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a2e5054",
+      "name": "Chephirah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a2bb265",
+      "name": "Chinnereth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a84f426",
+      "name": "City of David",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a529e92",
+      "name": "City of Palms 1",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 12
+    },
+    {
+      "id": "a4e5a69",
+      "name": "Colossae",
+      "type": "settlement",
+      "passages": 1,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a6f437a",
+      "name": "Corinth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a81cdb5",
+      "name": "Cyrene",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a6a5e97",
+      "name": "Daberath",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a69c1d4",
+      "name": "Damascus",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a513646",
+      "name": "Dan",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ad2048e",
+      "name": "Debir 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a3a2a75",
+      "name": "Dedan",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "aa401a9",
+      "name": "Derbe",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a0d784a",
+      "name": "Dibon 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a70c56b",
+      "name": "Dor",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "aaa6f7a",
+      "name": "Edrei 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a244d8f",
+      "name": "Eglon",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "af301ca",
+      "name": "Egypt",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a3fc47a",
+      "name": "Ekron",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "af0ac29",
+      "name": "Elath",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a5ccd34",
+      "name": "Elealeh",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a2410c1",
+      "name": "Elim",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a5709da",
+      "name": "Eltolad",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "ae7274b",
+      "name": "Emmaus",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": true,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "aca444b",
+      "name": "En-dor",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "aafd7c4",
+      "name": "Ephes-dammim",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a5feb15",
+      "name": "Ephesus",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "af4e985",
+      "name": "Ephrath",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a355b6e",
+      "name": "Eshtaol",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "ad68510",
+      "name": "Eshtemoa",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a27d0e0",
+      "name": "Etham",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 6
+    },
+    {
+      "id": "a573b95",
+      "name": "Ezem",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a8e53d5",
+      "name": "Ezion-geber",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "afed46a",
+      "name": "Gadara",
+      "type": "settlement",
+      "passages": 1,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a18873f",
+      "name": "Gath 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "a046c70",
+      "name": "Gath-rimmon 1",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "aa8edd2",
+      "name": "Gaza",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a264254",
+      "name": "Geba 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a9a2541",
+      "name": "Gebal 1",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a0c9a06",
+      "name": "Geliloth",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a3f5814",
+      "name": "Gerar",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "ada6b64",
+      "name": "Gerasa",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "aed6538",
+      "name": "Gezer",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a6f048c",
+      "name": "Gibbethon",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "ac24f5f",
+      "name": "Gibeah 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "aede336",
+      "name": "Gibeon",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ab94aea",
+      "name": "Gilgal 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "a6df20a",
+      "name": "Giloh",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "abb5c1e",
+      "name": "Golan",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "aa572e2",
+      "name": "Gomorrah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "a924b16",
+      "name": "Gozan",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a28a7df",
+      "name": "Hachilah",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a044272",
+      "name": "Hadid",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "abf176f",
+      "name": "Halah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "ac62cbc",
+      "name": "Hamath 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a6d9af3",
+      "name": "Haran",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a1ce1b7",
+      "name": "Hazar-enan",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a89005a",
+      "name": "Hazar-shual",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "a1b6474",
+      "name": "Hazeroth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a6f33c5",
+      "name": "Hazor 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a85151a",
+      "name": "Hebron",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "acd9137",
+      "name": "Heliopolis",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "aab9a5e",
+      "name": "Hena",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "abf2fc1",
+      "name": "Heshbon",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a8819e0",
+      "name": "Holon 1",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "ada25df",
+      "name": "Hormah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 6
+    },
+    {
+      "id": "a9dd823",
+      "name": "Horonaim 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 7
+    },
+    {
+      "id": "a54fdd6",
+      "name": "Hushah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a878d66",
+      "name": "Ibleam",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ae425aa",
+      "name": "Iconium",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a062b95",
+      "name": "Ijon",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a9ac5f9",
+      "name": "Ivvah",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "af92088",
+      "name": "Jabesh-gilead",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "ad9b1cd",
+      "name": "Jahaz",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 8
+    },
+    {
+      "id": "a539e01",
+      "name": "Jarmuth 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ad6eb0b",
+      "name": "Jattir",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a095b6e",
+      "name": "Jazer",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "a403c45",
+      "name": "Jebus",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a231f80",
+      "name": "Jericho 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "aaf03fa",
+      "name": "Jericho 2",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a15257a",
+      "name": "Jerusalem",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": true,
+      "alternatives": 0
+    },
+    {
+      "id": "ae0bf4a",
+      "name": "Jezreel 2",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ac644e9",
+      "name": "Jezreel 3",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "a5c92e1",
+      "name": "Jokneam",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ae023a9",
+      "name": "Joppa",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a7384d7",
+      "name": "Jotbathah",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "acc7184",
+      "name": "Juttah",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a2715db",
+      "name": "Kabzeel",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "ac2cef0",
+      "name": "Kadesh-barnea",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a416b43",
+      "name": "Kedemoth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "a321cb8",
+      "name": "Kedesh 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "ad74690",
+      "name": "Kedesh 4",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "ad9df93",
+      "name": "Keilah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a2d84de",
+      "name": "Kerioth",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 7
+    },
+    {
+      "id": "ae7836a",
+      "name": "Kibroth-hattaavah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "ab92800",
+      "name": "Kir 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 7
+    },
+    {
+      "id": "ab55371",
+      "name": "Kir-hareseth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a9bba61",
+      "name": "Kiriath-jearim",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ad54201",
+      "name": "Kiriathaim 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a3cc590",
+      "name": "Lachish",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a83fb1e",
+      "name": "Laodicea",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a5eb047",
+      "name": "Lebo-hamath",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "aeeaca0",
+      "name": "Lehi",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a97b595",
+      "name": "Libnah 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 6
+    },
+    {
+      "id": "a376eed",
+      "name": "Lo-debar",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "a2c5cc7",
+      "name": "Lod",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a094036",
+      "name": "Lower Beth-horon",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a397042",
+      "name": "Luz 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "af0719d",
+      "name": "Lystra",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ae00861",
+      "name": "Machpelah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ae5bfe9",
+      "name": "Mahanaim",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "abf8e4e",
+      "name": "Makkedah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "aeb9e97",
+      "name": "Mamre",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a6845b1",
+      "name": "Maon",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a5cda86",
+      "name": "Mareshah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "af4f21c",
+      "name": "Medeba",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a8554e3",
+      "name": "Megiddo",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a8ec269",
+      "name": "Memphis",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a97cb23",
+      "name": "Mephaath",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a505743",
+      "name": "Meribah 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "adea06c",
+      "name": "Michmash",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a55027d",
+      "name": "Miletus",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a734b66",
+      "name": "Millo",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a93f8b6",
+      "name": "Mishal",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a0f8af9",
+      "name": "Mizpah 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a736f6c",
+      "name": "Mizpah 3",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "aa0b1d6",
+      "name": "Moab",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a03a5d0",
+      "name": "Moladah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a6ac675",
+      "name": "Moresheth-gath",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "abfba2a",
+      "name": "Mount Sinai",
+      "passages": 2,
+      "evidence": false,
+      "media": false,
+      "alternatives": 13
+    },
+    {
+      "id": "ac6b210",
+      "name": "Naamah 2",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "ac69561",
+      "name": "Nahalal",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "aee679c",
+      "name": "Nain",
+      "type": "settlement",
+      "passages": 1,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ae1c9ea",
+      "name": "Naioth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "ad05040",
+      "name": "Naphoth-dor",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "af5884f",
+      "name": "Nazareth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ab5bd29",
+      "name": "Nebo 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a9ad5ae",
+      "name": "Netophah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a70fd5d",
+      "name": "Nineveh",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "afdda14",
+      "name": "Nob",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 6
+    },
+    {
+      "id": "ae6bfe2",
+      "name": "Ono",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a104820",
+      "name": "Ophir",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 10
+    },
+    {
+      "id": "abd637f",
+      "name": "Ophrah 2",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 6
+    },
+    {
+      "id": "a8ec7ba",
+      "name": "Paddan-aram",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a314765",
+      "name": "Paphos",
+      "type": "settlement",
+      "passages": 2,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a8f60f3",
+      "name": "Patmos",
+      "passages": 1,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a8a9ff9",
+      "name": "Penuel",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "aff04b8",
+      "name": "Perga",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a75d2c1",
+      "name": "Pergamum",
+      "type": "settlement",
+      "passages": 2,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a49e1d0",
+      "name": "Philippi",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ababfd2",
+      "name": "Pi-hahiroth",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 13
+    },
+    {
+      "id": "a40647c",
+      "name": "Pirathon",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "abc2af0",
+      "name": "Ptolemais",
+      "type": "settlement",
+      "passages": 1,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ad0520f",
+      "name": "Put",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "ae067b5",
+      "name": "Rabbah 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a6d57ed",
+      "name": "Ramah 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a90f6e1",
+      "name": "Ramah 4",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "a079b21",
+      "name": "Rameses",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a95147f",
+      "name": "Ramoth 3",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "a2fe63c",
+      "name": "Ramoth-gilead",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "ab71288",
+      "name": "Rehob 3",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 9
+    },
+    {
+      "id": "ab2bde8",
+      "name": "Riblah 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a8da370",
+      "name": "Rimmon 2",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "afc8e7a",
+      "name": "Rome",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ac3bc41",
+      "name": "Salecah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "aad7e4e",
+      "name": "Salem",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a041bb3",
+      "name": "Samaria 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": true,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "aab4a5f",
+      "name": "Sardis",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a282c15",
+      "name": "Sepharvaim",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 5
+    },
+    {
+      "id": "ae89331",
+      "name": "Shaalbim",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "adf74d4",
+      "name": "Shechem",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a9ba60c",
+      "name": "Shepham",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "aa4680a",
+      "name": "Shiloh",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ac86af5",
+      "name": "Shunem",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "acdbce0",
+      "name": "Shur",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "aa10f27",
+      "name": "Sibmah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a98e4d7",
+      "name": "Sidon",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a2e65fb",
+      "name": "Smyrna",
+      "type": "settlement",
+      "passages": 2,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a39a6b9",
+      "name": "Socoh 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a0aa664",
+      "name": "Sodom",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "a0905b5",
+      "name": "Succoth 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "aa28709",
+      "name": "Succoth 2",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a033b84",
+      "name": "Susa",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a8a6a5b",
+      "name": "Syene",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a6f05f6",
+      "name": "Taanach",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "adb008c",
+      "name": "Tahpanhes",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a5947d7",
+      "name": "Tamar 2",
+      "type": "settlement",
+      "passages": 3,
+      "evidence": false,
+      "media": false,
+      "alternatives": 2
+    },
+    {
+      "id": "a5f43dd",
+      "name": "Tarshish 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 7
+    },
+    {
+      "id": "a666ea0",
+      "name": "Tarsus",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a2e3aa0",
+      "name": "Tekoa",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a831506",
+      "name": "Teman",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 6
+    },
+    {
+      "id": "a9674fc",
+      "name": "Thebes",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "afa9d8e",
+      "name": "Thessalonica",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a94b661",
+      "name": "Thyatira",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a21f909",
+      "name": "Timnah 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a80d317",
+      "name": "Tirzah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "aaff3e1",
+      "name": "Tob",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 1
+    },
+    {
+      "id": "a91c509",
+      "name": "Troas",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a160272",
+      "name": "Tyre",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a6cf75c",
+      "name": "Ur 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 3
+    },
+    {
+      "id": "a6fa2d3",
+      "name": "Zarephath",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "abfbfb9",
+      "name": "Zeboiim",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 4
+    },
+    {
+      "id": "a0ed7ff",
+      "name": "Ziklag",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 7
+    },
+    {
+      "id": "af20c46",
+      "name": "Zion",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "a9b852f",
+      "name": "Ziph 1",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "ac31fee",
+      "name": "Zoan",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    },
+    {
+      "id": "aacfcda",
+      "name": "Zoar",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 8
+    },
+    {
+      "id": "a08174b",
+      "name": "Zorah",
+      "type": "settlement",
+      "passages": 4,
+      "evidence": false,
+      "media": false,
+      "alternatives": 0
+    }
+  ]
+}
