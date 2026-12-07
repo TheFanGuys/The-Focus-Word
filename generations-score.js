@@ -7,6 +7,12 @@
     thread:{bar:5.6,voice:'choir',chords:[[45,57,60,64],[48,55,60,67],[41,53,57,60],[43,55,59,62],[45,57,60,64],[50,57,62,65],[41,53,60,64],[43,55,60,62],[48,55,60,64],[48,55,60,67]],phrase:[3,2,3,1,2,3,2,1,3,2]},
     history:{bar:5.1,voice:'organ',chords:[[50,57,62,66],[47,59,62,66],[43,55,59,62],[45,57,61,64],[50,57,62,66],[43,55,59,66],[52,55,59,64],[45,57,62,64]],phrase:[2,3,2,1,3,2,3,2]}
   };
+  // Web Audio defaults to an ambient session on iOS, which follows Silent Mode.
+  function setMediaSession(nav,active){
+    try{
+      if(nav.audioSession)nav.audioSession.type=active?'playback':'auto';
+    }catch{/* Older browsers can still play without this API. */}
+  }
   function scene({thread,mode,step,ending}){
     const key=thread?'thread':step.history?'history':mode==='matt'?'matt':'luke';
     if(ending>=0)return {key,cue:null};
@@ -127,9 +133,9 @@
     }
     function start(){
       if(disposed)throw Error('Score is closed');
-      if(!playing){playing=true;ramp(bus.gain,.69,ac.currentTime,.58)}
+      if(!playing){playing=true;ramp(bus.gain,1.35,ac.currentTime,.58)}
       // Called from the user's Sound/Play tap, so iOS can unlock the context.
-      return ac.state==='running'?Promise.resolve():ac.resume();
+      return ac.resume();
     }
     function stop(immediate=false){
       if(!playing&&!immediate)return;
@@ -168,7 +174,7 @@
     }
     return {start,stop,frame,resetCue,stats};
   }
-  const api={scene,create};
+  const api={scene,create,setMediaSession};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   else root.FocusGenerationsScore=api;
 })(globalThis);
