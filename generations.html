@@ -59,6 +59,12 @@ a{color:var(--gold)}
 #top>*{pointer-events:auto}
 .brand{font-size:11px;letter-spacing:.22em;color:var(--dim);text-decoration:none}
 .icons{display:flex;gap:6px}
+#gen-sound{min-height:44px;border:1px solid #494161;border-radius:24px;padding:0 10px;color:#eee6ff;background:#171422dd;font:600 11px var(--sans);white-space:nowrap}
+#gen-sound[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
+#gen-sound:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+#gen-sound-note{position:fixed;top:calc(env(safe-area-inset-top) + 55px);right:12px;max-width:min(260px,calc(100vw - 24px));padding:7px 10px;border:1px solid #604d67;border-radius:8px;color:#f8edfe;background:#211829;font:13px var(--sans);z-index:8}
+#gen-sound-note:empty{display:none}
+@media(max-width:360px){#top .brand{letter-spacing:.10em}#top .icons{gap:4px}#top .icons .ib{width:34px;height:38px}#gen-sound{padding-inline:8px}}
 .ib{width:38px;height:38px;border-radius:50%;background:#17142299;border:1px solid #2c2840;display:grid;place-items:center;font-size:16px;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
 #hud{position:fixed;left:0;right:0;top:calc(env(safe-area-inset-top) + 48px);text-align:center;pointer-events:none;z-index:3}
 #cap,#bar{z-index:4}
@@ -181,11 +187,14 @@ html[data-theme=light] #line{--l-bg:#f6f3ec;--l-card:#fffdf8;--l-ink:#231d2e;--l
 <div id="top">
   <a class="brand" href="./">‹ THE FOCUS WORD</a>
   <div class="icons">
+    <button type="button" id="gen-sound" aria-label="Sound" aria-pressed="false" title="Toggle ambient soundtrack">Sound off</button>
     <button class="ib" id="bThread" aria-label="Golden Thread" title="Golden Thread">✦</button><button class="ib" id="bList" aria-label="Names list">☰</button>
     <button class="ib" id="bSet" aria-label="Settings">⚙︎</button>
     <button class="ib" id="bInfo" aria-label="How dates are figured">i</button>
   </div>
 </div>
+<p id="gen-sound-note" role="status"></p>
+<audio id="gen-score" preload="none" loop></audio>
 <div id="hud"><div id="year"></div><div id="era"></div><div id="am"></div></div>
 <div id="zoom"><button class="ib" id="zIn" aria-label="Zoom in">+</button><button class="ib" id="zOut" aria-label="Zoom out">−</button><button class="ib" id="zR" aria-label="Reset zoom" style="opacity:.45">⤢</button></div>
 <div id="cap"><div id="capI"></div><div id="capT"></div><div id="capR"></div></div>
@@ -566,7 +575,36 @@ function tick(t){
   requestAnimationFrame(tick);
 }
 // ---------- controls ----------
-function syncPlay(){const b=$('#play');b.textContent=S.playing?'❚❚':'▶';b.setAttribute('aria-label',S.playing?'Pause':'Play')}
+const soundButton=$('#gen-sound'), soundNote=$('#gen-sound-note'), score=$('#gen-score');
+let soundOn=false,soundAttempt=0;
+function soundLabel(){
+  soundButton.textContent=soundOn?'Sound on':'Sound off';
+  soundButton.setAttribute('aria-pressed',String(soundOn));
+}
+function pauseSound(){soundAttempt++;score.pause()}
+function soundUnavailable(){
+  soundOn=false;pauseSound();soundLabel();
+  // Clear the failed source so a fresh tap can retry after connectivity returns.
+  score.removeAttribute('src');score.load();
+  soundNote.textContent='Sound could not start. Tap Sound to try again.';
+}
+function syncSound(){
+  if(!soundOn||!S.playing||document.hidden){pauseSound();return}
+  if(!score.getAttribute('src'))score.src='audio/generations/quiet-thread.mp3';
+  if(!score.paused)return;
+  const attempt=++soundAttempt;
+  score.play().catch(error=>{
+    if(attempt===soundAttempt&&soundOn&&error.name!=='AbortError')soundUnavailable();
+  });
+}
+soundButton.onclick=()=>{
+  soundNote.textContent='';soundOn=!soundOn;soundLabel();syncSound();
+};
+score.addEventListener('error',()=>{if(soundOn&&score.getAttribute('src'))soundUnavailable()});
+document.addEventListener('visibilitychange',syncSound);
+addEventListener('pagehide',pauseSound);
+addEventListener('pageshow',syncSound);
+function syncPlay(){const b=$('#play');b.textContent=S.playing?'❚❚':'▶';b.setAttribute('aria-label',S.playing?'Pause':'Play');syncSound()}
 $('#zIn').onclick=()=>zoomAt(Z*1.6,W/2,nowY+panY);$('#zOut').onclick=()=>zoomAt(Z/1.6,W/2,nowY+panY);$('#zR').onclick=resetZoom;
 $('#play').onclick=()=>{if(!S.playing&&S.ending>=ENDS().length-1){S.T=0;S.ending=-1;}S.playing=!S.playing;syncPlay()};
 function seek(T,snap){S.ending=-1;S.T=Math.max(0,Math.min(steps.length-1+.999,T));if(snap){now=yearAt(S.T);scale=targetScale(stepAt(S.T).i);{const sp=steps[stepAt(S.T).i].p;if(sp)camX=sp.x;}panX=0;}}
