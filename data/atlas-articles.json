@@ -235,7 +235,14 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "Babylon was the Neo-Babylonian capital from 626 to 539 BC. Its surviving fortifications, palace remains and temple precincts illuminate the imperial setting of Judah’s exile. Modern reconstructions must be distinguished from original fabric.",
+          "url": "https://whc.unesco.org/en/list/278",
+          "label": "UNESCO"
+        }
+      ]
     },
     "a70fd5d": {
       "overview": "On the eastern bank of the Tigris near modern Mosul, Nineveh was a major Assyrian royal center.",
@@ -362,7 +369,14 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "The Lachish letters are Hebrew ostraca from the final years of Judah’s monarchy. They illuminate military communication during the Babylonian crisis without identifying every event in Kings.",
+          "url": "https://www.biblicalarchaeology.org/exhibits-events/virtual-museum-tours/",
+          "label": "Biblical Archaeology Society"
+        }
+      ]
     },
     "a112427": {
       "overview": "A town in the Judean hills south of Jerusalem, Bethlehem connects Ruth, David and the birth of Jesus.",
@@ -542,7 +556,14 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "A Latin inscription naming Pontius Pilate provides material evidence for the Roman official mentioned in the Gospels. It does not independently establish the details of Jesus’ trial.",
+          "url": "https://www.biblicalarchaeology.org/exhibits-events/virtual-museum-tours/",
+          "label": "Biblical Archaeology Society"
+        }
+      ]
     },
     "ae41ab4": {
       "overview": "A major city on the Orontes, Antioch became an important center of the early Christian mission.",
@@ -669,7 +690,14 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "The Roman and Imperial Forums and Mausoleum of Augustus illustrate the capital’s political and monumental landscape. The Colosseum belongs to a later period than Paul’s arrival.",
+          "url": "https://whc.unesco.org/en/list/91",
+          "label": "UNESCO"
+        }
+      ]
     }
   }
 }
