@@ -71,34 +71,7 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based pilot; independent historical and archaeological review pending.",
-      "nearby": [
-        {
-          "id": "a84f426",
-          "name": "City of David",
-          "km": 0.4
-        },
-        {
-          "id": "abff59d",
-          "name": "Bethphage",
-          "km": 1.6
-        },
-        {
-          "id": "afdda14",
-          "name": "Nob",
-          "km": 2
-        },
-        {
-          "id": "a4f35bc",
-          "name": "Bethany (Al Eizariya)",
-          "km": 2.1
-        },
-        {
-          "id": "a9ed5a4",
-          "name": "Bahurim",
-          "km": 2.7
-        }
-      ]
+      "review": "Scripture-based pilot; independent historical and archaeological review pending."
     },
     "a231f80": {
       "overview": "An oasis near the Jordan Valley, Jericho stands at the approach from the Jordan crossing into the central hill country.",
@@ -134,33 +107,6 @@
           "description": "Excavations at Tell es-Sultan document successive settlements, including substantial Middle Bronze Age ramparts. These remains do not by themselves establish the date of Joshua's conquest.",
           "url": "https://whc.unesco.org/en/list/1687",
           "label": "UNESCO World Heritage Centre"
-        }
-      ],
-      "nearby": [
-        {
-          "id": "ab94aea",
-          "name": "Gilgal (Khirbet el Mefjir)",
-          "km": 1.8
-        },
-        {
-          "id": "aaf03fa",
-          "name": "Jericho (Tell el Alayiq)",
-          "km": 2.3
-        },
-        {
-          "id": "a3f8916",
-          "name": "Beth-arabah",
-          "km": 6.1
-        },
-        {
-          "id": "aabd0ba",
-          "name": "Beth-hoglah",
-          "km": 7.8
-        },
-        {
-          "id": "a0c9a06",
-          "name": "Geliloth",
-          "km": 14.6
         }
       ]
     },
@@ -199,33 +145,6 @@
           "url": "https://whc.unesco.org/en/list/1565",
           "label": "UNESCO World Heritage Centre"
         }
-      ],
-      "nearby": [
-        {
-          "id": "ae00861",
-          "name": "Machpelah",
-          "km": 0.8
-        },
-        {
-          "id": "aeb9e97",
-          "name": "Mamre",
-          "km": 3.5
-        },
-        {
-          "id": "a9b852f",
-          "name": "Ziph (Tell Zif)",
-          "km": 6.4
-        },
-        {
-          "id": "addba2a",
-          "name": "Beth-zur",
-          "km": 7.2
-        },
-        {
-          "id": "ac644e9",
-          "name": "Jezreel (Yatta)",
-          "km": 8.7
-        }
       ]
     },
     "a64f355": {
@@ -256,34 +175,7 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
-      "nearby": [
-        {
-          "id": "a7e13e1",
-          "name": "Ai (Et Tell)",
-          "km": 2
-        },
-        {
-          "id": "a736f6c",
-          "name": "Mizpah (Tell en Nasbeh)",
-          "km": 4.8
-        },
-        {
-          "id": "a03cb21",
-          "name": "Beth-aven (Tell Maryam)",
-          "km": 6.5
-        },
-        {
-          "id": "adea06c",
-          "name": "Michmash",
-          "km": 6.5
-        },
-        {
-          "id": "a264254",
-          "name": "Geba (Jaba)",
-          "km": 7.5
-        }
-      ]
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
     },
     "a075d61": {
       "overview": "At the southern edge of the settled hill country, Beersheba is associated with wells, pastoral life and patriarchal journeys.",
@@ -319,33 +211,6 @@
           "description": "Tel Beer Sheba preserves an Iron Age urban plan and water collection works. These later remains should not be presented as Abraham's own settlement.",
           "url": "https://whc.unesco.org/en/list/1108/",
           "label": "UNESCO World Heritage Centre"
-        }
-      ],
-      "nearby": [
-        {
-          "id": "ab5175f",
-          "name": "Ashan",
-          "km": 5.8
-        },
-        {
-          "id": "a573b95",
-          "name": "Ezem",
-          "km": 5.8
-        },
-        {
-          "id": "a03a5d0",
-          "name": "Moladah",
-          "km": 7.8
-        },
-        {
-          "id": "a2715db",
-          "name": "Kabzeel",
-          "km": 9.8
-        },
-        {
-          "id": "ada25df",
-          "name": "Hormah",
-          "km": 11.7
         }
       ]
     },
@@ -384,33 +249,6 @@
           "url": "https://whc.unesco.org/en/list/278",
           "label": "UNESCO"
         }
-      ],
-      "nearby": [
-        {
-          "id": "ab92800",
-          "name": "Kir (Der)",
-          "km": 155.1
-        },
-        {
-          "id": "a6cf75c",
-          "name": "Ur (Tell el Muqayyar)",
-          "km": 237.1
-        },
-        {
-          "id": "aab9a5e",
-          "name": "Hena",
-          "km": 304
-        },
-        {
-          "id": "a874951",
-          "name": "Asshur",
-          "km": 341.1
-        },
-        {
-          "id": "a033b84",
-          "name": "Susa",
-          "km": 362.4
-        }
       ]
     },
     "a70fd5d": {
@@ -442,31 +280,16 @@
         }
       ],
       "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
-      "nearby": [
+      "archaeology": [
         {
-          "id": "abf176f",
-          "name": "Halah",
-          "km": 8.9
+          "description": "Sennacherib's Southwest Palace contained carved stone panels depicting imperial campaigns, court activity and the transport of monumental sculptures. The reliefs illuminate Assyrian royal ideology and the setting of 2 Kings 18–19; they are royal representations, not neutral accounts.",
+          "url": "https://www.metmuseum.org/it/essays/nineveh",
+          "label": "Metropolitan Museum of Art"
         },
         {
-          "id": "a874951",
-          "name": "Asshur",
-          "km": 100.9
-        },
-        {
-          "id": "aab9a5e",
-          "name": "Hena",
-          "km": 245.5
-        },
-        {
-          "id": "a924b16",
-          "name": "Gozan",
-          "km": 282.7
-        },
-        {
-          "id": "a6d9af3",
-          "name": "Haran",
-          "km": 372
+          "description": "Excavations at the Nergal Gate and Nebi Yunus recovered royal inscriptions associated with Sennacherib, Esarhaddon and Ashurbanipal.",
+          "url": "https://doi.org/10.1017/irq.2017.7",
+          "label": "Iraq, peer-reviewed archaeological journal"
         }
       ]
     },
@@ -499,31 +322,11 @@
         }
       ],
       "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
-      "nearby": [
+      "archaeology": [
         {
-          "id": "a6c3859",
-          "name": "Ahava",
-          "km": 237.1
-        },
-        {
-          "id": "a217d18",
-          "name": "Babylon (2 Kings)",
-          "km": 237.1
-        },
-        {
-          "id": "ab92800",
-          "name": "Kir (Der)",
-          "km": 240.9
-        },
-        {
-          "id": "a033b84",
-          "name": "Susa",
-          "km": 245.4
-        },
-        {
-          "id": "aab9a5e",
-          "name": "Hena",
-          "km": 540.6
+          "description": "Ur forms part of the UNESCO-listed ancient urban landscape of southern Mesopotamia. Its archaeological remains provide context for early urban civilization, but do not identify Abraham's household.",
+          "url": "https://whc.unesco.org/en/list/1481/",
+          "label": "UNESCO World Heritage Centre"
         }
       ]
     },
@@ -562,33 +365,6 @@
           "url": "https://whc.unesco.org/en/list/1108/",
           "label": "UNESCO World Heritage Centre"
         }
-      ],
-      "nearby": [
-        {
-          "id": "a6f05f6",
-          "name": "Taanach",
-          "km": 7.8
-        },
-        {
-          "id": "abd637f",
-          "name": "Ophrah (Afula)",
-          "km": 10.1
-        },
-        {
-          "id": "ac69561",
-          "name": "Nahalal",
-          "km": 10.5
-        },
-        {
-          "id": "a5c92e1",
-          "name": "Jokneam",
-          "km": 11.3
-        },
-        {
-          "id": "ae0bf4a",
-          "name": "Jezreel (Tel Yizre’el)",
-          "km": 13.8
-        }
       ]
     },
     "a3cc590": {
@@ -625,33 +401,6 @@
           "description": "The Lachish letters are Hebrew ostraca from the final years of Judah’s monarchy. They illuminate military communication during the Babylonian crisis without identifying every event in Kings.",
           "url": "https://www.biblicalarchaeology.org/exhibits-events/virtual-museum-tours/",
           "label": "Biblical Archaeology Society"
-        }
-      ],
-      "nearby": [
-        {
-          "id": "a5cda86",
-          "name": "Mareshah",
-          "km": 5.6
-        },
-        {
-          "id": "a97b595",
-          "name": "Libnah (Tell Bornat)",
-          "km": 7.5
-        },
-        {
-          "id": "a6ac675",
-          "name": "Moresheth-gath",
-          "km": 9.9
-        },
-        {
-          "id": "a244d8f",
-          "name": "Eglon",
-          "km": 11.1
-        },
-        {
-          "id": "abf8e4e",
-          "name": "Makkedah",
-          "km": 11.6
         }
       ]
     },
@@ -690,33 +439,6 @@
           "url": "https://whc.unesco.org/en/list/1433",
           "label": "UNESCO World Heritage Centre"
         }
-      ],
-      "nearby": [
-        {
-          "id": "a9ad5ae",
-          "name": "Netophah",
-          "km": 4.3
-        },
-        {
-          "id": "a54fdd6",
-          "name": "Hushah",
-          "km": 7.2
-        },
-        {
-          "id": "a2e3aa0",
-          "name": "Tekoa",
-          "km": 8
-        },
-        {
-          "id": "a84f426",
-          "name": "City of David",
-          "km": 8.1
-        },
-        {
-          "id": "a8754c4",
-          "name": "Ariel",
-          "km": 8.4
-        }
       ]
     },
     "af5884f": {
@@ -747,34 +469,7 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
-      "nearby": [
-        {
-          "id": "a6a5e97",
-          "name": "Daberath",
-          "km": 7.5
-        },
-        {
-          "id": "aee679c",
-          "name": "Nain",
-          "km": 9.3
-        },
-        {
-          "id": "ac69561",
-          "name": "Nahalal",
-          "km": 9.8
-        },
-        {
-          "id": "abd637f",
-          "name": "Ophrah (Afula)",
-          "km": 10.7
-        },
-        {
-          "id": "aca444b",
-          "name": "En-dor",
-          "km": 10.8
-        }
-      ]
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
     },
     "af2161c": {
       "overview": "A settlement on the northern shore of the Sea of Galilee, Capernaum became a center of Jesus' Galilean ministry.",
@@ -804,34 +499,7 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
-      "nearby": [
-        {
-          "id": "a2bb265",
-          "name": "Chinnereth",
-          "km": 3.7
-        },
-        {
-          "id": "a91b732",
-          "name": "Bethsaida (At Tell, Matthew)",
-          "km": 6.2
-        },
-        {
-          "id": "a9fc13a",
-          "name": "Bethsaida (At Tell, Mark)",
-          "km": 6.2
-        },
-        {
-          "id": "a6fc60d",
-          "name": "Aphek (Tel Ein Gev)",
-          "km": 12.3
-        },
-        {
-          "id": "a6f33c5",
-          "name": "Hazor (Tel Hazor)",
-          "km": 15.3
-        }
-      ]
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
     },
     "a4f35bc": {
       "overview": "On the eastern side of the Mount of Olives, Bethany was a village near Jerusalem associated with Jesus' friends.",
@@ -861,34 +529,7 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
-      "nearby": [
-        {
-          "id": "abff59d",
-          "name": "Bethphage",
-          "km": 0.8
-        },
-        {
-          "id": "a84f426",
-          "name": "City of David",
-          "km": 1.9
-        },
-        {
-          "id": "a8754c4",
-          "name": "Ariel",
-          "km": 2.1
-        },
-        {
-          "id": "a403c45",
-          "name": "Jebus",
-          "km": 2.1
-        },
-        {
-          "id": "a15257a",
-          "name": "Jerusalem",
-          "km": 2.1
-        }
-      ]
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
     },
     "a031bda": {
       "overview": "A Galilean settlement remembered in John's Gospel for signs performed by Jesus.",
@@ -918,34 +559,7 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
-      "nearby": [
-        {
-          "id": "af5884f",
-          "name": "Nazareth",
-          "km": 13.4
-        },
-        {
-          "id": "a308715",
-          "name": "Bethlehem of Zebulun",
-          "km": 14.6
-        },
-        {
-          "id": "a93f8b6",
-          "name": "Mishal",
-          "km": 15.2
-        },
-        {
-          "id": "ab71288",
-          "name": "Rehob (Tell Bir el Gharbi)",
-          "km": 15.2
-        },
-        {
-          "id": "a6a5e97",
-          "name": "Daberath",
-          "km": 15.6
-        }
-      ]
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
     },
     "a58735e": {
       "overview": "A Mediterranean coastal city and Roman administrative center, Caesarea links the gospel's expansion with imperial government.",
@@ -982,33 +596,6 @@
           "url": "https://www.biblicalarchaeology.org/exhibits-events/virtual-museum-tours/",
           "label": "Biblical Archaeology Society"
         }
-      ],
-      "nearby": [
-        {
-          "id": "a70c56b",
-          "name": "Dor",
-          "km": 13.3
-        },
-        {
-          "id": "ad05040",
-          "name": "Naphoth-dor",
-          "km": 13.3
-        },
-        {
-          "id": "a5c92e1",
-          "name": "Jokneam",
-          "km": 27.3
-        },
-        {
-          "id": "a8554e3",
-          "name": "Megiddo",
-          "km": 29
-        },
-        {
-          "id": "a6f05f6",
-          "name": "Taanach",
-          "km": 30.8
-        }
       ]
     },
     "ae41ab4": {
@@ -1039,34 +626,7 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
-      "nearby": [
-        {
-          "id": "a173c40",
-          "name": "Arpad",
-          "km": 87.1
-        },
-        {
-          "id": "ac62cbc",
-          "name": "Hamath (Hama)",
-          "km": 132
-        },
-        {
-          "id": "a666ea0",
-          "name": "Tarsus",
-          "km": 137.4
-        },
-        {
-          "id": "af6c730",
-          "name": "Carchemish",
-          "km": 177.8
-        },
-        {
-          "id": "a9ac5f9",
-          "name": "Ivvah",
-          "km": 177.8
-        }
-      ]
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
     },
     "a5feb15": {
       "overview": "A major city of Roman Asia, Ephesus was a center of commerce, religious life and Paul's ministry.",
@@ -1103,33 +663,6 @@
           "url": "https://whc.unesco.org/en/list/1018",
           "label": "UNESCO World Heritage Centre"
         }
-      ],
-      "nearby": [
-        {
-          "id": "a55027d",
-          "name": "Miletus",
-          "km": 45.7
-        },
-        {
-          "id": "a2e65fb",
-          "name": "Smyrna",
-          "km": 56.2
-        },
-        {
-          "id": "aab4a5f",
-          "name": "Sardis",
-          "km": 86.4
-        },
-        {
-          "id": "a8f60f3",
-          "name": "Patmos",
-          "km": 98.1
-        },
-        {
-          "id": "a94b661",
-          "name": "Thyatira",
-          "km": 117.3
-        }
       ]
     },
     "a6f437a": {
@@ -1160,34 +693,7 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
-      "nearby": [
-        {
-          "id": "a1fe6e7",
-          "name": "Athens",
-          "km": 74.7
-        },
-        {
-          "id": "a62fe31",
-          "name": "Berea",
-          "km": 296.3
-        },
-        {
-          "id": "afa9d8e",
-          "name": "Thessalonica",
-          "km": 303.8
-        },
-        {
-          "id": "a8f60f3",
-          "name": "Patmos",
-          "km": 329
-        },
-        {
-          "id": "a91c509",
-          "name": "Troas",
-          "km": 350.5
-        }
-      ]
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
     },
     "afc8e7a": {
       "overview": "The imperial capital on the Tiber provides the final geographic setting of Acts and the destination of Paul's letter to Roman believers.",
@@ -1224,34 +730,7380 @@
           "url": "https://whc.unesco.org/en/list/91",
           "label": "UNESCO"
         }
-      ],
-      "nearby": [
-        {
-          "id": "a62fe31",
-          "name": "Berea",
-          "km": 826.5
-        },
-        {
-          "id": "afa9d8e",
-          "name": "Thessalonica",
-          "km": 884.8
-        },
-        {
-          "id": "a49e1d0",
-          "name": "Philippi",
-          "km": 987.4
-        },
-        {
-          "id": "a6f437a",
-          "name": "Corinth",
-          "km": 990.3
-        },
-        {
-          "id": "a1fe6e7",
-          "name": "Athens",
-          "km": 1051.9
-        }
       ]
     }
+  },
+  "nearby": {
+    "abffcaa": [
+      {
+        "id": "a513646",
+        "name": "Dan",
+        "km": 6.7
+      },
+      {
+        "id": "a062b95",
+        "name": "Ijon",
+        "km": 9.7
+      },
+      {
+        "id": "ab7bf48",
+        "name": "Caesarea Philippi",
+        "km": 10.5
+      },
+      {
+        "id": "a321cb8",
+        "name": "Kedesh (Tel Kedesh)",
+        "km": 17
+      },
+      {
+        "id": "a6f33c5",
+        "name": "Hazor (Tel Hazor)",
+        "km": 26.7
+      }
+    ],
+    "a5a1bdd": [
+      {
+        "id": "af92088",
+        "name": "Jabesh-gilead",
+        "km": 11.8
+      },
+      {
+        "id": "a2a8df0",
+        "name": "Beth-shan",
+        "km": 15.4
+      },
+      {
+        "id": "a0905b5",
+        "name": "Succoth (Tell Deir Alla)",
+        "km": 20.6
+      },
+      {
+        "id": "a80d317",
+        "name": "Tirzah",
+        "km": 23.1
+      },
+      {
+        "id": "ae5bfe9",
+        "name": "Mahanaim",
+        "km": 24.1
+      }
+    ],
+    "a8ce5c4": [
+      {
+        "id": "a308715",
+        "name": "Bethlehem of Zebulun",
+        "km": 9.3
+      },
+      {
+        "id": "a5c92e1",
+        "name": "Jokneam",
+        "km": 10.7
+      },
+      {
+        "id": "ac69561",
+        "name": "Nahalal",
+        "km": 13.3
+      },
+      {
+        "id": "a93f8b6",
+        "name": "Mishal",
+        "km": 13.9
+      },
+      {
+        "id": "ab71288",
+        "name": "Rehob (Tell Bir el Gharbi)",
+        "km": 17.5
+      }
+    ],
+    "a41a054": [
+      {
+        "id": "aacfcda",
+        "name": "Zoar",
+        "km": 19.4
+      },
+      {
+        "id": "a9dd823",
+        "name": "Horonaim (El Iraq)",
+        "km": 22.6
+      },
+      {
+        "id": "ab55371",
+        "name": "Kir-hareseth",
+        "km": 24.2
+      },
+      {
+        "id": "aa0b1d6",
+        "name": "Moab",
+        "km": 24.2
+      },
+      {
+        "id": "abc358b",
+        "name": "Arad (Tel Arad)",
+        "km": 31.9
+      }
+    ],
+    "af82614": [
+      {
+        "id": "a8819e0",
+        "name": "Holon (Khirbet Alin)",
+        "km": 3
+      },
+      {
+        "id": "ad9df93",
+        "name": "Keilah",
+        "km": 4.2
+      },
+      {
+        "id": "a39a6b9",
+        "name": "Socoh (Tel Socho)",
+        "km": 4.2
+      },
+      {
+        "id": "aafd7c4",
+        "name": "Ephes-dammim",
+        "km": 6
+      },
+      {
+        "id": "a539e01",
+        "name": "Jarmuth (Tel Yarmuth)",
+        "km": 6.8
+      }
+    ],
+    "a6c3859": [
+      {
+        "id": "ab92800",
+        "name": "Kir (Der)",
+        "km": 155.1
+      },
+      {
+        "id": "a6cf75c",
+        "name": "Ur (Tell el Muqayyar)",
+        "km": 237.1
+      },
+      {
+        "id": "aab9a5e",
+        "name": "Hena",
+        "km": 304
+      },
+      {
+        "id": "a874951",
+        "name": "Asshur",
+        "km": 341.1
+      },
+      {
+        "id": "a033b84",
+        "name": "Susa",
+        "km": 362.4
+      }
+    ],
+    "a7e13e1": [
+      {
+        "id": "a696a95",
+        "name": "Beth-aven (Beitin)",
+        "km": 2
+      },
+      {
+        "id": "a64f355",
+        "name": "Bethel (Beitin)",
+        "km": 2
+      },
+      {
+        "id": "a397042",
+        "name": "Luz (Beitin)",
+        "km": 2
+      },
+      {
+        "id": "adea06c",
+        "name": "Michmash",
+        "km": 5.1
+      },
+      {
+        "id": "a03cb21",
+        "name": "Beth-aven (Tell Maryam)",
+        "km": 5.3
+      }
+    ],
+    "a1c600b": [
+      {
+        "id": "ae89331",
+        "name": "Shaalbim",
+        "km": 4.7
+      },
+      {
+        "id": "a355b6e",
+        "name": "Eshtaol",
+        "km": 6
+      },
+      {
+        "id": "a2e5054",
+        "name": "Chephirah",
+        "km": 7.9
+      },
+      {
+        "id": "a75b45e",
+        "name": "Beth-horon",
+        "km": 8.2
+      },
+      {
+        "id": "a094036",
+        "name": "Lower Beth-horon",
+        "km": 8.2
+      }
+    ],
+    "afb265c": [
+      {
+        "id": "a2715db",
+        "name": "Kabzeel",
+        "km": 12.5
+      },
+      {
+        "id": "ab5175f",
+        "name": "Ashan",
+        "km": 13.1
+      },
+      {
+        "id": "a573b95",
+        "name": "Ezem",
+        "km": 13.1
+      },
+      {
+        "id": "a244d8f",
+        "name": "Eglon",
+        "km": 13.4
+      },
+      {
+        "id": "ad6eb0b",
+        "name": "Jattir",
+        "km": 14.7
+      }
+    ],
+    "aee7248": [
+      {
+        "id": "af301ca",
+        "name": "Egypt",
+        "km": 178.7
+      },
+      {
+        "id": "acd9137",
+        "name": "Heliopolis",
+        "km": 178.7
+      },
+      {
+        "id": "a079b21",
+        "name": "Rameses",
+        "km": 189.6
+      },
+      {
+        "id": "ac31fee",
+        "name": "Zoan",
+        "km": 190.3
+      },
+      {
+        "id": "a8ec269",
+        "name": "Memphis",
+        "km": 197.2
+      }
+    ],
+    "ab34789": [
+      {
+        "id": "a9ed5a4",
+        "name": "Bahurim",
+        "km": 1.8
+      },
+      {
+        "id": "afdda14",
+        "name": "Nob",
+        "km": 2.1
+      },
+      {
+        "id": "a3d7871",
+        "name": "Azmaveth",
+        "km": 3.1
+      },
+      {
+        "id": "ac24f5f",
+        "name": "Gibeah (Tel el Ful)",
+        "km": 3.1
+      },
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 3.4
+      }
+    ],
+    "ae41ab4": [
+      {
+        "id": "a173c40",
+        "name": "Arpad",
+        "km": 87.1
+      },
+      {
+        "id": "ac62cbc",
+        "name": "Hamath (Hama)",
+        "km": 132
+      },
+      {
+        "id": "a666ea0",
+        "name": "Tarsus",
+        "km": 137.4
+      },
+      {
+        "id": "af6c730",
+        "name": "Carchemish",
+        "km": 177.8
+      },
+      {
+        "id": "a9ac5f9",
+        "name": "Ivvah",
+        "km": 177.8
+      }
+    ],
+    "a6c704a": [
+      {
+        "id": "ae425aa",
+        "name": "Iconium",
+        "km": 123.8
+      },
+      {
+        "id": "af0719d",
+        "name": "Lystra",
+        "km": 127.6
+      },
+      {
+        "id": "aff04b8",
+        "name": "Perga",
+        "km": 152.5
+      },
+      {
+        "id": "a4e5a69",
+        "name": "Colossae",
+        "km": 178.5
+      },
+      {
+        "id": "a83fb1e",
+        "name": "Laodicea",
+        "km": 189.6
+      }
+    ],
+    "a7b2e63": [
+      {
+        "id": "ae6bfe2",
+        "name": "Ono",
+        "km": 10.5
+      },
+      {
+        "id": "a046c70",
+        "name": "Gath-rimmon (Tel Gerisa)",
+        "km": 11.7
+      },
+      {
+        "id": "af3d9fc",
+        "name": "Arimathea",
+        "km": 12
+      },
+      {
+        "id": "a044272",
+        "name": "Hadid",
+        "km": 15.9
+      },
+      {
+        "id": "a2c5cc7",
+        "name": "Lod",
+        "km": 17.5
+      }
+    ],
+    "a6fc60d": [
+      {
+        "id": "ad74690",
+        "name": "Kedesh (Khirbet Qedish)",
+        "km": 9.4
+      },
+      {
+        "id": "a376eed",
+        "name": "Lo-debar",
+        "km": 11.1
+      },
+      {
+        "id": "af2161c",
+        "name": "Capernaum",
+        "km": 12.3
+      },
+      {
+        "id": "a2bb265",
+        "name": "Chinnereth",
+        "km": 13.3
+      },
+      {
+        "id": "a91b732",
+        "name": "Bethsaida (At Tell, Matthew)",
+        "km": 14.1
+      }
+    ],
+    "a38ad07": [
+      {
+        "id": "ae46f2e",
+        "name": "Aroer (Arair)",
+        "km": 12.8
+      },
+      {
+        "id": "a0d784a",
+        "name": "Dibon (Tall Dhiban)",
+        "km": 15.8
+      },
+      {
+        "id": "a97cb23",
+        "name": "Mephaath",
+        "km": 20.3
+      },
+      {
+        "id": "a416b43",
+        "name": "Kedemoth",
+        "km": 21.2
+      },
+      {
+        "id": "ab55371",
+        "name": "Kir-hareseth",
+        "km": 21.4
+      }
+    ],
+    "abc358b": [
+      {
+        "id": "ad6eb0b",
+        "name": "Jattir",
+        "km": 13.1
+      },
+      {
+        "id": "a6845b1",
+        "name": "Maon",
+        "km": 14.3
+      },
+      {
+        "id": "ad68510",
+        "name": "Eshtemoa",
+        "km": 14.4
+      },
+      {
+        "id": "a053f15",
+        "name": "Carmel (Khirbet el Kirmil)",
+        "km": 15.8
+      },
+      {
+        "id": "ada25df",
+        "name": "Hormah",
+        "km": 17.6
+      }
+    ],
+    "a8754c4": [
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 0.4
+      },
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 1.6
+      },
+      {
+        "id": "afdda14",
+        "name": "Nob",
+        "km": 2
+      },
+      {
+        "id": "a4f35bc",
+        "name": "Bethany (Al Eizariya)",
+        "km": 2.1
+      },
+      {
+        "id": "a9ed5a4",
+        "name": "Bahurim",
+        "km": 2.7
+      }
+    ],
+    "af3d9fc": [
+      {
+        "id": "a044272",
+        "name": "Hadid",
+        "km": 9.6
+      },
+      {
+        "id": "a7b2e63",
+        "name": "Aphek (Tell Ras el Ain)",
+        "km": 12
+      },
+      {
+        "id": "a2c5cc7",
+        "name": "Lod",
+        "km": 14.2
+      },
+      {
+        "id": "ae6bfe2",
+        "name": "Ono",
+        "km": 14.3
+      },
+      {
+        "id": "a75b45e",
+        "name": "Beth-horon",
+        "km": 16
+      }
+    ],
+    "ae46f2e": [
+      {
+        "id": "a0d784a",
+        "name": "Dibon (Tall Dhiban)",
+        "km": 5.4
+      },
+      {
+        "id": "a416b43",
+        "name": "Kedemoth",
+        "km": 8.9
+      },
+      {
+        "id": "a97cb23",
+        "name": "Mephaath",
+        "km": 10
+      },
+      {
+        "id": "a38ad07",
+        "name": "Ar",
+        "km": 12.8
+      },
+      {
+        "id": "a2d84de",
+        "name": "Kerioth",
+        "km": 14.8
+      }
+    ],
+    "a173c40": [
+      {
+        "id": "ae41ab4",
+        "name": "Antioch (Antioch on the Orontes)",
+        "km": 87.1
+      },
+      {
+        "id": "af6c730",
+        "name": "Carchemish",
+        "km": 91.2
+      },
+      {
+        "id": "ac62cbc",
+        "name": "Hamath (Hama)",
+        "km": 151.8
+      },
+      {
+        "id": "a6d9af3",
+        "name": "Haran",
+        "km": 178.3
+      },
+      {
+        "id": "a8ec7ba",
+        "name": "Paddan-aram",
+        "km": 178.3
+      }
+    ],
+    "ab5175f": [
+      {
+        "id": "ad2f6c2",
+        "name": "Beersheba (Tel Beer Sheva, Joshua)",
+        "km": 5.8
+      },
+      {
+        "id": "a075d61",
+        "name": "Beersheba (Tel Beer Sheva, Genesis)",
+        "km": 5.8
+      },
+      {
+        "id": "a5709da",
+        "name": "Eltolad",
+        "km": 5.8
+      },
+      {
+        "id": "a89005a",
+        "name": "Hazar-shual",
+        "km": 5.8
+      },
+      {
+        "id": "a03a5d0",
+        "name": "Moladah",
+        "km": 12.1
+      }
+    ],
+    "a30c937": [
+      {
+        "id": "ac87d4c",
+        "name": "Ashkelon",
+        "km": 14.8
+      },
+      {
+        "id": "a3fc47a",
+        "name": "Ekron",
+        "km": 18.5
+      },
+      {
+        "id": "a18873f",
+        "name": "Gath (Tell es Safi)",
+        "km": 19
+      },
+      {
+        "id": "a6f048c",
+        "name": "Gibbethon",
+        "km": 22.5
+      },
+      {
+        "id": "a21f909",
+        "name": "Timnah (Tel Batash)",
+        "km": 24.1
+      }
+    ],
+    "ac87d4c": [
+      {
+        "id": "a30c937",
+        "name": "Ashdod",
+        "km": 14.8
+      },
+      {
+        "id": "aa8edd2",
+        "name": "Gaza",
+        "km": 19.4
+      },
+      {
+        "id": "a18873f",
+        "name": "Gath (Tell es Safi)",
+        "km": 28.8
+      },
+      {
+        "id": "a3cc590",
+        "name": "Lachish",
+        "km": 30.7
+      },
+      {
+        "id": "a97b595",
+        "name": "Libnah (Tell Bornat)",
+        "km": 31.2
+      }
+    ],
+    "a6fea11": [
+      {
+        "id": "abb5c1e",
+        "name": "Golan",
+        "km": 8
+      },
+      {
+        "id": "aaa6f7a",
+        "name": "Edrei (Daraa)",
+        "km": 21.6
+      },
+      {
+        "id": "a95147f",
+        "name": "Ramoth (Tall er Rumeith)",
+        "km": 33.8
+      },
+      {
+        "id": "a2fe63c",
+        "name": "Ramoth-gilead",
+        "km": 33.8
+      },
+      {
+        "id": "aaff3e1",
+        "name": "Tob",
+        "km": 34.2
+      }
+    ],
+    "a874951": [
+      {
+        "id": "a70fd5d",
+        "name": "Nineveh",
+        "km": 100.9
+      },
+      {
+        "id": "abf176f",
+        "name": "Halah",
+        "km": 108.6
+      },
+      {
+        "id": "aab9a5e",
+        "name": "Hena",
+        "km": 168.1
+      },
+      {
+        "id": "a924b16",
+        "name": "Gozan",
+        "km": 327
+      },
+      {
+        "id": "a6c3859",
+        "name": "Ahava",
+        "km": 341.1
+      }
+    ],
+    "a1fe6e7": [
+      {
+        "id": "a6f437a",
+        "name": "Corinth",
+        "km": 74.7
+      },
+      {
+        "id": "a8f60f3",
+        "name": "Patmos",
+        "km": 258
+      },
+      {
+        "id": "a91c509",
+        "name": "Troas",
+        "km": 289
+      },
+      {
+        "id": "a2e65fb",
+        "name": "Smyrna",
+        "km": 302.2
+      },
+      {
+        "id": "afa9d8e",
+        "name": "Thessalonica",
+        "km": 304
+      }
+    ],
+    "af2ca0c": [
+      {
+        "id": "a539e01",
+        "name": "Jarmuth (Tel Yarmuth)",
+        "km": 3.8
+      },
+      {
+        "id": "a39a6b9",
+        "name": "Socoh (Tel Socho)",
+        "km": 4.2
+      },
+      {
+        "id": "a3b5b53",
+        "name": "Beth-shemesh (Tel Bet Shemesh)",
+        "km": 6.7
+      },
+      {
+        "id": "a6ac675",
+        "name": "Moresheth-gath",
+        "km": 7.7
+      },
+      {
+        "id": "aeeaca0",
+        "name": "Lehi",
+        "km": 8.2
+      }
+    ],
+    "a3d7871": [
+      {
+        "id": "a264254",
+        "name": "Geba (Jaba)",
+        "km": 2.5
+      },
+      {
+        "id": "ab34789",
+        "name": "Anathoth",
+        "km": 3.1
+      },
+      {
+        "id": "ac24f5f",
+        "name": "Gibeah (Tel el Ful)",
+        "km": 3.2
+      },
+      {
+        "id": "ae1c9ea",
+        "name": "Naioth",
+        "km": 3.6
+      },
+      {
+        "id": "a6d57ed",
+        "name": "Ramah (Al Ram, Joshua)",
+        "km": 3.6
+      }
+    ],
+    "a8f6a28": [
+      {
+        "id": "ac2cef0",
+        "name": "Kadesh-barnea",
+        "km": 9.6
+      },
+      {
+        "id": "a505743",
+        "name": "Meribah (Ain el Qudeirat)",
+        "km": 9.6
+      },
+      {
+        "id": "ad2f6c2",
+        "name": "Beersheba (Tel Beer Sheva, Joshua)",
+        "km": 78.6
+      },
+      {
+        "id": "a075d61",
+        "name": "Beersheba (Tel Beer Sheva, Genesis)",
+        "km": 78.6
+      },
+      {
+        "id": "a5709da",
+        "name": "Eltolad",
+        "km": 78.6
+      }
+    ],
+    "ae12e43": [
+      {
+        "id": "ab7bf48",
+        "name": "Caesarea Philippi",
+        "km": 22.5
+      },
+      {
+        "id": "a513646",
+        "name": "Dan",
+        "km": 24.9
+      },
+      {
+        "id": "a062b95",
+        "name": "Ijon",
+        "km": 24.9
+      },
+      {
+        "id": "abffcaa",
+        "name": "Abel-beth-maacah",
+        "km": 29.6
+      },
+      {
+        "id": "a321cb8",
+        "name": "Kedesh (Tel Kedesh)",
+        "km": 43.8
+      }
+    ],
+    "a76f7b7": [
+      {
+        "id": "af4f21c",
+        "name": "Medeba",
+        "km": 7
+      },
+      {
+        "id": "ad54201",
+        "name": "Kiriathaim (Khirbet al Mukhayyat)",
+        "km": 7.8
+      },
+      {
+        "id": "ab5bd29",
+        "name": "Nebo (Khirbet al Mukhayyat)",
+        "km": 7.8
+      },
+      {
+        "id": "af3ce34",
+        "name": "Beth-peor",
+        "km": 10.8
+      },
+      {
+        "id": "aa10f27",
+        "name": "Sibmah",
+        "km": 11.7
+      }
+    ],
+    "ac2f5ea": [
+      {
+        "id": "a2e5054",
+        "name": "Chephirah",
+        "km": 2.5
+      },
+      {
+        "id": "ae7274b",
+        "name": "Emmaus",
+        "km": 6
+      },
+      {
+        "id": "a046454",
+        "name": "Beeroth",
+        "km": 8.1
+      },
+      {
+        "id": "a1c600b",
+        "name": "Aijalon (Yalo)",
+        "km": 8.4
+      },
+      {
+        "id": "aede336",
+        "name": "Gibeon",
+        "km": 8.7
+      }
+    ],
+    "a217d18": [
+      {
+        "id": "ab92800",
+        "name": "Kir (Der)",
+        "km": 155.1
+      },
+      {
+        "id": "a6cf75c",
+        "name": "Ur (Tell el Muqayyar)",
+        "km": 237.1
+      },
+      {
+        "id": "aab9a5e",
+        "name": "Hena",
+        "km": 304
+      },
+      {
+        "id": "a874951",
+        "name": "Asshur",
+        "km": 341.1
+      },
+      {
+        "id": "a033b84",
+        "name": "Susa",
+        "km": 362.4
+      }
+    ],
+    "a3f0756": [
+      {
+        "id": "a62fe31",
+        "name": "Berea",
+        "km": 826.5
+      },
+      {
+        "id": "afa9d8e",
+        "name": "Thessalonica",
+        "km": 884.8
+      },
+      {
+        "id": "a49e1d0",
+        "name": "Philippi",
+        "km": 987.4
+      },
+      {
+        "id": "a6f437a",
+        "name": "Corinth",
+        "km": 990.3
+      },
+      {
+        "id": "a1fe6e7",
+        "name": "Athens",
+        "km": 1051.9
+      }
+    ],
+    "a9ed5a4": [
+      {
+        "id": "afdda14",
+        "name": "Nob",
+        "km": 1.2
+      },
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 1.6
+      },
+      {
+        "id": "ab34789",
+        "name": "Anathoth",
+        "km": 1.8
+      },
+      {
+        "id": "a4f35bc",
+        "name": "Bethany (Al Eizariya)",
+        "km": 2.2
+      },
+      {
+        "id": "a8754c4",
+        "name": "Ariel",
+        "km": 2.7
+      }
+    ],
+    "a046454": [
+      {
+        "id": "aede336",
+        "name": "Gibeon",
+        "km": 2.7
+      },
+      {
+        "id": "ae7274b",
+        "name": "Emmaus",
+        "km": 4.1
+      },
+      {
+        "id": "ac24f5f",
+        "name": "Gibeah (Tel el Ful)",
+        "km": 4.1
+      },
+      {
+        "id": "ae1c9ea",
+        "name": "Naioth",
+        "km": 5.4
+      },
+      {
+        "id": "a6d57ed",
+        "name": "Ramah (Al Ram, Joshua)",
+        "km": 5.4
+      }
+    ],
+    "ad2f6c2": [
+      {
+        "id": "ab5175f",
+        "name": "Ashan",
+        "km": 5.8
+      },
+      {
+        "id": "a573b95",
+        "name": "Ezem",
+        "km": 5.8
+      },
+      {
+        "id": "a03a5d0",
+        "name": "Moladah",
+        "km": 7.8
+      },
+      {
+        "id": "a2715db",
+        "name": "Kabzeel",
+        "km": 9.8
+      },
+      {
+        "id": "ada25df",
+        "name": "Hormah",
+        "km": 11.7
+      }
+    ],
+    "a075d61": [
+      {
+        "id": "ab5175f",
+        "name": "Ashan",
+        "km": 5.8
+      },
+      {
+        "id": "a573b95",
+        "name": "Ezem",
+        "km": 5.8
+      },
+      {
+        "id": "a03a5d0",
+        "name": "Moladah",
+        "km": 7.8
+      },
+      {
+        "id": "a2715db",
+        "name": "Kabzeel",
+        "km": 9.8
+      },
+      {
+        "id": "ada25df",
+        "name": "Hormah",
+        "km": 11.7
+      }
+    ],
+    "a62fe31": [
+      {
+        "id": "afa9d8e",
+        "name": "Thessalonica",
+        "km": 64.4
+      },
+      {
+        "id": "a49e1d0",
+        "name": "Philippi",
+        "km": 183.9
+      },
+      {
+        "id": "a6f437a",
+        "name": "Corinth",
+        "km": 296.3
+      },
+      {
+        "id": "a1fe6e7",
+        "name": "Athens",
+        "km": 312.2
+      },
+      {
+        "id": "a91c509",
+        "name": "Troas",
+        "km": 347.1
+      }
+    ],
+    "a3f8916": [
+      {
+        "id": "aabd0ba",
+        "name": "Beth-hoglah",
+        "km": 2.8
+      },
+      {
+        "id": "ab94aea",
+        "name": "Gilgal (Khirbet el Mefjir)",
+        "km": 5.6
+      },
+      {
+        "id": "a529e92",
+        "name": "City of Palms (Tell es Sultan)",
+        "km": 6.1
+      },
+      {
+        "id": "a231f80",
+        "name": "Jericho (Tell es Sultan)",
+        "km": 6.1
+      },
+      {
+        "id": "aaf03fa",
+        "name": "Jericho (Tell el Alayiq)",
+        "km": 6.2
+      }
+    ],
+    "a03cb21": [
+      {
+        "id": "adea06c",
+        "name": "Michmash",
+        "km": 0.9
+      },
+      {
+        "id": "a264254",
+        "name": "Geba (Jaba)",
+        "km": 1.5
+      },
+      {
+        "id": "a3d7871",
+        "name": "Azmaveth",
+        "km": 3.8
+      },
+      {
+        "id": "ae1c9ea",
+        "name": "Naioth",
+        "km": 3.8
+      },
+      {
+        "id": "a6d57ed",
+        "name": "Ramah (Al Ram, Joshua)",
+        "km": 3.8
+      }
+    ],
+    "a696a95": [
+      {
+        "id": "a7e13e1",
+        "name": "Ai (Et Tell)",
+        "km": 2
+      },
+      {
+        "id": "a736f6c",
+        "name": "Mizpah (Tell en Nasbeh)",
+        "km": 4.8
+      },
+      {
+        "id": "a03cb21",
+        "name": "Beth-aven (Tell Maryam)",
+        "km": 6.5
+      },
+      {
+        "id": "adea06c",
+        "name": "Michmash",
+        "km": 6.5
+      },
+      {
+        "id": "a264254",
+        "name": "Geba (Jaba)",
+        "km": 7.5
+      }
+    ],
+    "aabd0ba": [
+      {
+        "id": "a3f8916",
+        "name": "Beth-arabah",
+        "km": 2.8
+      },
+      {
+        "id": "aaf03fa",
+        "name": "Jericho (Tell el Alayiq)",
+        "km": 7.1
+      },
+      {
+        "id": "a529e92",
+        "name": "City of Palms (Tell es Sultan)",
+        "km": 7.8
+      },
+      {
+        "id": "a231f80",
+        "name": "Jericho (Tell es Sultan)",
+        "km": 7.8
+      },
+      {
+        "id": "ab94aea",
+        "name": "Gilgal (Khirbet el Mefjir)",
+        "km": 7.9
+      }
+    ],
+    "a75b45e": [
+      {
+        "id": "a2e5054",
+        "name": "Chephirah",
+        "km": 7.5
+      },
+      {
+        "id": "a1c600b",
+        "name": "Aijalon (Yalo)",
+        "km": 8.2
+      },
+      {
+        "id": "ae89331",
+        "name": "Shaalbim",
+        "km": 9.5
+      },
+      {
+        "id": "ac2f5ea",
+        "name": "Baalah (Deir el Azar)",
+        "km": 9.8
+      },
+      {
+        "id": "a9bba61",
+        "name": "Kiriath-jearim",
+        "km": 9.8
+      }
+    ],
+    "a30f37b": [
+      {
+        "id": "af3ce34",
+        "name": "Beth-peor",
+        "km": 11.1
+      },
+      {
+        "id": "aabd0ba",
+        "name": "Beth-hoglah",
+        "km": 12.1
+      },
+      {
+        "id": "ad54201",
+        "name": "Kiriathaim (Khirbet al Mukhayyat)",
+        "km": 12.2
+      },
+      {
+        "id": "ab5bd29",
+        "name": "Nebo (Khirbet al Mukhayyat)",
+        "km": 12.2
+      },
+      {
+        "id": "aa10f27",
+        "name": "Sibmah",
+        "km": 13.2
+      }
+    ],
+    "af3ce34": [
+      {
+        "id": "aa10f27",
+        "name": "Sibmah",
+        "km": 2.2
+      },
+      {
+        "id": "ad54201",
+        "name": "Kiriathaim (Khirbet al Mukhayyat)",
+        "km": 3.1
+      },
+      {
+        "id": "ab5bd29",
+        "name": "Nebo (Khirbet al Mukhayyat)",
+        "km": 3.1
+      },
+      {
+        "id": "abf2fc1",
+        "name": "Heshbon",
+        "km": 7.2
+      },
+      {
+        "id": "af4f21c",
+        "name": "Medeba",
+        "km": 8.7
+      }
+    ],
+    "a2a8df0": [
+      {
+        "id": "a5a1bdd",
+        "name": "Abel-meholah",
+        "km": 15.4
+      },
+      {
+        "id": "ae0bf4a",
+        "name": "Jezreel (Tel Yizre’el)",
+        "km": 17.5
+      },
+      {
+        "id": "aca444b",
+        "name": "En-dor",
+        "km": 18.8
+      },
+      {
+        "id": "ac86af5",
+        "name": "Shunem",
+        "km": 19.5
+      },
+      {
+        "id": "aee679c",
+        "name": "Nain",
+        "km": 20.1
+      }
+    ],
+    "a3b5b53": [
+      {
+        "id": "aeeaca0",
+        "name": "Lehi",
+        "km": 2.5
+      },
+      {
+        "id": "a08174b",
+        "name": "Zorah",
+        "km": 2.8
+      },
+      {
+        "id": "a539e01",
+        "name": "Jarmuth (Tel Yarmuth)",
+        "km": 4.7
+      },
+      {
+        "id": "a355b6e",
+        "name": "Eshtaol",
+        "km": 5.3
+      },
+      {
+        "id": "af2ca0c",
+        "name": "Azekah",
+        "km": 6.7
+      }
+    ],
+    "addba2a": [
+      {
+        "id": "aeb9e97",
+        "name": "Mamre",
+        "km": 3.8
+      },
+      {
+        "id": "a85151a",
+        "name": "Hebron",
+        "km": 7.2
+      },
+      {
+        "id": "ae00861",
+        "name": "Machpelah",
+        "km": 7.4
+      },
+      {
+        "id": "ad9df93",
+        "name": "Keilah",
+        "km": 9
+      },
+      {
+        "id": "a8819e0",
+        "name": "Holon (Khirbet Alin)",
+        "km": 10.1
+      }
+    ],
+    "a4f35bc": [
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 0.8
+      },
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 1.9
+      },
+      {
+        "id": "a8754c4",
+        "name": "Ariel",
+        "km": 2.1
+      },
+      {
+        "id": "a403c45",
+        "name": "Jebus",
+        "km": 2.1
+      },
+      {
+        "id": "a15257a",
+        "name": "Jerusalem",
+        "km": 2.1
+      }
+    ],
+    "a64f355": [
+      {
+        "id": "a7e13e1",
+        "name": "Ai (Et Tell)",
+        "km": 2
+      },
+      {
+        "id": "a736f6c",
+        "name": "Mizpah (Tell en Nasbeh)",
+        "km": 4.8
+      },
+      {
+        "id": "a03cb21",
+        "name": "Beth-aven (Tell Maryam)",
+        "km": 6.5
+      },
+      {
+        "id": "adea06c",
+        "name": "Michmash",
+        "km": 6.5
+      },
+      {
+        "id": "a264254",
+        "name": "Geba (Jaba)",
+        "km": 7.5
+      }
+    ],
+    "a112427": [
+      {
+        "id": "a9ad5ae",
+        "name": "Netophah",
+        "km": 4.3
+      },
+      {
+        "id": "a54fdd6",
+        "name": "Hushah",
+        "km": 7.2
+      },
+      {
+        "id": "a2e3aa0",
+        "name": "Tekoa",
+        "km": 8
+      },
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 8.1
+      },
+      {
+        "id": "a8754c4",
+        "name": "Ariel",
+        "km": 8.4
+      }
+    ],
+    "a308715": [
+      {
+        "id": "ac69561",
+        "name": "Nahalal",
+        "km": 6.3
+      },
+      {
+        "id": "a8ce5c4",
+        "name": "Achshaph",
+        "km": 9.3
+      },
+      {
+        "id": "a5c92e1",
+        "name": "Jokneam",
+        "km": 10.7
+      },
+      {
+        "id": "af5884f",
+        "name": "Nazareth",
+        "km": 11.1
+      },
+      {
+        "id": "a031bda",
+        "name": "Cana",
+        "km": 14.6
+      }
+    ],
+    "abff59d": [
+      {
+        "id": "a4f35bc",
+        "name": "Bethany (Al Eizariya)",
+        "km": 0.8
+      },
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 1.5
+      },
+      {
+        "id": "a8754c4",
+        "name": "Ariel",
+        "km": 1.6
+      },
+      {
+        "id": "a9ed5a4",
+        "name": "Bahurim",
+        "km": 1.6
+      },
+      {
+        "id": "a403c45",
+        "name": "Jebus",
+        "km": 1.6
+      }
+    ],
+    "a91b732": [
+      {
+        "id": "af2161c",
+        "name": "Capernaum",
+        "km": 6.2
+      },
+      {
+        "id": "a2bb265",
+        "name": "Chinnereth",
+        "km": 9.8
+      },
+      {
+        "id": "a6f33c5",
+        "name": "Hazor (Tel Hazor)",
+        "km": 13.3
+      },
+      {
+        "id": "a6fc60d",
+        "name": "Aphek (Tel Ein Gev)",
+        "km": 14.1
+      },
+      {
+        "id": "ad74690",
+        "name": "Kedesh (Khirbet Qedish)",
+        "km": 20.7
+      }
+    ],
+    "a9fc13a": [
+      {
+        "id": "af2161c",
+        "name": "Capernaum",
+        "km": 6.2
+      },
+      {
+        "id": "a2bb265",
+        "name": "Chinnereth",
+        "km": 9.8
+      },
+      {
+        "id": "a6f33c5",
+        "name": "Hazor (Tel Hazor)",
+        "km": 13.3
+      },
+      {
+        "id": "a6fc60d",
+        "name": "Aphek (Tel Ein Gev)",
+        "km": 14.1
+      },
+      {
+        "id": "ad74690",
+        "name": "Kedesh (Khirbet Qedish)",
+        "km": 20.7
+      }
+    ],
+    "a0cd098": [
+      {
+        "id": "a5ccd34",
+        "name": "Elealeh",
+        "km": 7.9
+      },
+      {
+        "id": "abf2fc1",
+        "name": "Heshbon",
+        "km": 8.9
+      },
+      {
+        "id": "af4f21c",
+        "name": "Medeba",
+        "km": 12.7
+      },
+      {
+        "id": "aa10f27",
+        "name": "Sibmah",
+        "km": 13.3
+      },
+      {
+        "id": "af3ce34",
+        "name": "Beth-peor",
+        "km": 15.5
+      }
+    ],
+    "a871210": [
+      {
+        "id": "aacfcda",
+        "name": "Zoar",
+        "km": 34.2
+      },
+      {
+        "id": "a5947d7",
+        "name": "Tamar (En Hazeva)",
+        "km": 34.9
+      },
+      {
+        "id": "a9dd823",
+        "name": "Horonaim (El Iraq)",
+        "km": 38.4
+      },
+      {
+        "id": "ab55371",
+        "name": "Kir-hareseth",
+        "km": 49.2
+      },
+      {
+        "id": "aa0b1d6",
+        "name": "Moab",
+        "km": 49.2
+      }
+    ],
+    "a58735e": [
+      {
+        "id": "a70c56b",
+        "name": "Dor",
+        "km": 13.3
+      },
+      {
+        "id": "ad05040",
+        "name": "Naphoth-dor",
+        "km": 13.3
+      },
+      {
+        "id": "a5c92e1",
+        "name": "Jokneam",
+        "km": 27.3
+      },
+      {
+        "id": "a8554e3",
+        "name": "Megiddo",
+        "km": 29
+      },
+      {
+        "id": "a6f05f6",
+        "name": "Taanach",
+        "km": 30.8
+      }
+    ],
+    "ab7bf48": [
+      {
+        "id": "a513646",
+        "name": "Dan",
+        "km": 3.9
+      },
+      {
+        "id": "abffcaa",
+        "name": "Abel-beth-maacah",
+        "km": 10.5
+      },
+      {
+        "id": "a062b95",
+        "name": "Ijon",
+        "km": 14.6
+      },
+      {
+        "id": "a321cb8",
+        "name": "Kedesh (Tel Kedesh)",
+        "km": 21.4
+      },
+      {
+        "id": "ae12e43",
+        "name": "Baal-gad",
+        "km": 22.5
+      }
+    ],
+    "a031bda": [
+      {
+        "id": "af5884f",
+        "name": "Nazareth",
+        "km": 13.4
+      },
+      {
+        "id": "a308715",
+        "name": "Bethlehem of Zebulun",
+        "km": 14.6
+      },
+      {
+        "id": "a93f8b6",
+        "name": "Mishal",
+        "km": 15.2
+      },
+      {
+        "id": "ab71288",
+        "name": "Rehob (Tell Bir el Gharbi)",
+        "km": 15.2
+      },
+      {
+        "id": "a6a5e97",
+        "name": "Daberath",
+        "km": 15.6
+      }
+    ],
+    "af2161c": [
+      {
+        "id": "a2bb265",
+        "name": "Chinnereth",
+        "km": 3.7
+      },
+      {
+        "id": "a91b732",
+        "name": "Bethsaida (At Tell, Matthew)",
+        "km": 6.2
+      },
+      {
+        "id": "a9fc13a",
+        "name": "Bethsaida (At Tell, Mark)",
+        "km": 6.2
+      },
+      {
+        "id": "a6fc60d",
+        "name": "Aphek (Tel Ein Gev)",
+        "km": 12.3
+      },
+      {
+        "id": "a6f33c5",
+        "name": "Hazor (Tel Hazor)",
+        "km": 15.3
+      }
+    ],
+    "af6c730": [
+      {
+        "id": "a6d9af3",
+        "name": "Haran",
+        "km": 90.6
+      },
+      {
+        "id": "a8ec7ba",
+        "name": "Paddan-aram",
+        "km": 90.6
+      },
+      {
+        "id": "a173c40",
+        "name": "Arpad",
+        "km": 91.2
+      },
+      {
+        "id": "ae41ab4",
+        "name": "Antioch (Antioch on the Orontes)",
+        "km": 177.8
+      },
+      {
+        "id": "a924b16",
+        "name": "Gozan",
+        "km": 180.2
+      }
+    ],
+    "a053f15": [
+      {
+        "id": "a6845b1",
+        "name": "Maon",
+        "km": 1.5
+      },
+      {
+        "id": "ac644e9",
+        "name": "Jezreel (Yatta)",
+        "km": 4.9
+      },
+      {
+        "id": "acc7184",
+        "name": "Juttah",
+        "km": 4.9
+      },
+      {
+        "id": "a9b852f",
+        "name": "Ziph (Tell Zif)",
+        "km": 5.8
+      },
+      {
+        "id": "ad68510",
+        "name": "Eshtemoa",
+        "km": 6.7
+      }
+    ],
+    "a2e5054": [
+      {
+        "id": "ac2f5ea",
+        "name": "Baalah (Deir el Azar)",
+        "km": 2.5
+      },
+      {
+        "id": "a9bba61",
+        "name": "Kiriath-jearim",
+        "km": 2.5
+      },
+      {
+        "id": "ae7274b",
+        "name": "Emmaus",
+        "km": 6.9
+      },
+      {
+        "id": "a75b45e",
+        "name": "Beth-horon",
+        "km": 7.5
+      },
+      {
+        "id": "aede336",
+        "name": "Gibeon",
+        "km": 7.5
+      }
+    ],
+    "a2bb265": [
+      {
+        "id": "af2161c",
+        "name": "Capernaum",
+        "km": 3.7
+      },
+      {
+        "id": "a91b732",
+        "name": "Bethsaida (At Tell, Matthew)",
+        "km": 9.8
+      },
+      {
+        "id": "a9fc13a",
+        "name": "Bethsaida (At Tell, Mark)",
+        "km": 9.8
+      },
+      {
+        "id": "a6fc60d",
+        "name": "Aphek (Tel Ein Gev)",
+        "km": 13.3
+      },
+      {
+        "id": "ad74690",
+        "name": "Kedesh (Khirbet Qedish)",
+        "km": 15
+      }
+    ],
+    "a84f426": [
+      {
+        "id": "a8754c4",
+        "name": "Ariel",
+        "km": 0.4
+      },
+      {
+        "id": "a403c45",
+        "name": "Jebus",
+        "km": 0.4
+      },
+      {
+        "id": "a15257a",
+        "name": "Jerusalem",
+        "km": 0.4
+      },
+      {
+        "id": "a734b66",
+        "name": "Millo",
+        "km": 0.4
+      },
+      {
+        "id": "aad7e4e",
+        "name": "Salem",
+        "km": 0.4
+      }
+    ],
+    "a529e92": [
+      {
+        "id": "ab94aea",
+        "name": "Gilgal (Khirbet el Mefjir)",
+        "km": 1.8
+      },
+      {
+        "id": "aaf03fa",
+        "name": "Jericho (Tell el Alayiq)",
+        "km": 2.3
+      },
+      {
+        "id": "a3f8916",
+        "name": "Beth-arabah",
+        "km": 6.1
+      },
+      {
+        "id": "aabd0ba",
+        "name": "Beth-hoglah",
+        "km": 7.8
+      },
+      {
+        "id": "a0c9a06",
+        "name": "Geliloth",
+        "km": 14.6
+      }
+    ],
+    "a4e5a69": [
+      {
+        "id": "a83fb1e",
+        "name": "Laodicea",
+        "km": 14.5
+      },
+      {
+        "id": "aab4a5f",
+        "name": "Sardis",
+        "km": 132.2
+      },
+      {
+        "id": "aff04b8",
+        "name": "Perga",
+        "km": 168.1
+      },
+      {
+        "id": "a5feb15",
+        "name": "Ephesus",
+        "km": 169.3
+      },
+      {
+        "id": "a94b661",
+        "name": "Thyatira",
+        "km": 176.9
+      }
+    ],
+    "a6f437a": [
+      {
+        "id": "a1fe6e7",
+        "name": "Athens",
+        "km": 74.7
+      },
+      {
+        "id": "a62fe31",
+        "name": "Berea",
+        "km": 296.3
+      },
+      {
+        "id": "afa9d8e",
+        "name": "Thessalonica",
+        "km": 303.8
+      },
+      {
+        "id": "a8f60f3",
+        "name": "Patmos",
+        "km": 329
+      },
+      {
+        "id": "a91c509",
+        "name": "Troas",
+        "km": 350.5
+      }
+    ],
+    "a81cdb5": [
+      {
+        "id": "a6f437a",
+        "name": "Corinth",
+        "km": 573
+      },
+      {
+        "id": "a1fe6e7",
+        "name": "Athens",
+        "km": 597.4
+      },
+      {
+        "id": "a8f60f3",
+        "name": "Patmos",
+        "km": 657.8
+      },
+      {
+        "id": "a55027d",
+        "name": "Miletus",
+        "km": 719
+      },
+      {
+        "id": "a5feb15",
+        "name": "Ephesus",
+        "km": 755.7
+      }
+    ],
+    "a6a5e97": [
+      {
+        "id": "aca444b",
+        "name": "En-dor",
+        "km": 6.1
+      },
+      {
+        "id": "af5884f",
+        "name": "Nazareth",
+        "km": 7.5
+      },
+      {
+        "id": "aee679c",
+        "name": "Nain",
+        "km": 7.8
+      },
+      {
+        "id": "ac86af5",
+        "name": "Shunem",
+        "km": 11
+      },
+      {
+        "id": "abd637f",
+        "name": "Ophrah (Afula)",
+        "km": 13.1
+      }
+    ],
+    "a69c1d4": [
+      {
+        "id": "ae12e43",
+        "name": "Baal-gad",
+        "km": 44.1
+      },
+      {
+        "id": "ab7bf48",
+        "name": "Caesarea Philippi",
+        "km": 64.1
+      },
+      {
+        "id": "a513646",
+        "name": "Dan",
+        "km": 67.4
+      },
+      {
+        "id": "a062b95",
+        "name": "Ijon",
+        "km": 69
+      },
+      {
+        "id": "abffcaa",
+        "name": "Abel-beth-maacah",
+        "km": 73
+      }
+    ],
+    "a513646": [
+      {
+        "id": "ab7bf48",
+        "name": "Caesarea Philippi",
+        "km": 3.9
+      },
+      {
+        "id": "abffcaa",
+        "name": "Abel-beth-maacah",
+        "km": 6.7
+      },
+      {
+        "id": "a062b95",
+        "name": "Ijon",
+        "km": 12.2
+      },
+      {
+        "id": "a321cb8",
+        "name": "Kedesh (Tel Kedesh)",
+        "km": 19.1
+      },
+      {
+        "id": "ae12e43",
+        "name": "Baal-gad",
+        "km": 24.9
+      }
+    ],
+    "ad2048e": [
+      {
+        "id": "ad68510",
+        "name": "Eshtemoa",
+        "km": 6.1
+      },
+      {
+        "id": "ac644e9",
+        "name": "Jezreel (Yatta)",
+        "km": 7.3
+      },
+      {
+        "id": "acc7184",
+        "name": "Juttah",
+        "km": 7.3
+      },
+      {
+        "id": "ad6eb0b",
+        "name": "Jattir",
+        "km": 8.9
+      },
+      {
+        "id": "a244d8f",
+        "name": "Eglon",
+        "km": 10.6
+      }
+    ],
+    "a3a2a75": [
+      {
+        "id": "a1b6474",
+        "name": "Hazeroth",
+        "km": 425
+      },
+      {
+        "id": "af0ac29",
+        "name": "Elath",
+        "km": 429.5
+      },
+      {
+        "id": "ae7836a",
+        "name": "Kibroth-hattaavah",
+        "km": 430.1
+      },
+      {
+        "id": "a7384d7",
+        "name": "Jotbathah",
+        "km": 433.2
+      },
+      {
+        "id": "a8e53d5",
+        "name": "Ezion-geber",
+        "km": 433.3
+      }
+    ],
+    "aa401a9": [
+      {
+        "id": "af0719d",
+        "name": "Lystra",
+        "km": 94.6
+      },
+      {
+        "id": "ae425aa",
+        "name": "Iconium",
+        "km": 96.2
+      },
+      {
+        "id": "a666ea0",
+        "name": "Tarsus",
+        "km": 144.1
+      },
+      {
+        "id": "a6c704a",
+        "name": "Antioch (Antioch in Pisidia)",
+        "km": 218.5
+      },
+      {
+        "id": "aff04b8",
+        "name": "Perga",
+        "km": 226.4
+      }
+    ],
+    "a0d784a": [
+      {
+        "id": "ae46f2e",
+        "name": "Aroer (Arair)",
+        "km": 5.4
+      },
+      {
+        "id": "a2d84de",
+        "name": "Kerioth",
+        "km": 9.6
+      },
+      {
+        "id": "a416b43",
+        "name": "Kedemoth",
+        "km": 10.4
+      },
+      {
+        "id": "a97cb23",
+        "name": "Mephaath",
+        "km": 13.6
+      },
+      {
+        "id": "ad9b1cd",
+        "name": "Jahaz",
+        "km": 15.7
+      }
+    ],
+    "a70c56b": [
+      {
+        "id": "a58735e",
+        "name": "Caesarea",
+        "km": 13.3
+      },
+      {
+        "id": "a5c92e1",
+        "name": "Jokneam",
+        "km": 18.7
+      },
+      {
+        "id": "a8ce5c4",
+        "name": "Achshaph",
+        "km": 22.6
+      },
+      {
+        "id": "a8554e3",
+        "name": "Megiddo",
+        "km": 25.4
+      },
+      {
+        "id": "ac69561",
+        "name": "Nahalal",
+        "km": 27.2
+      }
+    ],
+    "aaa6f7a": [
+      {
+        "id": "aaff3e1",
+        "name": "Tob",
+        "km": 14.6
+      },
+      {
+        "id": "a95147f",
+        "name": "Ramoth (Tall er Rumeith)",
+        "km": 16.4
+      },
+      {
+        "id": "a2fe63c",
+        "name": "Ramoth-gilead",
+        "km": 16.4
+      },
+      {
+        "id": "a6fea11",
+        "name": "Ashtaroth",
+        "km": 21.6
+      },
+      {
+        "id": "abb5c1e",
+        "name": "Golan",
+        "km": 23.6
+      }
+    ],
+    "a244d8f": [
+      {
+        "id": "abf8e4e",
+        "name": "Makkedah",
+        "km": 6
+      },
+      {
+        "id": "ad2048e",
+        "name": "Debir (Khirbet Rabud)",
+        "km": 10.6
+      },
+      {
+        "id": "a6df20a",
+        "name": "Giloh",
+        "km": 10.6
+      },
+      {
+        "id": "a3cc590",
+        "name": "Lachish",
+        "km": 11.1
+      },
+      {
+        "id": "a5cda86",
+        "name": "Mareshah",
+        "km": 11.6
+      }
+    ],
+    "af301ca": [
+      {
+        "id": "a8ec269",
+        "name": "Memphis",
+        "km": 31.6
+      },
+      {
+        "id": "a27d0e0",
+        "name": "Etham",
+        "km": 78.3
+      },
+      {
+        "id": "aa28709",
+        "name": "Succoth (Tell el Maskhuta)",
+        "km": 89.4
+      },
+      {
+        "id": "a079b21",
+        "name": "Rameses",
+        "km": 90
+      },
+      {
+        "id": "ac31fee",
+        "name": "Zoan",
+        "km": 109
+      }
+    ],
+    "a3fc47a": [
+      {
+        "id": "a21f909",
+        "name": "Timnah (Tel Batash)",
+        "km": 5.6
+      },
+      {
+        "id": "a18873f",
+        "name": "Gath (Tell es Safi)",
+        "km": 8.7
+      },
+      {
+        "id": "a6f048c",
+        "name": "Gibbethon",
+        "km": 8.9
+      },
+      {
+        "id": "aed6538",
+        "name": "Gezer",
+        "km": 11.1
+      },
+      {
+        "id": "af2ca0c",
+        "name": "Azekah",
+        "km": 11.7
+      }
+    ],
+    "af0ac29": [
+      {
+        "id": "a7384d7",
+        "name": "Jotbathah",
+        "km": 10.8
+      },
+      {
+        "id": "a8e53d5",
+        "name": "Ezion-geber",
+        "km": 15.5
+      },
+      {
+        "id": "a1b6474",
+        "name": "Hazeroth",
+        "km": 90.1
+      },
+      {
+        "id": "ae7836a",
+        "name": "Kibroth-hattaavah",
+        "km": 108.4
+      },
+      {
+        "id": "ac2cef0",
+        "name": "Kadesh-barnea",
+        "km": 136.1
+      }
+    ],
+    "a5ccd34": [
+      {
+        "id": "abf2fc1",
+        "name": "Heshbon",
+        "km": 2.7
+      },
+      {
+        "id": "aa10f27",
+        "name": "Sibmah",
+        "km": 7.5
+      },
+      {
+        "id": "a0cd098",
+        "name": "Bezer",
+        "km": 7.9
+      },
+      {
+        "id": "af3ce34",
+        "name": "Beth-peor",
+        "km": 9.7
+      },
+      {
+        "id": "ad54201",
+        "name": "Kiriathaim (Khirbet al Mukhayyat)",
+        "km": 11.2
+      }
+    ],
+    "a2410c1": [
+      {
+        "id": "abfba2a",
+        "name": "Mount Sinai",
+        "km": 130.1
+      },
+      {
+        "id": "acdbce0",
+        "name": "Shur",
+        "km": 137.8
+      },
+      {
+        "id": "ae7836a",
+        "name": "Kibroth-hattaavah",
+        "km": 142
+      },
+      {
+        "id": "a1b6474",
+        "name": "Hazeroth",
+        "km": 151.6
+      },
+      {
+        "id": "aa28709",
+        "name": "Succoth (Tell el Maskhuta)",
+        "km": 164.4
+      }
+    ],
+    "a5709da": [
+      {
+        "id": "ab5175f",
+        "name": "Ashan",
+        "km": 5.8
+      },
+      {
+        "id": "a573b95",
+        "name": "Ezem",
+        "km": 5.8
+      },
+      {
+        "id": "a03a5d0",
+        "name": "Moladah",
+        "km": 7.8
+      },
+      {
+        "id": "a2715db",
+        "name": "Kabzeel",
+        "km": 9.8
+      },
+      {
+        "id": "ada25df",
+        "name": "Hormah",
+        "km": 11.7
+      }
+    ],
+    "ae7274b": [
+      {
+        "id": "a046454",
+        "name": "Beeroth",
+        "km": 4.1
+      },
+      {
+        "id": "ac2f5ea",
+        "name": "Baalah (Deir el Azar)",
+        "km": 6
+      },
+      {
+        "id": "a9bba61",
+        "name": "Kiriath-jearim",
+        "km": 6
+      },
+      {
+        "id": "aede336",
+        "name": "Gibeon",
+        "km": 6.3
+      },
+      {
+        "id": "a8754c4",
+        "name": "Ariel",
+        "km": 6.9
+      }
+    ],
+    "aca444b": [
+      {
+        "id": "aee679c",
+        "name": "Nain",
+        "km": 4
+      },
+      {
+        "id": "a6a5e97",
+        "name": "Daberath",
+        "km": 6.1
+      },
+      {
+        "id": "ac86af5",
+        "name": "Shunem",
+        "km": 6.7
+      },
+      {
+        "id": "abd637f",
+        "name": "Ophrah (Afula)",
+        "km": 10.3
+      },
+      {
+        "id": "af5884f",
+        "name": "Nazareth",
+        "km": 10.8
+      }
+    ],
+    "aafd7c4": [
+      {
+        "id": "a8819e0",
+        "name": "Holon (Khirbet Alin)",
+        "km": 3.2
+      },
+      {
+        "id": "af82614",
+        "name": "Adullam",
+        "km": 6
+      },
+      {
+        "id": "a39a6b9",
+        "name": "Socoh (Tel Socho)",
+        "km": 7.3
+      },
+      {
+        "id": "a539e01",
+        "name": "Jarmuth (Tel Yarmuth)",
+        "km": 7.8
+      },
+      {
+        "id": "a54fdd6",
+        "name": "Hushah",
+        "km": 8.2
+      }
+    ],
+    "a5feb15": [
+      {
+        "id": "a55027d",
+        "name": "Miletus",
+        "km": 45.7
+      },
+      {
+        "id": "a2e65fb",
+        "name": "Smyrna",
+        "km": 56.2
+      },
+      {
+        "id": "aab4a5f",
+        "name": "Sardis",
+        "km": 86.4
+      },
+      {
+        "id": "a8f60f3",
+        "name": "Patmos",
+        "km": 98.1
+      },
+      {
+        "id": "a94b661",
+        "name": "Thyatira",
+        "km": 117.3
+      }
+    ],
+    "af4e985": [
+      {
+        "id": "a9ad5ae",
+        "name": "Netophah",
+        "km": 4.3
+      },
+      {
+        "id": "a54fdd6",
+        "name": "Hushah",
+        "km": 7.2
+      },
+      {
+        "id": "a2e3aa0",
+        "name": "Tekoa",
+        "km": 8
+      },
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 8.1
+      },
+      {
+        "id": "a8754c4",
+        "name": "Ariel",
+        "km": 8.4
+      }
+    ],
+    "a355b6e": [
+      {
+        "id": "a08174b",
+        "name": "Zorah",
+        "km": 2.6
+      },
+      {
+        "id": "a3b5b53",
+        "name": "Beth-shemesh (Tel Bet Shemesh)",
+        "km": 5.3
+      },
+      {
+        "id": "aeeaca0",
+        "name": "Lehi",
+        "km": 5.6
+      },
+      {
+        "id": "a1c600b",
+        "name": "Aijalon (Yalo)",
+        "km": 6
+      },
+      {
+        "id": "a21f909",
+        "name": "Timnah (Tel Batash)",
+        "km": 7.3
+      }
+    ],
+    "ad68510": [
+      {
+        "id": "ac644e9",
+        "name": "Jezreel (Yatta)",
+        "km": 5.7
+      },
+      {
+        "id": "acc7184",
+        "name": "Juttah",
+        "km": 5.7
+      },
+      {
+        "id": "ad2048e",
+        "name": "Debir (Khirbet Rabud)",
+        "km": 6.1
+      },
+      {
+        "id": "a6df20a",
+        "name": "Giloh",
+        "km": 6.1
+      },
+      {
+        "id": "a6845b1",
+        "name": "Maon",
+        "km": 6.4
+      }
+    ],
+    "a27d0e0": [
+      {
+        "id": "aa28709",
+        "name": "Succoth (Tell el Maskhuta)",
+        "km": 13
+      },
+      {
+        "id": "a079b21",
+        "name": "Rameses",
+        "km": 30.6
+      },
+      {
+        "id": "ababfd2",
+        "name": "Pi-hahiroth",
+        "km": 40.1
+      },
+      {
+        "id": "adb008c",
+        "name": "Tahpanhes",
+        "km": 40.1
+      },
+      {
+        "id": "ac31fee",
+        "name": "Zoan",
+        "km": 48.4
+      }
+    ],
+    "a573b95": [
+      {
+        "id": "ad2f6c2",
+        "name": "Beersheba (Tel Beer Sheva, Joshua)",
+        "km": 5.8
+      },
+      {
+        "id": "a075d61",
+        "name": "Beersheba (Tel Beer Sheva, Genesis)",
+        "km": 5.8
+      },
+      {
+        "id": "a5709da",
+        "name": "Eltolad",
+        "km": 5.8
+      },
+      {
+        "id": "a89005a",
+        "name": "Hazar-shual",
+        "km": 5.8
+      },
+      {
+        "id": "a03a5d0",
+        "name": "Moladah",
+        "km": 12.1
+      }
+    ],
+    "a8e53d5": [
+      {
+        "id": "a7384d7",
+        "name": "Jotbathah",
+        "km": 4.9
+      },
+      {
+        "id": "af0ac29",
+        "name": "Elath",
+        "km": 15.5
+      },
+      {
+        "id": "a1b6474",
+        "name": "Hazeroth",
+        "km": 76
+      },
+      {
+        "id": "ae7836a",
+        "name": "Kibroth-hattaavah",
+        "km": 94
+      },
+      {
+        "id": "abfba2a",
+        "name": "Mount Sinai",
+        "km": 134.1
+      }
+    ],
+    "afed46a": [
+      {
+        "id": "a376eed",
+        "name": "Lo-debar",
+        "km": 5.6
+      },
+      {
+        "id": "ad74690",
+        "name": "Kedesh (Khirbet Qedish)",
+        "km": 14.5
+      },
+      {
+        "id": "a6fc60d",
+        "name": "Aphek (Tel Ein Gev)",
+        "km": 14.7
+      },
+      {
+        "id": "a2a8df0",
+        "name": "Beth-shan",
+        "km": 23.7
+      },
+      {
+        "id": "af2161c",
+        "name": "Capernaum",
+        "km": 26.9
+      }
+    ],
+    "a18873f": [
+      {
+        "id": "a97b595",
+        "name": "Libnah (Tell Bornat)",
+        "km": 8.2
+      },
+      {
+        "id": "af2ca0c",
+        "name": "Azekah",
+        "km": 8.4
+      },
+      {
+        "id": "a3fc47a",
+        "name": "Ekron",
+        "km": 8.7
+      },
+      {
+        "id": "a6ac675",
+        "name": "Moresheth-gath",
+        "km": 9.9
+      },
+      {
+        "id": "a21f909",
+        "name": "Timnah (Tel Batash)",
+        "km": 11.2
+      }
+    ],
+    "a046c70": [
+      {
+        "id": "ae023a9",
+        "name": "Joppa",
+        "km": 6.6
+      },
+      {
+        "id": "ae6bfe2",
+        "name": "Ono",
+        "km": 9.2
+      },
+      {
+        "id": "a7b2e63",
+        "name": "Aphek (Tell Ras el Ain)",
+        "km": 11.7
+      },
+      {
+        "id": "a2c5cc7",
+        "name": "Lod",
+        "km": 18
+      },
+      {
+        "id": "a044272",
+        "name": "Hadid",
+        "km": 19.7
+      }
+    ],
+    "aa8edd2": [
+      {
+        "id": "a3f5814",
+        "name": "Gerar",
+        "km": 19.1
+      },
+      {
+        "id": "ac87d4c",
+        "name": "Ashkelon",
+        "km": 19.4
+      },
+      {
+        "id": "a0ed7ff",
+        "name": "Ziklag",
+        "km": 24.1
+      },
+      {
+        "id": "a30c937",
+        "name": "Ashdod",
+        "km": 33.6
+      },
+      {
+        "id": "a3cc590",
+        "name": "Lachish",
+        "km": 37.1
+      }
+    ],
+    "a264254": [
+      {
+        "id": "a03cb21",
+        "name": "Beth-aven (Tell Maryam)",
+        "km": 1.5
+      },
+      {
+        "id": "adea06c",
+        "name": "Michmash",
+        "km": 2.3
+      },
+      {
+        "id": "a3d7871",
+        "name": "Azmaveth",
+        "km": 2.5
+      },
+      {
+        "id": "ae1c9ea",
+        "name": "Naioth",
+        "km": 2.8
+      },
+      {
+        "id": "a6d57ed",
+        "name": "Ramah (Al Ram, Joshua)",
+        "km": 2.8
+      }
+    ],
+    "a9a2541": [
+      {
+        "id": "a5eb047",
+        "name": "Lebo-hamath",
+        "km": 65.3
+      },
+      {
+        "id": "a98e4d7",
+        "name": "Sidon",
+        "km": 67
+      },
+      {
+        "id": "a9ba60c",
+        "name": "Shepham",
+        "km": 74.8
+      },
+      {
+        "id": "a6fa2d3",
+        "name": "Zarephath",
+        "km": 79.7
+      },
+      {
+        "id": "ae12e43",
+        "name": "Baal-gad",
+        "km": 82.2
+      }
+    ],
+    "a0c9a06": [
+      {
+        "id": "a9ed5a4",
+        "name": "Bahurim",
+        "km": 6.2
+      },
+      {
+        "id": "ab34789",
+        "name": "Anathoth",
+        "km": 6.4
+      },
+      {
+        "id": "a4f35bc",
+        "name": "Bethany (Al Eizariya)",
+        "km": 6.6
+      },
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 6.9
+      },
+      {
+        "id": "afdda14",
+        "name": "Nob",
+        "km": 7.4
+      }
+    ],
+    "a3f5814": [
+      {
+        "id": "a0ed7ff",
+        "name": "Ziklag",
+        "km": 7.2
+      },
+      {
+        "id": "aa8edd2",
+        "name": "Gaza",
+        "km": 19.1
+      },
+      {
+        "id": "ab5175f",
+        "name": "Ashan",
+        "km": 21.3
+      },
+      {
+        "id": "a573b95",
+        "name": "Ezem",
+        "km": 21.3
+      },
+      {
+        "id": "afb265c",
+        "name": "Ain (Tel Halif)",
+        "km": 24.6
+      }
+    ],
+    "ada6b64": [
+      {
+        "id": "a0f8af9",
+        "name": "Mizpah (Jel‘ad)",
+        "km": 20.2
+      },
+      {
+        "id": "a8a9ff9",
+        "name": "Penuel",
+        "km": 21
+      },
+      {
+        "id": "ae5bfe9",
+        "name": "Mahanaim",
+        "km": 21.5
+      },
+      {
+        "id": "af92088",
+        "name": "Jabesh-gilead",
+        "km": 24.4
+      },
+      {
+        "id": "a0905b5",
+        "name": "Succoth (Tell Deir Alla)",
+        "km": 26.8
+      }
+    ],
+    "aed6538": [
+      {
+        "id": "a6f048c",
+        "name": "Gibbethon",
+        "km": 5.1
+      },
+      {
+        "id": "ae89331",
+        "name": "Shaalbim",
+        "km": 6.5
+      },
+      {
+        "id": "a21f909",
+        "name": "Timnah (Tel Batash)",
+        "km": 8.3
+      },
+      {
+        "id": "a355b6e",
+        "name": "Eshtaol",
+        "km": 9.3
+      },
+      {
+        "id": "a1c600b",
+        "name": "Aijalon (Yalo)",
+        "km": 10.1
+      }
+    ],
+    "a6f048c": [
+      {
+        "id": "aed6538",
+        "name": "Gezer",
+        "km": 5.1
+      },
+      {
+        "id": "a3fc47a",
+        "name": "Ekron",
+        "km": 8.9
+      },
+      {
+        "id": "a21f909",
+        "name": "Timnah (Tel Batash)",
+        "km": 9
+      },
+      {
+        "id": "a2c5cc7",
+        "name": "Lod",
+        "km": 10.9
+      },
+      {
+        "id": "ae89331",
+        "name": "Shaalbim",
+        "km": 11.6
+      }
+    ],
+    "ac24f5f": [
+      {
+        "id": "ab34789",
+        "name": "Anathoth",
+        "km": 3.1
+      },
+      {
+        "id": "a3d7871",
+        "name": "Azmaveth",
+        "km": 3.2
+      },
+      {
+        "id": "ae1c9ea",
+        "name": "Naioth",
+        "km": 3.5
+      },
+      {
+        "id": "a6d57ed",
+        "name": "Ramah (Al Ram, Joshua)",
+        "km": 3.5
+      },
+      {
+        "id": "a90f6e1",
+        "name": "Ramah (Al Ram, 1 Samuel)",
+        "km": 3.5
+      }
+    ],
+    "aede336": [
+      {
+        "id": "a046454",
+        "name": "Beeroth",
+        "km": 2.7
+      },
+      {
+        "id": "ae1c9ea",
+        "name": "Naioth",
+        "km": 4.6
+      },
+      {
+        "id": "a6d57ed",
+        "name": "Ramah (Al Ram, Joshua)",
+        "km": 4.6
+      },
+      {
+        "id": "a90f6e1",
+        "name": "Ramah (Al Ram, 1 Samuel)",
+        "km": 4.6
+      },
+      {
+        "id": "ac24f5f",
+        "name": "Gibeah (Tel el Ful)",
+        "km": 5.2
+      }
+    ],
+    "ab94aea": [
+      {
+        "id": "a529e92",
+        "name": "City of Palms (Tell es Sultan)",
+        "km": 1.8
+      },
+      {
+        "id": "a231f80",
+        "name": "Jericho (Tell es Sultan)",
+        "km": 1.8
+      },
+      {
+        "id": "aaf03fa",
+        "name": "Jericho (Tell el Alayiq)",
+        "km": 4
+      },
+      {
+        "id": "a3f8916",
+        "name": "Beth-arabah",
+        "km": 5.6
+      },
+      {
+        "id": "aabd0ba",
+        "name": "Beth-hoglah",
+        "km": 7.9
+      }
+    ],
+    "a6df20a": [
+      {
+        "id": "ad68510",
+        "name": "Eshtemoa",
+        "km": 6.1
+      },
+      {
+        "id": "ac644e9",
+        "name": "Jezreel (Yatta)",
+        "km": 7.3
+      },
+      {
+        "id": "acc7184",
+        "name": "Juttah",
+        "km": 7.3
+      },
+      {
+        "id": "ad6eb0b",
+        "name": "Jattir",
+        "km": 8.9
+      },
+      {
+        "id": "a244d8f",
+        "name": "Eglon",
+        "km": 10.6
+      }
+    ],
+    "abb5c1e": [
+      {
+        "id": "a6fea11",
+        "name": "Ashtaroth",
+        "km": 8
+      },
+      {
+        "id": "aaa6f7a",
+        "name": "Edrei (Daraa)",
+        "km": 23.6
+      },
+      {
+        "id": "afed46a",
+        "name": "Gadara",
+        "km": 27.6
+      },
+      {
+        "id": "a6fc60d",
+        "name": "Aphek (Tel Ein Gev)",
+        "km": 27.8
+      },
+      {
+        "id": "a376eed",
+        "name": "Lo-debar",
+        "km": 30.5
+      }
+    ],
+    "aa572e2": [
+      {
+        "id": "aacfcda",
+        "name": "Zoar",
+        "km": 19.4
+      },
+      {
+        "id": "a9dd823",
+        "name": "Horonaim (El Iraq)",
+        "km": 22.6
+      },
+      {
+        "id": "ab55371",
+        "name": "Kir-hareseth",
+        "km": 24.2
+      },
+      {
+        "id": "aa0b1d6",
+        "name": "Moab",
+        "km": 24.2
+      },
+      {
+        "id": "abc358b",
+        "name": "Arad (Tel Arad)",
+        "km": 31.9
+      }
+    ],
+    "a924b16": [
+      {
+        "id": "a6d9af3",
+        "name": "Haran",
+        "km": 89.7
+      },
+      {
+        "id": "a8ec7ba",
+        "name": "Paddan-aram",
+        "km": 89.7
+      },
+      {
+        "id": "af6c730",
+        "name": "Carchemish",
+        "km": 180.2
+      },
+      {
+        "id": "a173c40",
+        "name": "Arpad",
+        "km": 265.6
+      },
+      {
+        "id": "a70fd5d",
+        "name": "Nineveh",
+        "km": 282.7
+      }
+    ],
+    "a28a7df": [
+      {
+        "id": "a9b852f",
+        "name": "Ziph (Tell Zif)",
+        "km": 8.3
+      },
+      {
+        "id": "a053f15",
+        "name": "Carmel (Khirbet el Kirmil)",
+        "km": 10
+      },
+      {
+        "id": "a6845b1",
+        "name": "Maon",
+        "km": 10.8
+      },
+      {
+        "id": "ae00861",
+        "name": "Machpelah",
+        "km": 12.2
+      },
+      {
+        "id": "ac644e9",
+        "name": "Jezreel (Yatta)",
+        "km": 12.8
+      }
+    ],
+    "a044272": [
+      {
+        "id": "a2c5cc7",
+        "name": "Lod",
+        "km": 5.1
+      },
+      {
+        "id": "af3d9fc",
+        "name": "Arimathea",
+        "km": 9.6
+      },
+      {
+        "id": "ae6bfe2",
+        "name": "Ono",
+        "km": 10.6
+      },
+      {
+        "id": "ae89331",
+        "name": "Shaalbim",
+        "km": 10.9
+      },
+      {
+        "id": "aed6538",
+        "name": "Gezer",
+        "km": 12
+      }
+    ],
+    "abf176f": [
+      {
+        "id": "a70fd5d",
+        "name": "Nineveh",
+        "km": 8.9
+      },
+      {
+        "id": "a874951",
+        "name": "Asshur",
+        "km": 108.6
+      },
+      {
+        "id": "aab9a5e",
+        "name": "Hena",
+        "km": 254.4
+      },
+      {
+        "id": "a924b16",
+        "name": "Gozan",
+        "km": 284.9
+      },
+      {
+        "id": "a6d9af3",
+        "name": "Haran",
+        "km": 374.4
+      }
+    ],
+    "ac62cbc": [
+      {
+        "id": "a9ac5f9",
+        "name": "Ivvah",
+        "km": 50.5
+      },
+      {
+        "id": "ab2bde8",
+        "name": "Riblah (Rableh)",
+        "km": 77
+      },
+      {
+        "id": "a282c15",
+        "name": "Sepharvaim",
+        "km": 82.4
+      },
+      {
+        "id": "a9ba60c",
+        "name": "Shepham",
+        "km": 88.7
+      },
+      {
+        "id": "a1ce1b7",
+        "name": "Hazar-enan",
+        "km": 110.4
+      }
+    ],
+    "a6d9af3": [
+      {
+        "id": "a924b16",
+        "name": "Gozan",
+        "km": 89.7
+      },
+      {
+        "id": "af6c730",
+        "name": "Carchemish",
+        "km": 90.6
+      },
+      {
+        "id": "a173c40",
+        "name": "Arpad",
+        "km": 178.3
+      },
+      {
+        "id": "ae41ab4",
+        "name": "Antioch (Antioch on the Orontes)",
+        "km": 265.2
+      },
+      {
+        "id": "ac62cbc",
+        "name": "Hamath (Hama)",
+        "km": 281.2
+      }
+    ],
+    "a1ce1b7": [
+      {
+        "id": "a282c15",
+        "name": "Sepharvaim",
+        "km": 58.7
+      },
+      {
+        "id": "ab2bde8",
+        "name": "Riblah (Rableh)",
+        "km": 66.4
+      },
+      {
+        "id": "a9ac5f9",
+        "name": "Ivvah",
+        "km": 71.5
+      },
+      {
+        "id": "a9ba60c",
+        "name": "Shepham",
+        "km": 80.6
+      },
+      {
+        "id": "a5eb047",
+        "name": "Lebo-hamath",
+        "km": 82
+      }
+    ],
+    "a89005a": [
+      {
+        "id": "ab5175f",
+        "name": "Ashan",
+        "km": 5.8
+      },
+      {
+        "id": "a573b95",
+        "name": "Ezem",
+        "km": 5.8
+      },
+      {
+        "id": "a03a5d0",
+        "name": "Moladah",
+        "km": 7.8
+      },
+      {
+        "id": "a2715db",
+        "name": "Kabzeel",
+        "km": 9.8
+      },
+      {
+        "id": "ada25df",
+        "name": "Hormah",
+        "km": 11.7
+      }
+    ],
+    "a1b6474": [
+      {
+        "id": "ae7836a",
+        "name": "Kibroth-hattaavah",
+        "km": 18.6
+      },
+      {
+        "id": "abfba2a",
+        "name": "Mount Sinai",
+        "km": 59.1
+      },
+      {
+        "id": "a8e53d5",
+        "name": "Ezion-geber",
+        "km": 76
+      },
+      {
+        "id": "a7384d7",
+        "name": "Jotbathah",
+        "km": 80.7
+      },
+      {
+        "id": "af0ac29",
+        "name": "Elath",
+        "km": 90.1
+      }
+    ],
+    "a6f33c5": [
+      {
+        "id": "a321cb8",
+        "name": "Kedesh (Tel Kedesh)",
+        "km": 11
+      },
+      {
+        "id": "a91b732",
+        "name": "Bethsaida (At Tell, Matthew)",
+        "km": 13.3
+      },
+      {
+        "id": "a9fc13a",
+        "name": "Bethsaida (At Tell, Mark)",
+        "km": 13.3
+      },
+      {
+        "id": "af2161c",
+        "name": "Capernaum",
+        "km": 15.3
+      },
+      {
+        "id": "a2bb265",
+        "name": "Chinnereth",
+        "km": 16.8
+      }
+    ],
+    "a85151a": [
+      {
+        "id": "ae00861",
+        "name": "Machpelah",
+        "km": 0.8
+      },
+      {
+        "id": "aeb9e97",
+        "name": "Mamre",
+        "km": 3.5
+      },
+      {
+        "id": "a9b852f",
+        "name": "Ziph (Tell Zif)",
+        "km": 6.4
+      },
+      {
+        "id": "addba2a",
+        "name": "Beth-zur",
+        "km": 7.2
+      },
+      {
+        "id": "ac644e9",
+        "name": "Jezreel (Yatta)",
+        "km": 8.7
+      }
+    ],
+    "acd9137": [
+      {
+        "id": "a8ec269",
+        "name": "Memphis",
+        "km": 31.6
+      },
+      {
+        "id": "a27d0e0",
+        "name": "Etham",
+        "km": 78.3
+      },
+      {
+        "id": "aa28709",
+        "name": "Succoth (Tell el Maskhuta)",
+        "km": 89.4
+      },
+      {
+        "id": "a079b21",
+        "name": "Rameses",
+        "km": 90
+      },
+      {
+        "id": "ac31fee",
+        "name": "Zoan",
+        "km": 109
+      }
+    ],
+    "aab9a5e": [
+      {
+        "id": "a874951",
+        "name": "Asshur",
+        "km": 168.1
+      },
+      {
+        "id": "a70fd5d",
+        "name": "Nineveh",
+        "km": 245.5
+      },
+      {
+        "id": "abf176f",
+        "name": "Halah",
+        "km": 254.4
+      },
+      {
+        "id": "a6c3859",
+        "name": "Ahava",
+        "km": 304
+      },
+      {
+        "id": "a217d18",
+        "name": "Babylon (2 Kings)",
+        "km": 304
+      }
+    ],
+    "abf2fc1": [
+      {
+        "id": "a5ccd34",
+        "name": "Elealeh",
+        "km": 2.7
+      },
+      {
+        "id": "aa10f27",
+        "name": "Sibmah",
+        "km": 5
+      },
+      {
+        "id": "af3ce34",
+        "name": "Beth-peor",
+        "km": 7.2
+      },
+      {
+        "id": "ad54201",
+        "name": "Kiriathaim (Khirbet al Mukhayyat)",
+        "km": 8.4
+      },
+      {
+        "id": "ab5bd29",
+        "name": "Nebo (Khirbet al Mukhayyat)",
+        "km": 8.4
+      }
+    ],
+    "a8819e0": [
+      {
+        "id": "af82614",
+        "name": "Adullam",
+        "km": 3
+      },
+      {
+        "id": "aafd7c4",
+        "name": "Ephes-dammim",
+        "km": 3.2
+      },
+      {
+        "id": "a39a6b9",
+        "name": "Socoh (Tel Socho)",
+        "km": 5.7
+      },
+      {
+        "id": "ad9df93",
+        "name": "Keilah",
+        "km": 6
+      },
+      {
+        "id": "a539e01",
+        "name": "Jarmuth (Tel Yarmuth)",
+        "km": 7.3
+      }
+    ],
+    "ada25df": [
+      {
+        "id": "a03a5d0",
+        "name": "Moladah",
+        "km": 6.1
+      },
+      {
+        "id": "a2715db",
+        "name": "Kabzeel",
+        "km": 8.6
+      },
+      {
+        "id": "ad2f6c2",
+        "name": "Beersheba (Tel Beer Sheva, Joshua)",
+        "km": 11.7
+      },
+      {
+        "id": "a075d61",
+        "name": "Beersheba (Tel Beer Sheva, Genesis)",
+        "km": 11.7
+      },
+      {
+        "id": "a5709da",
+        "name": "Eltolad",
+        "km": 11.7
+      }
+    ],
+    "a9dd823": [
+      {
+        "id": "ab55371",
+        "name": "Kir-hareseth",
+        "km": 11.5
+      },
+      {
+        "id": "aa0b1d6",
+        "name": "Moab",
+        "km": 11.5
+      },
+      {
+        "id": "aacfcda",
+        "name": "Zoar",
+        "km": 15.8
+      },
+      {
+        "id": "a41a054",
+        "name": "Admah",
+        "km": 22.6
+      },
+      {
+        "id": "aa572e2",
+        "name": "Gomorrah",
+        "km": 22.6
+      }
+    ],
+    "a54fdd6": [
+      {
+        "id": "a112427",
+        "name": "Bethlehem of Judah",
+        "km": 7.2
+      },
+      {
+        "id": "af4e985",
+        "name": "Ephrath",
+        "km": 7.2
+      },
+      {
+        "id": "aafd7c4",
+        "name": "Ephes-dammim",
+        "km": 8.2
+      },
+      {
+        "id": "ae7274b",
+        "name": "Emmaus",
+        "km": 9.5
+      },
+      {
+        "id": "a9ad5ae",
+        "name": "Netophah",
+        "km": 9.7
+      }
+    ],
+    "a878d66": [
+      {
+        "id": "a6f05f6",
+        "name": "Taanach",
+        "km": 10.8
+      },
+      {
+        "id": "ae0bf4a",
+        "name": "Jezreel (Tel Yizre’el)",
+        "km": 12.9
+      },
+      {
+        "id": "abd637f",
+        "name": "Ophrah (Afula)",
+        "km": 17.7
+      },
+      {
+        "id": "ac86af5",
+        "name": "Shunem",
+        "km": 18.2
+      },
+      {
+        "id": "a80d317",
+        "name": "Tirzah",
+        "km": 18.2
+      }
+    ],
+    "ae425aa": [
+      {
+        "id": "af0719d",
+        "name": "Lystra",
+        "km": 33
+      },
+      {
+        "id": "aa401a9",
+        "name": "Derbe",
+        "km": 96.2
+      },
+      {
+        "id": "a6c704a",
+        "name": "Antioch (Antioch in Pisidia)",
+        "km": 123.8
+      },
+      {
+        "id": "aff04b8",
+        "name": "Perga",
+        "km": 176.7
+      },
+      {
+        "id": "a666ea0",
+        "name": "Tarsus",
+        "km": 237.3
+      }
+    ],
+    "a062b95": [
+      {
+        "id": "abffcaa",
+        "name": "Abel-beth-maacah",
+        "km": 9.7
+      },
+      {
+        "id": "a513646",
+        "name": "Dan",
+        "km": 12.2
+      },
+      {
+        "id": "ab7bf48",
+        "name": "Caesarea Philippi",
+        "km": 14.6
+      },
+      {
+        "id": "ae12e43",
+        "name": "Baal-gad",
+        "km": 24.9
+      },
+      {
+        "id": "a321cb8",
+        "name": "Kedesh (Tel Kedesh)",
+        "km": 26.6
+      }
+    ],
+    "a9ac5f9": [
+      {
+        "id": "ab2bde8",
+        "name": "Riblah (Rableh)",
+        "km": 27.3
+      },
+      {
+        "id": "a282c15",
+        "name": "Sepharvaim",
+        "km": 31.9
+      },
+      {
+        "id": "a9ba60c",
+        "name": "Shepham",
+        "km": 42.4
+      },
+      {
+        "id": "ac62cbc",
+        "name": "Hamath (Hama)",
+        "km": 50.5
+      },
+      {
+        "id": "a5eb047",
+        "name": "Lebo-hamath",
+        "km": 62.8
+      }
+    ],
+    "af92088": [
+      {
+        "id": "a5a1bdd",
+        "name": "Abel-meholah",
+        "km": 11.8
+      },
+      {
+        "id": "a2a8df0",
+        "name": "Beth-shan",
+        "km": 20.2
+      },
+      {
+        "id": "a0905b5",
+        "name": "Succoth (Tell Deir Alla)",
+        "km": 23.6
+      },
+      {
+        "id": "a8a9ff9",
+        "name": "Penuel",
+        "km": 24
+      },
+      {
+        "id": "ae5bfe9",
+        "name": "Mahanaim",
+        "km": 24.1
+      }
+    ],
+    "ad9b1cd": [
+      {
+        "id": "a416b43",
+        "name": "Kedemoth",
+        "km": 6.8
+      },
+      {
+        "id": "a97cb23",
+        "name": "Mephaath",
+        "km": 9.9
+      },
+      {
+        "id": "ae46f2e",
+        "name": "Aroer (Arair)",
+        "km": 15.5
+      },
+      {
+        "id": "a0d784a",
+        "name": "Dibon (Tall Dhiban)",
+        "km": 15.7
+      },
+      {
+        "id": "af4f21c",
+        "name": "Medeba",
+        "km": 17.8
+      }
+    ],
+    "a539e01": [
+      {
+        "id": "a39a6b9",
+        "name": "Socoh (Tel Socho)",
+        "km": 2.9
+      },
+      {
+        "id": "af2ca0c",
+        "name": "Azekah",
+        "km": 3.8
+      },
+      {
+        "id": "a3b5b53",
+        "name": "Beth-shemesh (Tel Bet Shemesh)",
+        "km": 4.7
+      },
+      {
+        "id": "aeeaca0",
+        "name": "Lehi",
+        "km": 5.1
+      },
+      {
+        "id": "af82614",
+        "name": "Adullam",
+        "km": 6.8
+      }
+    ],
+    "ad6eb0b": [
+      {
+        "id": "ad68510",
+        "name": "Eshtemoa",
+        "km": 7.2
+      },
+      {
+        "id": "ad2048e",
+        "name": "Debir (Khirbet Rabud)",
+        "km": 8.9
+      },
+      {
+        "id": "a6df20a",
+        "name": "Giloh",
+        "km": 8.9
+      },
+      {
+        "id": "a2715db",
+        "name": "Kabzeel",
+        "km": 10.8
+      },
+      {
+        "id": "ac644e9",
+        "name": "Jezreel (Yatta)",
+        "km": 12.7
+      }
+    ],
+    "a095b6e": [
+      {
+        "id": "ae067b5",
+        "name": "Rabbah (Amman)",
+        "km": 9.9
+      },
+      {
+        "id": "a5ccd34",
+        "name": "Elealeh",
+        "km": 13.9
+      },
+      {
+        "id": "abf2fc1",
+        "name": "Heshbon",
+        "km": 16.1
+      },
+      {
+        "id": "a0cd098",
+        "name": "Bezer",
+        "km": 18.9
+      },
+      {
+        "id": "aa10f27",
+        "name": "Sibmah",
+        "km": 19.2
+      }
+    ],
+    "a403c45": [
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 0.4
+      },
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 1.6
+      },
+      {
+        "id": "afdda14",
+        "name": "Nob",
+        "km": 2
+      },
+      {
+        "id": "a4f35bc",
+        "name": "Bethany (Al Eizariya)",
+        "km": 2.1
+      },
+      {
+        "id": "a9ed5a4",
+        "name": "Bahurim",
+        "km": 2.7
+      }
+    ],
+    "a231f80": [
+      {
+        "id": "ab94aea",
+        "name": "Gilgal (Khirbet el Mefjir)",
+        "km": 1.8
+      },
+      {
+        "id": "aaf03fa",
+        "name": "Jericho (Tell el Alayiq)",
+        "km": 2.3
+      },
+      {
+        "id": "a3f8916",
+        "name": "Beth-arabah",
+        "km": 6.1
+      },
+      {
+        "id": "aabd0ba",
+        "name": "Beth-hoglah",
+        "km": 7.8
+      },
+      {
+        "id": "a0c9a06",
+        "name": "Geliloth",
+        "km": 14.6
+      }
+    ],
+    "aaf03fa": [
+      {
+        "id": "a529e92",
+        "name": "City of Palms (Tell es Sultan)",
+        "km": 2.3
+      },
+      {
+        "id": "a231f80",
+        "name": "Jericho (Tell es Sultan)",
+        "km": 2.3
+      },
+      {
+        "id": "ab94aea",
+        "name": "Gilgal (Khirbet el Mefjir)",
+        "km": 4
+      },
+      {
+        "id": "a3f8916",
+        "name": "Beth-arabah",
+        "km": 6.2
+      },
+      {
+        "id": "aabd0ba",
+        "name": "Beth-hoglah",
+        "km": 7.1
+      }
+    ],
+    "a15257a": [
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 0.4
+      },
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 1.6
+      },
+      {
+        "id": "afdda14",
+        "name": "Nob",
+        "km": 2
+      },
+      {
+        "id": "a4f35bc",
+        "name": "Bethany (Al Eizariya)",
+        "km": 2.1
+      },
+      {
+        "id": "a9ed5a4",
+        "name": "Bahurim",
+        "km": 2.7
+      }
+    ],
+    "ae0bf4a": [
+      {
+        "id": "ac86af5",
+        "name": "Shunem",
+        "km": 5.3
+      },
+      {
+        "id": "abd637f",
+        "name": "Ophrah (Afula)",
+        "km": 6.4
+      },
+      {
+        "id": "aee679c",
+        "name": "Nain",
+        "km": 8.4
+      },
+      {
+        "id": "a6f05f6",
+        "name": "Taanach",
+        "km": 11
+      },
+      {
+        "id": "aca444b",
+        "name": "En-dor",
+        "km": 11.2
+      }
+    ],
+    "ac644e9": [
+      {
+        "id": "a053f15",
+        "name": "Carmel (Khirbet el Kirmil)",
+        "km": 4.9
+      },
+      {
+        "id": "a9b852f",
+        "name": "Ziph (Tell Zif)",
+        "km": 5.2
+      },
+      {
+        "id": "ad68510",
+        "name": "Eshtemoa",
+        "km": 5.7
+      },
+      {
+        "id": "a6845b1",
+        "name": "Maon",
+        "km": 6
+      },
+      {
+        "id": "ad2048e",
+        "name": "Debir (Khirbet Rabud)",
+        "km": 7.3
+      }
+    ],
+    "a5c92e1": [
+      {
+        "id": "ac69561",
+        "name": "Nahalal",
+        "km": 8.5
+      },
+      {
+        "id": "a8ce5c4",
+        "name": "Achshaph",
+        "km": 10.7
+      },
+      {
+        "id": "a308715",
+        "name": "Bethlehem of Zebulun",
+        "km": 10.7
+      },
+      {
+        "id": "a8554e3",
+        "name": "Megiddo",
+        "km": 11.3
+      },
+      {
+        "id": "af5884f",
+        "name": "Nazareth",
+        "km": 18.2
+      }
+    ],
+    "ae023a9": [
+      {
+        "id": "a046c70",
+        "name": "Gath-rimmon (Tel Gerisa)",
+        "km": 6.6
+      },
+      {
+        "id": "ae6bfe2",
+        "name": "Ono",
+        "km": 11.3
+      },
+      {
+        "id": "a7b2e63",
+        "name": "Aphek (Tell Ras el Ain)",
+        "km": 17.6
+      },
+      {
+        "id": "a2c5cc7",
+        "name": "Lod",
+        "km": 18.1
+      },
+      {
+        "id": "a044272",
+        "name": "Hadid",
+        "km": 21.3
+      }
+    ],
+    "a7384d7": [
+      {
+        "id": "a8e53d5",
+        "name": "Ezion-geber",
+        "km": 4.9
+      },
+      {
+        "id": "af0ac29",
+        "name": "Elath",
+        "km": 10.8
+      },
+      {
+        "id": "a1b6474",
+        "name": "Hazeroth",
+        "km": 80.7
+      },
+      {
+        "id": "ae7836a",
+        "name": "Kibroth-hattaavah",
+        "km": 98.8
+      },
+      {
+        "id": "ac2cef0",
+        "name": "Kadesh-barnea",
+        "km": 136.4
+      }
+    ],
+    "acc7184": [
+      {
+        "id": "a053f15",
+        "name": "Carmel (Khirbet el Kirmil)",
+        "km": 4.9
+      },
+      {
+        "id": "a9b852f",
+        "name": "Ziph (Tell Zif)",
+        "km": 5.2
+      },
+      {
+        "id": "ad68510",
+        "name": "Eshtemoa",
+        "km": 5.7
+      },
+      {
+        "id": "a6845b1",
+        "name": "Maon",
+        "km": 6
+      },
+      {
+        "id": "ad2048e",
+        "name": "Debir (Khirbet Rabud)",
+        "km": 7.3
+      }
+    ],
+    "a2715db": [
+      {
+        "id": "a03a5d0",
+        "name": "Moladah",
+        "km": 3.4
+      },
+      {
+        "id": "ada25df",
+        "name": "Hormah",
+        "km": 8.6
+      },
+      {
+        "id": "ad2f6c2",
+        "name": "Beersheba (Tel Beer Sheva, Joshua)",
+        "km": 9.8
+      },
+      {
+        "id": "a075d61",
+        "name": "Beersheba (Tel Beer Sheva, Genesis)",
+        "km": 9.8
+      },
+      {
+        "id": "a5709da",
+        "name": "Eltolad",
+        "km": 9.8
+      }
+    ],
+    "ac2cef0": [
+      {
+        "id": "a8f6a28",
+        "name": "Azmon",
+        "km": 9.6
+      },
+      {
+        "id": "ad2f6c2",
+        "name": "Beersheba (Tel Beer Sheva, Joshua)",
+        "km": 77.4
+      },
+      {
+        "id": "a075d61",
+        "name": "Beersheba (Tel Beer Sheva, Genesis)",
+        "km": 77.4
+      },
+      {
+        "id": "a5709da",
+        "name": "Eltolad",
+        "km": 77.4
+      },
+      {
+        "id": "a89005a",
+        "name": "Hazar-shual",
+        "km": 77.4
+      }
+    ],
+    "a416b43": [
+      {
+        "id": "a97cb23",
+        "name": "Mephaath",
+        "km": 5.2
+      },
+      {
+        "id": "ad9b1cd",
+        "name": "Jahaz",
+        "km": 6.8
+      },
+      {
+        "id": "ae46f2e",
+        "name": "Aroer (Arair)",
+        "km": 8.9
+      },
+      {
+        "id": "a0d784a",
+        "name": "Dibon (Tall Dhiban)",
+        "km": 10.4
+      },
+      {
+        "id": "a2d84de",
+        "name": "Kerioth",
+        "km": 18.4
+      }
+    ],
+    "a321cb8": [
+      {
+        "id": "a6f33c5",
+        "name": "Hazor (Tel Hazor)",
+        "km": 11
+      },
+      {
+        "id": "abffcaa",
+        "name": "Abel-beth-maacah",
+        "km": 17
+      },
+      {
+        "id": "a513646",
+        "name": "Dan",
+        "km": 19.1
+      },
+      {
+        "id": "ab7bf48",
+        "name": "Caesarea Philippi",
+        "km": 21.4
+      },
+      {
+        "id": "a91b732",
+        "name": "Bethsaida (At Tell, Matthew)",
+        "km": 24.3
+      }
+    ],
+    "ad74690": [
+      {
+        "id": "a376eed",
+        "name": "Lo-debar",
+        "km": 9
+      },
+      {
+        "id": "a6fc60d",
+        "name": "Aphek (Tel Ein Gev)",
+        "km": 9.4
+      },
+      {
+        "id": "afed46a",
+        "name": "Gadara",
+        "km": 14.5
+      },
+      {
+        "id": "a2bb265",
+        "name": "Chinnereth",
+        "km": 15
+      },
+      {
+        "id": "af2161c",
+        "name": "Capernaum",
+        "km": 16.3
+      }
+    ],
+    "ad9df93": [
+      {
+        "id": "af82614",
+        "name": "Adullam",
+        "km": 4.2
+      },
+      {
+        "id": "a8819e0",
+        "name": "Holon (Khirbet Alin)",
+        "km": 6
+      },
+      {
+        "id": "a39a6b9",
+        "name": "Socoh (Tel Socho)",
+        "km": 8.1
+      },
+      {
+        "id": "a6ac675",
+        "name": "Moresheth-gath",
+        "km": 8.5
+      },
+      {
+        "id": "addba2a",
+        "name": "Beth-zur",
+        "km": 9
+      }
+    ],
+    "a2d84de": [
+      {
+        "id": "a0d784a",
+        "name": "Dibon (Tall Dhiban)",
+        "km": 9.6
+      },
+      {
+        "id": "ae46f2e",
+        "name": "Aroer (Arair)",
+        "km": 14.8
+      },
+      {
+        "id": "a76f7b7",
+        "name": "Baal-meon",
+        "km": 16.1
+      },
+      {
+        "id": "a416b43",
+        "name": "Kedemoth",
+        "km": 18.4
+      },
+      {
+        "id": "ad9b1cd",
+        "name": "Jahaz",
+        "km": 21.7
+      }
+    ],
+    "ae7836a": [
+      {
+        "id": "a1b6474",
+        "name": "Hazeroth",
+        "km": 18.6
+      },
+      {
+        "id": "abfba2a",
+        "name": "Mount Sinai",
+        "km": 40.4
+      },
+      {
+        "id": "a8e53d5",
+        "name": "Ezion-geber",
+        "km": 94
+      },
+      {
+        "id": "a7384d7",
+        "name": "Jotbathah",
+        "km": 98.8
+      },
+      {
+        "id": "af0ac29",
+        "name": "Elath",
+        "km": 108.4
+      }
+    ],
+    "ab92800": [
+      {
+        "id": "a6c3859",
+        "name": "Ahava",
+        "km": 155.1
+      },
+      {
+        "id": "a217d18",
+        "name": "Babylon (2 Kings)",
+        "km": 155.1
+      },
+      {
+        "id": "a6cf75c",
+        "name": "Ur (Tell el Muqayyar)",
+        "km": 240.9
+      },
+      {
+        "id": "a033b84",
+        "name": "Susa",
+        "km": 241.3
+      },
+      {
+        "id": "a874951",
+        "name": "Asshur",
+        "km": 356.9
+      }
+    ],
+    "ab55371": [
+      {
+        "id": "a9dd823",
+        "name": "Horonaim (El Iraq)",
+        "km": 11.5
+      },
+      {
+        "id": "a38ad07",
+        "name": "Ar",
+        "km": 21.4
+      },
+      {
+        "id": "a41a054",
+        "name": "Admah",
+        "km": 24.2
+      },
+      {
+        "id": "aa572e2",
+        "name": "Gomorrah",
+        "km": 24.2
+      },
+      {
+        "id": "a0aa664",
+        "name": "Sodom",
+        "km": 24.2
+      }
+    ],
+    "a9bba61": [
+      {
+        "id": "a2e5054",
+        "name": "Chephirah",
+        "km": 2.5
+      },
+      {
+        "id": "ae7274b",
+        "name": "Emmaus",
+        "km": 6
+      },
+      {
+        "id": "a046454",
+        "name": "Beeroth",
+        "km": 8.1
+      },
+      {
+        "id": "a1c600b",
+        "name": "Aijalon (Yalo)",
+        "km": 8.4
+      },
+      {
+        "id": "aede336",
+        "name": "Gibeon",
+        "km": 8.7
+      }
+    ],
+    "ad54201": [
+      {
+        "id": "af3ce34",
+        "name": "Beth-peor",
+        "km": 3.1
+      },
+      {
+        "id": "aa10f27",
+        "name": "Sibmah",
+        "km": 4
+      },
+      {
+        "id": "af4f21c",
+        "name": "Medeba",
+        "km": 6.1
+      },
+      {
+        "id": "a76f7b7",
+        "name": "Baal-meon",
+        "km": 7.8
+      },
+      {
+        "id": "abf2fc1",
+        "name": "Heshbon",
+        "km": 8.4
+      }
+    ],
+    "a3cc590": [
+      {
+        "id": "a5cda86",
+        "name": "Mareshah",
+        "km": 5.6
+      },
+      {
+        "id": "a97b595",
+        "name": "Libnah (Tell Bornat)",
+        "km": 7.5
+      },
+      {
+        "id": "a6ac675",
+        "name": "Moresheth-gath",
+        "km": 9.9
+      },
+      {
+        "id": "a244d8f",
+        "name": "Eglon",
+        "km": 11.1
+      },
+      {
+        "id": "abf8e4e",
+        "name": "Makkedah",
+        "km": 11.6
+      }
+    ],
+    "a83fb1e": [
+      {
+        "id": "a4e5a69",
+        "name": "Colossae",
+        "km": 14.5
+      },
+      {
+        "id": "aab4a5f",
+        "name": "Sardis",
+        "km": 118.2
+      },
+      {
+        "id": "a5feb15",
+        "name": "Ephesus",
+        "km": 155.5
+      },
+      {
+        "id": "a94b661",
+        "name": "Thyatira",
+        "km": 163.7
+      },
+      {
+        "id": "a55027d",
+        "name": "Miletus",
+        "km": 164.7
+      }
+    ],
+    "a5eb047": [
+      {
+        "id": "a9ba60c",
+        "name": "Shepham",
+        "km": 22.7
+      },
+      {
+        "id": "a282c15",
+        "name": "Sepharvaim",
+        "km": 34.9
+      },
+      {
+        "id": "ab2bde8",
+        "name": "Riblah (Rableh)",
+        "km": 35.9
+      },
+      {
+        "id": "a9ac5f9",
+        "name": "Ivvah",
+        "km": 62.8
+      },
+      {
+        "id": "a9a2541",
+        "name": "Gebal (Byblos)",
+        "km": 65.3
+      }
+    ],
+    "aeeaca0": [
+      {
+        "id": "a3b5b53",
+        "name": "Beth-shemesh (Tel Bet Shemesh)",
+        "km": 2.5
+      },
+      {
+        "id": "a08174b",
+        "name": "Zorah",
+        "km": 3.2
+      },
+      {
+        "id": "a539e01",
+        "name": "Jarmuth (Tel Yarmuth)",
+        "km": 5.1
+      },
+      {
+        "id": "a355b6e",
+        "name": "Eshtaol",
+        "km": 5.6
+      },
+      {
+        "id": "a39a6b9",
+        "name": "Socoh (Tel Socho)",
+        "km": 7.8
+      }
+    ],
+    "a97b595": [
+      {
+        "id": "a6ac675",
+        "name": "Moresheth-gath",
+        "km": 4.1
+      },
+      {
+        "id": "a5cda86",
+        "name": "Mareshah",
+        "km": 4.7
+      },
+      {
+        "id": "a3cc590",
+        "name": "Lachish",
+        "km": 7.5
+      },
+      {
+        "id": "a18873f",
+        "name": "Gath (Tell es Safi)",
+        "km": 8.2
+      },
+      {
+        "id": "af2ca0c",
+        "name": "Azekah",
+        "km": 9.8
+      }
+    ],
+    "a376eed": [
+      {
+        "id": "afed46a",
+        "name": "Gadara",
+        "km": 5.6
+      },
+      {
+        "id": "ad74690",
+        "name": "Kedesh (Khirbet Qedish)",
+        "km": 9
+      },
+      {
+        "id": "a6fc60d",
+        "name": "Aphek (Tel Ein Gev)",
+        "km": 11.1
+      },
+      {
+        "id": "a2bb265",
+        "name": "Chinnereth",
+        "km": 22.3
+      },
+      {
+        "id": "af2161c",
+        "name": "Capernaum",
+        "km": 22.5
+      }
+    ],
+    "a2c5cc7": [
+      {
+        "id": "a044272",
+        "name": "Hadid",
+        "km": 5.1
+      },
+      {
+        "id": "ae6bfe2",
+        "name": "Ono",
+        "km": 9.1
+      },
+      {
+        "id": "aed6538",
+        "name": "Gezer",
+        "km": 10.3
+      },
+      {
+        "id": "a6f048c",
+        "name": "Gibbethon",
+        "km": 10.9
+      },
+      {
+        "id": "ae89331",
+        "name": "Shaalbim",
+        "km": 12.1
+      }
+    ],
+    "a094036": [
+      {
+        "id": "a2e5054",
+        "name": "Chephirah",
+        "km": 7.5
+      },
+      {
+        "id": "a1c600b",
+        "name": "Aijalon (Yalo)",
+        "km": 8.2
+      },
+      {
+        "id": "ae89331",
+        "name": "Shaalbim",
+        "km": 9.5
+      },
+      {
+        "id": "ac2f5ea",
+        "name": "Baalah (Deir el Azar)",
+        "km": 9.8
+      },
+      {
+        "id": "a9bba61",
+        "name": "Kiriath-jearim",
+        "km": 9.8
+      }
+    ],
+    "a397042": [
+      {
+        "id": "a7e13e1",
+        "name": "Ai (Et Tell)",
+        "km": 2
+      },
+      {
+        "id": "a736f6c",
+        "name": "Mizpah (Tell en Nasbeh)",
+        "km": 4.8
+      },
+      {
+        "id": "a03cb21",
+        "name": "Beth-aven (Tell Maryam)",
+        "km": 6.5
+      },
+      {
+        "id": "adea06c",
+        "name": "Michmash",
+        "km": 6.5
+      },
+      {
+        "id": "a264254",
+        "name": "Geba (Jaba)",
+        "km": 7.5
+      }
+    ],
+    "af0719d": [
+      {
+        "id": "ae425aa",
+        "name": "Iconium",
+        "km": 33
+      },
+      {
+        "id": "aa401a9",
+        "name": "Derbe",
+        "km": 94.6
+      },
+      {
+        "id": "a6c704a",
+        "name": "Antioch (Antioch in Pisidia)",
+        "km": 127.6
+      },
+      {
+        "id": "aff04b8",
+        "name": "Perga",
+        "km": 149.5
+      },
+      {
+        "id": "a666ea0",
+        "name": "Tarsus",
+        "km": 238.6
+      }
+    ],
+    "ae00861": [
+      {
+        "id": "a85151a",
+        "name": "Hebron",
+        "km": 0.8
+      },
+      {
+        "id": "aeb9e97",
+        "name": "Mamre",
+        "km": 3.6
+      },
+      {
+        "id": "a9b852f",
+        "name": "Ziph (Tell Zif)",
+        "km": 6
+      },
+      {
+        "id": "addba2a",
+        "name": "Beth-zur",
+        "km": 7.4
+      },
+      {
+        "id": "ac644e9",
+        "name": "Jezreel (Yatta)",
+        "km": 8.8
+      }
+    ],
+    "ae5bfe9": [
+      {
+        "id": "a8a9ff9",
+        "name": "Penuel",
+        "km": 0.5
+      },
+      {
+        "id": "a0905b5",
+        "name": "Succoth (Tell Deir Alla)",
+        "km": 6.3
+      },
+      {
+        "id": "a0f8af9",
+        "name": "Mizpah (Jel‘ad)",
+        "km": 11.3
+      },
+      {
+        "id": "ada6b64",
+        "name": "Gerasa",
+        "km": 21.5
+      },
+      {
+        "id": "a5a1bdd",
+        "name": "Abel-meholah",
+        "km": 24.1
+      }
+    ],
+    "abf8e4e": [
+      {
+        "id": "a244d8f",
+        "name": "Eglon",
+        "km": 6
+      },
+      {
+        "id": "a5cda86",
+        "name": "Mareshah",
+        "km": 9.2
+      },
+      {
+        "id": "ad9df93",
+        "name": "Keilah",
+        "km": 9.5
+      },
+      {
+        "id": "a3cc590",
+        "name": "Lachish",
+        "km": 11.6
+      },
+      {
+        "id": "a6ac675",
+        "name": "Moresheth-gath",
+        "km": 11.9
+      }
+    ],
+    "aeb9e97": [
+      {
+        "id": "a85151a",
+        "name": "Hebron",
+        "km": 3.5
+      },
+      {
+        "id": "ae00861",
+        "name": "Machpelah",
+        "km": 3.6
+      },
+      {
+        "id": "addba2a",
+        "name": "Beth-zur",
+        "km": 3.8
+      },
+      {
+        "id": "a9b852f",
+        "name": "Ziph (Tell Zif)",
+        "km": 9.5
+      },
+      {
+        "id": "ad9df93",
+        "name": "Keilah",
+        "km": 11.5
+      }
+    ],
+    "a6845b1": [
+      {
+        "id": "a053f15",
+        "name": "Carmel (Khirbet el Kirmil)",
+        "km": 1.5
+      },
+      {
+        "id": "ac644e9",
+        "name": "Jezreel (Yatta)",
+        "km": 6
+      },
+      {
+        "id": "acc7184",
+        "name": "Juttah",
+        "km": 6
+      },
+      {
+        "id": "ad68510",
+        "name": "Eshtemoa",
+        "km": 6.4
+      },
+      {
+        "id": "a9b852f",
+        "name": "Ziph (Tell Zif)",
+        "km": 7.3
+      }
+    ],
+    "a5cda86": [
+      {
+        "id": "a97b595",
+        "name": "Libnah (Tell Bornat)",
+        "km": 4.7
+      },
+      {
+        "id": "a6ac675",
+        "name": "Moresheth-gath",
+        "km": 4.8
+      },
+      {
+        "id": "a3cc590",
+        "name": "Lachish",
+        "km": 5.6
+      },
+      {
+        "id": "abf8e4e",
+        "name": "Makkedah",
+        "km": 9.2
+      },
+      {
+        "id": "ad9df93",
+        "name": "Keilah",
+        "km": 10.2
+      }
+    ],
+    "af4f21c": [
+      {
+        "id": "ad54201",
+        "name": "Kiriathaim (Khirbet al Mukhayyat)",
+        "km": 6.1
+      },
+      {
+        "id": "ab5bd29",
+        "name": "Nebo (Khirbet al Mukhayyat)",
+        "km": 6.1
+      },
+      {
+        "id": "a76f7b7",
+        "name": "Baal-meon",
+        "km": 7
+      },
+      {
+        "id": "aa10f27",
+        "name": "Sibmah",
+        "km": 8
+      },
+      {
+        "id": "af3ce34",
+        "name": "Beth-peor",
+        "km": 8.7
+      }
+    ],
+    "a8554e3": [
+      {
+        "id": "a6f05f6",
+        "name": "Taanach",
+        "km": 7.8
+      },
+      {
+        "id": "abd637f",
+        "name": "Ophrah (Afula)",
+        "km": 10.1
+      },
+      {
+        "id": "ac69561",
+        "name": "Nahalal",
+        "km": 10.5
+      },
+      {
+        "id": "a5c92e1",
+        "name": "Jokneam",
+        "km": 11.3
+      },
+      {
+        "id": "ae0bf4a",
+        "name": "Jezreel (Tel Yizre’el)",
+        "km": 13.8
+      }
+    ],
+    "a8ec269": [
+      {
+        "id": "af301ca",
+        "name": "Egypt",
+        "km": 31.6
+      },
+      {
+        "id": "acd9137",
+        "name": "Heliopolis",
+        "km": 31.6
+      },
+      {
+        "id": "a27d0e0",
+        "name": "Etham",
+        "km": 103.4
+      },
+      {
+        "id": "aa28709",
+        "name": "Succoth (Tell el Maskhuta)",
+        "km": 112.9
+      },
+      {
+        "id": "a079b21",
+        "name": "Rameses",
+        "km": 119.5
+      }
+    ],
+    "a97cb23": [
+      {
+        "id": "a416b43",
+        "name": "Kedemoth",
+        "km": 5.2
+      },
+      {
+        "id": "ad9b1cd",
+        "name": "Jahaz",
+        "km": 9.9
+      },
+      {
+        "id": "ae46f2e",
+        "name": "Aroer (Arair)",
+        "km": 10
+      },
+      {
+        "id": "a0d784a",
+        "name": "Dibon (Tall Dhiban)",
+        "km": 13.6
+      },
+      {
+        "id": "a38ad07",
+        "name": "Ar",
+        "km": 20.3
+      }
+    ],
+    "a505743": [
+      {
+        "id": "a8f6a28",
+        "name": "Azmon",
+        "km": 9.6
+      },
+      {
+        "id": "ad2f6c2",
+        "name": "Beersheba (Tel Beer Sheva, Joshua)",
+        "km": 77.4
+      },
+      {
+        "id": "a075d61",
+        "name": "Beersheba (Tel Beer Sheva, Genesis)",
+        "km": 77.4
+      },
+      {
+        "id": "a5709da",
+        "name": "Eltolad",
+        "km": 77.4
+      },
+      {
+        "id": "a89005a",
+        "name": "Hazar-shual",
+        "km": 77.4
+      }
+    ],
+    "adea06c": [
+      {
+        "id": "a03cb21",
+        "name": "Beth-aven (Tell Maryam)",
+        "km": 0.9
+      },
+      {
+        "id": "a264254",
+        "name": "Geba (Jaba)",
+        "km": 2.3
+      },
+      {
+        "id": "a3d7871",
+        "name": "Azmaveth",
+        "km": 4.4
+      },
+      {
+        "id": "ae1c9ea",
+        "name": "Naioth",
+        "km": 4.7
+      },
+      {
+        "id": "a6d57ed",
+        "name": "Ramah (Al Ram, Joshua)",
+        "km": 4.7
+      }
+    ],
+    "a55027d": [
+      {
+        "id": "a5feb15",
+        "name": "Ephesus",
+        "km": 45.7
+      },
+      {
+        "id": "a8f60f3",
+        "name": "Patmos",
+        "km": 68.7
+      },
+      {
+        "id": "a2e65fb",
+        "name": "Smyrna",
+        "km": 99.5
+      },
+      {
+        "id": "aab4a5f",
+        "name": "Sardis",
+        "km": 125.8
+      },
+      {
+        "id": "a94b661",
+        "name": "Thyatira",
+        "km": 162
+      }
+    ],
+    "a734b66": [
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 0.4
+      },
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 1.6
+      },
+      {
+        "id": "afdda14",
+        "name": "Nob",
+        "km": 2
+      },
+      {
+        "id": "a4f35bc",
+        "name": "Bethany (Al Eizariya)",
+        "km": 2.1
+      },
+      {
+        "id": "a9ed5a4",
+        "name": "Bahurim",
+        "km": 2.7
+      }
+    ],
+    "a93f8b6": [
+      {
+        "id": "ab71288",
+        "name": "Rehob (Tell Bir el Gharbi)",
+        "km": 3.6
+      },
+      {
+        "id": "abc2af0",
+        "name": "Ptolemais",
+        "km": 9.4
+      },
+      {
+        "id": "a8ce5c4",
+        "name": "Achshaph",
+        "km": 13.9
+      },
+      {
+        "id": "a031bda",
+        "name": "Cana",
+        "km": 15.2
+      },
+      {
+        "id": "a308715",
+        "name": "Bethlehem of Zebulun",
+        "km": 15.7
+      }
+    ],
+    "a0f8af9": [
+      {
+        "id": "a8a9ff9",
+        "name": "Penuel",
+        "km": 11
+      },
+      {
+        "id": "ae5bfe9",
+        "name": "Mahanaim",
+        "km": 11.3
+      },
+      {
+        "id": "a0905b5",
+        "name": "Succoth (Tell Deir Alla)",
+        "km": 17
+      },
+      {
+        "id": "a095b6e",
+        "name": "Jazer",
+        "km": 20
+      },
+      {
+        "id": "ada6b64",
+        "name": "Gerasa",
+        "km": 20.2
+      }
+    ],
+    "a736f6c": [
+      {
+        "id": "ae1c9ea",
+        "name": "Naioth",
+        "km": 3.7
+      },
+      {
+        "id": "a6d57ed",
+        "name": "Ramah (Al Ram, Joshua)",
+        "km": 3.7
+      },
+      {
+        "id": "a90f6e1",
+        "name": "Ramah (Al Ram, 1 Samuel)",
+        "km": 3.7
+      },
+      {
+        "id": "a696a95",
+        "name": "Beth-aven (Beitin)",
+        "km": 4.8
+      },
+      {
+        "id": "a64f355",
+        "name": "Bethel (Beitin)",
+        "km": 4.8
+      }
+    ],
+    "aa0b1d6": [
+      {
+        "id": "a9dd823",
+        "name": "Horonaim (El Iraq)",
+        "km": 11.5
+      },
+      {
+        "id": "a38ad07",
+        "name": "Ar",
+        "km": 21.4
+      },
+      {
+        "id": "a41a054",
+        "name": "Admah",
+        "km": 24.2
+      },
+      {
+        "id": "aa572e2",
+        "name": "Gomorrah",
+        "km": 24.2
+      },
+      {
+        "id": "a0aa664",
+        "name": "Sodom",
+        "km": 24.2
+      }
+    ],
+    "a03a5d0": [
+      {
+        "id": "a2715db",
+        "name": "Kabzeel",
+        "km": 3.4
+      },
+      {
+        "id": "ada25df",
+        "name": "Hormah",
+        "km": 6.1
+      },
+      {
+        "id": "ad2f6c2",
+        "name": "Beersheba (Tel Beer Sheva, Joshua)",
+        "km": 7.8
+      },
+      {
+        "id": "a075d61",
+        "name": "Beersheba (Tel Beer Sheva, Genesis)",
+        "km": 7.8
+      },
+      {
+        "id": "a5709da",
+        "name": "Eltolad",
+        "km": 7.8
+      }
+    ],
+    "a6ac675": [
+      {
+        "id": "a97b595",
+        "name": "Libnah (Tell Bornat)",
+        "km": 4.1
+      },
+      {
+        "id": "a5cda86",
+        "name": "Mareshah",
+        "km": 4.8
+      },
+      {
+        "id": "af2ca0c",
+        "name": "Azekah",
+        "km": 7.7
+      },
+      {
+        "id": "a39a6b9",
+        "name": "Socoh (Tel Socho)",
+        "km": 7.7
+      },
+      {
+        "id": "af82614",
+        "name": "Adullam",
+        "km": 8.3
+      }
+    ],
+    "abfba2a": [
+      {
+        "id": "ae7836a",
+        "name": "Kibroth-hattaavah",
+        "km": 40.4
+      },
+      {
+        "id": "a1b6474",
+        "name": "Hazeroth",
+        "km": 59.1
+      },
+      {
+        "id": "a2410c1",
+        "name": "Elim",
+        "km": 130.1
+      },
+      {
+        "id": "a8e53d5",
+        "name": "Ezion-geber",
+        "km": 134.1
+      },
+      {
+        "id": "a7384d7",
+        "name": "Jotbathah",
+        "km": 138.9
+      }
+    ],
+    "ac6b210": [
+      {
+        "id": "a104820",
+        "name": "Ophir",
+        "km": 367
+      },
+      {
+        "id": "a3a2a75",
+        "name": "Dedan",
+        "km": 1415.5
+      },
+      {
+        "id": "a8a6a5b",
+        "name": "Syene",
+        "km": 1530
+      },
+      {
+        "id": "a9674fc",
+        "name": "Thebes",
+        "km": 1667.9
+      },
+      {
+        "id": "a6cf75c",
+        "name": "Ur (Tell el Muqayyar)",
+        "km": 1746.9
+      }
+    ],
+    "ac69561": [
+      {
+        "id": "a308715",
+        "name": "Bethlehem of Zebulun",
+        "km": 6.3
+      },
+      {
+        "id": "a5c92e1",
+        "name": "Jokneam",
+        "km": 8.5
+      },
+      {
+        "id": "af5884f",
+        "name": "Nazareth",
+        "km": 9.8
+      },
+      {
+        "id": "a8554e3",
+        "name": "Megiddo",
+        "km": 10.5
+      },
+      {
+        "id": "abd637f",
+        "name": "Ophrah (Afula)",
+        "km": 11.9
+      }
+    ],
+    "aee679c": [
+      {
+        "id": "ac86af5",
+        "name": "Shunem",
+        "km": 3.2
+      },
+      {
+        "id": "aca444b",
+        "name": "En-dor",
+        "km": 4
+      },
+      {
+        "id": "abd637f",
+        "name": "Ophrah (Afula)",
+        "km": 6.3
+      },
+      {
+        "id": "a6a5e97",
+        "name": "Daberath",
+        "km": 7.8
+      },
+      {
+        "id": "ae0bf4a",
+        "name": "Jezreel (Tel Yizre’el)",
+        "km": 8.4
+      }
+    ],
+    "ae1c9ea": [
+      {
+        "id": "a264254",
+        "name": "Geba (Jaba)",
+        "km": 2.8
+      },
+      {
+        "id": "ac24f5f",
+        "name": "Gibeah (Tel el Ful)",
+        "km": 3.5
+      },
+      {
+        "id": "a3d7871",
+        "name": "Azmaveth",
+        "km": 3.6
+      },
+      {
+        "id": "a736f6c",
+        "name": "Mizpah (Tell en Nasbeh)",
+        "km": 3.7
+      },
+      {
+        "id": "a03cb21",
+        "name": "Beth-aven (Tell Maryam)",
+        "km": 3.8
+      }
+    ],
+    "ad05040": [
+      {
+        "id": "a58735e",
+        "name": "Caesarea",
+        "km": 13.3
+      },
+      {
+        "id": "a5c92e1",
+        "name": "Jokneam",
+        "km": 18.7
+      },
+      {
+        "id": "a8ce5c4",
+        "name": "Achshaph",
+        "km": 22.6
+      },
+      {
+        "id": "a8554e3",
+        "name": "Megiddo",
+        "km": 25.4
+      },
+      {
+        "id": "ac69561",
+        "name": "Nahalal",
+        "km": 27.2
+      }
+    ],
+    "af5884f": [
+      {
+        "id": "a6a5e97",
+        "name": "Daberath",
+        "km": 7.5
+      },
+      {
+        "id": "aee679c",
+        "name": "Nain",
+        "km": 9.3
+      },
+      {
+        "id": "ac69561",
+        "name": "Nahalal",
+        "km": 9.8
+      },
+      {
+        "id": "abd637f",
+        "name": "Ophrah (Afula)",
+        "km": 10.7
+      },
+      {
+        "id": "aca444b",
+        "name": "En-dor",
+        "km": 10.8
+      }
+    ],
+    "ab5bd29": [
+      {
+        "id": "af3ce34",
+        "name": "Beth-peor",
+        "km": 3.1
+      },
+      {
+        "id": "aa10f27",
+        "name": "Sibmah",
+        "km": 4
+      },
+      {
+        "id": "af4f21c",
+        "name": "Medeba",
+        "km": 6.1
+      },
+      {
+        "id": "a76f7b7",
+        "name": "Baal-meon",
+        "km": 7.8
+      },
+      {
+        "id": "abf2fc1",
+        "name": "Heshbon",
+        "km": 8.4
+      }
+    ],
+    "a9ad5ae": [
+      {
+        "id": "a2e3aa0",
+        "name": "Tekoa",
+        "km": 4
+      },
+      {
+        "id": "a112427",
+        "name": "Bethlehem of Judah",
+        "km": 4.3
+      },
+      {
+        "id": "af4e985",
+        "name": "Ephrath",
+        "km": 4.3
+      },
+      {
+        "id": "a54fdd6",
+        "name": "Hushah",
+        "km": 9.7
+      },
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 11.9
+      }
+    ],
+    "a70fd5d": [
+      {
+        "id": "abf176f",
+        "name": "Halah",
+        "km": 8.9
+      },
+      {
+        "id": "a874951",
+        "name": "Asshur",
+        "km": 100.9
+      },
+      {
+        "id": "aab9a5e",
+        "name": "Hena",
+        "km": 245.5
+      },
+      {
+        "id": "a924b16",
+        "name": "Gozan",
+        "km": 282.7
+      },
+      {
+        "id": "a6d9af3",
+        "name": "Haran",
+        "km": 372
+      }
+    ],
+    "afdda14": [
+      {
+        "id": "a9ed5a4",
+        "name": "Bahurim",
+        "km": 1.2
+      },
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 1.8
+      },
+      {
+        "id": "a8754c4",
+        "name": "Ariel",
+        "km": 2
+      },
+      {
+        "id": "a403c45",
+        "name": "Jebus",
+        "km": 2
+      },
+      {
+        "id": "a15257a",
+        "name": "Jerusalem",
+        "km": 2
+      }
+    ],
+    "ae6bfe2": [
+      {
+        "id": "a2c5cc7",
+        "name": "Lod",
+        "km": 9.1
+      },
+      {
+        "id": "a046c70",
+        "name": "Gath-rimmon (Tel Gerisa)",
+        "km": 9.2
+      },
+      {
+        "id": "a7b2e63",
+        "name": "Aphek (Tell Ras el Ain)",
+        "km": 10.5
+      },
+      {
+        "id": "a044272",
+        "name": "Hadid",
+        "km": 10.6
+      },
+      {
+        "id": "ae023a9",
+        "name": "Joppa",
+        "km": 11.3
+      }
+    ],
+    "a104820": [
+      {
+        "id": "ac6b210",
+        "name": "Naamah (Sheba)",
+        "km": 367
+      },
+      {
+        "id": "a3a2a75",
+        "name": "Dedan",
+        "km": 1049.1
+      },
+      {
+        "id": "a8a6a5b",
+        "name": "Syene",
+        "km": 1189.9
+      },
+      {
+        "id": "a9674fc",
+        "name": "Thebes",
+        "km": 1316.7
+      },
+      {
+        "id": "abfba2a",
+        "name": "Mount Sinai",
+        "km": 1439.3
+      }
+    ],
+    "abd637f": [
+      {
+        "id": "ac86af5",
+        "name": "Shunem",
+        "km": 4.2
+      },
+      {
+        "id": "aee679c",
+        "name": "Nain",
+        "km": 6.3
+      },
+      {
+        "id": "ae0bf4a",
+        "name": "Jezreel (Tel Yizre’el)",
+        "km": 6.4
+      },
+      {
+        "id": "a8554e3",
+        "name": "Megiddo",
+        "km": 10.1
+      },
+      {
+        "id": "aca444b",
+        "name": "En-dor",
+        "km": 10.3
+      }
+    ],
+    "a8ec7ba": [
+      {
+        "id": "a924b16",
+        "name": "Gozan",
+        "km": 89.7
+      },
+      {
+        "id": "af6c730",
+        "name": "Carchemish",
+        "km": 90.6
+      },
+      {
+        "id": "a173c40",
+        "name": "Arpad",
+        "km": 178.3
+      },
+      {
+        "id": "ae41ab4",
+        "name": "Antioch (Antioch on the Orontes)",
+        "km": 265.2
+      },
+      {
+        "id": "ac62cbc",
+        "name": "Hamath (Hama)",
+        "km": 281.2
+      }
+    ],
+    "a314765": [
+      {
+        "id": "aff04b8",
+        "name": "Perga",
+        "km": 282.2
+      },
+      {
+        "id": "aa401a9",
+        "name": "Derbe",
+        "km": 300.9
+      },
+      {
+        "id": "a6fa2d3",
+        "name": "Zarephath",
+        "km": 302.4
+      },
+      {
+        "id": "a98e4d7",
+        "name": "Sidon",
+        "km": 303.7
+      },
+      {
+        "id": "a9a2541",
+        "name": "Gebal (Byblos)",
+        "km": 305.6
+      }
+    ],
+    "a8f60f3": [
+      {
+        "id": "a55027d",
+        "name": "Miletus",
+        "km": 68.7
+      },
+      {
+        "id": "a5feb15",
+        "name": "Ephesus",
+        "km": 98.1
+      },
+      {
+        "id": "a2e65fb",
+        "name": "Smyrna",
+        "km": 132.4
+      },
+      {
+        "id": "aab4a5f",
+        "name": "Sardis",
+        "km": 184.4
+      },
+      {
+        "id": "a75d2c1",
+        "name": "Pergamum",
+        "km": 208.6
+      }
+    ],
+    "a8a9ff9": [
+      {
+        "id": "ae5bfe9",
+        "name": "Mahanaim",
+        "km": 0.5
+      },
+      {
+        "id": "a0905b5",
+        "name": "Succoth (Tell Deir Alla)",
+        "km": 6.8
+      },
+      {
+        "id": "a0f8af9",
+        "name": "Mizpah (Jel‘ad)",
+        "km": 11
+      },
+      {
+        "id": "ada6b64",
+        "name": "Gerasa",
+        "km": 21
+      },
+      {
+        "id": "af92088",
+        "name": "Jabesh-gilead",
+        "km": 24
+      }
+    ],
+    "aff04b8": [
+      {
+        "id": "af0719d",
+        "name": "Lystra",
+        "km": 149.5
+      },
+      {
+        "id": "a6c704a",
+        "name": "Antioch (Antioch in Pisidia)",
+        "km": 152.5
+      },
+      {
+        "id": "a4e5a69",
+        "name": "Colossae",
+        "km": 168.1
+      },
+      {
+        "id": "ae425aa",
+        "name": "Iconium",
+        "km": 176.7
+      },
+      {
+        "id": "a83fb1e",
+        "name": "Laodicea",
+        "km": 182.4
+      }
+    ],
+    "a75d2c1": [
+      {
+        "id": "a94b661",
+        "name": "Thyatira",
+        "km": 61.1
+      },
+      {
+        "id": "a2e65fb",
+        "name": "Smyrna",
+        "km": 79.4
+      },
+      {
+        "id": "aab4a5f",
+        "name": "Sardis",
+        "km": 103.1
+      },
+      {
+        "id": "a91c509",
+        "name": "Troas",
+        "km": 111.8
+      },
+      {
+        "id": "a5feb15",
+        "name": "Ephesus",
+        "km": 133.4
+      }
+    ],
+    "a49e1d0": [
+      {
+        "id": "afa9d8e",
+        "name": "Thessalonica",
+        "km": 120.1
+      },
+      {
+        "id": "a62fe31",
+        "name": "Berea",
+        "km": 183.9
+      },
+      {
+        "id": "a91c509",
+        "name": "Troas",
+        "km": 211.7
+      },
+      {
+        "id": "a75d2c1",
+        "name": "Pergamum",
+        "km": 323.3
+      },
+      {
+        "id": "a1fe6e7",
+        "name": "Athens",
+        "km": 341.4
+      }
+    ],
+    "ababfd2": [
+      {
+        "id": "ac31fee",
+        "name": "Zoan",
+        "km": 30.7
+      },
+      {
+        "id": "a079b21",
+        "name": "Rameses",
+        "km": 32.9
+      },
+      {
+        "id": "aa28709",
+        "name": "Succoth (Tell el Maskhuta)",
+        "km": 34.9
+      },
+      {
+        "id": "a27d0e0",
+        "name": "Etham",
+        "km": 40.1
+      },
+      {
+        "id": "acdbce0",
+        "name": "Shur",
+        "km": 85.5
+      }
+    ],
+    "a40647c": [
+      {
+        "id": "a041bb3",
+        "name": "Samaria (1 Kings)",
+        "km": 9.9
+      },
+      {
+        "id": "adf74d4",
+        "name": "Shechem",
+        "km": 11.2
+      },
+      {
+        "id": "aa4680a",
+        "name": "Shiloh",
+        "km": 19
+      },
+      {
+        "id": "a80d317",
+        "name": "Tirzah",
+        "km": 19.4
+      },
+      {
+        "id": "af3d9fc",
+        "name": "Arimathea",
+        "km": 22.7
+      }
+    ],
+    "abc2af0": [
+      {
+        "id": "a93f8b6",
+        "name": "Mishal",
+        "km": 9.4
+      },
+      {
+        "id": "ab71288",
+        "name": "Rehob (Tell Bir el Gharbi)",
+        "km": 9.6
+      },
+      {
+        "id": "a8ce5c4",
+        "name": "Achshaph",
+        "km": 18.2
+      },
+      {
+        "id": "a308715",
+        "name": "Bethlehem of Zebulun",
+        "km": 23.4
+      },
+      {
+        "id": "a031bda",
+        "name": "Cana",
+        "km": 24.4
+      }
+    ],
+    "ad0520f": [
+      {
+        "id": "a6f437a",
+        "name": "Corinth",
+        "km": 573
+      },
+      {
+        "id": "a1fe6e7",
+        "name": "Athens",
+        "km": 597.4
+      },
+      {
+        "id": "a8f60f3",
+        "name": "Patmos",
+        "km": 657.8
+      },
+      {
+        "id": "a55027d",
+        "name": "Miletus",
+        "km": 719
+      },
+      {
+        "id": "a5feb15",
+        "name": "Ephesus",
+        "km": 755.7
+      }
+    ],
+    "ae067b5": [
+      {
+        "id": "a095b6e",
+        "name": "Jazer",
+        "km": 9.9
+      },
+      {
+        "id": "a5ccd34",
+        "name": "Elealeh",
+        "km": 18.1
+      },
+      {
+        "id": "a0cd098",
+        "name": "Bezer",
+        "km": 19
+      },
+      {
+        "id": "abf2fc1",
+        "name": "Heshbon",
+        "km": 20.8
+      },
+      {
+        "id": "a0f8af9",
+        "name": "Mizpah (Jel‘ad)",
+        "km": 23.5
+      }
+    ],
+    "a6d57ed": [
+      {
+        "id": "a264254",
+        "name": "Geba (Jaba)",
+        "km": 2.8
+      },
+      {
+        "id": "ac24f5f",
+        "name": "Gibeah (Tel el Ful)",
+        "km": 3.5
+      },
+      {
+        "id": "a3d7871",
+        "name": "Azmaveth",
+        "km": 3.6
+      },
+      {
+        "id": "a736f6c",
+        "name": "Mizpah (Tell en Nasbeh)",
+        "km": 3.7
+      },
+      {
+        "id": "a03cb21",
+        "name": "Beth-aven (Tell Maryam)",
+        "km": 3.8
+      }
+    ],
+    "a90f6e1": [
+      {
+        "id": "a264254",
+        "name": "Geba (Jaba)",
+        "km": 2.8
+      },
+      {
+        "id": "ac24f5f",
+        "name": "Gibeah (Tel el Ful)",
+        "km": 3.5
+      },
+      {
+        "id": "a3d7871",
+        "name": "Azmaveth",
+        "km": 3.6
+      },
+      {
+        "id": "a736f6c",
+        "name": "Mizpah (Tell en Nasbeh)",
+        "km": 3.7
+      },
+      {
+        "id": "a03cb21",
+        "name": "Beth-aven (Tell Maryam)",
+        "km": 3.8
+      }
+    ],
+    "a079b21": [
+      {
+        "id": "ac31fee",
+        "name": "Zoan",
+        "km": 20.2
+      },
+      {
+        "id": "a27d0e0",
+        "name": "Etham",
+        "km": 30.6
+      },
+      {
+        "id": "ababfd2",
+        "name": "Pi-hahiroth",
+        "km": 32.9
+      },
+      {
+        "id": "adb008c",
+        "name": "Tahpanhes",
+        "km": 32.9
+      },
+      {
+        "id": "aa28709",
+        "name": "Succoth (Tell el Maskhuta)",
+        "km": 37.3
+      }
+    ],
+    "a95147f": [
+      {
+        "id": "aaa6f7a",
+        "name": "Edrei (Daraa)",
+        "km": 16.4
+      },
+      {
+        "id": "aaff3e1",
+        "name": "Tob",
+        "km": 22.6
+      },
+      {
+        "id": "ada6b64",
+        "name": "Gerasa",
+        "km": 27.8
+      },
+      {
+        "id": "abb5c1e",
+        "name": "Golan",
+        "km": 32.2
+      },
+      {
+        "id": "af92088",
+        "name": "Jabesh-gilead",
+        "km": 33
+      }
+    ],
+    "a2fe63c": [
+      {
+        "id": "aaa6f7a",
+        "name": "Edrei (Daraa)",
+        "km": 16.4
+      },
+      {
+        "id": "aaff3e1",
+        "name": "Tob",
+        "km": 22.6
+      },
+      {
+        "id": "ada6b64",
+        "name": "Gerasa",
+        "km": 27.8
+      },
+      {
+        "id": "abb5c1e",
+        "name": "Golan",
+        "km": 32.2
+      },
+      {
+        "id": "af92088",
+        "name": "Jabesh-gilead",
+        "km": 33
+      }
+    ],
+    "ab71288": [
+      {
+        "id": "a93f8b6",
+        "name": "Mishal",
+        "km": 3.6
+      },
+      {
+        "id": "abc2af0",
+        "name": "Ptolemais",
+        "km": 9.6
+      },
+      {
+        "id": "a031bda",
+        "name": "Cana",
+        "km": 15.2
+      },
+      {
+        "id": "a8ce5c4",
+        "name": "Achshaph",
+        "km": 17.5
+      },
+      {
+        "id": "a308715",
+        "name": "Bethlehem of Zebulun",
+        "km": 18.6
+      }
+    ],
+    "ab2bde8": [
+      {
+        "id": "a282c15",
+        "name": "Sepharvaim",
+        "km": 8.7
+      },
+      {
+        "id": "a9ba60c",
+        "name": "Shepham",
+        "km": 18.4
+      },
+      {
+        "id": "a9ac5f9",
+        "name": "Ivvah",
+        "km": 27.3
+      },
+      {
+        "id": "a5eb047",
+        "name": "Lebo-hamath",
+        "km": 35.9
+      },
+      {
+        "id": "a1ce1b7",
+        "name": "Hazar-enan",
+        "km": 66.4
+      }
+    ],
+    "a8da370": [
+      {
+        "id": "a2715db",
+        "name": "Kabzeel",
+        "km": 12.5
+      },
+      {
+        "id": "ab5175f",
+        "name": "Ashan",
+        "km": 13.1
+      },
+      {
+        "id": "a573b95",
+        "name": "Ezem",
+        "km": 13.1
+      },
+      {
+        "id": "a244d8f",
+        "name": "Eglon",
+        "km": 13.4
+      },
+      {
+        "id": "ad6eb0b",
+        "name": "Jattir",
+        "km": 14.7
+      }
+    ],
+    "afc8e7a": [
+      {
+        "id": "a62fe31",
+        "name": "Berea",
+        "km": 826.5
+      },
+      {
+        "id": "afa9d8e",
+        "name": "Thessalonica",
+        "km": 884.8
+      },
+      {
+        "id": "a49e1d0",
+        "name": "Philippi",
+        "km": 987.4
+      },
+      {
+        "id": "a6f437a",
+        "name": "Corinth",
+        "km": 990.3
+      },
+      {
+        "id": "a1fe6e7",
+        "name": "Athens",
+        "km": 1051.9
+      }
+    ],
+    "ac3bc41": [
+      {
+        "id": "aaff3e1",
+        "name": "Tob",
+        "km": 44.4
+      },
+      {
+        "id": "aaa6f7a",
+        "name": "Edrei (Daraa)",
+        "km": 58.5
+      },
+      {
+        "id": "a95147f",
+        "name": "Ramoth (Tall er Rumeith)",
+        "km": 65.2
+      },
+      {
+        "id": "a2fe63c",
+        "name": "Ramoth-gilead",
+        "km": 65.2
+      },
+      {
+        "id": "a6fea11",
+        "name": "Ashtaroth",
+        "km": 73.6
+      }
+    ],
+    "aad7e4e": [
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 0.4
+      },
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 1.6
+      },
+      {
+        "id": "afdda14",
+        "name": "Nob",
+        "km": 2
+      },
+      {
+        "id": "a4f35bc",
+        "name": "Bethany (Al Eizariya)",
+        "km": 2.1
+      },
+      {
+        "id": "a9ed5a4",
+        "name": "Bahurim",
+        "km": 2.7
+      }
+    ],
+    "a041bb3": [
+      {
+        "id": "a40647c",
+        "name": "Pirathon",
+        "km": 9.9
+      },
+      {
+        "id": "adf74d4",
+        "name": "Shechem",
+        "km": 10.7
+      },
+      {
+        "id": "a80d317",
+        "name": "Tirzah",
+        "km": 13.5
+      },
+      {
+        "id": "a878d66",
+        "name": "Ibleam",
+        "km": 21
+      },
+      {
+        "id": "aa4680a",
+        "name": "Shiloh",
+        "km": 26.1
+      }
+    ],
+    "aab4a5f": [
+      {
+        "id": "a94b661",
+        "name": "Thyatira",
+        "km": 51.2
+      },
+      {
+        "id": "a2e65fb",
+        "name": "Smyrna",
+        "km": 79
+      },
+      {
+        "id": "a5feb15",
+        "name": "Ephesus",
+        "km": 86.4
+      },
+      {
+        "id": "a75d2c1",
+        "name": "Pergamum",
+        "km": 103.1
+      },
+      {
+        "id": "a83fb1e",
+        "name": "Laodicea",
+        "km": 118.2
+      }
+    ],
+    "a282c15": [
+      {
+        "id": "ab2bde8",
+        "name": "Riblah (Rableh)",
+        "km": 8.7
+      },
+      {
+        "id": "a9ba60c",
+        "name": "Shepham",
+        "km": 22.9
+      },
+      {
+        "id": "a9ac5f9",
+        "name": "Ivvah",
+        "km": 31.9
+      },
+      {
+        "id": "a5eb047",
+        "name": "Lebo-hamath",
+        "km": 34.9
+      },
+      {
+        "id": "a1ce1b7",
+        "name": "Hazar-enan",
+        "km": 58.7
+      }
+    ],
+    "ae89331": [
+      {
+        "id": "a1c600b",
+        "name": "Aijalon (Yalo)",
+        "km": 4.7
+      },
+      {
+        "id": "aed6538",
+        "name": "Gezer",
+        "km": 6.5
+      },
+      {
+        "id": "a355b6e",
+        "name": "Eshtaol",
+        "km": 8
+      },
+      {
+        "id": "a75b45e",
+        "name": "Beth-horon",
+        "km": 9.5
+      },
+      {
+        "id": "a094036",
+        "name": "Lower Beth-horon",
+        "km": 9.5
+      }
+    ],
+    "adf74d4": [
+      {
+        "id": "a80d317",
+        "name": "Tirzah",
+        "km": 9.7
+      },
+      {
+        "id": "a041bb3",
+        "name": "Samaria (1 Kings)",
+        "km": 10.7
+      },
+      {
+        "id": "a40647c",
+        "name": "Pirathon",
+        "km": 11.2
+      },
+      {
+        "id": "aa4680a",
+        "name": "Shiloh",
+        "km": 17.6
+      },
+      {
+        "id": "a878d66",
+        "name": "Ibleam",
+        "km": 25.9
+      }
+    ],
+    "a9ba60c": [
+      {
+        "id": "ab2bde8",
+        "name": "Riblah (Rableh)",
+        "km": 18.4
+      },
+      {
+        "id": "a5eb047",
+        "name": "Lebo-hamath",
+        "km": 22.7
+      },
+      {
+        "id": "a282c15",
+        "name": "Sepharvaim",
+        "km": 22.9
+      },
+      {
+        "id": "a9ac5f9",
+        "name": "Ivvah",
+        "km": 42.4
+      },
+      {
+        "id": "a9a2541",
+        "name": "Gebal (Byblos)",
+        "km": 74.8
+      }
+    ],
+    "aa4680a": [
+      {
+        "id": "a696a95",
+        "name": "Beth-aven (Beitin)",
+        "km": 15.5
+      },
+      {
+        "id": "a64f355",
+        "name": "Bethel (Beitin)",
+        "km": 15.5
+      },
+      {
+        "id": "a397042",
+        "name": "Luz (Beitin)",
+        "km": 15.5
+      },
+      {
+        "id": "a7e13e1",
+        "name": "Ai (Et Tell)",
+        "km": 15.7
+      },
+      {
+        "id": "adf74d4",
+        "name": "Shechem",
+        "km": 17.6
+      }
+    ],
+    "ac86af5": [
+      {
+        "id": "aee679c",
+        "name": "Nain",
+        "km": 3.2
+      },
+      {
+        "id": "abd637f",
+        "name": "Ophrah (Afula)",
+        "km": 4.2
+      },
+      {
+        "id": "ae0bf4a",
+        "name": "Jezreel (Tel Yizre’el)",
+        "km": 5.3
+      },
+      {
+        "id": "aca444b",
+        "name": "En-dor",
+        "km": 6.7
+      },
+      {
+        "id": "a6a5e97",
+        "name": "Daberath",
+        "km": 11
+      }
+    ],
+    "acdbce0": [
+      {
+        "id": "aa28709",
+        "name": "Succoth (Tell el Maskhuta)",
+        "km": 82.4
+      },
+      {
+        "id": "ababfd2",
+        "name": "Pi-hahiroth",
+        "km": 85.5
+      },
+      {
+        "id": "adb008c",
+        "name": "Tahpanhes",
+        "km": 85.5
+      },
+      {
+        "id": "a27d0e0",
+        "name": "Etham",
+        "km": 95.3
+      },
+      {
+        "id": "a079b21",
+        "name": "Rameses",
+        "km": 112.6
+      }
+    ],
+    "aa10f27": [
+      {
+        "id": "af3ce34",
+        "name": "Beth-peor",
+        "km": 2.2
+      },
+      {
+        "id": "ad54201",
+        "name": "Kiriathaim (Khirbet al Mukhayyat)",
+        "km": 4
+      },
+      {
+        "id": "ab5bd29",
+        "name": "Nebo (Khirbet al Mukhayyat)",
+        "km": 4
+      },
+      {
+        "id": "abf2fc1",
+        "name": "Heshbon",
+        "km": 5
+      },
+      {
+        "id": "a5ccd34",
+        "name": "Elealeh",
+        "km": 7.5
+      }
+    ],
+    "a98e4d7": [
+      {
+        "id": "a6fa2d3",
+        "name": "Zarephath",
+        "km": 12.9
+      },
+      {
+        "id": "a062b95",
+        "name": "Ijon",
+        "km": 31.4
+      },
+      {
+        "id": "a160272",
+        "name": "Tyre",
+        "km": 36.2
+      },
+      {
+        "id": "abffcaa",
+        "name": "Abel-beth-maacah",
+        "km": 38.9
+      },
+      {
+        "id": "a513646",
+        "name": "Dan",
+        "km": 43.4
+      }
+    ],
+    "a2e65fb": [
+      {
+        "id": "a5feb15",
+        "name": "Ephesus",
+        "km": 56.2
+      },
+      {
+        "id": "aab4a5f",
+        "name": "Sardis",
+        "km": 79
+      },
+      {
+        "id": "a75d2c1",
+        "name": "Pergamum",
+        "km": 79.4
+      },
+      {
+        "id": "a94b661",
+        "name": "Thyatira",
+        "km": 82.4
+      },
+      {
+        "id": "a55027d",
+        "name": "Miletus",
+        "km": 99.5
+      }
+    ],
+    "a39a6b9": [
+      {
+        "id": "a539e01",
+        "name": "Jarmuth (Tel Yarmuth)",
+        "km": 2.9
+      },
+      {
+        "id": "af82614",
+        "name": "Adullam",
+        "km": 4.2
+      },
+      {
+        "id": "af2ca0c",
+        "name": "Azekah",
+        "km": 4.2
+      },
+      {
+        "id": "a8819e0",
+        "name": "Holon (Khirbet Alin)",
+        "km": 5.7
+      },
+      {
+        "id": "aafd7c4",
+        "name": "Ephes-dammim",
+        "km": 7.3
+      }
+    ],
+    "a0aa664": [
+      {
+        "id": "aacfcda",
+        "name": "Zoar",
+        "km": 19.4
+      },
+      {
+        "id": "a9dd823",
+        "name": "Horonaim (El Iraq)",
+        "km": 22.6
+      },
+      {
+        "id": "ab55371",
+        "name": "Kir-hareseth",
+        "km": 24.2
+      },
+      {
+        "id": "aa0b1d6",
+        "name": "Moab",
+        "km": 24.2
+      },
+      {
+        "id": "abc358b",
+        "name": "Arad (Tel Arad)",
+        "km": 31.9
+      }
+    ],
+    "a0905b5": [
+      {
+        "id": "ae5bfe9",
+        "name": "Mahanaim",
+        "km": 6.3
+      },
+      {
+        "id": "a8a9ff9",
+        "name": "Penuel",
+        "km": 6.8
+      },
+      {
+        "id": "a0f8af9",
+        "name": "Mizpah (Jel‘ad)",
+        "km": 17
+      },
+      {
+        "id": "a5a1bdd",
+        "name": "Abel-meholah",
+        "km": 20.6
+      },
+      {
+        "id": "af92088",
+        "name": "Jabesh-gilead",
+        "km": 23.6
+      }
+    ],
+    "aa28709": [
+      {
+        "id": "a27d0e0",
+        "name": "Etham",
+        "km": 13
+      },
+      {
+        "id": "ababfd2",
+        "name": "Pi-hahiroth",
+        "km": 34.9
+      },
+      {
+        "id": "adb008c",
+        "name": "Tahpanhes",
+        "km": 34.9
+      },
+      {
+        "id": "a079b21",
+        "name": "Rameses",
+        "km": 37.3
+      },
+      {
+        "id": "ac31fee",
+        "name": "Zoan",
+        "km": 51.6
+      }
+    ],
+    "a033b84": [
+      {
+        "id": "ab92800",
+        "name": "Kir (Der)",
+        "km": 241.3
+      },
+      {
+        "id": "a6cf75c",
+        "name": "Ur (Tell el Muqayyar)",
+        "km": 245.4
+      },
+      {
+        "id": "a6c3859",
+        "name": "Ahava",
+        "km": 362.4
+      },
+      {
+        "id": "a217d18",
+        "name": "Babylon (2 Kings)",
+        "km": 362.4
+      },
+      {
+        "id": "a874951",
+        "name": "Asshur",
+        "km": 587.2
+      }
+    ],
+    "a8a6a5b": [
+      {
+        "id": "a9674fc",
+        "name": "Thebes",
+        "km": 183.8
+      },
+      {
+        "id": "abfba2a",
+        "name": "Mount Sinai",
+        "km": 506.3
+      },
+      {
+        "id": "ae7836a",
+        "name": "Kibroth-hattaavah",
+        "km": 540.2
+      },
+      {
+        "id": "a1b6474",
+        "name": "Hazeroth",
+        "km": 555.6
+      },
+      {
+        "id": "a2410c1",
+        "name": "Elim",
+        "km": 574.4
+      }
+    ],
+    "a6f05f6": [
+      {
+        "id": "a8554e3",
+        "name": "Megiddo",
+        "km": 7.8
+      },
+      {
+        "id": "a878d66",
+        "name": "Ibleam",
+        "km": 10.8
+      },
+      {
+        "id": "ae0bf4a",
+        "name": "Jezreel (Tel Yizre’el)",
+        "km": 11
+      },
+      {
+        "id": "abd637f",
+        "name": "Ophrah (Afula)",
+        "km": 11.5
+      },
+      {
+        "id": "ac86af5",
+        "name": "Shunem",
+        "km": 14.3
+      }
+    ],
+    "adb008c": [
+      {
+        "id": "ac31fee",
+        "name": "Zoan",
+        "km": 30.7
+      },
+      {
+        "id": "a079b21",
+        "name": "Rameses",
+        "km": 32.9
+      },
+      {
+        "id": "aa28709",
+        "name": "Succoth (Tell el Maskhuta)",
+        "km": 34.9
+      },
+      {
+        "id": "a27d0e0",
+        "name": "Etham",
+        "km": 40.1
+      },
+      {
+        "id": "acdbce0",
+        "name": "Shur",
+        "km": 85.5
+      }
+    ],
+    "a5947d7": [
+      {
+        "id": "aacfcda",
+        "name": "Zoar",
+        "km": 34.3
+      },
+      {
+        "id": "a871210",
+        "name": "Bozrah (Buseira)",
+        "km": 34.9
+      },
+      {
+        "id": "a831506",
+        "name": "Teman",
+        "km": 34.9
+      },
+      {
+        "id": "a41a054",
+        "name": "Admah",
+        "km": 48.5
+      },
+      {
+        "id": "aa572e2",
+        "name": "Gomorrah",
+        "km": 48.5
+      }
+    ],
+    "a5f43dd": [
+      {
+        "id": "a3f0756",
+        "name": "Babylon (in Revelation)",
+        "km": 1738.1
+      },
+      {
+        "id": "afc8e7a",
+        "name": "Rome",
+        "km": 1738.1
+      },
+      {
+        "id": "a62fe31",
+        "name": "Berea",
+        "km": 2536.2
+      },
+      {
+        "id": "afa9d8e",
+        "name": "Thessalonica",
+        "km": 2598.8
+      },
+      {
+        "id": "a6f437a",
+        "name": "Corinth",
+        "km": 2617.4
+      }
+    ],
+    "a666ea0": [
+      {
+        "id": "ae41ab4",
+        "name": "Antioch (Antioch on the Orontes)",
+        "km": 137.4
+      },
+      {
+        "id": "aa401a9",
+        "name": "Derbe",
+        "km": 144.1
+      },
+      {
+        "id": "a173c40",
+        "name": "Arpad",
+        "km": 202.4
+      },
+      {
+        "id": "ae425aa",
+        "name": "Iconium",
+        "km": 237.3
+      },
+      {
+        "id": "af0719d",
+        "name": "Lystra",
+        "km": 238.6
+      }
+    ],
+    "a2e3aa0": [
+      {
+        "id": "a9ad5ae",
+        "name": "Netophah",
+        "km": 4
+      },
+      {
+        "id": "a112427",
+        "name": "Bethlehem of Judah",
+        "km": 8
+      },
+      {
+        "id": "af4e985",
+        "name": "Ephrath",
+        "km": 8
+      },
+      {
+        "id": "a54fdd6",
+        "name": "Hushah",
+        "km": 11.5
+      },
+      {
+        "id": "addba2a",
+        "name": "Beth-zur",
+        "km": 12
+      }
+    ],
+    "a831506": [
+      {
+        "id": "aacfcda",
+        "name": "Zoar",
+        "km": 34.2
+      },
+      {
+        "id": "a5947d7",
+        "name": "Tamar (En Hazeva)",
+        "km": 34.9
+      },
+      {
+        "id": "a9dd823",
+        "name": "Horonaim (El Iraq)",
+        "km": 38.4
+      },
+      {
+        "id": "ab55371",
+        "name": "Kir-hareseth",
+        "km": 49.2
+      },
+      {
+        "id": "aa0b1d6",
+        "name": "Moab",
+        "km": 49.2
+      }
+    ],
+    "a9674fc": [
+      {
+        "id": "a8a6a5b",
+        "name": "Syene",
+        "km": 183.8
+      },
+      {
+        "id": "abfba2a",
+        "name": "Mount Sinai",
+        "km": 341.3
+      },
+      {
+        "id": "ae7836a",
+        "name": "Kibroth-hattaavah",
+        "km": 378.8
+      },
+      {
+        "id": "a2410c1",
+        "name": "Elim",
+        "km": 394.1
+      },
+      {
+        "id": "a1b6474",
+        "name": "Hazeroth",
+        "km": 395.9
+      }
+    ],
+    "afa9d8e": [
+      {
+        "id": "a62fe31",
+        "name": "Berea",
+        "km": 64.4
+      },
+      {
+        "id": "a49e1d0",
+        "name": "Philippi",
+        "km": 120.1
+      },
+      {
+        "id": "a91c509",
+        "name": "Troas",
+        "km": 290.1
+      },
+      {
+        "id": "a6f437a",
+        "name": "Corinth",
+        "km": 303.8
+      },
+      {
+        "id": "a1fe6e7",
+        "name": "Athens",
+        "km": 304
+      }
+    ],
+    "a94b661": [
+      {
+        "id": "aab4a5f",
+        "name": "Sardis",
+        "km": 51.2
+      },
+      {
+        "id": "a75d2c1",
+        "name": "Pergamum",
+        "km": 61.1
+      },
+      {
+        "id": "a2e65fb",
+        "name": "Smyrna",
+        "km": 82.4
+      },
+      {
+        "id": "a5feb15",
+        "name": "Ephesus",
+        "km": 117.3
+      },
+      {
+        "id": "a55027d",
+        "name": "Miletus",
+        "km": 162
+      }
+    ],
+    "a21f909": [
+      {
+        "id": "a3fc47a",
+        "name": "Ekron",
+        "km": 5.6
+      },
+      {
+        "id": "a3b5b53",
+        "name": "Beth-shemesh (Tel Bet Shemesh)",
+        "km": 7.2
+      },
+      {
+        "id": "a08174b",
+        "name": "Zorah",
+        "km": 7.2
+      },
+      {
+        "id": "a355b6e",
+        "name": "Eshtaol",
+        "km": 7.3
+      },
+      {
+        "id": "aed6538",
+        "name": "Gezer",
+        "km": 8.3
+      }
+    ],
+    "a80d317": [
+      {
+        "id": "adf74d4",
+        "name": "Shechem",
+        "km": 9.7
+      },
+      {
+        "id": "a041bb3",
+        "name": "Samaria (1 Kings)",
+        "km": 13.5
+      },
+      {
+        "id": "a878d66",
+        "name": "Ibleam",
+        "km": 18.2
+      },
+      {
+        "id": "a40647c",
+        "name": "Pirathon",
+        "km": 19.4
+      },
+      {
+        "id": "a5a1bdd",
+        "name": "Abel-meholah",
+        "km": 23.1
+      }
+    ],
+    "aaff3e1": [
+      {
+        "id": "aaa6f7a",
+        "name": "Edrei (Daraa)",
+        "km": 14.6
+      },
+      {
+        "id": "a95147f",
+        "name": "Ramoth (Tall er Rumeith)",
+        "km": 22.6
+      },
+      {
+        "id": "a2fe63c",
+        "name": "Ramoth-gilead",
+        "km": 22.6
+      },
+      {
+        "id": "a6fea11",
+        "name": "Ashtaroth",
+        "km": 34.2
+      },
+      {
+        "id": "abb5c1e",
+        "name": "Golan",
+        "km": 37.7
+      }
+    ],
+    "a91c509": [
+      {
+        "id": "a75d2c1",
+        "name": "Pergamum",
+        "km": 111.8
+      },
+      {
+        "id": "a2e65fb",
+        "name": "Smyrna",
+        "km": 170.6
+      },
+      {
+        "id": "a94b661",
+        "name": "Thyatira",
+        "km": 171.4
+      },
+      {
+        "id": "a49e1d0",
+        "name": "Philippi",
+        "km": 211.7
+      },
+      {
+        "id": "aab4a5f",
+        "name": "Sardis",
+        "km": 214.7
+      }
+    ],
+    "a160272": [
+      {
+        "id": "a6fa2d3",
+        "name": "Zarephath",
+        "km": 23.4
+      },
+      {
+        "id": "a321cb8",
+        "name": "Kedesh (Tel Kedesh)",
+        "km": 35.7
+      },
+      {
+        "id": "abffcaa",
+        "name": "Abel-beth-maacah",
+        "km": 35.8
+      },
+      {
+        "id": "a98e4d7",
+        "name": "Sidon",
+        "km": 36.2
+      },
+      {
+        "id": "a062b95",
+        "name": "Ijon",
+        "km": 37.5
+      }
+    ],
+    "a6cf75c": [
+      {
+        "id": "a6c3859",
+        "name": "Ahava",
+        "km": 237.1
+      },
+      {
+        "id": "a217d18",
+        "name": "Babylon (2 Kings)",
+        "km": 237.1
+      },
+      {
+        "id": "ab92800",
+        "name": "Kir (Der)",
+        "km": 240.9
+      },
+      {
+        "id": "a033b84",
+        "name": "Susa",
+        "km": 245.4
+      },
+      {
+        "id": "aab9a5e",
+        "name": "Hena",
+        "km": 540.6
+      }
+    ],
+    "a6fa2d3": [
+      {
+        "id": "a98e4d7",
+        "name": "Sidon",
+        "km": 12.9
+      },
+      {
+        "id": "a160272",
+        "name": "Tyre",
+        "km": 23.4
+      },
+      {
+        "id": "a062b95",
+        "name": "Ijon",
+        "km": 30.4
+      },
+      {
+        "id": "abffcaa",
+        "name": "Abel-beth-maacah",
+        "km": 35.1
+      },
+      {
+        "id": "a513646",
+        "name": "Dan",
+        "km": 40.9
+      }
+    ],
+    "abfbfb9": [
+      {
+        "id": "aacfcda",
+        "name": "Zoar",
+        "km": 19.4
+      },
+      {
+        "id": "a9dd823",
+        "name": "Horonaim (El Iraq)",
+        "km": 22.6
+      },
+      {
+        "id": "ab55371",
+        "name": "Kir-hareseth",
+        "km": 24.2
+      },
+      {
+        "id": "aa0b1d6",
+        "name": "Moab",
+        "km": 24.2
+      },
+      {
+        "id": "abc358b",
+        "name": "Arad (Tel Arad)",
+        "km": 31.9
+      }
+    ],
+    "a0ed7ff": [
+      {
+        "id": "a3f5814",
+        "name": "Gerar",
+        "km": 7.2
+      },
+      {
+        "id": "ab5175f",
+        "name": "Ashan",
+        "km": 16.4
+      },
+      {
+        "id": "a573b95",
+        "name": "Ezem",
+        "km": 16.4
+      },
+      {
+        "id": "afb265c",
+        "name": "Ain (Tel Halif)",
+        "km": 17.5
+      },
+      {
+        "id": "a8da370",
+        "name": "Rimmon (Tel Halif)",
+        "km": 17.5
+      }
+    ],
+    "af20c46": [
+      {
+        "id": "a84f426",
+        "name": "City of David",
+        "km": 0.4
+      },
+      {
+        "id": "abff59d",
+        "name": "Bethphage",
+        "km": 1.6
+      },
+      {
+        "id": "afdda14",
+        "name": "Nob",
+        "km": 2
+      },
+      {
+        "id": "a4f35bc",
+        "name": "Bethany (Al Eizariya)",
+        "km": 2.1
+      },
+      {
+        "id": "a9ed5a4",
+        "name": "Bahurim",
+        "km": 2.7
+      }
+    ],
+    "a9b852f": [
+      {
+        "id": "ac644e9",
+        "name": "Jezreel (Yatta)",
+        "km": 5.2
+      },
+      {
+        "id": "acc7184",
+        "name": "Juttah",
+        "km": 5.2
+      },
+      {
+        "id": "a053f15",
+        "name": "Carmel (Khirbet el Kirmil)",
+        "km": 5.8
+      },
+      {
+        "id": "ae00861",
+        "name": "Machpelah",
+        "km": 6
+      },
+      {
+        "id": "a85151a",
+        "name": "Hebron",
+        "km": 6.4
+      }
+    ],
+    "ac31fee": [
+      {
+        "id": "a079b21",
+        "name": "Rameses",
+        "km": 20.2
+      },
+      {
+        "id": "ababfd2",
+        "name": "Pi-hahiroth",
+        "km": 30.7
+      },
+      {
+        "id": "adb008c",
+        "name": "Tahpanhes",
+        "km": 30.7
+      },
+      {
+        "id": "a27d0e0",
+        "name": "Etham",
+        "km": 48.4
+      },
+      {
+        "id": "aa28709",
+        "name": "Succoth (Tell el Maskhuta)",
+        "km": 51.6
+      }
+    ],
+    "aacfcda": [
+      {
+        "id": "a9dd823",
+        "name": "Horonaim (El Iraq)",
+        "km": 15.8
+      },
+      {
+        "id": "a41a054",
+        "name": "Admah",
+        "km": 19.4
+      },
+      {
+        "id": "aa572e2",
+        "name": "Gomorrah",
+        "km": 19.4
+      },
+      {
+        "id": "a0aa664",
+        "name": "Sodom",
+        "km": 19.4
+      },
+      {
+        "id": "abfbfb9",
+        "name": "Zeboiim",
+        "km": 19.4
+      }
+    ],
+    "a08174b": [
+      {
+        "id": "a355b6e",
+        "name": "Eshtaol",
+        "km": 2.6
+      },
+      {
+        "id": "a3b5b53",
+        "name": "Beth-shemesh (Tel Bet Shemesh)",
+        "km": 2.8
+      },
+      {
+        "id": "aeeaca0",
+        "name": "Lehi",
+        "km": 3.2
+      },
+      {
+        "id": "a21f909",
+        "name": "Timnah (Tel Batash)",
+        "km": 7.2
+      },
+      {
+        "id": "a539e01",
+        "name": "Jarmuth (Tel Yarmuth)",
+        "km": 7.4
+      }
+    ]
   }
 }
