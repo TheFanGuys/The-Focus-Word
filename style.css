@@ -391,3 +391,8 @@ body.cin-open{overflow:hidden}
 .cin-hint{position:absolute;left:0;right:0;top:calc(64% + 10px);margin:0;text-align:center;font-size:13px;color:#cfc6b4;z-index:3;pointer-events:none}
 @media (orientation:landscape){.cin-hint{display:none}}
 .cin-standin{margin:6px 0 0;font-size:12.5px}
+.cin-cap{position:absolute;left:16px;bottom:calc(112px + env(safe-area-inset-bottom));max-width:min(78%,560px);padding:8px 14px;border-left:3px solid #d7b46a;background:#000a;color:#f6ecd6;font:600 15px/1.35 'Source Sans 3',system-ui,sans-serif;letter-spacing:.01em;z-index:3;opacity:0;transform:translateY(6px);transition:opacity .6s ease,transform .6s ease;pointer-events:none}
+.cin-cap.on{opacity:1;transform:none}
+@media (orientation:landscape) and (max-height:500px){.cin-cap{bottom:calc(64px + env(safe-area-inset-bottom));font-size:14px}}
+@media (prefers-reduced-motion:reduce){.cin-cap{transition:none}}
+.cin-viewer .cin-badge{bottom:auto;top:calc(56px + env(safe-area-inset-top));left:14px}

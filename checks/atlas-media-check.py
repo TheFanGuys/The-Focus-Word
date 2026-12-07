@@ -76,7 +76,18 @@ for cid, city in media.get("cities", {}).items():
             a = check_file(per["still"], "still", where); b = check_file(per["depth"], "depth", where)
             if a and b and abs(a[0] / a[1] - b[0] / b[1]) > 0.02: err(f"{where}: still {a} and depth map {b} have different aspect ratios")
             if a and a[0] < 1200: err(f"{where}: still is only {a[0]} px wide (need at least 1200)")
-        if state == "approved": approved_files += [per["still"], per["depth"]]
+        fx = per.get("fx") or {}
+        if fx.get("mask"):
+            if not os.path.exists(p(fx["mask"])): err(f"{where}: fx mask missing: {fx['mask']}")
+        for sm in fx.get("smoke", []):
+            if len(sm) < 3 or not all(0 <= v <= 1 for v in sm[:2]): err(f"{where}: smoke source must be [x, y, size(, strength)] in 0..1")
+        for i, sh in enumerate(per.get("camera", {}).get("shots", [])):
+            if not sh.get("label"): err(f"{where}: shot {i+1} needs a caption label")
+            if not all(0 <= v <= 1 for v in sh.get("c", [.5, .5]) + sh.get("c2", [.5, .5])): err(f"{where}: shot {i+1} centre outside 0..1")
+            if not all(1 <= v <= 2.6 for v in sh.get("z", [1, 1])): err(f"{where}: shot {i+1} zoom must be 1..2.6")
+            if not 4 <= sh.get("s", 8) <= 20: err(f"{where}: shot {i+1} length must be 4..20 s")
+            if sh.get("move") and sh["move"] not in MOVES: err(f"{where}: shot {i+1} unknown move")
+        if state == "approved": approved_files += [per["still"], per["depth"]] + ([fx["mask"]] if fx.get("mask") else [])
         if per.get("standin"):
             s = per.get("standin") or {}
             if not s.get("note"): err(f"{where}: stand-in needs a note")

@@ -6,7 +6,7 @@
 const PREVIEW=/[?&]preview=1\b/.test(location.search);
 let media=null,loading=null;
 const byPlace={};
-function load(){if(media)return Promise.resolve(media);if(loading)return loading;loading=fetch('data/atlas-media.json?v=1').then(r=>r.ok?r.json():null).then(j=>{media=j||{cities:{}};for(const [id,c] of Object.entries(media.cities||{})){c.id=id;byPlace[c.place]=c}return media}).catch(()=>{media={cities:{}};return media});return loading}
+function load(){if(media)return Promise.resolve(media);if(loading)return loading;loading=fetch('data/atlas-media.json?v=2').then(r=>r.ok?r.json():null).then(j=>{media=j||{cities:{}};for(const [id,c] of Object.entries(media.cities||{})){c.id=id;byPlace[c.place]=c}return media}).catch(()=>{media={cities:{}};return media});return loading}
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
 // a period's playable files: approved -> its own; preview mode -> pending own files, else stand-in
 function files(p){if(p.review==='approved')return {still:p.still,depth:p.depth,preview:false};if(!PREVIEW)return null;if(p.review==='pending')return {still:p.still,depth:p.depth,preview:'Preview · not yet reviewed'};if(p.standin)return {still:p.standin.still,depth:p.standin.depth,preview:'Stand-in test art · '+p.standin.note};return null}
@@ -18,17 +18,17 @@ function setMotion(on){try{localStorage.setItem(motionKey,on?'on':'off')}catch{}
 /* ---------- a scene: canvas renderer or still-image fallback ---------- */
 async function mountScene(box,city,period,opts){
  box.replaceChildren();const f=files(period);
- const still=el('img','cin-still');still.alt='Illustrative reconstruction of '+city.name+', '+period.label;still.src=f.still;still.decoding='async';
+ const still=el('img','cin-still');still.alt=city.name+', '+period.label;still.src=f.still;still.decoding='async';
  box.append(still);
  let scene=null;
  if(window.AtlasCinema&&AtlasCinema.supported()){
-  const c=el('canvas','cin-canvas');c.setAttribute('role','img');c.setAttribute('aria-label',still.alt+' with slow camera movement');box.append(c);
-  try{scene=await AtlasCinema.create(c,{still:f.still,depth:f.depth,camera:period.camera,fit:opts.fit});still.classList.add('under');
+  const c=el('canvas','cin-canvas');c.setAttribute('role','img');c.setAttribute('aria-label',still.alt);box.append(c);
+  try{scene=await AtlasCinema.create(c,{still:f.still,depth:f.depth,camera:period.camera,fit:opts.fit,sequence:!!opts.sequence,fx:(f.preview&&period.review!=='pending')?null:period.fx});still.classList.add('under');
    c.addEventListener('cinema-lost',()=>{c.remove();still.classList.remove('under')});
    if(opts.autoplay&&motionWanted())scene.play()}
   catch(e){c.remove();scene=null}
  }
- const lab=media.label||'AI-assisted reconstruction · illustrative';const badge=el('span','cin-badge',!f.preview?lab:period.review==='pending'?'Preview · not yet reviewed · '+lab:'Stand-in test art · not a reconstruction');box.append(badge);
+ if(f.preview){const badge=el('span','cin-badge',period.review==='pending'?'Preview':'Stand-in test art');box.append(badge)}
  if(f.preview&&period.review!=='pending'&&period.standin&&opts.note!==false){const n=el('p','cin-note cin-standin',period.standin.note);(box.closest('.cin-card')||box.parentNode).insertBefore(n,box.nextSibling)}
  return scene}
 
@@ -46,10 +46,10 @@ async function attach(detail,place,ctx){
  const sec=el('section','cin-card');sec.setAttribute('aria-label','City reconstruction');
  if(!ps.length){ // research under way: say so, no media
   const waiting=(city.periods||[]).length;if(!waiting)return;
-  sec.append(el('h3',null,'City reconstruction'),el('p','cin-note','A documentary-style reconstruction of '+city.name+' ('+city.periods.map(p=>p.label).join(', ')+') is in preparation. It will be labelled as an AI-assisted illustration and list what is documented and what is inferred.'));
+  sec.append(el('h3',null,city.name+' in '+city.periods.map(p=>p.label).join(', ')),el('p','cin-note','Coming soon.'));
   insert(detail,sec);return}
  let period=ps[0];
- const head=el('div','cin-head');head.append(el('h3',null,'City reconstruction'));
+ const head=el('div','cin-head');head.append(el('h3',null,city.name+' · '+period.label));
  const chips=el('div','cin-chips');
  const box=el('div','cin-box');box.tabIndex=0;box.setAttribute('aria-label','Open full-screen reconstruction');
  const hot=el('div','cin-hotlayer');
@@ -72,11 +72,9 @@ async function attach(detail,place,ctx){
  await show(period);
 }
 function insert(detail,sec){const h=detail.querySelector('h2');const after=h&&h.nextElementSibling&&h.nextElementSibling.nextElementSibling;(after?after.after(sec):detail.append(sec))}
-function renderInfo(info,city,p){info.replaceChildren();const s=el('summary',null,'What is documented, and what is inferred');info.append(s);
- const ul=el('ul','cin-doc');for(const d of p.documented||[]){const li=el('li');li.append('Documented: '+d.item+' ');if(d.source){const a=el('a',null,'source ↗');a.href=d.source;a.target='_blank';a.rel='noopener noreferrer';li.append(a)}ul.append(li)}
- for(const d of p.inferred||[])ul.append(el('li','inf','Inferred: '+d));
- info.append(ul,el('p','cin-note','Made with: '+(p.method||[]).join(' · ')+'. An illustration for study, not a photograph or an archaeological finding.'))}
-
+function renderInfo(info,city,p){info.replaceChildren();info.append(el('summary',null,'History and sources'));
+ const ul=el('ul','cin-doc');for(const d of p.documented||[]){const li=el('li');li.append(d.item+' ');if(d.source){const a=el('a',null,'source ↗');a.href=d.source;a.target='_blank';a.rel='noopener noreferrer';li.append(a)}ul.append(li)}
+ info.append(ul)}
 /* ---------- map-to-city flight ---------- */
 function flyInto(city,place,period,ctx){
  const map=ctx&&ctx.map&&ctx.map();const still=!motionWanted();
@@ -94,24 +92,25 @@ async function openViewer(city,period,ctx,hot,veil){
  const v=el('div','cin-viewer');v.setAttribute('role','dialog');v.setAttribute('aria-modal','true');v.setAttribute('aria-label',city.name+' reconstruction');
  const stage=el('div','cin-stage');const layer=el('div','cin-hotlayer');
  const top=el('div','cin-top');const title=el('div','cin-title');const close=el('button','cin-x','×');close.type='button';close.setAttribute('aria-label','Close');top.append(title,close);
- const bar=el('div','cin-bar');const chips=el('div','cin-chips');const play=el('button','pill');play.type='button';const hs=el('button','pill','Points of interest');hs.type='button';const inf=el('button','pill','Documented / inferred');inf.type='button';
+ const bar=el('div','cin-bar');const chips=el('div','cin-chips');const play=el('button','pill');play.type='button';const hs=el('button','pill','Points of interest');hs.type='button';const inf=el('button','pill','History');inf.type='button';
  const cmp=el('label','cin-cmp');const range=el('input');range.type='range';range.min=0;range.max=100;range.value=100;range.setAttribute('aria-label','Then and now comparison');cmp.append(el('span',null,'Then'),range,el('span',null,'Now'));
  bar.append(chips,play,hs,inf,cmp);
  const note=el('div','cin-pop');note.hidden=true;
  const panel=el('details','cin-panel');panel.hidden=true;
  v.append(stage,top,bar,note,panel);document.body.append(v);document.body.classList.add('cin-open');
  let scene=null,showHot=true,cur=period;
- const nowImg=el('img','cin-now');
- async function show(p){cur=p;title.innerHTML='';title.append(el('strong',null,city.name),' · '+p.label+(p.title?' · '+p.title:''));
+ const nowImg=el('img','cin-now');const cap=el('div','cin-cap');cap.setAttribute('aria-live','polite');
+ async function show(p){cur=p;title.innerHTML='';title.append(el('strong',null,city.name),' · '+p.label);
   chips.replaceChildren(...(ps.length>1?ps.map(q=>{const b=el('button','pill'+(q===p?' on':''),q.label);b.type='button';b.onclick=()=>show(q);return b}):[]));
   if(scene){scene.destroy();scene=null}
-  const portrait=innerHeight>innerWidth*1.15;stage.classList.toggle('portrait',portrait);scene=await mountScene(stage,city,p,{autoplay:true,note:false,fit:portrait?'contain':'cover'});stage.append(layer);
+  const portrait=innerHeight>innerWidth*1.15;stage.classList.toggle('portrait',portrait);scene=await mountScene(stage,city,p,{autoplay:true,note:false,sequence:true,fit:portrait?'contain':'cover'});
+  cap.textContent='';cap.classList.remove('on');const showCap=s=>{cap.classList.remove('on');setTimeout(()=>{cap.textContent=s&&s.label||'';if(cap.textContent)cap.classList.add('on')},350)};if(scene){scene.onShot((i,s)=>showCap(s));showCap(scene.shots[0])}stage.append(cap);stage.append(layer);
   // Then and Now: shown when the city has a licensed modern image
   const now=city.now;cmp.hidden=!now;if(now){nowImg.src=now.image;nowImg.alt=city.name+' today';stage.append(nowImg);range.oninput=()=>{nowImg.style.clipPath='inset(0 0 0 '+range.value+'%)'};range.oninput()}
   stage.querySelector('.cin-hint')?.remove();if(portrait)stage.append(el('p','cin-hint','Turn your phone sideways for the widest view'));
   hotspots(layer,scene,p,pick);layer.hidden=!showHot;hs.hidden=!(p.hotspots||[]).length;
   renderInfo(panel,city,p);syncPlay()}
- function pick(h){note.hidden=false;note.replaceChildren(el('strong',null,h.label),el('p',null,h.note||''),el('small',null,(h.kind==='documented'?'Documented':'Inferred')+(h.ref?' · '+h.ref:'')));if(h.source){const a=el('a',null,'Source ↗');a.href=h.source;a.target='_blank';a.rel='noopener noreferrer';note.append(' ',a)}const x=el('button','cin-x','×');x.type='button';x.setAttribute('aria-label','Close note');x.onclick=()=>{note.hidden=true};note.prepend(x)}
+ function pick(h){note.hidden=false;note.replaceChildren(el('strong',null,h.label),el('p',null,h.note||''),el('small',null,h.ref||''));if(h.source){const a=el('a',null,'Source ↗');a.href=h.source;a.target='_blank';a.rel='noopener noreferrer';note.append(' ',a)}const x=el('button','cin-x','×');x.type='button';x.setAttribute('aria-label','Close note');x.onclick=()=>{note.hidden=true};note.prepend(x)}
  function syncPlay(){play.textContent=scene&&scene.playing?'❚❚ Pause':'▶ Play'}
  play.onclick=()=>{if(!scene)return;scene.playing?scene.pause():scene.play();setMotion(scene.playing);syncPlay()};
  hs.onclick=()=>{showHot=!showHot;layer.hidden=!showHot;hs.classList.toggle('on',showHot)};hs.classList.add('on');

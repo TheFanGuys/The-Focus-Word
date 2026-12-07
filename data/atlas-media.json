@@ -38,6 +38,98 @@
             "sun": [
               0.5,
               -0.1
+            ],
+            "shots": [
+              {
+                "c": [
+                  0.5,
+                  0.5
+                ],
+                "z": [
+                  1,
+                  1.06
+                ],
+                "move": "push-in",
+                "s": 9,
+                "label": "Jerusalem from the Mount of Olives, AD 30"
+              },
+              {
+                "c": [
+                  0.6,
+                  0.33
+                ],
+                "c2": [
+                  0.6,
+                  0.31
+                ],
+                "z": [
+                  1.9,
+                  2.2
+                ],
+                "move": "push-in",
+                "s": 8,
+                "label": "The sanctuary of Herod's Temple, facing east"
+              },
+              {
+                "c": [
+                  0.16,
+                  0.37
+                ],
+                "c2": [
+                  0.36,
+                  0.37
+                ],
+                "z": [
+                  2,
+                  2
+                ],
+                "move": "pan-right",
+                "s": 8,
+                "label": "The Royal Stoa along the south side of the Temple Mount"
+              },
+              {
+                "c": [
+                  0.86,
+                  0.32
+                ],
+                "z": [
+                  2.05,
+                  1.85
+                ],
+                "move": "crane-up",
+                "s": 7,
+                "label": "The Antonia fortress at the north-west corner"
+              },
+              {
+                "c": [
+                  0.15,
+                  0.17
+                ],
+                "z": [
+                  2.2,
+                  2.45
+                ],
+                "move": "push-in",
+                "s": 7,
+                "label": "Herod's palace and its three towers on the western hill"
+              },
+              {
+                "c": [
+                  0.63,
+                  0.84
+                ],
+                "c2": [
+                  0.6,
+                  0.82
+                ],
+                "z": [
+                  1.9,
+                  2.1
+                ],
+                "move": "pan-left",
+                "s": 7,
+                "label": "Travellers on the Mount of Olives"
+              }
             ]
           },
           "brief": "docs/atlas-briefs/jerusalem-ad30.md",
@@ -92,6 +184,26 @@
             "date": "2026-12-06",
             "by": "Claude, against the brief; owner to confirm on iPhone",
             "source_files": "Place-Atlas-City-Reconstructions.zip (1536 x 1024 PNG still + depth map)"
+          },
+          "fx": {
+            "mask": "images/atlas/cities/jerusalem-ad30-fx.webp",
+            "clouds": 0.35,
+            "smoke": [
+              [
+                0.19,
+                0.285,
+                0.035,
+                0.8
+              ]
+            ],
+            "birds": {
+              "n": 4,
+              "y": [
+                0.03,
+                0.13
+              ]
+            },
+            "rays": 0
           }
         }
       ]
@@ -124,6 +236,81 @@
             "sun": [
               0.97,
               0.06
+            ],
+            "shots": [
+              {
+                "c": [
+                  0.5,
+                  0.5
+                ],
+                "z": [
+                  1,
+                  1.08
+                ],
+                "move": "push-in",
+                "s": 9,
+                "label": "Babylon under Nebuchadnezzar II, about 575 BC"
+              },
+              {
+                "c": [
+                  0.5,
+                  0.56
+                ],
+                "z": [
+                  1.7,
+                  2.1
+                ],
+                "move": "push-in",
+                "s": 8,
+                "label": "The Ishtar Gate, faced with blue glazed brick"
+              },
+              {
+                "c": [
+                  0.27,
+                  0.88
+                ],
+                "c2": [
+                  0.36,
+                  0.8
+                ],
+                "z": [
+                  2.1,
+                  2.1
+                ],
+                "move": "pan-right",
+                "s": 7,
+                "label": "Glazed-brick lions of the Processional Way"
+              },
+              {
+                "c": [
+                  0.5,
+                  0.12
+                ],
+                "z": [
+                  2.2,
+                  2.45
+                ],
+                "move": "crane-up",
+                "s": 8,
+                "label": "Etemenanki, the great ziggurat"
+              },
+              {
+                "c": [
+                  0.82,
+                  0.27
+                ],
+                "c2": [
+                  0.9,
+                  0.29
+                ],
+                "z": [
+                  2.1,
+                  2.1
+                ],
+                "move": "pan-right",
+                "s": 8,
+                "label": "The Euphrates and its bridge on brick piers"
+              }
             ]
           },
           "brief": "docs/atlas-briefs/babylon-c575bc.md",
@@ -174,6 +361,39 @@
             "date": "2026-12-06",
             "by": "Claude, against the brief; owner to confirm on iPhone",
             "source_files": "Place-Atlas-City-Reconstructions.zip (1536 x 1024 PNG still + depth map)"
+          },
+          "fx": {
+            "mask": "images/atlas/cities/babylon-c575bc-fx.webp",
+            "water": 0.006,
+            "clouds": 0.4,
+            "smoke": [
+              [
+                0.05,
+                0.17,
+                0.04,
+                0.8
+              ],
+              [
+                0.18,
+                0.16,
+                0.04,
+                0.8
+              ],
+              [
+                0.395,
+                0.17,
+                0.03,
+                0.7
+              ]
+            ],
+            "birds": {
+              "n": 4,
+              "y": [
+                0.03,
+                0.1
+              ]
+            },
+            "rays": 0.3
           }
         }
       ]
@@ -206,6 +426,81 @@
             "sun": [
               0.99,
               0.08
+            ],
+            "shots": [
+              {
+                "c": [
+                  0.5,
+                  0.5
+                ],
+                "z": [
+                  1,
+                  1.05
+                ],
+                "move": "pan-right",
+                "s": 9,
+                "label": "Capernaum on the Sea of Galilee, AD 30"
+              },
+              {
+                "c": [
+                  0.44,
+                  0.57
+                ],
+                "z": [
+                  2,
+                  2.3
+                ],
+                "move": "push-in",
+                "s": 8,
+                "label": "Fishermen with a net in a small wooden boat"
+              },
+              {
+                "c": [
+                  0.3,
+                  0.36
+                ],
+                "c2": [
+                  0.62,
+                  0.34
+                ],
+                "z": [
+                  2,
+                  2
+                ],
+                "move": "pan-right",
+                "s": 9,
+                "label": "Basalt houses around courtyards, with thatched roofs"
+              },
+              {
+                "c": [
+                  0.75,
+                  0.42
+                ],
+                "z": [
+                  2.3,
+                  2.5
+                ],
+                "move": "push-in",
+                "s": 7,
+                "label": "A courtyard with a bread oven and grinding stone"
+              },
+              {
+                "c": [
+                  0.26,
+                  0.47
+                ],
+                "c2": [
+                  0.2,
+                  0.47
+                ],
+                "z": [
+                  2.2,
+                  2.05
+                ],
+                "move": "pan-left",
+                "s": 7,
+                "label": "Nets drying on the shore"
+              }
             ]
           },
           "brief": "docs/atlas-briefs/capernaum-ad30.md",
@@ -256,6 +551,33 @@
             "date": "2026-12-06",
             "by": "Claude, against the brief; owner to confirm on iPhone",
             "source_files": "Place-Atlas-City-Reconstructions.zip (1536 x 1024 PNG still + depth map)"
+          },
+          "fx": {
+            "mask": "images/atlas/cities/capernaum-ad30-fx.webp",
+            "water": 0.007,
+            "clouds": 0.25,
+            "smoke": [
+              [
+                0.478,
+                0.29,
+                0.045,
+                0.9
+              ],
+              [
+                0.802,
+                0.29,
+                0.05,
+                0.9
+              ]
+            ],
+            "birds": {
+              "n": 3,
+              "y": [
+                0.03,
+                0.1
+              ]
+            },
+            "rays": 0.18
           }
         }
       ]

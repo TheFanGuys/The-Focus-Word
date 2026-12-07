@@ -15,13 +15,13 @@ small{color:#aaa}#fps{font-variant-numeric:tabular-nums}</style></head><body><ma
 let M={},C={},city=null,cur=null,flat=false;
 const mv=document.getElementById('move');mv.add(new Option('city camera','city'));AtlasCinema.moves.forEach(m=>mv.add(new Option(m,m)));
 async function init(){M=(await (await fetch('../data/atlas-media.json')).json()).cities;
- for(const [id,c] of Object.entries(M)){const p=c.periods[0];if(p.review==='approved')C[id]={label:c.name+' '+p.label,still:'../'+p.still,depth:'../'+p.depth,camera:p.camera};if(p.standin)C[id+'-standin']={label:c.name+' stand-in',still:'../'+p.standin.still,depth:'../'+p.standin.depth,camera:p.camera}}
+ for(const [id,c] of Object.entries(M)){const p=c.periods[0];if(p.review==='approved')C[id]={label:c.name+' '+p.label,still:'../'+p.still,depth:'../'+p.depth,camera:p.camera,fx:p.fx?Object.assign({},p.fx,{mask:p.fx.mask&&'../'+p.fx.mask}):null};if(p.standin)C[id+'-standin']={label:c.name+' stand-in',still:'../'+p.standin.still,depth:'../'+p.standin.depth,camera:p.camera}}
  const want=location.hash.slice(1);city=C[want]?want:Object.keys(C)[0];
  document.getElementById('cities').innerHTML=Object.entries(C).map(([k,v])=>'<button data-c="'+k+'">'+v.label+'</button>').join('');await load()}
 async function load(){cur&&cur.destroy();const old=document.getElementById('c');const c=old.cloneNode();old.replaceWith(c);
  document.querySelectorAll('[data-c]').forEach(b=>b.classList.toggle('on',b.dataset.c===city));const S=C[city];
  const cam=Object.assign({},S.camera||{},mv.value==='city'?{}:{move:mv.value});if(flat)cam.strength=0.0001;
- cur=await AtlasCinema.create(c,{still:S.still,depth:S.depth,camera:cam});
+ cur=await AtlasCinema.create(c,{still:S.still,depth:S.depth,camera:cam,fx:S.fx,sequence:mv.value==='city'});
  window.__cin=cur;if(!AtlasCinema.reducedMotion())cur.play();document.getElementById('pp').textContent=cur.playing?'Pause':'Play'}
 document.getElementById('cities').onclick=e=>{const b=e.target.closest('[data-c]');if(b){city=b.dataset.c;load()}};
 mv.onchange=load;document.getElementById('flat').onclick=e=>{flat=!flat;e.target.classList.toggle('on',flat);load()};
