@@ -39,3 +39,10 @@ Repository inventory and workstream definition complete. Research, implementatio
 ## Expanding the field-guide pattern
 - Added four-stop field guides for Babylon and Capernaum, using the existing city illustrations. All three guides are reachable from the Atlas home and their respective place cards and are in the local cache manifest.
 - The two guides add landmark-level KJV links and specific historical sources, including the Met lion panel and Capernaum excavation reports. Labeled reconstructions remain separate from material evidence.
+
+## Full mapped-place coverage
+
+- All 273 mapped places now have authored profiles: 234 newly written plus 39 retained. This does not expand the 1,335-entry index into 1,335 researched profiles or add new map pins.
+- Every profile uses the same four sections: Biblical context, Location & identification, Nearby places, and Sources. Archaeology appears where sourced; the 25 previous evidence entries are retained and five sourced entries were added. The three Field Guides remain linked from their city cards.
+- Six parallel workstreams prepared the five content batches and the common card UI. Independent editorial QA spot-checked same-name IDs and narrative claims. An integrity gate enforces exact mapped-ID coverage and verifies 872 article links against the shipped KJV. All 273 place-specific OpenBible pages returned HTTP 200. The worker manifest includes the updated card assets and profile dataset.
+- Tested Place Atlas search and disclosure menus at 390px in Chrome and verified the nearby-city links in the Journey card. Physical device and offline-mode testing are separate. Production publication is not implied by this source change.

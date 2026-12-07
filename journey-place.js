@@ -13,11 +13,12 @@
   function getData() {
     return data ||= Promise.all([
       fetchData('data/atlas-places.json?v=36'),
-      fetchData('data/atlas-articles.json?v=2'),
+      fetchData('data/atlas-articles.json?v=3'),
       fetchData('data/atlas-evidence.json')
     ]).then(([places, articles, evidence]) => ({
       places: new Map((places?.places || []).map(place => [place.id, place])),
       articles: articles?.cards || {},
+      nearby: articles?.nearby || {},
       evidence: evidence?.cards || {}
     }));
   }
@@ -32,6 +33,10 @@
     let url;
     try { url = new URL(href, location.href); } catch { return null; }
     if (!['http:', 'https:'].includes(url.protocol)) return null;
+    if (url.hostname === 'thefocusword.com' && url.pathname === '/' && !url.search && /^#\d+\.\d+\.\d+$/.test(url.hash)) {
+      href = './' + url.hash;
+      url = new URL(href, location.href);
+    }
     const el = create('a', label);
     el.href = href;
     if (url.origin !== location.origin) {
@@ -115,7 +120,7 @@
       section(group.title, [list(items)]);
     }
     const identification = article?.identification || evidence?.identification;
-    section('Identifying the site', [
+    section('Location and identification', [
       identification && create('p', identification),
       alternate.length ? create('p', 'Other proposed sites: ' + alternate.join('; ') + '.') : null
     ]);
@@ -143,6 +148,10 @@
       more.append(create('summary', `Show all ${verses.length} linked verses`), list(verses.slice(12)));
       section('Read in Scripture', [list(verses.slice(0, 12)), more]);
     } else section('Read in Scripture', [list(verses)]);
+    const nearby = (datasets?.nearby[place.id] || []).map(({name, id, km}) =>
+      link(name + ' · ' + (km === 0 ? 'same mapped point' : new Intl.NumberFormat('en', {maximumFractionDigits: 1}).format(km) + ' km straight line'), 'atlas.html#' + encodeURIComponent(id))
+    );
+    section('Nearby places', [list(nearby)]);
     section('Journey stops', [list((stops || []).map(stop => link(stop.title, stop.href)))]);
     const sources = (article?.sources || []).map(({label, url}) => link(label, url));
     if (!sources.length) sources.push(link('OpenBible Bible Geocoding', 'https://www.openbible.info/geo/'));
