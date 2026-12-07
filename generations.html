@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
+<meta charset="utf-8"><script src="theme.js"></script>
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="theme-color" content="#07060d">
 <title>Generations: Adam to Jesus — The Focus Word</title><link rel="canonical" href="https://thefocusword.com/generations.html"><link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="icons/icon-192.png"><link rel="apple-touch-icon" href="icons/icon-180.png"><meta property="og:type" content="website"><meta property="og:site_name" content="The Focus Word"><meta property="og:title" content="Generations: Adam to Jesus"><meta property="og:description" content="Every generation named in Scripture, year by year, with exact KJV verses, from Adam to Jesus and on through church history."><meta property="og:url" content="https://thefocusword.com/generations.html"><meta property="og:image" content="https://thefocusword.com/images/share-card.jpg"><meta name="twitter:card" content="summary_large_image">
@@ -124,7 +124,46 @@ input[type=search]{width:100%;background:#1c1929;border:1px solid #34304a;color:
 .about p,.about li{font-size:15px;line-height:1.55;color:#d6d0e8}
 .about ul{padding-left:18px}
 @media (prefers-reduced-motion:reduce){.sheet,#cap,#intro{transition:none}}
-</style>
+
+/* Family line front page (scrolling list). Follows the site light/dark setting via theme.js. */
+#line{--l-bg:#0c0a14;--l-card:#16131f;--l-ink:#ece8f6;--l-dim:#a09ab4;--l-rule:#2c2840;--l-gold:#f5d57a;--l-btn:#f5d57a;--l-btnink:#1a1405;
+  position:fixed;inset:0;z-index:8;overflow-y:auto;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;background:var(--l-bg);color:var(--l-ink);transition:opacity .35s}
+html[data-theme=light] #line{--l-bg:#f6f3ec;--l-card:#fffdf8;--l-ink:#231d2e;--l-dim:#625b70;--l-rule:#dcd3c2;--l-gold:#85600f;--l-btn:#8a6414;--l-btnink:#fff}
+#line.hide{opacity:0;pointer-events:none;visibility:hidden}
+.ln-in{max-width:640px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 10px) 16px calc(env(safe-area-inset-bottom) + 40px)}
+.ln-top{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:44px}
+.ln-home{color:var(--l-dim);text-decoration:none;font-size:12px;letter-spacing:.18em;padding:12px 0}
+.ln-head{text-align:center;padding:14px 0 8px}
+.ln-head h1{font-family:var(--serif);font-weight:400;font-size:clamp(34px,9vw,52px);margin:0;color:var(--l-gold)}
+.ln-head p{color:var(--l-dim);line-height:1.55;margin:10px auto 18px;max-width:30em;font-size:16px}
+.ln-acts{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.ln-acts button{min-height:46px;border-radius:30px;padding:0 20px;font-weight:600;font-size:15px}
+.ln-watch{background:var(--l-btn);color:var(--l-btnink)}
+.ln-sec{border:1px solid var(--l-btn)!important;color:var(--l-gold)!important}
+.ln-rec{margin:22px 0 6px;padding:12px;border:1px solid var(--l-rule);border-radius:14px;background:var(--l-card)}
+.ln-rec b{display:block;font-size:14px;margin-bottom:2px}.ln-rec small{display:block;color:var(--l-dim);font-size:13px;line-height:1.45;margin-bottom:10px}
+.ln-seg{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.ln-seg button{min-height:44px;border:1px solid var(--l-rule);border-radius:10px;font-size:14px;color:var(--l-ink);padding:6px}
+.ln-seg button.on{border-color:var(--l-btn);background:var(--l-btn);color:var(--l-btnink);font-weight:600}
+.ln-era{margin:26px 0 8px 4px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--l-gold);font-weight:700}
+.ln-list{list-style:none;margin:0;padding:0}
+.ln-row{position:relative;padding-left:22px}
+.ln-row::before{content:'';position:absolute;left:8px;top:0;bottom:0;width:3px;background:var(--rail,#888);opacity:.55;border-radius:2px}
+.ln-row:first-child::before{top:30px}.ln-row:last-child::before{bottom:calc(100% - 30px)}
+.ln-row::after{content:'';position:absolute;left:3px;top:25px;width:13px;height:13px;border-radius:50%;background:var(--rail,#888);border:2px solid var(--l-bg)}
+.ln-card{display:flex;align-items:center;gap:12px;width:100%;text-align:left;margin:6px 0;padding:10px 12px;min-height:64px;border:1px solid var(--l-rule);border-radius:14px;background:var(--l-card);color:var(--l-ink)}
+.ln-card:active{transform:scale(.99)}
+.ln-num{flex:none;width:24px;text-align:right;color:var(--l-dim);font-size:12px;font-variant-numeric:tabular-nums}
+.ln-txt{flex:1;min-width:0}
+.ln-nm{font-family:var(--serif);font-size:19px;line-height:1.2}
+.ln-alt{font-size:12px;color:var(--l-dim)}
+.ln-meta{font-size:13px;color:var(--l-dim);margin-top:2px}
+.ln-ref{flex:none;min-height:36px;padding:0 10px;border:1px solid var(--l-rule);border-radius:18px;font-size:12px;color:var(--l-gold);white-space:nowrap}
+.ln-more{display:block;margin:26px auto 0;min-height:46px;padding:0 18px;border:1px solid var(--l-rule);border-radius:30px;color:var(--l-ink);font-size:15px}
+.ln-note{color:var(--l-dim);font-size:13px;line-height:1.5;text-align:center;margin:16px 8px 0}
+.theme-toggle.gen-theme{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--l-rule);color:var(--l-ink);font-size:18px;background:transparent}
+@media (max-width:380px){.ln-ref{display:none}}
+</style><style id="light-theme-page">html[data-theme=light] .sheet{--bg:#f6f3ec;--ink:#231d2e;--dim:#625b70;--line:#dcd3c2;--gold:#85600f;--panel:#fbf9f4;color:var(--ink);box-shadow:0 -8px 30px #0003}html[data-theme=light] #scrim{background:#0006}html[data-theme=light] .sheet .art{border:1px solid #c7c5d3}html[data-theme=light] .sheet .ib.on{background:#8a6414;border-color:#ae8f38}html[data-theme=light] .sheet .go2{border:1px solid #ae8f38;color:#6f591c}html[data-theme=light] .sheet .flink{background:#d5d2e1}html[data-theme=light] .sheet .fc{border:1px solid #c8c5d3;color:#26184a;background:#eae8f2}html[data-theme=light] .sheet .fc.me{border-color:#ae8f38;color:#6f591c}html[data-theme=light] .sheet .fheart{color:#5d1733}html[data-theme=light] .sheet .thr{border:1px solid #ae8f3855;background:linear-gradient(#8a6414,#8a6414)}html[data-theme=light] .sheet .plc a{border:1px solid #c8c5d3;color:#2a1f49}html[data-theme=light] .sheet .hero{border:1px solid #c7c5d3}html[data-theme=light] .sheet .bul{color:#281b49}html[data-theme=light] .sheet .hero::after{background:linear-gradient(#f7f7f700 55%,#edebf4ee)}html[data-theme=light] .sheet .hero.port::after{background:linear-gradient(#f7f7f700 75%,#edebf4aa)}html[data-theme=light] .sheet .hero span{color:#564617}html[data-theme=light] .sheet .ib{background:#ebe9f299;border:1px solid #c7c5d3}html[data-theme=light] .sheet .ref{color:#2d244e;background:#e9e7f1cc;border:1px solid #c7c5d3}html[data-theme=light] .sheet .pill{border:1px solid #c8c5d3;color:#2c224a}html[data-theme=light] .sheet .pill.on{background:#e1deed}html[data-theme=light] .sheet #scrim{background:#f7f7f799}html[data-theme=light] .sheet{border-top:1px solid #c7c5d3}html[data-theme=light] .sheet .tag{background:#e6e4ef;color:#30264e}html[data-theme=light] .sheet .note{color:#2a1f49}html[data-theme=light] .sheet .chip{border:1px solid #c8c5d3;color:#2a1f49}html[data-theme=light] .sheet .vs{border-left:2px solid #c8c5d3}html[data-theme=light] .sheet .btn{border:1px solid #c8c5d3;color:#26184a}html[data-theme=light] .sheet .list .it{border-bottom:1px solid #c7c4d4}html[data-theme=light] .sheet .list .lb{background:#e9e7f0}html[data-theme=light] .sheet input[type=search]{background:#e9e7f0;border:1px solid #c7c5d3}html[data-theme=light] .sheet .about p,html[data-theme=light] .sheet .about li{color:#2d244a}</style>
 </head>
 <body>
 <div id="journey" aria-hidden="true"><div id="jCol"></div></div><div class="bg" id="bgA"></div><div class="bg" id="bgB"></div><div id="shade"></div>
@@ -160,6 +199,16 @@ input[type=search]{width:100%;background:#1c1929;border:1px solid #34304a;color:
   <button class="go2" id="goThread">✦ Follow the Golden Thread</button>
   <button class="pill" id="introList" style="margin-top:12px;border:0;color:var(--dim)">or browse the names</button>
 </div>
+<div id="line" aria-label="Family line from Adam to Jesus"><div class="ln-in">
+  <div class="ln-top"><a class="ln-home" href="./">‹ THE FOCUS WORD</a><span data-theme-slot="gen-theme"></span></div>
+  <header class="ln-head"><h1>Adam to Jesus</h1><p>Every generation named in Scripture, in order, with the verse behind each name. Tap a name to read about them.</p>
+  <div class="ln-acts"><button class="ln-watch" id="lnWatch">▶ Watch it animated</button><button class="ln-sec" id="lnThread">✦ Golden Thread</button></div></header>
+  <div class="ln-rec"><b>Two family records after David</b><small>Luke 3 follows David's son Nathan; Matthew 1 follows the kings through Solomon. Both end with Joseph and Jesus.</small>
+  <div class="ln-seg" id="lnSeg"><button data-m="luke">Luke 3 · Nathan</button><button data-m="matt">Matthew 1 · Solomon</button></div></div>
+  <ol class="ln-list" id="lnList"></ol>
+  <button class="ln-more" id="lnMore">More lists: women, after Jesus, churches</button>
+  <p class="ln-note">Dates before Abraham come from the ages in Genesis 5 and 11; later dates marked “c.” are estimates.</p>
+</div></div>
 <div id="scrim"></div>
 <section class="sheet" id="shCard" aria-modal="true" role="dialog"><div class="sh"><div class="ch"><span id="cMed"></span><div><h2 id="cName"></h2><div class="alt" id="cAlt"></div></div></div><button class="ib" data-close aria-label="Close">✕</button></div><div class="sb" id="cBody"></div></section>
 <section class="sheet" id="shVerse" aria-modal="true" role="dialog"><div class="sh"><h2>Scripture (KJV)</h2><button class="ib" data-close aria-label="Close">✕</button></div><div class="sb" id="vBody"></div></section>
@@ -694,6 +743,41 @@ if(h[0]==='luke'||h[0]==='matt'){S.mode=h[0];rebuild();renderIntroSeg();}
 if(h[0]==='thread'){hideIntro();setThread(true,0);}
 seek(0,true);
 if(h[1]&&byId[h[1]]){hideIntro();const i=path.indexOf(byId[h[1]]);if(i>=0)seek(i,true);openCard(byId[h[1]]);}
+
+// ---------- family line front page ----------
+(function(){
+  const EH={seth:'From Adam to Noah',shem:'After the Flood · Shem to Jacob',judah:'The tribe of Judah',david:'King David',luke:"Luke's record · through Nathan",matt:"Matthew's record · the kings through Solomon",jesus:'Jesus'};
+  const line=$('#line');
+  function renderLine(){
+    const ids=D.paths[S.mode];let prev=null,h='';
+    ids.forEach((id,i)=>{const p=byId[id];const era=p.era;
+      if(era!==prev&&EH[era]&&era!=='both'){h+='<li class="ln-era" aria-hidden="false">'+EH[era]+'</li>'}
+      if(era!=='both')prev=era;
+      const life=(p.dam!=null&&p.am!=null&&!p.dA&&!p.bA&&!p.taken)?' · lived '+Math.round(p.dam-p.am)+' years':'';
+      const ref=(p.refs||[])[0];const rl=ref?(D.verses[ref]?D.verses[ref].t:ref):'';
+      h+='<li class="ln-row" style="--rail:'+colorOf(p)+'"><div class="ln-card" data-p="'+id+'" role="button" tabindex="0"><span class="ln-num">'+(i+1)+'</span>'+emblem(p,46)+
+         '<span class="ln-txt"><div class="ln-nm">'+esc(p.n)+'</div>'+(p.alt?'<div class="ln-alt">Also: '+esc(p.alt)+'</div>':'')+
+         '<div class="ln-meta">'+yearLabel(p.B,p.bA)+life+'</div></span>'+
+         (ref?'<button class="ln-ref" data-vref="'+esc(ref)+'" data-vt="'+esc(p.n)+'">'+esc(rl.replace(/^(\d?\s?[A-Za-z]+)[a-z]*\s/,'$1 '))+'</button>':'')+'</div></li>';
+    });
+    $('#lnList').innerHTML=h;
+    $('#lnSeg').querySelectorAll('button').forEach(b=>{b.classList.toggle('on',b.dataset.m===S.mode);b.setAttribute('aria-pressed',b.dataset.m===S.mode)});
+  }
+  const UNDER=['#top','#bar','#zoom','#cap','#intro','#hud'];function setInert(on){UNDER.forEach(s=>{const e=$(s);if(e){if(on)e.setAttribute('inert','');else e.removeAttribute('inert')}})}
+  function showLine(){S.playing=false;syncPlay();hide();line.classList.remove('hide');setInert(true);try{history.replaceState(null,'',location.pathname)}catch(e){}}
+  function hideLine(){line.classList.add('hide');setInert(false)}
+  $('#lnSeg').addEventListener('click',e=>{const b=e.target.closest('[data-m]');if(!b)return;S.mode=b.dataset.m;lsSet('mode',S.mode);rebuild();renderIntroSeg();seek(0,true);renderLine()});
+  line.addEventListener('click',e=>{const r=e.target.closest('[data-vref]');if(r){e.stopPropagation();openVerses([r.dataset.vref],r.dataset.vt);}},true);
+  line.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.ln-card')){e.preventDefault();e.target.click()}});
+  $('#lnWatch').onclick=()=>{hideLine();$('#go').click()};
+  $('#lnThread').onclick=()=>{hideLine();$('#goThread').click()};
+  $('#lnMore').onclick=()=>{listMode='women';renderList();show('#shList')};
+  const brand=document.querySelector('#top .brand');brand.textContent='‹ FAMILY LINE';brand.setAttribute('href','#');
+  brand.onclick=e=>{e.preventDefault();showLine()};
+  renderLine();
+  if((location.hash||'').length>1)hideLine();else setInert(true);
+  window.__line={show:showLine,hide:hideLine};
+})();
 window.__gen={D,U:()=>U,F:()=>FLOOD,endOf,seek:(i)=>seek(i,true),hits:()=>hit};
 requestAnimationFrame(t=>{last=t;tick(t)});
 })();
