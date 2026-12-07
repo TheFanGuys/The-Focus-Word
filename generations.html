@@ -13,7 +13,7 @@ html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family
 button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 a{color:var(--gold)}
 #cv{position:fixed;inset:0;width:100%;height:100%;touch-action:none;display:block;z-index:1}
-#journey{position:fixed;inset:0;z-index:0;overflow:hidden;opacity:0;transition:opacity 1.6s ease;background:#07060d}#journey.on{opacity:1}#jCol{position:absolute;left:0;top:0;width:100%;will-change:transform}.jp{position:absolute;left:0;width:100%;background:center/cover no-repeat;-webkit-mask-image:linear-gradient(transparent,#000 5%,#000 95%,transparent);mask-image:linear-gradient(transparent,#000 5%,#000 95%,transparent)}
+#journey{position:fixed;inset:0;z-index:0;overflow:hidden;opacity:0;transition:opacity 1.6s ease;background:#07060d}#journey.on{opacity:1}#jCol{position:absolute;left:0;top:0;width:100%;will-change:transform}.jp{position:absolute;left:0;width:100%;background:center/cover no-repeat}
 .bg{position:fixed;inset:0;background-size:cover;background-position:center;opacity:0;transition:opacity 1.6s ease;z-index:0}
 .bg.on{opacity:.42}
 #shade{position:fixed;inset:0;z-index:0;background:linear-gradient(#07060dcc,#07060d66 30%,#07060d88 60%,#07060de6)}
@@ -279,9 +279,9 @@ const BGS=[[-1e9,'law'],[0,'bible-journey-panorama'],[-1876,'minor_prophets'],[-
 let bgCur='',bgFlip=false;
 // Journey column: 14 tall paintings stacked Eden (bottom) to Bethlehem (top); it scrolls with the year.
 const JOURNEY=[[-4300,-3500],[-3500,-2518],[-2518,-2450],[-2450,-2166],[-2166,-2091],[-2091,-1876],[-1876,-1446],[-1446,-1400],[-1400,-1040],[-1040,-970],[-970,-586],[-586,-516],[-516,-8],[-8,0]];
-const jCol=$('#jCol'),JOV=.05;let jOn=false,jPh=0,jStep=0,jT=0,jFail=0;
+const jCol=$('#jCol'),JOV=0;let jOn=false,jPh=0,jStep=0,jT=0,jFail=0;
 const jPanels=JOURNEY.map((r,i)=>{const d=document.createElement('div');d.className='jp';d.dataset.i=i;jCol.appendChild(d);return {el:d,src:CFG.bg+'journey/'+String(i+1).padStart(2,'0')+'.webp',loaded:false}});
-function jSize(){const W=innerWidth;jPh=W*1.5;jStep=jPh*(1-JOV);jT=jStep*(JOURNEY.length-1)+jPh;jCol.style.height=jT+'px';jPanels.forEach((p,i)=>{p.el.style.height=jPh+'px';p.el.style.top=(jT-jPh-i*jStep)+'px'})}
+function jSize(){const W=innerWidth;jPh=Math.round(W*1.5);jStep=jPh*(1-JOV);jT=jStep*(JOURNEY.length-1)+jPh;jCol.style.height=jT+'px';jPanels.forEach((p,i)=>{p.el.style.height=(jPh+1)+'px';p.el.style.top=(jT-jPh-i*jStep)+'px'})}
 jSize();addEventListener('resize',jSize);
 function jLoad(i){const p=jPanels[i];if(!p||p.loaded)return;p.loaded=true;const im=new Image();im.onload=()=>{p.el.style.backgroundImage='url('+p.src+')'};im.onerror=()=>{jFail++};im.src=p.src}
 function setJourney(y){const use=y<0&&jFail<3;if(use!==jOn){jOn=use;$('#journey').classList.toggle('on',use);if(use)bgCur=null;}if(!use)return;
