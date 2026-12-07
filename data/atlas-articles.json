@@ -71,7 +71,34 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based pilot; independent historical and archaeological review pending."
+      "review": "Scripture-based pilot; independent historical and archaeological review pending.",
+      "nearby": [
+        {
+          "id": "a84f426",
+          "name": "City of David",
+          "km": 0.4
+        },
+        {
+          "id": "abff59d",
+          "name": "Bethphage",
+          "km": 1.6
+        },
+        {
+          "id": "afdda14",
+          "name": "Nob",
+          "km": 2
+        },
+        {
+          "id": "a4f35bc",
+          "name": "Bethany (Al Eizariya)",
+          "km": 2.1
+        },
+        {
+          "id": "a9ed5a4",
+          "name": "Bahurim",
+          "km": 2.7
+        }
+      ]
     },
     "a231f80": {
       "overview": "An oasis near the Jordan Valley, Jericho stands at the approach from the Jordan crossing into the central hill country.",
@@ -108,6 +135,33 @@
           "url": "https://whc.unesco.org/en/list/1687",
           "label": "UNESCO World Heritage Centre"
         }
+      ],
+      "nearby": [
+        {
+          "id": "ab94aea",
+          "name": "Gilgal (Khirbet el Mefjir)",
+          "km": 1.8
+        },
+        {
+          "id": "aaf03fa",
+          "name": "Jericho (Tell el Alayiq)",
+          "km": 2.3
+        },
+        {
+          "id": "a3f8916",
+          "name": "Beth-arabah",
+          "km": 6.1
+        },
+        {
+          "id": "aabd0ba",
+          "name": "Beth-hoglah",
+          "km": 7.8
+        },
+        {
+          "id": "a0c9a06",
+          "name": "Geliloth",
+          "km": 14.6
+        }
       ]
     },
     "a85151a": {
@@ -138,7 +192,41 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "The monumental enclosure around the traditional Cave of Machpelah dates to the early Roman era and is probably Herodian. Tell Rumeida lies within the surrounding archaeological landscape. The enclosure is much later than the patriarchal narratives.",
+          "url": "https://whc.unesco.org/en/list/1565",
+          "label": "UNESCO World Heritage Centre"
+        }
+      ],
+      "nearby": [
+        {
+          "id": "ae00861",
+          "name": "Machpelah",
+          "km": 0.8
+        },
+        {
+          "id": "aeb9e97",
+          "name": "Mamre",
+          "km": 3.5
+        },
+        {
+          "id": "a9b852f",
+          "name": "Ziph (Tell Zif)",
+          "km": 6.4
+        },
+        {
+          "id": "addba2a",
+          "name": "Beth-zur",
+          "km": 7.2
+        },
+        {
+          "id": "ac644e9",
+          "name": "Jezreel (Yatta)",
+          "km": 8.7
+        }
+      ]
     },
     "a64f355": {
       "overview": "Bethel lies in the central hill country and figures prominently in accounts of worship and the divided monarchy.",
@@ -168,7 +256,34 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "nearby": [
+        {
+          "id": "a7e13e1",
+          "name": "Ai (Et Tell)",
+          "km": 2
+        },
+        {
+          "id": "a736f6c",
+          "name": "Mizpah (Tell en Nasbeh)",
+          "km": 4.8
+        },
+        {
+          "id": "a03cb21",
+          "name": "Beth-aven (Tell Maryam)",
+          "km": 6.5
+        },
+        {
+          "id": "adea06c",
+          "name": "Michmash",
+          "km": 6.5
+        },
+        {
+          "id": "a264254",
+          "name": "Geba (Jaba)",
+          "km": 7.5
+        }
+      ]
     },
     "a075d61": {
       "overview": "At the southern edge of the settled hill country, Beersheba is associated with wells, pastoral life and patriarchal journeys.",
@@ -204,6 +319,33 @@
           "description": "Tel Beer Sheba preserves an Iron Age urban plan and water collection works. These later remains should not be presented as Abraham's own settlement.",
           "url": "https://whc.unesco.org/en/list/1108/",
           "label": "UNESCO World Heritage Centre"
+        }
+      ],
+      "nearby": [
+        {
+          "id": "ab5175f",
+          "name": "Ashan",
+          "km": 5.8
+        },
+        {
+          "id": "a573b95",
+          "name": "Ezem",
+          "km": 5.8
+        },
+        {
+          "id": "a03a5d0",
+          "name": "Moladah",
+          "km": 7.8
+        },
+        {
+          "id": "a2715db",
+          "name": "Kabzeel",
+          "km": 9.8
+        },
+        {
+          "id": "ada25df",
+          "name": "Hormah",
+          "km": 11.7
         }
       ]
     },
@@ -242,6 +384,33 @@
           "url": "https://whc.unesco.org/en/list/278",
           "label": "UNESCO"
         }
+      ],
+      "nearby": [
+        {
+          "id": "ab92800",
+          "name": "Kir (Der)",
+          "km": 155.1
+        },
+        {
+          "id": "a6cf75c",
+          "name": "Ur (Tell el Muqayyar)",
+          "km": 237.1
+        },
+        {
+          "id": "aab9a5e",
+          "name": "Hena",
+          "km": 304
+        },
+        {
+          "id": "a874951",
+          "name": "Asshur",
+          "km": 341.1
+        },
+        {
+          "id": "a033b84",
+          "name": "Susa",
+          "km": 362.4
+        }
       ]
     },
     "a70fd5d": {
@@ -272,7 +441,34 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "nearby": [
+        {
+          "id": "abf176f",
+          "name": "Halah",
+          "km": 8.9
+        },
+        {
+          "id": "a874951",
+          "name": "Asshur",
+          "km": 100.9
+        },
+        {
+          "id": "aab9a5e",
+          "name": "Hena",
+          "km": 245.5
+        },
+        {
+          "id": "a924b16",
+          "name": "Gozan",
+          "km": 282.7
+        },
+        {
+          "id": "a6d9af3",
+          "name": "Haran",
+          "km": 372
+        }
+      ]
     },
     "a6cf75c": {
       "overview": "A southern Mesopotamian city associated in Genesis with Abram's family and departure toward Haran.",
@@ -302,7 +498,34 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "nearby": [
+        {
+          "id": "a6c3859",
+          "name": "Ahava",
+          "km": 237.1
+        },
+        {
+          "id": "a217d18",
+          "name": "Babylon (2 Kings)",
+          "km": 237.1
+        },
+        {
+          "id": "ab92800",
+          "name": "Kir (Der)",
+          "km": 240.9
+        },
+        {
+          "id": "a033b84",
+          "name": "Susa",
+          "km": 245.4
+        },
+        {
+          "id": "aab9a5e",
+          "name": "Hena",
+          "km": 540.6
+        }
+      ]
     },
     "a8554e3": {
       "overview": "A fortified site overlooking routes through the Jezreel Valley, Megiddo occupied a strategically important position.",
@@ -338,6 +561,33 @@
           "description": "The mound preserves multiple urban phases, temples and an underground water system. These remains illustrate the strategic and engineering importance of the city.",
           "url": "https://whc.unesco.org/en/list/1108/",
           "label": "UNESCO World Heritage Centre"
+        }
+      ],
+      "nearby": [
+        {
+          "id": "a6f05f6",
+          "name": "Taanach",
+          "km": 7.8
+        },
+        {
+          "id": "abd637f",
+          "name": "Ophrah (Afula)",
+          "km": 10.1
+        },
+        {
+          "id": "ac69561",
+          "name": "Nahalal",
+          "km": 10.5
+        },
+        {
+          "id": "a5c92e1",
+          "name": "Jokneam",
+          "km": 11.3
+        },
+        {
+          "id": "ae0bf4a",
+          "name": "Jezreel (Tel Yizre’el)",
+          "km": 13.8
         }
       ]
     },
@@ -376,6 +626,33 @@
           "url": "https://www.biblicalarchaeology.org/exhibits-events/virtual-museum-tours/",
           "label": "Biblical Archaeology Society"
         }
+      ],
+      "nearby": [
+        {
+          "id": "a5cda86",
+          "name": "Mareshah",
+          "km": 5.6
+        },
+        {
+          "id": "a97b595",
+          "name": "Libnah (Tell Bornat)",
+          "km": 7.5
+        },
+        {
+          "id": "a6ac675",
+          "name": "Moresheth-gath",
+          "km": 9.9
+        },
+        {
+          "id": "a244d8f",
+          "name": "Eglon",
+          "km": 11.1
+        },
+        {
+          "id": "abf8e4e",
+          "name": "Makkedah",
+          "km": 11.6
+        }
       ]
     },
     "a112427": {
@@ -406,7 +683,41 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "The Church of the Nativity commemorates a birthplace tradition attested from the second century. A fourth-century church preceded the largely sixth-century structure visible today. The surviving architecture documents Christian commemoration, not independent proof of the precise birth location.",
+          "url": "https://whc.unesco.org/en/list/1433",
+          "label": "UNESCO World Heritage Centre"
+        }
+      ],
+      "nearby": [
+        {
+          "id": "a9ad5ae",
+          "name": "Netophah",
+          "km": 4.3
+        },
+        {
+          "id": "a54fdd6",
+          "name": "Hushah",
+          "km": 7.2
+        },
+        {
+          "id": "a2e3aa0",
+          "name": "Tekoa",
+          "km": 8
+        },
+        {
+          "id": "a84f426",
+          "name": "City of David",
+          "km": 8.1
+        },
+        {
+          "id": "a8754c4",
+          "name": "Ariel",
+          "km": 8.4
+        }
+      ]
     },
     "af5884f": {
       "overview": "A Galilean hill-country settlement associated with Jesus' upbringing and early ministry.",
@@ -436,7 +747,34 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "nearby": [
+        {
+          "id": "a6a5e97",
+          "name": "Daberath",
+          "km": 7.5
+        },
+        {
+          "id": "aee679c",
+          "name": "Nain",
+          "km": 9.3
+        },
+        {
+          "id": "ac69561",
+          "name": "Nahalal",
+          "km": 9.8
+        },
+        {
+          "id": "abd637f",
+          "name": "Ophrah (Afula)",
+          "km": 10.7
+        },
+        {
+          "id": "aca444b",
+          "name": "En-dor",
+          "km": 10.8
+        }
+      ]
     },
     "af2161c": {
       "overview": "A settlement on the northern shore of the Sea of Galilee, Capernaum became a center of Jesus' Galilean ministry.",
@@ -466,7 +804,34 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "nearby": [
+        {
+          "id": "a2bb265",
+          "name": "Chinnereth",
+          "km": 3.7
+        },
+        {
+          "id": "a91b732",
+          "name": "Bethsaida (At Tell, Matthew)",
+          "km": 6.2
+        },
+        {
+          "id": "a9fc13a",
+          "name": "Bethsaida (At Tell, Mark)",
+          "km": 6.2
+        },
+        {
+          "id": "a6fc60d",
+          "name": "Aphek (Tel Ein Gev)",
+          "km": 12.3
+        },
+        {
+          "id": "a6f33c5",
+          "name": "Hazor (Tel Hazor)",
+          "km": 15.3
+        }
+      ]
     },
     "a4f35bc": {
       "overview": "On the eastern side of the Mount of Olives, Bethany was a village near Jerusalem associated with Jesus' friends.",
@@ -496,7 +861,34 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "nearby": [
+        {
+          "id": "abff59d",
+          "name": "Bethphage",
+          "km": 0.8
+        },
+        {
+          "id": "a84f426",
+          "name": "City of David",
+          "km": 1.9
+        },
+        {
+          "id": "a8754c4",
+          "name": "Ariel",
+          "km": 2.1
+        },
+        {
+          "id": "a403c45",
+          "name": "Jebus",
+          "km": 2.1
+        },
+        {
+          "id": "a15257a",
+          "name": "Jerusalem",
+          "km": 2.1
+        }
+      ]
     },
     "a031bda": {
       "overview": "A Galilean settlement remembered in John's Gospel for signs performed by Jesus.",
@@ -526,7 +918,34 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "nearby": [
+        {
+          "id": "af5884f",
+          "name": "Nazareth",
+          "km": 13.4
+        },
+        {
+          "id": "a308715",
+          "name": "Bethlehem of Zebulun",
+          "km": 14.6
+        },
+        {
+          "id": "a93f8b6",
+          "name": "Mishal",
+          "km": 15.2
+        },
+        {
+          "id": "ab71288",
+          "name": "Rehob (Tell Bir el Gharbi)",
+          "km": 15.2
+        },
+        {
+          "id": "a6a5e97",
+          "name": "Daberath",
+          "km": 15.6
+        }
+      ]
     },
     "a58735e": {
       "overview": "A Mediterranean coastal city and Roman administrative center, Caesarea links the gospel's expansion with imperial government.",
@@ -563,6 +982,33 @@
           "url": "https://www.biblicalarchaeology.org/exhibits-events/virtual-museum-tours/",
           "label": "Biblical Archaeology Society"
         }
+      ],
+      "nearby": [
+        {
+          "id": "a70c56b",
+          "name": "Dor",
+          "km": 13.3
+        },
+        {
+          "id": "ad05040",
+          "name": "Naphoth-dor",
+          "km": 13.3
+        },
+        {
+          "id": "a5c92e1",
+          "name": "Jokneam",
+          "km": 27.3
+        },
+        {
+          "id": "a8554e3",
+          "name": "Megiddo",
+          "km": 29
+        },
+        {
+          "id": "a6f05f6",
+          "name": "Taanach",
+          "km": 30.8
+        }
       ]
     },
     "ae41ab4": {
@@ -593,7 +1039,34 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "nearby": [
+        {
+          "id": "a173c40",
+          "name": "Arpad",
+          "km": 87.1
+        },
+        {
+          "id": "ac62cbc",
+          "name": "Hamath (Hama)",
+          "km": 132
+        },
+        {
+          "id": "a666ea0",
+          "name": "Tarsus",
+          "km": 137.4
+        },
+        {
+          "id": "af6c730",
+          "name": "Carchemish",
+          "km": 177.8
+        },
+        {
+          "id": "a9ac5f9",
+          "name": "Ivvah",
+          "km": 177.8
+        }
+      ]
     },
     "a5feb15": {
       "overview": "A major city of Roman Asia, Ephesus was a center of commerce, religious life and Paul's ministry.",
@@ -630,6 +1103,33 @@
           "url": "https://whc.unesco.org/en/list/1018",
           "label": "UNESCO World Heritage Centre"
         }
+      ],
+      "nearby": [
+        {
+          "id": "a55027d",
+          "name": "Miletus",
+          "km": 45.7
+        },
+        {
+          "id": "a2e65fb",
+          "name": "Smyrna",
+          "km": 56.2
+        },
+        {
+          "id": "aab4a5f",
+          "name": "Sardis",
+          "km": 86.4
+        },
+        {
+          "id": "a8f60f3",
+          "name": "Patmos",
+          "km": 98.1
+        },
+        {
+          "id": "a94b661",
+          "name": "Thyatira",
+          "km": 117.3
+        }
       ]
     },
     "a6f437a": {
@@ -660,7 +1160,34 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "nearby": [
+        {
+          "id": "a1fe6e7",
+          "name": "Athens",
+          "km": 74.7
+        },
+        {
+          "id": "a62fe31",
+          "name": "Berea",
+          "km": 296.3
+        },
+        {
+          "id": "afa9d8e",
+          "name": "Thessalonica",
+          "km": 303.8
+        },
+        {
+          "id": "a8f60f3",
+          "name": "Patmos",
+          "km": 329
+        },
+        {
+          "id": "a91c509",
+          "name": "Troas",
+          "km": 350.5
+        }
+      ]
     },
     "afc8e7a": {
       "overview": "The imperial capital on the Tiber provides the final geographic setting of Acts and the destination of Paul's letter to Roman believers.",
@@ -696,6 +1223,33 @@
           "description": "The Roman and Imperial Forums and Mausoleum of Augustus illustrate the capital’s political and monumental landscape. The Colosseum belongs to a later period than Paul’s arrival.",
           "url": "https://whc.unesco.org/en/list/91",
           "label": "UNESCO"
+        }
+      ],
+      "nearby": [
+        {
+          "id": "a62fe31",
+          "name": "Berea",
+          "km": 826.5
+        },
+        {
+          "id": "afa9d8e",
+          "name": "Thessalonica",
+          "km": 884.8
+        },
+        {
+          "id": "a49e1d0",
+          "name": "Philippi",
+          "km": 987.4
+        },
+        {
+          "id": "a6f437a",
+          "name": "Corinth",
+          "km": 990.3
+        },
+        {
+          "id": "a1fe6e7",
+          "name": "Athens",
+          "km": 1051.9
         }
       ]
     }
