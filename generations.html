@@ -187,7 +187,7 @@ html[data-theme=light] #line{--l-bg:#f6f3ec;--l-card:#fffdf8;--l-ink:#231d2e;--l
 <div id="top">
   <a class="brand" href="./">‹ THE FOCUS WORD</a>
   <div class="icons">
-    <button type="button" id="gen-sound" aria-label="Sound" aria-pressed="false" title="Toggle ambient soundtrack">Sound off</button>
+    <button type="button" id="gen-sound" aria-label="Sound" aria-pressed="false" title="Toggle chapel soundtrack">Sound off</button>
     <button class="ib" id="bThread" aria-label="Golden Thread" title="Golden Thread">✦</button><button class="ib" id="bList" aria-label="Names list">☰</button>
     <button class="ib" id="bSet" aria-label="Settings">⚙︎</button>
     <button class="ib" id="bInfo" aria-label="How dates are figured">i</button>
@@ -590,7 +590,7 @@ function soundUnavailable(){
 }
 function syncSound(){
   if(!soundOn||!S.playing||document.hidden){pauseSound();return}
-  if(!score.getAttribute('src'))score.src='audio/generations/quiet-thread.mp3';
+  if(!score.getAttribute('src'))score.src='audio/generations/chapel-thread.mp3';
   if(!score.paused)return;
   const attempt=++soundAttempt;
   score.play().catch(error=>{
