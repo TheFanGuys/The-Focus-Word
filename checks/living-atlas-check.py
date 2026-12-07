@@ -141,7 +141,7 @@ def main():
     payload = mapping(payload, "atlas articles")
     require(type(payload.get("version")) is int and payload["version"] >= 1, "Invalid article version")
     articles = mapping(payload.get("cards"), "article cards")
-    require(bool(articles), "No article cards")
+    require(set(articles) == set(places), "Place profiles do not cover exactly the mapped place IDs")
     for key, value in articles.items():
         where = f"article {key}"
         require(key in places, f"{where}: unknown place")
