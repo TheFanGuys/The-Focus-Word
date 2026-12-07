@@ -9,12 +9,44 @@ const CATALOG=['./reference/catalog/index.json?v=30','./reference/catalog/manife
 const DICTIONARIES=[...Array.from({length:26},(_,i)=>`./reference/dictionaries/index-${String.fromCharCode(97+i)}.json?v=30`),...Array.from({length:26},(_,i)=>`./reference/dictionaries/smith-${String.fromCharCode(97+i)}.json?v=39`)];
 const GENERATIONS=["abel", "abijah", "abinadab", "abraham", "adam", "ahaz", "ahaziah", "amaziah", "amminadab", "amon", "anabaptist", "anglican", "arphaxad", "asa", "baptist", "bathsheba", "benjamin", "boaz", "cain", "cainan", "cainan2", "catholic", "church", "david", "east", "eber", "eliab", "enoch", "enos", "esau", "eve", "ham", "haran", "heli", "hezekiah", "hezron", "isaac", "ishmael", "jacob", "jamesb", "jamesz", "japheth", "jared", "jeconiah", "jehoiakim", "jehoram", "jehoshaphat", "jesse", "jesus", "joash", "john", "joktan", "joseph", "joseph0", "josiah", "jotham", "judah", "lamech", "leah", "levi", "lk2_amos10", "lk2_esli8", "lk2_janna13", "lk2_joanna1", "lk2_joseph12", "lk2_joseph3", "lk2_juda2", "lk2_levi15", "lk2_maath6", "lk2_mattathias11", "lk2_mattathias5", "lk2_matthat16", "lk2_melchi14", "lk2_nagge7", "lk2_naum9", "lk2_rhesa0", "lk2_semei4", "lk_addi16", "lk_cosam15", "lk_eliakim3", "lk_eliezer11", "lk_elmodam14", "lk_er13", "lk_jonan4", "lk_jorim10", "lk_jose12", "lk_joseph5", "lk_juda6", "lk_levi8", "lk_mattatha0", "lk_matthat9", "lk_melchi17", "lk_melea2", "lk_menan1", "lk_simeon7", "lot", "lutheran", "mahalaleel", "manasseh", "mary", "methodist", "methuselah", "mt_abiud", "mt_achim", "mt_azor", "mt_eleazar", "mt_eliakim", "mt_eliud", "mt_jacob", "mt_matthan", "mt_sadoc", "nahor", "nahor2", "nahshon", "nathan", "neri", "noah", "obed", "oriental", "orthodox", "paul", "peleg", "pentecostal", "perez", "peter", "rahab", "ram", "rebekah", "reformed", "rehoboam", "reu", "reuben", "ruth", "salah", "salmon", "sarah", "serug", "seth", "shammah", "shealtiel", "shem", "solomon", "stephen", "tamar", "terah", "uzziah", "zerah", "zerubbabel"].map(id=>`./images/generations/people/sm/${id}.webp`).concat(["era-apostles", "era-councils", "era-cross", "era-kjv", "era-middle-ages", "era-missions", "era-reformation", "era-today"].concat(Array.from({length:14},(_,i)=>"journey/"+String(i+1).padStart(2,"0"))).map(n=>`./images/generations/bg/${n}.webp`));
 const JOURNEY_PEOPLE=['./images/atlas/journey-people/cyrus.webp', './images/atlas/journey-people/daniel.webp', './images/atlas/journey-people/deborah.webp', './images/atlas/journey-people/elijah.webp', './images/atlas/journey-people/elisha.webp', './images/atlas/journey-people/esther.webp', './images/atlas/journey-people/ezekiel.webp', './images/atlas/journey-people/ezra.webp', './images/atlas/journey-people/gideon.webp', './images/atlas/journey-people/jeremiah.webp', './images/atlas/journey-people/jesus-youth.webp', './images/atlas/journey-people/jonah.webp', './images/atlas/journey-people/joshua.webp', './images/atlas/journey-people/moses.webp', './images/atlas/journey-people/nehemiah.webp', './images/atlas/journey-people/philip.webp', './images/atlas/journey-people/samson.webp', './images/atlas/journey-people/samuel.webp', './images/atlas/journey-people/saul.webp'];
-const FILES=[...CORE,...BIBLE,...CATALOG,...DICTIONARIES,...ART,...GENERATIONS,...CITY_MEDIA,...JOURNEY_PEOPLE];let downloading=null;
+const GENERATIONS_SOUND='./audio/generations/chapel-thread.mp3';
+const FILES=[...CORE,...BIBLE,...CATALOG,...DICTIONARIES,...ART,...GENERATIONS,...CITY_MEDIA,...JOURNEY_PEOPLE,GENERATIONS_SOUND];let downloading=null;
 const url=path=>new URL(path,self.registration.scope).href;
 async function report(client){const cache=await caches.open(VERSION);let done=0,bytes=0;for(const file of FILES){const response=await cache.match(url(file));if(response){done++;const blob=await response.blob();bytes+=blob.size}}client.postMessage({type:'OFFLINE_STATUS',version:VERSION,done,total:FILES.length,bytes,complete:done===FILES.length})}
 self.addEventListener('install',e=>e.waitUntil((async()=>{const cache=await caches.open(VERSION);await cache.addAll(CORE.map(u=>new Request(u,{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{const keys=await caches.keys();for(const key of keys)if(key.startsWith('scripture-atlas-')&&key!==VERSION)await caches.delete(key);await self.clients.claim();const clients=await self.clients.matchAll();for(const client of clients)await report(client)})()));
 self.addEventListener('message',e=>{if(!e.source)return;if(e.data?.type==='OFFLINE_STATUS'){e.waitUntil(report(e.source));return}if(e.data?.type!=='OFFLINE_DOWNLOAD')return;e.waitUntil((async()=>{if(downloading)return downloading;downloading=(async()=>{const cache=await caches.open(VERSION);try{for(const [index,file] of FILES.entries()){const target=url(file);if(!await cache.match(target)){const response=await fetch(target,{cache:'reload'});if(!response.ok)throw Error(`HTTP ${response.status}: ${file}`);await cache.put(target,response)}if(index%8===7||index===FILES.length-1)await report(e.source)}const keys=await caches.keys();for(const key of keys)if(key.startsWith('scripture-atlas-')&&key!==VERSION)await caches.delete(key)}catch(error){e.source.postMessage({type:'OFFLINE_ERROR',message:error.message});await report(e.source)}finally{downloading=null}})();return downloading})())});
-self.addEventListener('fetch',e=>{if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;e.respondWith((async()=>{const cache=await caches.open(VERSION);if(e.request.mode==='navigate'){try{const fresh=await fetch(e.request,{cache:'no-store'});if(fresh.ok){const served=fresh;await cache.put(e.request,served.clone());return served}return fresh}catch{const saved=await cache.match(e.request,{ignoreSearch:true});if(saved)return saved;return Response.error()}}const cached=await cache.match(e.request);if(cached)return cached;const response=await fetch(e.request);if(response.ok){const path=new URL(e.request.url).pathname;const inScope=path.startsWith(new URL(self.registration.scope).pathname);if(inScope){const relative='./'+path.slice(new URL(self.registration.scope).pathname.length);if(FILES.includes(relative))await cache.put(e.request,response.clone())}}return response})())});
+// Offline audio must answer Safari's byte-range request with a 206, not the cached 200.
+function soundRange(header,size){
+ const m=/^bytes=(\d*)-(\d*)$/i.exec(header.trim());
+ if(!m||(!m[1]&&!m[2])||size<1)return null;
+ const suffix=Number(m[2]);
+ const start=m[1]?Number(m[1]):Math.max(0,size-suffix);
+ const end=m[1]&&m[2]?Math.min(size-1,Number(m[2])):size-1;
+ return Number.isSafeInteger(start)&&Number.isSafeInteger(end)&&start<size&&end>=start?{start,end}:null;
+}
+async function serveGenerationsSound(request){
+ const httpUrl=url(GENERATIONS_SOUND),cache=await caches.open(VERSION);
+ const cached=await cache.match(httpUrl);
+ const range=request.headers.get('Range');
+ if(!cached){
+  const response=await fetch(request);
+  if(request.method==='GET'&&!range&&response.status===200){
+   try{await cache.put(httpUrl,response.clone())}catch{}
+  }
+  return response;
+ }
+ if(!range&&request.method==='GET')return cached;
+ const body=await cached.blob();
+ const headers=new Headers({'Content-Type':'audio/mpeg','Accept-Ranges':'bytes'});
+ if(!range){headers.set('Content-Length',String(body.size));return new Response(null,{headers})}
+ if(range.includes(','))return fetch(request); // Unsupported multipart ranges go to the host.
+ const part=soundRange(range,body.size);
+ if(!part){headers.set('Content-Range','bytes */'+body.size);return new Response(null,{status:416,headers})}
+ headers.set('Content-Range',`bytes ${part.start}-${part.end}/${body.size}`);
+ headers.set('Content-Length',String(part.end-part.start+1));
+ return new Response(request.method==='HEAD'?null:body.slice(part.start,part.end+1),{status:206,headers});
+}
+self.addEventListener('fetch',e=>{if(['GET','HEAD'].includes(e.request.method)&&e.request.url===url(GENERATIONS_SOUND)){e.respondWith(serveGenerationsSound(e.request));return}if(e.request.method!=='GET'||new URL(e.request.url).origin!==self.location.origin)return;e.respondWith((async()=>{const cache=await caches.open(VERSION);if(e.request.mode==='navigate'){try{const fresh=await fetch(e.request,{cache:'no-store'});if(fresh.ok){const served=fresh;await cache.put(e.request,served.clone());return served}return fresh}catch{const saved=await cache.match(e.request,{ignoreSearch:true});if(saved)return saved;return Response.error()}}const cached=await cache.match(e.request);if(cached)return cached;const response=await fetch(e.request);if(response.ok){const path=new URL(e.request.url).pathname;const inScope=path.startsWith(new URL(self.registration.scope).pathname);if(inScope){const relative='./'+path.slice(new URL(self.registration.scope).pathname.length);if(FILES.includes(relative))await cache.put(e.request,response.clone())}}return response})())});
 
 
