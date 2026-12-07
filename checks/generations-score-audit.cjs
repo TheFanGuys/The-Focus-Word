@@ -1,0 +1,80 @@
+const assert=require('node:assert/strict');
+const fs=require('node:fs');
+const {scene,create,setMediaSession,nativity,readingMix}=require('../generations-score.js');
+const html=fs.readFileSync(new URL('../generations.html','file://'+__filename));
+const sw=fs.readFileSync(new URL('../sw.js','file://'+__filename));
+assert.match(String(html),/<script src="generations-score\.js\?v=3"/);
+assert.doesNotMatch(String(html),/<audio[^>]*gen-score|chapel-thread\.mp3/);
+assert.match(String(sw),/'\.\/generations-score\.js\?v=3'/);
+const ios={audioSession:{type:'auto'}};
+setMediaSession(ios,true);assert.equal(ios.audioSession.type,'playback');
+setMediaSession(ios,false);assert.equal(ios.audioSession.type,'auto');
+assert.doesNotThrow(()=>setMediaSession({},true));
+assert.doesNotThrow(()=>setMediaSession({get audioSession(){throw Error('denied')}},true));
+const input=(mode,thread,step,ending=-1)=>({mode,thread,step,ending});
+assert.deepEqual(scene(input('luke',false,{p:{id:'jesus'}})),{key:'luke',cue:null});
+assert.deepEqual(scene(input('matt',false,{p:{id:'jesus'}})),{key:'matt',cue:null});
+assert.deepEqual(scene(input('matt',true,{p:{id:'jesus'}})),{key:'thread',cue:null});
+assert.deepEqual(scene(input('luke',false,{history:true,p:{id:'jesus'},audioCue:'resurrection'})),{key:'history',cue:'resurrection'});
+assert.equal(scene(input('luke',false,{history:true,p:{id:'jesus'}})).cue,null);
+assert.equal(scene(input('luke',false,{p:{id:'jesus'}},0)).cue,null);
+function mock(){
+  const events=[];
+  const param=k=>({value:0,cancelScheduledValues(){},cancelAndHoldAtTime(){},setTargetAtTime(v,t){events.push([k,'target',v,t])},setValueAtTime(v,t){events.push([k,'set',v,t])},linearRampToValueAtTime(v,t){events.push([k,'ramp',v,t])}});
+  const node=k=>({gain:param(k),pan:param('pan'),frequency:param('hz'),detune:param('detune'),threshold:{},ratio:{},attack:{},release:{},connect(){},disconnect(){},setPeriodicWave(){},start(t){events.push([k,'start',this.frequency.value,t])},stop(t){events.push([k,'stop',this.frequency.value,t])}});
+  const ac={sampleRate:12000,currentTime:0,state:'running',resume:async()=>{},destination:node('output'),
+    createGain:()=>node('gain'),createConvolver:()=>node('verb'),createDynamicsCompressor:()=>node('compressor'),
+    createBuffer:(ch,size)=>({getChannelData:()=>new Float32Array(size)}),
+    createPeriodicWave:()=>({}),createStereoPanner:()=>node('stereo'),createOscillator:()=>node('osc')};
+  return {ac,events};
+}
+(async()=>{
+  const {ac,events}=mock(), player=create(ac);
+  await player.start();
+  const state=(key,cue=null)=>({key,cue}), tick=(key,cue,t)=>{ac.currentTime=t;player.frame(state(key,cue))};
+  // Play past the old seam twice. Sustained beds still schedule across every bar.
+  for(let t=0;t<142;t+=.033)tick('thread',null,t);
+  assert(player.stats.measures>24);
+  const lead=events.filter(e=>e[0]==='osc'&&e[1]==='start'&&Math.abs(e[2]-220)<.02);
+  assert(lead.some(e=>e[3]>100));
+  const at=ac.currentTime;
+  assert.equal(nativity(-18),0);
+  assert(nativity(-12)>0&&nativity(-7)>nativity(-12)&&nativity(0)>nativity(-7));
+  assert(nativity(3.5)>nativity(0)&&nativity(13)===0);
+  assert.equal(readingMix(1,0),0);
+  assert(readingMix(3,0)>0&&readingMix(3,0)<readingMix(5,0));
+  assert.equal(readingMix(6,0),1);
+  assert.equal(readingMix(6,1),0);
+  assert(readingMix(6,.6)<readingMix(6,.3));
+  player.frame({key:'thread',cue:null,angel:nativity(0),volume:1});
+  assert.equal(player.stats.angelPhrases,1,'a seek to Bethlehem should join the choir');
+  assert.equal(player.stats.cueCount,0,'no sound effect on the birth');
+  player.stop();
+  const count=player.stats.measures;
+  tick('thread',null,at+2);
+  assert.equal(player.stats.measures,count);
+  await player.start();
+  tick('thread',null,at+2.1);
+  assert.equal(player.stats.cueCount,0);
+  tick('luke',null,at+4);
+  assert.equal(player.stats.lastKey,'luke');
+  tick('matt',null,at+5);
+  assert.equal(player.stats.lastKey,'matt');
+  tick('history','pentecost',at+6);
+  assert.equal(player.stats.lastKey,'history');
+  assert.equal(player.stats.lastCue,'pentecost');
+  const dryRun=(key)=>{const {ac,events}=mock(),p=create(ac);p.start();p.frame(state(key));return events.filter(e=>e[1]==='start').map(e=>e[2]);};
+  assert.equal(new Set(['luke','matt','thread','history'].map(k=>JSON.stringify(dryRun(k)))).size,4);
+  const vm=require('node:vm');
+  const htmlSource=String(html);
+  const timings=htmlSource.slice(htmlSource.indexOf('const CLOSING_FADE='),htmlSource.indexOf('function indexScore('));
+  const end=vm.runInNewContext(timings+';closingFrame');
+  const cards=[{t:'A short card'},{t:Array(23).fill('word').join(' ')}];
+  assert.equal(end(cards,4.3).index,0);
+  assert.equal(end(cards,5).index,1);
+  assert.equal(end(cards,12).fade,0,'last card can be read before the fade');
+  assert(end(cards,15).fade>0&&end(cards,15).fade<1);
+  assert.equal(end(cards,18).fade,1);
+  assert.doesNotMatch(fs.readFileSync(require.resolve('../generations-score.js'),'utf8'),/function bell/);
+  console.log('Four arrangements, no loop seam, Bethlehem ensemble build and resolve, readable opening and closing fades, and iPhone audio-session checks passed.');
+})().catch(e=>{console.error(e);process.exitCode=1});
