@@ -26,18 +26,18 @@
           "title": "Jerusalem in the time of Jesus",
           "still": "images/atlas/cities/jerusalem-ad30.webp",
           "depth": "images/atlas/cities/jerusalem-ad30-depth.webp",
-          "review": "awaiting-image",
+          "review": "approved",
           "camera": {
             "move": "push-in",
-            "strength": 0.03,
-            "focus": 0.6,
-            "seconds": 14,
-            "haze": 0.26,
-            "hazeColor": "#d6c9b0",
-            "glow": 0.14,
+            "strength": 0.026,
+            "focus": 0.62,
+            "seconds": 16,
+            "haze": 0.22,
+            "hazeColor": "#e6d6bd",
+            "glow": 0.06,
             "sun": [
-              0.2,
-              0.15
+              0.5,
+              -0.1
             ]
           },
           "brief": "docs/atlas-briefs/jerusalem-ad30.md",
@@ -79,13 +79,19 @@
           "inferred": [
             "Exact appearance of the sanctuary facade (Josephus describes gold, but proportions and details are reconstructions).",
             "Street layout, house details, market activity, crowd size and clothing colours.",
-            "Robinson's Arch staircase and the stepped street from Siloam may not have been finished by AD 30: recent findings suggest completion after about AD 17 and the stepped street from the 30s AD. Show them unfinished or leave them out."
+            "Robinson's Arch staircase and the stepped street from Siloam may not have been finished by AD 30: recent findings suggest completion after about AD 17 and the stepped street from the 30s AD. Show them unfinished or leave them out.",
+            "Proportions: the sanctuary probably rose higher above the courts than shown (Josephus gives 100 cubits), and the Antonia fortress is drawn larger than the evidence requires."
           ],
           "hotspots": [],
           "standin": {
             "still": "images/atlas/test/jerusalem-standin.webp",
             "depth": "images/atlas/test/jerusalem-standin-depth.webp",
             "note": "Stand-in Bible Wall art for testing motion only. Not a reconstruction of Jerusalem."
+          },
+          "reviewed": {
+            "date": "2026-12-06",
+            "by": "Claude, against the brief; owner to confirm on iPhone",
+            "source_files": "Place-Atlas-City-Reconstructions.zip (1536 x 1024 PNG still + depth map)"
           }
         }
       ]
@@ -106,18 +112,18 @@
           "title": "Babylon under Nebuchadnezzar II",
           "still": "images/atlas/cities/babylon-c575bc.webp",
           "depth": "images/atlas/cities/babylon-c575bc-depth.webp",
-          "review": "awaiting-image",
+          "review": "approved",
           "camera": {
             "move": "push-in",
-            "strength": 0.03,
-            "focus": 0.6,
-            "seconds": 14,
-            "haze": 0.32,
-            "hazeColor": "#e2cfa6",
-            "glow": 0.16,
+            "strength": 0.022,
+            "focus": 0.7,
+            "seconds": 16,
+            "haze": 0.26,
+            "hazeColor": "#e7cfa4",
+            "glow": 0.14,
             "sun": [
-              0.78,
-              0.2
+              0.97,
+              0.06
             ]
           },
           "brief": "docs/atlas-briefs/babylon-c575bc.md",
@@ -155,13 +161,19 @@
           "inferred": [
             "The ziggurat's exact height, colours and stair arrangement (only its base plan survives).",
             "Street-level detail, palace exteriors, gardens along the river, and daily activity.",
-            "The Hanging Gardens: no confirmed remains have been found and some place them at Nineveh, so they are not shown."
+            "The Hanging Gardens: no confirmed remains have been found and some place them at Nineveh, so they are not shown.",
+            "The gate reliefs are shown generically: the real gate alternated bulls with mušḫuššu dragons (serpent-headed, scaled), which the image renders more like goats; the Processional Way walls were higher than the low parapets shown."
           ],
           "hotspots": [],
           "standin": {
             "still": "images/atlas/test/babylon-standin.webp",
             "depth": "images/atlas/test/babylon-standin-depth.webp",
             "note": "Stand-in Bible Wall art for testing motion only. Not a reconstruction of Babylon."
+          },
+          "reviewed": {
+            "date": "2026-12-06",
+            "by": "Claude, against the brief; owner to confirm on iPhone",
+            "source_files": "Place-Atlas-City-Reconstructions.zip (1536 x 1024 PNG still + depth map)"
           }
         }
       ]
@@ -182,18 +194,18 @@
           "title": "Capernaum by the Sea of Galilee",
           "still": "images/atlas/cities/capernaum-ad30.webp",
           "depth": "images/atlas/cities/capernaum-ad30-depth.webp",
-          "review": "awaiting-image",
+          "review": "approved",
           "camera": {
             "move": "pan-right",
-            "strength": 0.028,
+            "strength": 0.026,
             "focus": 0.6,
-            "seconds": 16,
-            "haze": 0.3,
-            "hazeColor": "#c4cdd0",
+            "seconds": 18,
+            "haze": 0.24,
+            "hazeColor": "#d9d6cc",
             "glow": 0.1,
             "sun": [
-              0.85,
-              0.12
+              0.99,
+              0.08
             ]
           },
           "brief": "docs/atlas-briefs/capernaum-ad30.md",
@@ -231,13 +243,19 @@
           "inferred": [
             "The first-century synagogue: Luke 7:5 says a centurion built one, but its appearance is unknown and any first-century building was probably small. Show at most a modest basalt building, or none.",
             "Harbour: the basalt breakwater and piers mostly date to the 2nd–3rd century, so in AD 30 show only a simple landing.",
-            "Exact number of boats, sails and rigging, market stalls, clothing colours."
+            "Exact number of boats, sails and rigging, market stalls, clothing colours.",
+            "The village is drawn smaller than the estimated 10–12 acres and 1,000–1,500 people; only the shoreline edge is shown."
           ],
           "hotspots": [],
           "standin": {
             "still": "images/atlas/test/capernaum-standin.webp",
             "depth": "images/atlas/test/capernaum-standin-depth.webp",
             "note": "Stand-in Bible Wall art for testing motion only. Not a reconstruction of Capernaum."
+          },
+          "reviewed": {
+            "date": "2026-12-06",
+            "by": "Claude, against the brief; owner to confirm on iPhone",
+            "source_files": "Place-Atlas-City-Reconstructions.zip (1536 x 1024 PNG still + depth map)"
           }
         }
       ]

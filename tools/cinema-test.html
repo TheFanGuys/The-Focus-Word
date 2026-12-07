@@ -5,26 +5,28 @@
 canvas{width:100%;aspect-ratio:16/9;display:block;border-radius:12px;background:#000}.row{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}button,select{font:inherit;padding:8px 12px;border-radius:20px;border:1px solid #555;background:#1d1a22;color:#eee}button.on{background:#d7b46a;color:#111}
 small{color:#aaa}#fps{font-variant-numeric:tabular-nums}</style></head><body><main>
 <h1 style="font-size:20px">Atlas Cinema · motion test</h1>
-<p><small>Stand-in test art from the Bible Wall, not city reconstructions. Depth maps by Depth Anything V2 Small. Compare depth-based motion with a flat pan-and-zoom.</small></p>
+<p><small>City reconstructions (AI-assisted, illustrative) and stand-in test art, with each city's camera from data/atlas-media.json. Compare depth-based motion with a flat pan-and-zoom.</small></p>
 <div class="row" id="cities"></div>
 <canvas id="c"></canvas>
 <div class="row"><select id="move"></select><button id="flat">Compare: flat pan-and-zoom</button><button id="pp">Pause</button><span id="fps"></span></div>
 <p><small id="info"></small></p>
 <script src="../atlas-cinema.js?v=1"></script>
 <script>
-const C={jerusalem:'Jerusalem stand-in (hill city)',babylon:'Babylon stand-in (fortress)',capernaum:'Capernaum stand-in (lake)'};
-let cur=null,city=location.hash.slice(1)||'jerusalem',flat=false;
-const mv=document.getElementById('move');AtlasCinema.moves.forEach(m=>mv.add(new Option(m,m)));
-document.getElementById('cities').innerHTML=Object.entries(C).map(([k,v])=>'<button data-c="'+k+'">'+v+'</button>').join('');
+let M={},C={},city=null,cur=null,flat=false;
+const mv=document.getElementById('move');mv.add(new Option('city camera','city'));AtlasCinema.moves.forEach(m=>mv.add(new Option(m,m)));
+async function init(){M=(await (await fetch('../data/atlas-media.json')).json()).cities;
+ for(const [id,c] of Object.entries(M)){const p=c.periods[0];if(p.review==='approved')C[id]={label:c.name+' '+p.label,still:'../'+p.still,depth:'../'+p.depth,camera:p.camera};if(p.standin)C[id+'-standin']={label:c.name+' stand-in',still:'../'+p.standin.still,depth:'../'+p.standin.depth,camera:p.camera}}
+ const want=location.hash.slice(1);city=C[want]?want:Object.keys(C)[0];
+ document.getElementById('cities').innerHTML=Object.entries(C).map(([k,v])=>'<button data-c="'+k+'">'+v.label+'</button>').join('');await load()}
 async function load(){cur&&cur.destroy();const old=document.getElementById('c');const c=old.cloneNode();old.replaceWith(c);
- document.querySelectorAll('[data-c]').forEach(b=>b.classList.toggle('on',b.dataset.c===city));
- cur=await AtlasCinema.create(c,{still:'../images/atlas/test/'+city+'-standin.webp',depth:'../images/atlas/test/'+city+'-standin-depth.webp',camera:{move:mv.value,strength:flat?0:.034,seconds:10}});
- if(flat){/* flat comparison: strength 0 keeps only the zoom, like CSS */}
+ document.querySelectorAll('[data-c]').forEach(b=>b.classList.toggle('on',b.dataset.c===city));const S=C[city];
+ const cam=Object.assign({},S.camera||{},mv.value==='city'?{}:{move:mv.value});if(flat)cam.strength=0.0001;
+ cur=await AtlasCinema.create(c,{still:S.still,depth:S.depth,camera:cam});
  window.__cin=cur;if(!AtlasCinema.reducedMotion())cur.play();document.getElementById('pp').textContent=cur.playing?'Pause':'Play'}
 document.getElementById('cities').onclick=e=>{const b=e.target.closest('[data-c]');if(b){city=b.dataset.c;load()}};
 mv.onchange=load;document.getElementById('flat').onclick=e=>{flat=!flat;e.target.classList.toggle('on',flat);load()};
 document.getElementById('pp').onclick=e=>{cur.playing?cur.pause():cur.play();e.target.textContent=cur.playing?'Pause':'Play'};
 let n=0,t=performance.now();(function f(){n++;const now=performance.now();if(now-t>1000){document.getElementById('fps').textContent=(cur&&cur.playing?n:0)+' fps · quality '+(cur?Math.round(cur.quality*100):0)+'%';n=0;t=now}requestAnimationFrame(f)})();
 document.getElementById('info').textContent=AtlasCinema.supported()?'WebGL available.':'WebGL unavailable: the atlas shows the still image instead.';
-load().catch(e=>document.getElementById('info').textContent='Error: '+e.message);
+init().catch(e=>document.getElementById('info').textContent='Error: '+e.message);
 </script></main></body></html>
