@@ -469,7 +469,14 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "Archaeological finds include rock-cut storage and water installations, pottery and household implements. These provide context for village life rather than identifying individual Gospel households.",
+          "url": "https://ctsfw.net/media/pdfs/schulerrecentarchaeology.pdf",
+          "label": "Concordia Theological Seminary — Galilean archaeology"
+        }
+      ]
     },
     "af2161c": {
       "overview": "A settlement on the northern shore of the Sea of Galilee, Capernaum became a center of Jesus' Galilean ministry.",
@@ -499,7 +506,19 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "Excavations uncovered a later monumental synagogue and traces interpreted by excavators as an earlier synagogue. A domestic structure beneath the Byzantine octagonal church is traditionally associated with Peter; the personal identification remains interpretive.",
+          "url": "https://www.custodia.org/en/sanctuaries/capernaum/",
+          "label": "Custody of the Holy Land — excavation history"
+        },
+        {
+          "description": "A 2025 GIS study models two possible ancient routes between Khirbet Qana and Capernaum, approximately 28–30 km, requiring an estimated seven to eight hours on foot. These are modeled routes, not documented itineraries of Jesus.",
+          "url": "https://doi.org/10.31743/ba.18331",
+          "label": "The Biblical Annals — Jesus’ Itineraries (2025)"
+        }
+      ]
     },
     "a4f35bc": {
       "overview": "On the eastern side of the Mount of Olives, Bethany was a village near Jerusalem associated with Jesus' friends.",
@@ -559,7 +578,19 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "Khirbet Qana preserves evidence of a Jewish village and a later synagogue. Other candidates for biblical Cana remain plausible; the excavated remains do not establish the precise location of the wedding in John 2.",
+          "url": "https://synagogues.kinneret.ac.il/synagogues/qana/",
+          "label": "Bornblum Eretz Israel Synagogues database"
+        },
+        {
+          "description": "A 2025 GIS study models two possible ancient routes between Khirbet Qana and Capernaum, approximately 28–30 km, requiring an estimated seven to eight hours on foot. These are modeled routes, not documented itineraries of Jesus.",
+          "url": "https://doi.org/10.31743/ba.18331",
+          "label": "The Biblical Annals — Jesus’ Itineraries (2025)"
+        }
+      ]
     },
     "a58735e": {
       "overview": "A Mediterranean coastal city and Roman administrative center, Caesarea links the gospel's expansion with imperial government.",
