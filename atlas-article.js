@@ -24,6 +24,10 @@ const sourceLink = ({url, label} = {}) => {
   try {
     const parsed = new URL(url);
     if (parsed.protocol !== 'https:' || parsed.username || parsed.password) return null;
+    if (parsed.hostname === 'thefocusword.com' && parsed.pathname === '/' && !parsed.search) {
+      const local = scriptureLink(parsed.hash.slice(1));
+      if (local) { local.textContent = label; return local; }
+    }
     const a = make('a', 'atlas-article-source', label);
     a.href = url;
     a.target = '_blank';
@@ -82,10 +86,9 @@ function render({place, article, nearby, selectNearby} = {}) {
   title.id = id;
   header.append(kicker,title);
   if (validText(article.overview)) header.append(make('p','atlas-article-lede',article.overview));
-  const coordinateLabel = coords(place.lat, place.lon);
-  if (coordinateLabel) header.append(make('p','atlas-article-coordinates','Proposed map point · ' + coordinateLabel));
   wrapper.append(header);
   const scripture = [];
+  const usedRefs = new Set();
   for (const group of listOf(article.sections)) {
     if (!group || !validText(group.title)) continue;
     const rows = make('ul','atlas-article-scripture');
@@ -94,38 +97,56 @@ function render({place, article, nearby, selectNearby} = {}) {
       const li = make('li');
       li.append(make('span',null,item[0]));
       const link = scriptureLink(item[1]);
-      if (link) li.append(link);
+      if (link) { li.append(link); usedRefs.add(item[1]); }
       rows.append(li);
     }
     if (rows.children.length) scripture.push(make('h4',null,group.title), rows);
   }
-  if (scripture.length) wrapper.append(details('Scripture, people & events',scripture));
+  const additional = make('ul','atlas-article-scripture atlas-article-passage-list');
+  for (const entry of listOf(place.passages)) {
+    if (usedRefs.has(entry?.ref)) continue;
+    const link = scriptureLink(entry?.ref);
+    if (link) {
+      usedRefs.add(entry.ref);
+      const row = make('li'); row.append(link); additional.append(row);
+    }
+  }
+  if (additional.children.length) {
+    if (scripture.length) scripture.push(make('h4',null,'More Bible references'));
+    scripture.push(additional);
+  }
+  if (scripture.length) wrapper.append(details('Biblical context', scripture));
+  const geography = make('dl', 'atlas-article-geography');
+  const coordinateLabel = coords(place.lat, place.lon);
+  if (validText(place.modern)) geography.append(make('dt',null,'Proposed modern identification'), make('dd',null,place.modern));
+  if (coordinateLabel) geography.append(make('dt',null,'Proposed map point'), make('dd','atlas-article-coordinates',coordinateLabel));
+  const location = geography.children.length ? [geography] : [];
+  if (validText(article.identification)) location.push(make('p', null, article.identification));
+  const alternatives = listOf(place.alternative_sites).filter(validText);
+  if (alternatives.length) location.push(make('p','atlas-article-alternatives','Other proposed locations: ' + alternatives.join('; ') + '.'));
+  if (location.length) wrapper.append(details('Location & identification', location));
   const finds = make('ul','atlas-article-finds');
   for (const item of listOf(article.archaeology)) {
     if (!item || !validText(item.description)) continue;
-    const li = make('li');
-    li.append(make('p',null,item.description));
     const link = sourceLink(item);
-    if (link) li.append(link);
+    if (!link) continue;
+    const li = make('li');
+    li.append(make('p',null,item.description), link);
     finds.append(li);
   }
-  if (finds.children.length) wrapper.append(details('Archaeology and material evidence',[finds]));
-  if (validText(article.identification)) wrapper.append(details('Identification and uncertainty',[make('p',null,article.identification)]));
   if (nearbyPanel) wrapper.append(nearbyPanel);
+  if (finds.children.length) wrapper.append(details('Archaeology', [finds]));
   const citations = make('ul','atlas-article-sources');
   const seen = new Set();
-  for (const item of listOf(article.sources)) {
+  for (const item of [...listOf(article.sources), ...listOf(article.archaeology)]) {
     if (!item || seen.has(item.url)) continue;
     const link = sourceLink(item);
     if (!link) continue;
     seen.add(item.url);
     const li = make('li'); li.append(link); citations.append(li);
   }
-  if (citations.children.length || validText(article.review)) {
-    const items = [];
-    if (validText(article.review)) items.push(make('p','atlas-article-meta',article.review));
-    if (citations.children.length) items.push(make('p','atlas-article-meta','External sources are online only.'),citations);
-    wrapper.append(details('Sources and editorial review',items));
+  if (citations.children.length) {
+    wrapper.append(details('Sources', [make('p','atlas-article-meta','External links require internet.'),citations]));
   }
   return wrapper;
 }

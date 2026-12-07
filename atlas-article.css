@@ -108,3 +108,10 @@ html[data-theme=dark] .atlas-article {
 .atlas-article-distance {color:var(--atlas-profile-muted);font-size:.86rem;text-align:right;flex:none;font-variant-numeric:tabular-nums;}
 .atlas-article-nearby + .atlas-article-meta {margin:.58rem 0 0;}
 .atlas-article-compact h3 {font-size:1.12rem;padding:.65rem 1rem .46rem;}
+.atlas-article-geography {margin: .35rem 0 .7rem;display:grid;row-gap:.18rem;}
+.atlas-article-geography dt {font:700 .88rem/1.35 'Source Sans 3',system-ui,sans-serif;}
+.atlas-article-geography dd {margin:0 0 .45rem;font-size:.93rem;line-height:1.4;}
+.atlas-article-geography dd:last-child {margin-bottom:0;}
+.atlas-article-alternatives {color:var(--atlas-profile-muted);}
+.atlas-article-nearby-button > span:first-child {min-width:0;overflow-wrap:anywhere;}
+.atlas-article .atlas-article-distance {max-width:43%;white-space:normal;}
