@@ -10,7 +10,7 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = 'https://thefanguys.github.io/scripture-atlas/'
+SITE = 'https://thefocusword.com/'
 books = json.loads((ROOT / 'data/books.json').read_text())
 italics = json.loads((ROOT / 'data/italics.json').read_text())
 intros = {e['book']: e for e in json.loads((ROOT / 'reference/introductions.json').read_text())}
