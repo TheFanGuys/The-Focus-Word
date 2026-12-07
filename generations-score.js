@@ -17,14 +17,26 @@
     const key=thread?'thread':step.history?'history':mode==='matt'?'matt':'luke';
     if(ending>=0)return {key,cue:null};
     const id=step.p?.id;
-    const cue=step.history?step.audioCue:id==='jesus'?'birth':id==='noah'?'flood':id==='abraham'?'promise':id==='david'?'david':null;
+    const cue=step.history?step.audioCue:id==='noah'?'flood':id==='abraham'?'promise':id==='david'?'david':null;
     return {key,cue:cue||null};
   }
+  const clamp=x=>Math.max(0,Math.min(1,x));
+  const ease=x=>{const n=clamp(x);return n*n*(3-2*n)};
+  function nativity(t){
+    // The voices emerge underneath the approach, broaden across the birth, then resolve.
+    if(t<=-17||t>=13)return 0;
+    if(t<0)return .86*ease((t+17)/17);
+    if(t<3.5)return .86+.14*ease(t/3.5);
+    return 1-ease((t-3.5)/9.5);
+  }
+  function readingMix(openAge,closing){return ease((openAge-1.35)/4.65)*(1-ease(closing));}
   const TO_HZ=n=>440*Math.pow(2,(n-69)/12);
   const instruments={
     harp:[1,.46,.21,.14,.10,.05,.035,.015], cello:[1,.48,.25,.21,.12,.09,.07,.035,.025],
     choir:[.8,.36,.12,.34,.19,.09,.045,.025,.07,.085,.053,.025],
-    organ:[1,.16,.28,.055,.11,.02,.025,.018], flute:[1,.14,.087,.035]
+    organ:[1,.16,.28,.055,.11,.02,.025,.018], flute:[1,.14,.087,.035],
+    string:[1,.47,.36,.26,.18,.13,.11,.083,.059,.045,.031,.026,.021,.015],
+    soprano:[.75,.29,.14,.20,.11,.12,.071,.046,.075,.05,.036,.024,.02,.018]
   };
   function create(ac){
     const bus=ac.createGain(), dry=ac.createGain(), wet=ac.createGain(), reverb=ac.createConvolver(), compressor=ac.createDynamicsCompressor();
@@ -45,15 +57,15 @@
     dry.connect(bus);wet.connect(bus);reverb.connect(wet);bus.connect(compressor);compressor.connect(ac.destination);
     const wave={};
     for(const [name,h] of Object.entries(instruments))wave[name]=ac.createPeriodicWave(new Float32Array(h.length+1),Float32Array.from([0,...h]));
-    let lane=null,cueLane=null,cueId=null,playing=false,disposed=false;
-    const stats={lastKey:null,cueCount:0,lastCue:null,measures:0};
+    let lane=null,halo=null,cueLane=null,cueId=null,playing=false,level=-1,shapeAt=0,haloLevel=-1,bedLevel=-1;
+    const stats={lastKey:null,cueCount:0,lastCue:null,measures:0,angelPhrases:0,openingGain:0};
     const all=new Set();
     const gain=(v,dest)=>{const n=ac.createGain();n.gain.value=v;n.connect(dest);return n};
     function hold(p,t){if(p.cancelAndHoldAtTime)p.cancelAndHoldAtTime(t);else p.cancelScheduledValues(t)}
     function ramp(p,value,t,seconds){hold(p,t);p.setTargetAtTime(value,t,Math.max(.006,seconds/4))}
     function voice(m,t,len,name,vol,dest,pan=0,detune=0){
       const o=ac.createOscillator(), env=gain(0,dest);
-      const isPad=['cello','choir','organ'].includes(name);
+      const isPad=['cello','choir','organ','string','soprano'].includes(name);
       const a=Math.min(len*.33,isPad?.72:name==='flute'?.23:.045);
       const tail=Math.min(len*.45,isPad?1.25:.73);
       o.setPeriodicWave(wave[name]);o.frequency.value=TO_HZ(m);o.detune.value=detune;
@@ -63,15 +75,6 @@
       env.gain.setTargetAtTime(0,t+len-tail,tail/5.5);
       dest.voices.add(o);o.onended=()=>{dest.voices.delete(o);o.disconnect();env.disconnect()};
       o.start(t);o.stop(t+len);
-    }
-    function bell(m,t,v,dest){
-      [1,2.01,2.997,4.27,5.41].forEach((n,i)=>{
-        const o=ac.createOscillator(), e=gain(0,dest), z=3.4-i*.38;
-        o.frequency.value=TO_HZ(m)*n;e.gain.setValueAtTime(0,t);e.gain.linearRampToValueAtTime(v*[1,.29,.20,.09,.035][i],t+.018);
-        e.gain.setTargetAtTime(0,t+.018,z/6);o.connect(e);dest.voices.add(o);
-        o.onended=()=>{dest.voices.delete(o);o.disconnect();e.disconnect()};
-        o.start(t);o.stop(t+z);
-      });
     }
     function track(){
       const node=gain(0,dry);node.connect(reverb);node.voices=new Set();all.add(node);return node;
@@ -110,17 +113,7 @@
       if(cueLane){cueLane.dropAt=null;retire(cueLane,t,.32)}
       cueLane=track();cueLane.gain.value=1;
       const n=cueLane;
-      if(id==='birth'){
-        const duck=lane.notes.gain;
-        hold(duck,t);duck.setTargetAtTime(.09,t,.073);duck.setTargetAtTime(1,t+2.72,.44);
-        const start=t+.34;
-        bell(79,start,.15,n);
-        [48,55,60,64,67,72].forEach((m,j)=>{
-          voice(m,start+.38+j*.082,4.55-j*.08,j===0?'organ':'choir',j===0?.090:.074,n,(j%2?.44:-.44));
-          if(j>0)voice(m,start+.55+j*.082,4.1,'choir',.035,n,(j%2?-.39:.39),5);
-        });
-        retire(n,t+6,.22);
-      }else if(id==='flood'){
+      if(id==='flood'){
         voice(38,t+.07,2.9,'cello',.061,n,-.25);
         voice(45,t+.42,2.65,'cello',.040,n,.27);
         retire(n,t+4,.22);
@@ -131,10 +124,25 @@
       }
       stats.cueCount++;stats.lastCue=id;
     }
+    // This choir is not a sound effect. It joins the bed as a parallel score.
+    // Common C-major tones keep the overlap consonant as the original bed recedes.
+    const voicings=[[48,55,60,64,67,72,76],[48,55,60,65,69,72,77],[48,55,59,62,67,71,74],[48,55,60,64,67,72,79],[48,55,60,64,67,72,76]];
+    function angelMeasure(h,t,index){
+      const chord=voicings[index%voicings.length], long=8.7;
+      const layers=[
+        [0,'cello',.043,-.12,-3],[1,'organ',.029,.08,0],
+        [2,'string',.037,-.54,-5],[3,'string',.031,.55,5],
+        [2,'choir',.048,-.58,-4],[3,'choir',.051,.56,3],[4,'choir',.048,.16,-1],
+        [5,'soprano',.041,-.37,-6],[5,'soprano',.031,.40,6],[6,'soprano',.035,.26,2]
+      ];
+      layers.forEach(([n,name,amp,pan,detune],j)=>{
+        voice(chord[n],t+.15+j*.095,long-j*.055,name,amp,h.mix,pan,detune);
+        if(name==='choir'||name==='soprano')voice(chord[n],t+.36+j*.081,long-.5,name,amp*.59,h.mix,-pan,detune+7);
+      });
+      stats.angelPhrases++;
+    }
     function start(){
-      if(disposed)throw Error('Score is closed');
-      if(!playing){playing=true;ramp(bus.gain,1.35,ac.currentTime,.58)}
-      // Called from the user's Sound/Play tap, so iOS can unlock the context.
+      if(!playing){playing=true;level=-1;shapeAt=0;bedLevel=-1;haloLevel=-1;}
       return ac.resume();
     }
     function stop(immediate=false){
@@ -142,39 +150,58 @@
       playing=false;const t=ac.currentTime;
       ramp(bus.gain,0,t,immediate?.024:.24);
       const stopTrack=n=>{if(!n)return;n.dropAt=null;retire(n,t,immediate?.028:.30)};
-      stopTrack(lane?.mix);stopTrack(cueLane);
-      lane=null;cueLane=null;
+      stopTrack(lane?.mix);stopTrack(halo?.mix);stopTrack(cueLane);
+      lane=null;halo=null;cueLane=null;
     }
-    function frame(state,{seeking=false}={}){
+    function frame(state){
       const t=ac.currentTime;clean(t);
-      if(!playing||disposed||ac.state!=='running'||seeking)return;
+      if(!playing||ac.state!=='running')return;
       if(lane?.key!==state.key){
         retire(lane?.mix,t,1.45);
         const mix=track(), notes=gain(1,mix);notes.voices=mix.voices;
         ramp(mix.gain,1,t,1.16);
         lane={key:state.key,mix,notes,next:t+.055,bar:0};
-        stats.lastKey=state.key;
+        bedLevel=-1;stats.lastKey=state.key;
       }
       if(state.cue!==cueId){
         cueId=state.cue;
         if(cueId)addCue(cueId,state.key,t);
       }
+      const angel=clamp(state.angel||0), volume=state.volume??1;
+      if(angel>.003&&!halo){
+        halo={mix:track(),next:t+.045,phrase:0};haloLevel=-1;
+      }
+      if(halo&&angel<=.001){retire(halo.mix,t,1.7);halo=null;}
+      if(t>=shapeAt){
+        if(Math.abs(volume-level)>.005){ramp(bus.gain,volume*1.35,t,.52);level=volume;stats.openingGain=volume;}
+        const bed=1-.68*angel;
+        if(Math.abs(bed-bedLevel)>.005){ramp(lane.notes.gain,bed,t,1.55);bedLevel=bed;}
+        if(halo&&Math.abs(angel-haloLevel)>.004){ramp(halo.mix.gain,angel,t,2.65);haloLevel=angel;}
+        shapeAt=t+.085;
+      }
+      if(halo){
+        if(halo.next<t-.24)halo.next=t+.04;
+        if(halo.next<t+.18){
+          angelMeasure(halo,Math.max(t+.014,halo.next),halo.phrase++);
+          halo.next+=6.75;
+        }
+      }
       if(lane.next<t-.24)lane.next=t+.05;
       if(lane.next<t+.17){
-        const s=scores[lane.key];
+        const st=scores[lane.key];
         measure(lane,Math.max(t+.014,lane.next),lane.bar++);
-        lane.next+=s.bar;stats.measures++;
+        lane.next+=st.bar;stats.measures++;
       }
     }
     function resetCue(){
       cueId=null;
       const t=ac.currentTime;
       if(cueLane){cueLane.dropAt=null;retire(cueLane,t,.23);cueLane=null}
-      if(lane)ramp(lane.notes.gain,1,t,.35);
+
     }
     return {start,stop,frame,resetCue,stats};
   }
-  const api={scene,create,setMediaSession};
+  const api={scene,create,setMediaSession,nativity,readingMix};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   else root.FocusGenerationsScore=api;
 })(globalThis);
