@@ -101,7 +101,14 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "Excavations at Tell es-Sultan document successive settlements, including substantial Middle Bronze Age ramparts. These remains do not by themselves establish the date of Joshua's conquest.",
+          "url": "https://whc.unesco.org/en/list/1687",
+          "label": "UNESCO World Heritage Centre"
+        }
+      ]
     },
     "a85151a": {
       "overview": "A highland settlement south of Jerusalem, Hebron connects the patriarchal narratives with David's early reign.",
@@ -191,7 +198,14 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "Tel Beer Sheba preserves an Iron Age urban plan and water collection works. These later remains should not be presented as Abraham's own settlement.",
+          "url": "https://whc.unesco.org/en/list/1108/",
+          "label": "UNESCO World Heritage Centre"
+        }
+      ]
     },
     "a217d18": {
       "overview": "On the Euphrates in Mesopotamia, Babylon became the imperial center associated with Judah's exile.",
@@ -311,7 +325,14 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "The mound preserves multiple urban phases, temples and an underground water system. These remains illustrate the strategic and engineering importance of the city.",
+          "url": "https://whc.unesco.org/en/list/1108/",
+          "label": "UNESCO World Heritage Centre"
+        }
+      ]
     },
     "a3cc590": {
       "overview": "A fortified Judahite city in the Shephelah, Lachish guarded approaches toward the hill country.",
@@ -581,7 +602,14 @@
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "archaeology": [
+        {
+          "description": "The excavated theater, harbor installations and later Roman monuments illustrate the city's urban development. The Library of Celsus postdates Paul's ministry.",
+          "url": "https://whc.unesco.org/en/list/1018",
+          "label": "UNESCO World Heritage Centre"
+        }
+      ]
     },
     "a6f437a": {
       "overview": "Near the isthmus connecting mainland Greece and the Peloponnese, Corinth linked maritime trade routes and diverse communities.",
