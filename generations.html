@@ -415,6 +415,47 @@ function sx(x){return W/2+(x-camX)*zx*Z}
 function sy(y){return nowY+(now-y)*scale*Z}
 function endOf(p){if(p.open)return 1e5;if(p.Dy!=null)return p.Dy;if(p.span)return p.B+p.span;return p.B+(p.side?55:70)}
 function colorOf(p){return p?(p.c||ERA[p.era]||'#ddd'):ERA.church}
+// Keep long intervals on their existing lane; sweep into the next lane near the promise.
+let threadStops=[];
+function threadBendStart(a,b){
+  const span=b.year-a.year;
+  const swing=Math.abs(b.x-a.x);
+  return b.year-Math.min(span,Math.max(18,Math.min(125,Math.max(span*.24,swing*.78))));
+}
+function threadProgress(year,start,end){
+  return end>start?Math.max(0,Math.min(1,(year-start)/(end-start))):1;
+}
+function threadEase(t){return t*t*(3-2*t)}
+function threadLaneAt(year){
+  const first=threadStops[0];if(!first||year<=first.year)return first?.x;
+  for(let i=1;i<threadStops.length;i++){
+    const a=threadStops[i-1],b=threadStops[i];
+    if(year<=b.year)return a.x+(b.x-a.x)*threadEase(threadProgress(year,threadBendStart(a,b),b.year));
+  }
+  return threadStops.at(-1).x;
+}
+function traceThread(){
+  const first=threadStops[0];if(!first||now<first.year)return;
+  cx.save();cx.strokeStyle='#f5d57a';cx.lineWidth=3;cx.lineJoin='round';cx.lineCap='round';
+  if(!reduce){cx.shadowColor='#f5d57a';cx.shadowBlur=14}
+  cx.beginPath();cx.moveTo(sx(first.x),sy(first.year));
+  for(let i=1;i<threadStops.length;i++){
+    const a=threadStops[i-1],b=threadStops[i];
+    if(now<a.year)break;
+    const end=Math.min(now,b.year),dy=b.year-a.year,dx=b.x-a.x,bend=threadBendStart(a,b);
+    if(dy<=0||!dx||end<=bend){
+      cx.lineTo(sx(dy<=0&&now>=b.year?b.x:a.x),sy(end));
+    }else{
+      cx.lineTo(sx(a.x),sy(bend));
+      // Draw the exact prefix of the same cubic during playback, rather than redrawing
+      // a new line to the current person. Its first and last tangents are vertical.
+      const t=threadProgress(end,bend,b.year),span=end-bend;
+      cx.bezierCurveTo(sx(a.x),sy(bend+span/3),sx(a.x+dx*t*t),sy(bend+span*2/3),sx(a.x+dx*threadEase(t)),sy(end));
+    }
+    if(now<b.year)break;
+  }
+  cx.stroke();cx.restore();
+}
 // ---------- draw ----------
 let hit=[];
 function draw(){const NY0=nowY;nowY=NY0+panY;try{draw2()}finally{nowY=NY0}}
@@ -481,11 +522,8 @@ function draw2(){
       const ag=Math.round(p.Dy-p.B);const t=p.n.toUpperCase()+(p.risen?'  CRUCIFIED · RISEN':p.taken?'  ↑ '+ag:(p.bA&&!p.ageK?'  †':'  † '+ag));
       cx.fillText(t,sx(p.x)+7,yd+3.5);cx.globalAlpha=1;}}
   });
-  // the Golden Thread: a glowing line through every promise so far
-  if(S.thread){const pts=D.thread.filter(t=>t.Y<=now).map(t=>[sx(byId[t.id].x),sy(t.Y)]);
-    if(focal)pts.push([sx(focal.x),nowY]);
-    if(pts.length>1){cx.save();cx.strokeStyle='#f5d57a';cx.lineWidth=3;cx.lineJoin='round';if(!reduce){cx.shadowColor='#f5d57a';cx.shadowBlur=14;}
-      cx.beginPath();pts.forEach(([x,y],i)=>i?cx.lineTo(x,y):cx.moveTo(x,y));cx.stroke();cx.restore();}
+  // The promise markers stay on their exact dates and lanes.
+  if(S.thread){traceThread();
     D.thread.forEach(t=>{if(t.Y>now)return;const x=sx(byId[t.id].x),y=sy(t.Y);if(y<0||y>H)return;cx.fillStyle='#0d0b16';cx.beginPath();cx.arc(x,y,9,0,7);cx.fill();drawIcon('star',x-7,y-7,14,'#f5d57a',1);});}
   // Cainan gap marker (Luke)
   if(S.mode==='luke'){const c=byId.cainan2;const a=byId.arphaxad,s=byId.salah;const y=(a.B+s.B)/2;if(y<=now){const yy=sy(y);if(yy>0&&yy<H){cx.strokeStyle=ERA.shem;cx.lineWidth=1.4;cx.setLineDash([3,3]);cx.beginPath();cx.arc(sx(a.x),yy,6,0,7);cx.stroke();cx.setLineDash([]);cx.fillStyle='#7fd6b4cc';cx.font='600 10px system-ui';cx.fillText('CAINAN · LUKE 3:36',sx(a.x)+10,yy+3.5);hit.push({k:'dot',p:c,x:sx(a.x),y:yy});}}}
@@ -558,7 +596,7 @@ function tick(t){
   scale+=(ts-scale)*Math.min(1,dt*2.2);if(!scale||!isFinite(scale))scale=ts;
   const fp=S.ending>=0?null:steps[i].p;
   const liv=D.people.filter(p=>!p.gap&&!p.side&&p.B<=now&&now<=endOf(p));
-  let fx;if(fp)fx=fp.x;else{const c=liv.filter(p=>p.era==='branch'||p.era==='church'||(p.era==='apostle'||p.era==='founder'));const a=c.length?c:liv;fx=a.length?(Math.min(...a.map(p=>p.x))+Math.max(...a.map(p=>p.x)))/2:camX;}
+  let fx;if(fp)fx=S.thread?(threadLaneAt(now)??fp.x):fp.x;else{const c=liv.filter(p=>p.era==='branch'||p.era==='church'||(p.era==='apostle'||p.era==='founder'));const a=c.length?c:liv;fx=a.length?(Math.min(...a.map(p=>p.x))+Math.max(...a.map(p=>p.x)))/2:camX;}
   fx+=panX;camX+=(fx-camX)*Math.min(1,dt*2.4);
   if(liv.length){const xs=liv.map(p=>p.x);const span=Math.max(...xs)-Math.min(...xs);const tz=Math.max(.45,Math.min(1,(W-90)/(span+30)));zx+=(tz-zx)*Math.min(1,dt*1.5);}
   setBg(now);
@@ -569,7 +607,7 @@ function tick(t){
 function syncPlay(){const b=$('#play');b.textContent=S.playing?'❚❚':'▶';b.setAttribute('aria-label',S.playing?'Pause':'Play')}
 $('#zIn').onclick=()=>zoomAt(Z*1.6,W/2,nowY+panY);$('#zOut').onclick=()=>zoomAt(Z/1.6,W/2,nowY+panY);$('#zR').onclick=resetZoom;
 $('#play').onclick=()=>{if(!S.playing&&S.ending>=ENDS().length-1){S.T=0;S.ending=-1;}S.playing=!S.playing;syncPlay()};
-function seek(T,snap){S.ending=-1;S.T=Math.max(0,Math.min(steps.length-1+.999,T));if(snap){now=yearAt(S.T);scale=targetScale(stepAt(S.T).i);{const sp=steps[stepAt(S.T).i].p;if(sp)camX=sp.x;}panX=0;}}
+function seek(T,snap){S.ending=-1;S.T=Math.max(0,Math.min(steps.length-1+.999,T));if(snap){now=yearAt(S.T);scale=targetScale(stepAt(S.T).i);{const sp=steps[stepAt(S.T).i].p;if(sp)camX=S.thread?(threadLaneAt(now)??sp.x):sp.x;}panX=0;}}
 $('#bPrev').onclick=()=>{const i=stepAt(S.T).i;seek(S.T-i<.15?i-1:i,true)};
 $('#bNext').onclick=()=>{seek(stepAt(S.T).i+1,true)};
 ['pointerdown','touchstart'].forEach(ev=>$('#scrub').addEventListener(ev,()=>scrubbing=true,{passive:true}));['pointerup','touchend','change'].forEach(ev=>$('#scrub').addEventListener(ev,()=>scrubbing=false));
@@ -769,7 +807,7 @@ $('#bThread').onclick=()=>{
 };
 document.addEventListener('click',e=>{const b=e.target.closest('[data-thread]');if(!b)return;hide();hideIntro();setThread(true,+b.dataset.thread);S.playing=true;syncPlay();});
 // ---------- init ----------
-function rebuild(){compute();layout();unnamed();buildSteps();}
+function rebuild(){compute();layout();threadStops=D.thread.map(t=>({year:t.Y,x:byId[t.id].x})).sort((a,b)=>a.year-b.year);unnamed();buildSteps();}
 size();addEventListener('resize',size);
 rebuild();renderIntroSeg();
 const h=(location.hash||'').slice(1).split('/');
