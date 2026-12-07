@@ -34,7 +34,7 @@ def page(prefix, title, description, canonical, body):
             f'<meta http-equiv="Content-Security-Policy" content="{CSP}">'
             f'<meta name="viewport" content="width=device-width, initial-scale=1">'
             f'<title>{html.escape(title)}</title><meta name="description" content="{html.escape(description)}">'
-            f'<link rel="canonical" href="{canonical}"><link rel="stylesheet" href="{prefix}style.css">'
+            f'<link rel="canonical" href="{canonical}"><link rel="stylesheet" href="{prefix}style.css"><script src="{prefix}theme.js"></script>'
             f'<link rel="icon" href="{prefix}icons/icon-192.png"></head><body>'
             f'<header><div class="masthead"><a class="brand" href="{prefix}"><img class="brand-mark brand-image" '
             f'src="{prefix}icons/icon-192.png" width="44" height="44" alt=""><span><strong>Scripture Atlas</strong>'
