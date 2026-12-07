@@ -1,0 +1,77 @@
+{
+  "version": 1,
+  "cards": {
+    "a15257a": {
+      "overview": "Jerusalem stands on the Judean hill country between the Kidron and Hinnom valleys. Its role as royal capital, Temple city and setting of the crucifixion and resurrection makes it central to the biblical narrative.",
+      "sections": [
+        {
+          "title": "Biblical timeline",
+          "items": [
+            [
+              "David captures the stronghold of Zion and makes it his capital.",
+              "10.5.7"
+            ],
+            [
+              "Solomon builds the Temple.",
+              "11.6.1"
+            ],
+            [
+              "Babylon burns the Temple and royal buildings.",
+              "12.25.9"
+            ],
+            [
+              "Nehemiah leads the rebuilding of the walls.",
+              "16.6.15"
+            ],
+            [
+              "Jesus is crucified and the resurrection is proclaimed.",
+              "40.28.6"
+            ]
+          ]
+        },
+        {
+          "title": "People and places",
+          "items": [
+            [
+              "David brings the ark into the city.",
+              "10.6.12"
+            ],
+            [
+              "Hezekiah prepares the city's water supply.",
+              "14.32.30"
+            ],
+            [
+              "Jesus teaches in the Temple.",
+              "42.19.47"
+            ],
+            [
+              "The Pool of Siloam appears in the account of the man born blind.",
+              "43.9.7"
+            ]
+          ]
+        },
+        {
+          "title": "Connection to Christ",
+          "items": [
+            [
+              "Jesus' death and resurrection fulfill the gospel proclaimed by the apostles.",
+              "46.15.3"
+            ],
+            [
+              "The risen Jesus commissions the proclamation of repentance and forgiveness beginning at Jerusalem.",
+              "42.24.47"
+            ]
+          ]
+        }
+      ],
+      "identification": "The city is securely identified with modern Jerusalem; the precise locations of individual biblical events can remain disputed.",
+      "sources": [
+        {
+          "label": "OpenBible geographic data",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based pilot; independent historical and archaeological review pending."
+    }
+  }
+}
