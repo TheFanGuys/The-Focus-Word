@@ -28,3 +28,10 @@ Repository inventory and workstream definition complete. Research, implementatio
 - The Atlas hub now features the three already-approved city illustrations, offers a searchable index, and accurately describes 16 Journeys and 338 route stops. Main base (bfce3f54); handoff head (3b4cd01). The existing map engines, Journeys, city media and era tools are retained.
 - Branch acceptance: data, media, source metadata, local KJV references, syntax, and cloud Chromium verified. See EXPANSION-AUDIT.md and CONTENT-REVIEW.md for coverage and uncertainty. Device Safari/airplane mode, external tile availability and live production are not yet verified.
 - This is a release candidate, not closure of the long-range 300-article/150-artifact targets or all tour/cinema objectives. Prioritize the 59 actual journey-stop IDs not yet in the map, then build topic-specific articles with evidence. Do not mark a citation as reviewed just because its URL is syntactically valid. Preserve content for existing users while growing coverage.
+
+## Jerusalem field guide and Journey portraits
+
+- PR #142 was merged and the online Atlas home, city cards, nearby navigation and place index were verified on the production domain.
+- Next candidate: a Jerusalem field guide linked from the Atlas home and Jerusalem city card, with six periods, six landmarks, daily life, and passage- and source-level links.
+- The 16 Journey routes retain their original stop records and map behavior. The traveler is a small portrait of the named figure where appropriate; collective stops use contextual symbols, and sea legs retain a boat badge. The portraits and field guide are available in the offline download.
+- This work does not assert a verified physical likeness or add new map locations. Physical iPhone Safari/airplane-mode testing remains distinct from browser and offline-cache simulations.

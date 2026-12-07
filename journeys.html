@@ -775,12 +775,21 @@ input[type=range]::-moz-range-thumb{width:24px;height:24px;border-radius:50%;bac
 .pr{margin-top:8px;padding:10px 12px;border-radius:10px;background:var(--chip)}
 .pr .kjv{max-height:none;margin:4px 0;font-size:16px}
 .ruler{font-size:13px;color:var(--mute);margin:-2px 0 8px}
-.pulse{width:26px;height:26px;border-radius:50%;background:var(--red);border:3px solid #fff;box-shadow:0 0 0 0 color-mix(in srgb,var(--red) 60%,transparent);animation:pl 1.8s infinite}
-@keyframes pl{to{box-shadow:0 0 0 16px transparent}}
-@media (prefers-reduced-motion:reduce){.pulse{animation:none}#panel{transition:none}}
+
+@media (prefers-reduced-motion:reduce){#panel{transition:none}}
 .atlas-return{display:inline-flex;align-items:center;min-height:44px;padding:5px 10px;border-radius:9px;background:#182c35;color:#fff;font:600 13px/1.1 system-ui,sans-serif;text-decoration:none;white-space:nowrap}
 @media(max-width:600px){.atlas-return{position:fixed;top:calc(env(safe-area-inset-top, 0px) + 68px);right:10px;min-height:38px;font-size:12px}.top .brand{margin-left:0}}
-.traveler{display:grid;place-items:center;width:30px;height:30px;border-radius:50%;background:#fff;border:2px solid var(--red);box-shadow:0 2px 6px #0005;font-size:17px;line-height:1}.traveler.sea{border-color:#2f6f8f}
+
+.traveler{--frame:#8c3226;--heading:0deg;width:44px;height:44px;position:relative;display:grid;place-items:center;border:2px solid var(--frame);border-radius:50%;background:#f1e4c2;color:#333c30;box-shadow:0 0 0 1px #fffcf0,0 2px 6px #0005;box-sizing:border-box;pointer-events:none}
+.traveler.sea{--frame:#215d7a}
+.traveler-face{position:absolute;inset:2px;border-radius:50%;overflow:hidden;display:grid;place-items:center;background:#ddd2b1}
+.traveler-face img{width:100%;height:100%;object-fit:cover;display:block}
+.traveler-face svg{width:24px;height:24px;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round;fill:none}
+.travel-compass{position:absolute;inset:-5px;transform:rotate(var(--heading));display:none}
+.traveler.moving .travel-compass{display:block}
+.travel-compass::before{content:"";position:absolute;top:-3px;left:50%;transform:translateX(-50%);width:10px;height:9px;background:var(--frame);clip-path:polygon(50% 0,100% 100%,0 100%);filter:drop-shadow(0 0 1px #fff)}
+.travel-vessel{display:grid;place-items:center;position:absolute;right:-3px;bottom:-3px;width:17px;height:17px;border-radius:50%;background:#215d7a;color:#fff;border:1px solid #fff}
+.travel-vessel svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
 </style>
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Focus Word"><meta property="og:title" content="Bible Journeys"><meta property="og:description" content="The King James Bible with maps, history, people, places and study tools. Explore Scripture in context."><meta property="og:url" content="https://thefocusword.com/journeys.html"><meta property="og:image" content="https://thefocusword.com/images/share-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="The Focus Word — an open Bible before a map of the Holy Land"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://thefocusword.com/images/share-card.jpg"></head>
 <body>
@@ -884,6 +893,88 @@ for(const [k,J] of Object.entries(JR)){if(k.startsWith('__'))continue;
 }
 let JK='jesus',STOPS=ALL[JK],PER=PERS[JK];
 const who=k=>JR[k].name;
+
+
+// The icon identifies the person or group followed in the stop, not an authenticated likeness.
+const FIGURE_DIR='images/generations/people/sm/',JOURNEY_FIGURE_DIR='images/atlas/journey-people/';
+const FIGURES={
+  abraham:['Abraham','abraham'],jacob:['Jacob','jacob'],joseph0:['Joseph','joseph0'],
+  joseph:['Joseph, husband of Mary','joseph'],david:['David','david'],ruth:['Ruth','ruth'],
+  mary:['Mary','mary'],jesus:['Jesus','jesus'],paul:['Paul','paul'],peter:['Peter','peter'],
+  john:['John','john'],solomon:['Solomon','solomon'],moses:['Moses','moses',true],
+  joshua:['Joshua','joshua',true],elijah:['Elijah','elijah',true],elisha:['Elisha','elisha',true],
+  jonah:['Jonah','jonah',true],samuel:['Samuel','samuel',true],saul:['Saul','saul',true],
+  philip:['Philip the Evangelist','philip',true],deborah:['Deborah','deborah',true],
+  gideon:['Gideon','gideon',true],samson:['Samson','samson',true],lot:['Lot','lot'],
+  daniel:['Daniel','daniel',true],ezekiel:['Ezekiel','ezekiel',true],jeremiah:['Jeremiah','jeremiah',true],
+  cyrus:['Cyrus','cyrus',true],esther:['Esther','esther',true],ezra:['Ezra','ezra',true],
+  nehemiah:['Nehemiah','nehemiah',true],'jesus-youth':['Jesus at age twelve','jesus-youth',true]
+};
+const TRAVEL_GLYPHS={
+  ship:'<path d="M3 14h14l-2.7 3H6zM10 3v10m.8-9 4.8 8h-4.8m-1.8-6-4 6h4"/>',
+  scroll:'<path d="M7 4h9a2 2 0 0 1 0 4h-2v6a2 2 0 0 1-2 2H4a2 2 0 0 1 0-4h2V6a2 2 0 0 1 2-2m-4 8h8a2 2 0 0 1 2 2m-5-6h3m-3 3h3"/>',
+  group:'<path d="M10 4a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM6 15v-2a4 4 0 0 1 8 0v2m-9-7a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm10 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM3 14v-2a2 2 0 0 1 2-2m12 4v-2a2 2 0 0 0-2-2"/>',
+  reign:'<path d="m3 7 4 4 3-6 3 6 4-4-2 9H5zM6 13h8"/>',
+  ark:'<path d="M2 12h16v4H2zM4 9h12v3M2 14H1m18 0h-1M7 9l2-3 1 2 1-2 2 3"/>',
+  birth:'<path d="M2 11h16l-2.4 5H4.4zM4 11l2-4h8l2 4m-7-2a1 1 0 0 1 2 0"/>',
+  path:'<path d="M10 3c-2.5 0-4.5 1.9-4.5 4.3 0 3.3 4.5 8.7 4.5 8.7s4.5-5.4 4.5-8.7C14.5 4.9 12.5 3 10 3z"/><circle cx="10" cy="7.5" r="1.3"/>'
+};
+function journeyFigure(k,s){
+  const group=(label,kind='group')=>({label,kind});
+  let id;
+  switch(k){
+    case 'abraham':id=/Lot|Sodom|Zoar/.test(s.t)&&!/^Abram/.test(s.t)?(FIGURES.lot&&s.t.includes('Lot')?'lot':'abraham'):'abraham';break;
+    case 'jacob':id=s.per==='joseph'||(/Joseph dies/.test(s.t))?'joseph0':'jacob';break;
+    case 'exodus':
+      if(s.i===0)return group('Moses as an infant','birth');
+      id=s.i===21?'joshua':'moses';break;
+    case 'joshua':id='joshua';break;
+    case 'judges':
+      if(s.i===1)id='deborah';
+      else if([4,5,6].includes(s.i))id='gideon';
+      else if([8,9,10,11].includes(s.i))id='samson';
+      else return group('The Judges and Israel');
+      break;
+    case 'ruth':id='ruth';break;
+    case 'samuel':
+      if([2,3,4,5].includes(s.i))return group('The ark of the covenant','ark');
+      id=s.per==='saul'?'saul':'samuel';break;
+    case 'david':id='david';break;
+    case 'solomon':id='solomon';break;
+    case 'elijah':id=s.per==='elisha'?'elisha':'elijah';break;
+    case 'kings':return group('Kings and kingdoms','reign');
+    case 'jonah':id='jonah';break;
+    case 'exile':
+      id=({0:'daniel',1:'ezekiel',4:'jeremiah',7:'cyrus',10:'esther',11:'ezra',12:'nehemiah',13:'nehemiah',14:'ezra'})[s.i];
+      if(!id)return group(s.per==='return'?'The returning exiles':'The exiles of Judah','scroll');
+      break;
+    case 'jesus':
+      if(s.per==='birth'){
+        if([0,1,2,3].includes(s.i))id='mary';
+        else if([4,5].includes(s.i))id='joseph';
+        else id='jesus-youth';
+      }else id='jesus';
+      break;
+    case 'peter':
+      if(s.i===0)return group('The disciples in Jerusalem');
+      if(s.i===14)return group('Herod Agrippa’s reign','reign');
+      id=[4,6,7].includes(s.i)?'philip':'peter';
+      break;
+    case 'paul':id='paul';break;
+    default:return group('Journey stop','path');
+  }
+  const [label,file,newPortrait]=FIGURES[id];
+  return {label,src:(newPortrait?JOURNEY_FIGURE_DIR:FIGURE_DIR)+file+'.webp'};
+}
+const travelSvg=key=>'<svg viewBox="0 0 20 20" aria-hidden="true">'+TRAVEL_GLYPHS[key]+'</svg>';
+function journeyMarkerIcon(figure,sea,moving){
+  const face=figure.src?'<img src="'+esc(figure.src)+'" alt="" decoding="async" draggable="false">':travelSvg(figure.kind);
+  return L.divIcon({className:'journey-marker',html:'<div class="traveler '+(sea?'sea':'land')+(moving?' moving':'')+'" data-identity="'+esc(figure.label)+'" aria-hidden="true"><span class="traveler-face">'+face+'</span><span class="travel-compass"></span>'+(sea?'<span class="travel-vessel">'+travelSvg('ship')+'</span>':'')+'</div>',iconSize:[44,44],iconAnchor:[22,22]});
+}
+function setTravelHeading(marker,a,b){
+  const lat=(a[0]+b[0])*Math.PI/360, dx=(b[1]-a[1])*Math.cos(lat), dy=b[0]-a[0];
+  if(dx||dy)marker.getElement()?.firstElementChild?.style.setProperty('--heading',Math.atan2(dx,dy)*180/Math.PI+'deg');
+}
 
 /* ---- map ---- */
 const map=L.map('map',{zoomControl:false,attributionControl:true,minZoom:4,maxZoom:15,preferCanvas:true,worldCopyJump:false}).setView([32.3,35.4],8);
@@ -1009,24 +1100,24 @@ function buildMarkers(){markerLayer.clearLayers();locs={};
   m.bindTooltip(`${l.stops[0]+1}. ${esc(l.name)}${l.stops.length>1?` <small>+${l.stops.length-1} more</small>`:''}`,{permanent:true,direction:'right',offset:[8,0],className:'stoptip'});
   m.on('click',()=>{l.stops.length===1?go(l.stops[0]):showStopsAt(l)});
   m._ll=l.lat+','+l.lon;markerLayer.addLayer(m);return m;});}
-const here=L.marker([0,0],{icon:L.divIcon({className:'',html:'<div class="pulse"></div>',iconSize:[26,26],iconAnchor:[13,13]}),interactive:false,keyboard:false,zIndexOffset:1000}).addTo(routeLayer);
+const here=L.marker([0,0],{icon:journeyMarkerIcon(journeyFigure(JK,STOPS[0]),false,false),interactive:false,keyboard:false,zIndexOffset:1000}).addTo(routeLayer);
 function syncTips(){const z=map.getZoom();document.getElementById('map').classList.toggle('hidetips',z<10||z>=CITYZ)}
 const legPts=i=>{const a=STOPS[i-1],b=STOPS[i];return [[a.lat,a.lon],...b.via,[b.lat,b.lon]]};
 /* ---- leg animation: a traveler walks or sails the leg while the red line draws behind ---- */
 let animNext=false,animRaf=0,animCur=-1;
-const traveler=L.marker([0,0],{icon:L.divIcon({className:'',html:'<div class="traveler"></div>',iconSize:[30,30],iconAnchor:[15,15]}),interactive:false,keyboard:false,zIndexOffset:2000});
+const traveler=L.marker([0,0],{icon:journeyMarkerIcon(journeyFigure(JK,STOPS[0]),false,true),interactive:false,keyboard:false,zIndexOffset:2000});
 const legDur=i=>i<1?0:Math.max(1400,Math.min(4200,900+legMi(i)*22));
-function stopAnim(){cancelAnimationFrame(animRaf);animRaf=0;traveler.remove();}
+function stopAnim(){cancelAnimationFrame(animRaf);animRaf=0;traveler.remove();here.setOpacity(1);}
 function animLeg(i){stopAnim();animCur=i;const pts=legPts(i);if(pts.length<2){here.setLatLng(pts[0]);return}
   const cum=[0];for(let j=1;j<pts.length;j++)cum.push(cum[j-1]+hav(pts[j-1],pts[j]));const total=cum[cum.length-1]||1;
   const dur=legDur(i),t0=performance.now(),sea=!!STOPS[i].sea;
-  traveler.setIcon(L.divIcon({className:'',html:`<div class="traveler ${sea?'sea':'land'}">${sea?'⛵':'🚶'}</div>`,iconSize:[30,30],iconAnchor:[15,15]}));
-  traveler.setLatLng(pts[0]).addTo(routeLayer);here.setLatLng(pts[0]);lastLeg.setLatLngs([pts[0]]);
+  traveler.setIcon(journeyMarkerIcon(journeyFigure(JK,STOPS[i]),sea,true));
+  traveler.setLatLng(pts[0]).addTo(routeLayer);here.setOpacity(0);lastLeg.setLatLngs([pts[0]]);let headingLeg=1;setTravelHeading(traveler,pts[0],pts[1]);
   const ease=t=>t<.5?2*t*t:1-Math.pow(-2*t+2,2)/2;
   const step=now=>{const k=Math.min(1,(now-t0)/dur),d=ease(k)*total;let j=1;while(j<cum.length-1&&cum[j]<d)j++;
     const f=(d-cum[j-1])/((cum[j]-cum[j-1])||1),pa=pts[j-1],pb=pts[j],q=[pa[0]+(pb[0]-pa[0])*f,pa[1]+(pb[1]-pa[1])*f];
-    lastLeg.setLatLngs([...pts.slice(0,j),q]);traveler.setLatLng(q);
-    if(k<1)animRaf=requestAnimationFrame(step);else{traveler.remove();animRaf=0;here.setLatLng(pts[pts.length-1]);lastLeg.setLatLngs(pts)}};
+    lastLeg.setLatLngs([...pts.slice(0,j),q]);traveler.setLatLng(q);if(headingLeg!==j){headingLeg=j;setTravelHeading(traveler,pa,pb)}
+    if(k<1)animRaf=requestAnimationFrame(step);else{traveler.remove();animRaf=0;here.setLatLng(pts[pts.length-1]).setOpacity(1);lastLeg.setLatLngs(pts)}};
   animRaf=requestAnimationFrame(step);}
 const hav=(a,b)=>{const R=3958.8,r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r;const h=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2;return 2*R*Math.asin(Math.sqrt(h))};
 const legMi=i=>{if(i<1)return 0;const p=legPts(i);let d=0;for(let j=1;j<p.length;j++)d+=hav(p[j-1],p[j]);return d};
@@ -1058,7 +1149,7 @@ function render(){
   const [cc,cl]=s.c==null?['mid','Location: traditional or approximate']:conf(s.c);
   const others=locs[s.lat+','+s.lon].stops.filter(i=>i!==cur);const ru=rulerAt(s);const prs=PR[s.k+'|'+s.t]||[];const fs=findsFor(s);
   $('body').innerHTML=`
-   <div class="where"><span class="badge">${esc(s.name)}</span><span class="badge ${cc}">${cl}</span>${cur>0?`<span class="badge">${s.sea?'Sailed':'Traveled'} about ${fmt(legMi(cur))} mi</span>`:''}</div>
+   <div class="where"><span class="badge">${esc(s.name)}</span><span class="badge ${cc}">${cl}</span><span class="badge">Map marker: ${esc(journeyFigure(JK,s).label)}</span>${cur>0?`<span class="badge">${s.sea?'Sailed':'Traveled'} about ${fmt(legMi(cur))} mi</span>`:''}</div>
    ${ru?`<div class="ruler"><span class="sw" style="background:${ru.c}"></span>Ruled by ${esc(ru.n)}. ${esc(ru.d)}</div>`:''}
    ${s.note?`<div class="note" style="margin:0 0 8px">${esc(s.note)}</div>`:''}
    <p class="sum">${esc(s.s)}</p>
@@ -1073,6 +1164,7 @@ function render(){
    ${others.length?`<div class="sec"><h3>Other visits here</h3><div class="chips">${others.map(i=>`<button class="chip" data-go="${JK}:${i}">${i+1}. ${esc(STOPS[i].t)}</button>`).join('')}</div></div>`:''}`;
   $('body').scrollTop=0;
   setPaths();
+  const figure=journeyFigure(JK,s),markerKey=figure.label+':'+!!s.sea;if(here._figureKey!==markerKey){here._figureKey=markerKey;here.setIcon(journeyMarkerIcon(figure,!!s.sea,false));}
   slider.style.background=bands();lastLeg.setStyle({dashArray:s.sea?'7 6':null});
   if(animNext){animNext=false;animLeg(cur)}else if(!(animRaf&&animCur===cur)){stopAnim();here.setLatLng([s.lat,s.lon]);lastLeg.setLatLngs(cur>0?legPts(cur):[])}
   {const here_=s.lat+','+s.lon,G=cv('--gold'),BG=cv('--bg');
