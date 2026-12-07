@@ -35,7 +35,7 @@ function articleSection(place){
  const el=(tag,text)=>{const n=document.createElement(tag);if(text)n.textContent=text;return n};
  const section=el('section');section.className='atlas-article';section.append(el('h3','Explore '+(place.display||place.name)),el('p',a.overview));
  for(const group of a.sections){const d=el('details');d.append(el('summary',group.title));const ul=el('ul');for(const [description,ref] of group.items){const li=el('li',description+' ');const link=el('a','Read Scripture →');link.href='./#'+ref;li.append(link);ul.append(li)}d.append(ul);section.append(d)}
- section.append(el('p',a.identification),el('small',a.review));return section;
+ if(a.archaeology?.length){const d=el('details');d.append(el('summary','Archaeology and material evidence'));for(const item of a.archaeology){const p=el('p',item.description+' ');const link=el('a',item.label);link.href=item.url;link.target='_blank';link.rel='noopener noreferrer';p.append(link);d.append(p)}section.append(d)}section.append(el('p',a.identification),el('small',a.review));return section;
 }
 function showDetail(place){
  selected=place;detail.replaceChildren();
