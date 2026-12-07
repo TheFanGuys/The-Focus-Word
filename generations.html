@@ -163,6 +163,16 @@ html[data-theme=light] #line{--l-bg:#f6f3ec;--l-card:#fffdf8;--l-ink:#231d2e;--l
 .ln-note{color:var(--l-dim);font-size:13px;line-height:1.5;text-align:center;margin:16px 8px 0}
 .theme-toggle.gen-theme{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;border:1px solid var(--l-rule);color:var(--l-ink);font-size:18px;background:transparent}
 @media (max-width:380px){.ln-ref{display:none}}
+
+#thread-intro{box-sizing:border-box;width:min(31rem,calc(100vw - 2rem));max-height:calc(100dvh - 2rem);overflow:auto;margin:auto;padding:clamp(1.25rem,5vw,2.2rem);border:1px solid #c8a757;border-radius:1rem;background:#171225;color:#f3ebd8;text-align:center;box-shadow:0 22px 90px #0009}
+#thread-intro::backdrop{background:#0b0813d9}
+#thread-intro h2{margin:.35rem 0 .8rem;color:#f5d57a;font:400 clamp(1.85rem,7vw,2.6rem)/1.15 var(--serif)}
+#thread-intro .thread-eyebrow{color:#e2c782;letter-spacing:.13em;font-size:.72rem}
+#thread-intro p{font-size:1rem;line-height:1.55;margin:.65rem 0 1.2rem}
+#thread-intro .thread-actions{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:.65rem}
+#thread-intro button{min-height:44px;padding:.55rem 1.1rem;border:1px solid #c8a757;border-radius:2rem;color:#f3ebd8;background:transparent;font-weight:600}
+#thread-intro #thread-start{background:#f5d57a;color:#1a1405}
+#thread-intro button:focus-visible{outline:2px solid #fff;outline-offset:3px}
 </style><style id="light-theme-page">html[data-theme=light] .sheet{--bg:#f6f3ec;--ink:#231d2e;--dim:#625b70;--line:#dcd3c2;--gold:#85600f;--panel:#fbf9f4;color:var(--ink);box-shadow:0 -8px 30px #0003}html[data-theme=light] #scrim{background:#0006}html[data-theme=light] .sheet .art{border:1px solid #c7c5d3}html[data-theme=light] .sheet .ib.on{background:#8a6414;border-color:#ae8f38}html[data-theme=light] .sheet .go2{border:1px solid #ae8f38;color:#6f591c}html[data-theme=light] .sheet .flink{background:#d5d2e1}html[data-theme=light] .sheet .fc{border:1px solid #c8c5d3;color:#26184a;background:#eae8f2}html[data-theme=light] .sheet .fc.me{border-color:#ae8f38;color:#6f591c}html[data-theme=light] .sheet .fheart{color:#5d1733}html[data-theme=light] .sheet .thr{border:1px solid #ae8f3855;background:linear-gradient(#8a6414,#8a6414)}html[data-theme=light] .sheet .plc a{border:1px solid #c8c5d3;color:#2a1f49}html[data-theme=light] .sheet .hero{border:1px solid #c7c5d3}html[data-theme=light] .sheet .bul{color:#281b49}html[data-theme=light] .sheet .hero::after{background:linear-gradient(#f7f7f700 55%,#edebf4ee)}html[data-theme=light] .sheet .hero.port::after{background:linear-gradient(#f7f7f700 75%,#edebf4aa)}html[data-theme=light] .sheet .hero span{color:#564617}html[data-theme=light] .sheet .ib{background:#ebe9f299;border:1px solid #c7c5d3}html[data-theme=light] .sheet .ref{color:#2d244e;background:#e9e7f1cc;border:1px solid #c7c5d3}html[data-theme=light] .sheet .pill{border:1px solid #c8c5d3;color:#2c224a}html[data-theme=light] .sheet .pill.on{background:#e1deed}html[data-theme=light] .sheet #scrim{background:#f7f7f799}html[data-theme=light] .sheet{border-top:1px solid #c7c5d3}html[data-theme=light] .sheet .tag{background:#e6e4ef;color:#30264e}html[data-theme=light] .sheet .note{color:#2a1f49}html[data-theme=light] .sheet .chip{border:1px solid #c8c5d3;color:#2a1f49}html[data-theme=light] .sheet .vs{border-left:2px solid #c8c5d3}html[data-theme=light] .sheet .btn{border:1px solid #c8c5d3;color:#26184a}html[data-theme=light] .sheet .list .it{border-bottom:1px solid #c7c4d4}html[data-theme=light] .sheet .list .lb{background:#e9e7f0}html[data-theme=light] .sheet input[type=search]{background:#e9e7f0;border:1px solid #c7c5d3}html[data-theme=light] .sheet .about p,html[data-theme=light] .sheet .about li{color:#2d244a}</style>
 </head>
 <body>
@@ -209,6 +219,12 @@ html[data-theme=light] #line{--l-bg:#f6f3ec;--l-card:#fffdf8;--l-ink:#231d2e;--l
   <button class="ln-more" id="lnMore">More lists: women, after Jesus, churches</button>
   <p class="ln-note">Dates before Abraham come from the ages in Genesis 5 and 11; later dates marked “c.” are estimates.</p>
 </div></div>
+<dialog id="thread-intro" aria-labelledby="thread-intro-title" aria-describedby="thread-intro-copy">
+  <div class="thread-eyebrow">✦ FROM EDEN TO BETHLEHEM</div>
+  <h2 id="thread-intro-title">The Golden Thread</h2>
+  <p id="thread-intro-copy">The Golden Thread is the story of God’s promise to send a Savior. Follow that promise from Eden, through Abraham and King David, to the birth of Jesus Christ in Bethlehem.</p>
+  <div class="thread-actions"><button type="button" id="thread-start" autofocus>▶ Start the animation</button><button type="button" id="thread-later">Not now</button></div>
+</dialog>
 <div id="scrim"></div>
 <section class="sheet" id="shCard" aria-modal="true" role="dialog"><div class="sh"><div class="ch"><span id="cMed"></span><div><h2 id="cName"></h2><div class="alt" id="cAlt"></div></div></div><button class="ib" data-close aria-label="Close">✕</button></div><div class="sb" id="cBody"></div></section>
 <section class="sheet" id="shVerse" aria-modal="true" role="dialog"><div class="sh"><h2>Scripture (KJV)</h2><button class="ib" data-close aria-label="Close">✕</button></div><div class="sb" id="vBody"></div></section>
@@ -731,8 +747,26 @@ document.querySelectorAll('#introSeg .pill').forEach(b=>b.onclick=()=>{S.mode=b.
 function hideIntro(){$('#intro').classList.add('hide')}
 $('#go').onclick=()=>{if(S.thread)setThread(false,0);hideIntro();seek(0,true);S.playing=true;syncPlay()};
 function setThread(on,at){S.thread=on;$('#bThread').classList.toggle('on',on);S.ending=-1;rebuild();seek(at||0,true);try{history.replaceState(null,'','#'+(on?'thread':S.mode))}catch(e){}}
-$('#goThread').onclick=()=>{hideIntro();setThread(true,0);S.playing=true;syncPlay()};
-$('#bThread').onclick=()=>{hideIntro();const on=!S.thread;setThread(on,0);S.playing=on;syncPlay()};
+const threadIntro=$('#thread-intro');
+let threadBeforeStart=false;
+function showThreadIntro(){
+  if(threadIntro.open)return;
+  threadBeforeStart=S.playing;S.playing=false;syncPlay();
+  threadIntro.returnValue='';threadIntro.showModal();
+}
+threadIntro.addEventListener('close',()=>{
+  if(threadIntro.returnValue!=='start'){S.playing=threadBeforeStart;syncPlay()}
+});
+$('#thread-later').onclick=()=>threadIntro.close('later');
+$('#thread-start').onclick=()=>{
+  threadIntro.close('start');window.__line?.hide();hideIntro();setThread(true,0);
+  S.playing=true;syncPlay();$('#play').focus({preventScroll:true});
+};
+$('#goThread').onclick=showThreadIntro;
+$('#bThread').onclick=()=>{
+  if(!S.thread){showThreadIntro();return}
+  hideIntro();setThread(false,0);S.playing=false;syncPlay();
+};
 document.addEventListener('click',e=>{const b=e.target.closest('[data-thread]');if(!b)return;hide();hideIntro();setThread(true,+b.dataset.thread);S.playing=true;syncPlay();});
 // ---------- init ----------
 function rebuild(){compute();layout();unnamed();buildSteps();}
@@ -770,7 +804,7 @@ if(h[1]&&byId[h[1]]){hideIntro();const i=path.indexOf(byId[h[1]]);if(i>=0)seek(i
   line.addEventListener('click',e=>{const r=e.target.closest('[data-vref]');if(r){e.stopPropagation();openVerses([r.dataset.vref],r.dataset.vt);}},true);
   line.addEventListener('keydown',e=>{if((e.key==='Enter'||e.key===' ')&&e.target.matches('.ln-card')){e.preventDefault();e.target.click()}});
   $('#lnWatch').onclick=()=>{hideLine();$('#go').click()};
-  $('#lnThread').onclick=()=>{hideLine();$('#goThread').click()};
+  $('#lnThread').onclick=showThreadIntro;
   $('#lnMore').onclick=()=>{listMode='women';renderList();show('#shList')};
   const brand=document.querySelector('#top .brand');brand.textContent='‹ FAMILY LINE';brand.setAttribute('href','#');
   brand.onclick=e=>{e.preventDefault();showLine()};
@@ -779,6 +813,7 @@ if(h[1]&&byId[h[1]]){hideIntro();const i=path.indexOf(byId[h[1]]);if(i>=0)seek(i
   window.__line={show:showLine,hide:hideLine};
 })();
 window.__gen={D,U:()=>U,F:()=>FLOOD,endOf,seek:(i)=>seek(i,true),hits:()=>hit};
+if(h[0]==='thread'&&!h[1])showThreadIntro();
 requestAnimationFrame(t=>{last=t;tick(t)});
 })();
 </script>
