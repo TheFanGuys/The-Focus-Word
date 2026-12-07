@@ -72,6 +72,576 @@
         }
       ],
       "review": "Scripture-based pilot; independent historical and archaeological review pending."
+    },
+    "a231f80": {
+      "overview": "An oasis near the Jordan Valley, Jericho stands at the approach from the Jordan crossing into the central hill country.",
+      "identification": "Tell es-Sultan is the ancient mound; the dating and interpretation of destruction layers are debated.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Rahab shelters the Israelite spies.",
+              "6.2.1"
+            ],
+            [
+              "Israel crosses the Jordan opposite Jericho.",
+              "6.3.16"
+            ],
+            [
+              "The city falls in the Joshua narrative.",
+              "6.6.20"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a85151a": {
+      "overview": "A highland settlement south of Jerusalem, Hebron connects the patriarchal narratives with David's early reign.",
+      "identification": "Tel Rumeida is associated with ancient Hebron; individual patriarchal locations cannot be established by the map marker.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Abraham settles near Mamre.",
+              "1.13.18"
+            ],
+            [
+              "Sarah is buried in the cave of Machpelah.",
+              "1.23.19"
+            ],
+            [
+              "David is anointed king over Judah at Hebron.",
+              "10.2.4"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a64f355": {
+      "overview": "Bethel lies in the central hill country and figures prominently in accounts of worship and the divided monarchy.",
+      "identification": "Beitin is a common identification, but alternatives have been proposed.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Jacob names the place Bethel after his dream.",
+              "1.28.19"
+            ],
+            [
+              "Jeroboam establishes a royal sanctuary there.",
+              "11.12.29"
+            ],
+            [
+              "Amos challenges worship at Bethel.",
+              "30.7.13"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a075d61": {
+      "overview": "At the southern edge of the settled hill country, Beersheba is associated with wells, pastoral life and patriarchal journeys.",
+      "identification": "The mapped tell represents an ancient settlement; the precise patriarchal wells are not established.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Abraham and Abimelech make a covenant.",
+              "1.21.31"
+            ],
+            [
+              "Isaac receives a divine promise at Beersheba.",
+              "1.26.24"
+            ],
+            [
+              "Jacob offers sacrifices before going to Egypt.",
+              "1.46.1"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a217d18": {
+      "overview": "On the Euphrates in Mesopotamia, Babylon became the imperial center associated with Judah's exile.",
+      "identification": "The ancient city is identified near modern Hillah in Iraq; distinguish it from symbolic Babylon in Revelation.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Nebuchadnezzar takes Jerusalem's treasures and captives.",
+              "12.24.13"
+            ],
+            [
+              "Daniel serves in the Babylonian court.",
+              "27.1.6"
+            ],
+            [
+              "Jeremiah addresses the exiles.",
+              "24.29.4"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a70fd5d": {
+      "overview": "On the eastern bank of the Tigris near modern Mosul, Nineveh was a major Assyrian royal center.",
+      "identification": "The ancient city includes the mounds of Kuyunjik and Nebi Yunus.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Sennacherib returns to Nineveh.",
+              "12.19.36"
+            ],
+            [
+              "Jonah is sent to preach to the city.",
+              "32.3.2"
+            ],
+            [
+              "Nahum announces judgment against Nineveh.",
+              "34.1.1"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a6cf75c": {
+      "overview": "A southern Mesopotamian city associated in Genesis with Abram's family and departure toward Haran.",
+      "identification": "Tell el-Muqayyar is the conventional identification of Ur of the Chaldees; other proposals exist.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Terah departs Ur with Abram and his family.",
+              "1.11.31"
+            ],
+            [
+              "God recalls bringing Abram out of Ur.",
+              "1.15.7"
+            ],
+            [
+              "Nehemiah's prayer recalls Abraham's calling.",
+              "16.9.7"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a8554e3": {
+      "overview": "A fortified site overlooking routes through the Jezreel Valley, Megiddo occupied a strategically important position.",
+      "identification": "Tel Megiddo is securely identified; the relationship of Revelation's Armageddon to a precise battlefield is interpretive.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Megiddo appears in the list of defeated kings.",
+              "6.12.21"
+            ],
+            [
+              "The song of Deborah mentions the waters of Megiddo.",
+              "7.5.19"
+            ],
+            [
+              "Josiah encounters Pharaoh Necho at Megiddo.",
+              "12.23.29"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a3cc590": {
+      "overview": "A fortified Judahite city in the Shephelah, Lachish guarded approaches toward the hill country.",
+      "identification": "Tell ed-Duweir is the established site of ancient Lachish.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Joshua campaigns against Lachish.",
+              "6.10.31"
+            ],
+            [
+              "Sennacherib attacks Judah's fortified cities.",
+              "12.18.13"
+            ],
+            [
+              "The Assyrian delegation is sent from Lachish.",
+              "12.18.17"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a112427": {
+      "overview": "A town in the Judean hills south of Jerusalem, Bethlehem connects Ruth, David and the birth of Jesus.",
+      "identification": "This is Bethlehem of Judah, distinct from the settlement in Zebulun.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Ruth gleans in the fields of Boaz.",
+              "8.2.3"
+            ],
+            [
+              "Samuel anoints David.",
+              "9.16.13"
+            ],
+            [
+              "Jesus is born in Bethlehem.",
+              "40.2.1"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "af5884f": {
+      "overview": "A Galilean hill-country settlement associated with Jesus' upbringing and early ministry.",
+      "identification": "Modern Nazareth preserves the broad location; specific first-century buildings require separate evidence.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Joseph settles his family in Nazareth.",
+              "40.2.23"
+            ],
+            [
+              "Jesus reads Isaiah in the synagogue.",
+              "42.4.16"
+            ],
+            [
+              "Jesus is rejected in his hometown.",
+              "41.6.4"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "af2161c": {
+      "overview": "A settlement on the northern shore of the Sea of Galilee, Capernaum became a center of Jesus' Galilean ministry.",
+      "identification": "Tell Hum is the widely accepted identification; later visible buildings must not automatically be dated to Jesus' lifetime.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Jesus settles in Capernaum.",
+              "40.4.13"
+            ],
+            [
+              "Jesus teaches in the synagogue.",
+              "41.1.21"
+            ],
+            [
+              "Jesus heals the centurion's servant.",
+              "40.8.13"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a4f35bc": {
+      "overview": "On the eastern side of the Mount of Olives, Bethany was a village near Jerusalem associated with Jesus' friends.",
+      "identification": "Al-Eizariya is the traditional identification; distinguish it from Bethany beyond the Jordan.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Jesus visits Martha and Mary.",
+              "42.10.38"
+            ],
+            [
+              "Jesus raises Lazarus.",
+              "43.11.43"
+            ],
+            [
+              "Jesus is anointed at Bethany.",
+              "40.26.6"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a031bda": {
+      "overview": "A Galilean settlement remembered in John's Gospel for signs performed by Jesus.",
+      "identification": "Horbat Qana is one proposed site; Kafr Kanna is another traditional identification.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Jesus attends a wedding at Cana.",
+              "43.2.1"
+            ],
+            [
+              "The first sign reveals his glory.",
+              "43.2.11"
+            ],
+            [
+              "Jesus heals a royal official's son from Cana.",
+              "43.4.46"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a58735e": {
+      "overview": "A Mediterranean coastal city and Roman administrative center, Caesarea links the gospel's expansion with imperial government.",
+      "identification": "Caesarea Maritima is distinct from Caesarea Philippi.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Cornelius receives Peter.",
+              "44.10.24"
+            ],
+            [
+              "Peter proclaims Jesus to the Gentiles.",
+              "44.10.34"
+            ],
+            [
+              "Paul appeals to Caesar.",
+              "44.25.11"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "ae41ab4": {
+      "overview": "A major city on the Orontes, Antioch became an important center of the early Christian mission.",
+      "identification": "Modern Antakya corresponds to Antioch on the Orontes, not Pisidian Antioch.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Believers preach in Antioch.",
+              "44.11.20"
+            ],
+            [
+              "Disciples are first called Christians there.",
+              "44.11.26"
+            ],
+            [
+              "Barnabas and Saul are sent out.",
+              "44.13.3"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a5feb15": {
+      "overview": "A major city of Roman Asia, Ephesus was a center of commerce, religious life and Paul's ministry.",
+      "identification": "The ruins near Selcuk preserve the ancient city; the coastline has shifted since antiquity.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Paul teaches in Ephesus.",
+              "44.19.9"
+            ],
+            [
+              "The Artemis-related disturbance fills the theater.",
+              "44.19.29"
+            ],
+            [
+              "Revelation addresses the Ephesian church.",
+              "66.2.1"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "a6f437a": {
+      "overview": "Near the isthmus connecting mainland Greece and the Peloponnese, Corinth linked maritime trade routes and diverse communities.",
+      "identification": "Ancient Corinth is distinct from the modern coastal city.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Paul meets Aquila and Priscilla.",
+              "44.18.2"
+            ],
+            [
+              "Paul teaches for eighteen months.",
+              "44.18.11"
+            ],
+            [
+              "Paul appears before Gallio.",
+              "44.18.12"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+    },
+    "afc8e7a": {
+      "overview": "The imperial capital on the Tiber provides the final geographic setting of Acts and the destination of Paul's letter to Roman believers.",
+      "identification": "Modern Rome encompasses the ancient city; Paul's precise lodging is not established.",
+      "sections": [
+        {
+          "title": "Biblical events and people",
+          "items": [
+            [
+              "Paul expresses his desire to visit Rome.",
+              "45.1.11"
+            ],
+            [
+              "Paul arrives in Rome.",
+              "44.28.16"
+            ],
+            [
+              "Paul preaches the kingdom of God under house arrest.",
+              "44.28.31"
+            ]
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "label": "OpenBible geographic index",
+          "url": "https://www.openbible.info/geo/"
+        }
+      ],
+      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
     }
   }
 }
