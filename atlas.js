@@ -1,7 +1,10 @@
 (async()=>{
 const $=id=>document.getElementById(id);
 const status=$('map-status'),list=$('place-list'),detail=$('place-detail'),search=$('place-search');
-let places=[],selected,map,markers=[],evidence={};
+let places=[],selected,map,markers=[],evidence={},articles={},nearbyPlaces={},mode="offline";
+const initialRegion=[35.2,31.6];
+const reduced=()=>matchMedia("(prefers-reduced-motion: reduce)").matches;
+const readPlaceID=()=>{try{return decodeURIComponent(location.hash.slice(1))}catch{return ""}};
 const fallback=$('terrain-fallback');
 // ---- Bottom sheet (peek / half / full / hidden), search panel, layers menu, fading status ----
 const sheet=$('place-sheet'),restore=$('sheet-restore'),shell=$('atlas-shell'),panel=$('search-panel');
@@ -30,9 +33,14 @@ function offlineOverview(){
 }
 function displayOffline(){offlineOverview();fallback.hidden=false;$('terrain-map').hidden=true;$('reset-map').hidden=true;$('tilt-map').hidden=true;$('map-layer').hidden=true;$('ancient-map').hidden=true;$('open-layers').hidden=true;status.textContent='Offline geographic overview · place cards and passages are stored locally.'}
 
+function articleSection(place){
+ return window.AtlasArticle?.render({place,article:articles[place.id],nearby:nearbyPlaces[place.id]||[],selectNearby(id){
+   const target=places.find(item=>item.id===id);if(target){if(sheet.dataset.state==='peek')setSheet('half');select(target,true,{focus:true})}
+ }})||null;
+}
 function showDetail(place){
- selected=place;detail.replaceChildren();
- const heading=document.createElement('h2');heading.textContent=place.display||place.name;
+ selected=place;detail.replaceChildren();detail.scrollTop=0;
+ const heading=document.createElement('h2');heading.id='atlas-place-heading';heading.tabIndex=-1;heading.textContent=place.display||place.name;
  const modern=document.createElement('p');modern.textContent='Proposed modern identification: '+place.modern+'.';
  const uncertainty=document.createElement('p');uncertainty.textContent=place.alternatives?`${place.alternatives} other proposed ${place.alternatives===1?'location':'locations'} in the source data. Other proposals include: ${(place.alternative_sites||[]).join(', ')||'see source'}; this marker shows one proposal.`:'This marker shows one identification in the selected source data, not a claim of certainty.';
  const reference=document.createElement('a');reference.href='./#'+place.ref;reference.textContent='Read a KJV mention →';
@@ -40,22 +48,31 @@ function showDetail(place){
  const context=document.createElement('p');context.textContent=evidence[place.id]?.setting||place.context||'';
  const note=evidence[place.id];const assessment=document.createElement('section');if(note){const h=document.createElement('h3');h.textContent='Identification and evidence';const identification=document.createElement('p');identification.textContent=note.identification;const confidence=document.createElement('p');confidence.textContent=note.assessment;const provenance=document.createElement('small');provenance.textContent=note.source+' · Original editorial draft; independent review pending.';assessment.append(h,identification,confidence,provenance)}else{const label=document.createElement('small');label.textContent='Indexed place · expanded evidence card pending independent review.';assessment.append(label)}const passages=document.createElement('p');passages.className='atlas-passages';passages.append('Read in the KJV: ');for(const [i,item] of (place.passages||[]).entries()){if(i)passages.append(' · ');const a=document.createElement('a');a.href='./#'+item.ref;a.textContent=item.label;passages.append(a)}const imagery=document.createElement('p');imagery.className='atlas-external';imagery.append('Close-up modern imagery · online only: ');
  for(const [label,url] of [['Google Earth',`https://earth.google.com/web/@${place.lat},${place.lon},0a,1500d,35y,0h,0t,0r`],['Google Maps satellite',`https://www.google.com/maps/@?api=1&map_action=map&center=${encodeURIComponent(place.lat+','+place.lon)}&zoom=17&basemap=satellite`],['Street View',`https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${encodeURIComponent(place.lat+','+place.lon)}`]]){const a=document.createElement('a');a.href=url;a.target='_blank';a.rel='noopener noreferrer';a.referrerPolicy='no-referrer';a.textContent=label+' ↗';imagery.append(a,' · ')}
- const external=document.createElement('p');external.className='atlas-external';external.append('Online only · third-party results, not vetted historical evidence: ');for(const [label,url] of [['Search the web','https://duckduckgo.com/?q='],['Search images','https://duckduckgo.com/?iax=images&ia=images&q=']]){const a=document.createElement('a');a.href=url+encodeURIComponent(place.name.replace(/ \d+$/,'')+' biblical place');a.target='_blank';a.rel='noopener noreferrer';a.textContent=label;external.append(a,' ')}detail.append(heading,modern,context,assessment,passages,uncertainty,source,imagery,external);if(window.SAImages)SAImages.attach(detail,'place:'+place.id,place.display||place.name);if(window.AtlasCity)AtlasCity.attach(detail,place,{map:()=>map});offlineOverview();
+ const external=document.createElement('p');external.className='atlas-external';external.append('Online only · third-party results, not vetted historical evidence: ');for(const [label,url] of [['Search the web','https://duckduckgo.com/?q='],['Search images','https://duckduckgo.com/?iax=images&ia=images&q=']]){const a=document.createElement('a');a.href=url+encodeURIComponent(place.name.replace(/ \d+$/,'')+' biblical place');a.target='_blank';a.rel='noopener noreferrer';a.textContent=label;external.append(a,' ')}detail.append(heading,modern,context,assessment,passages,uncertainty,source,imagery,external);const article=articleSection(place);if(article)passages.after(article);if(window.SAImages)SAImages.attach(detail,'place:'+place.id,place.display||place.name);if(window.AtlasCity)AtlasCity.attach(detail,place,{map:()=>map});if(!fallback.hidden)offlineOverview();
  renderList();for(const item of markers)item.element.classList.toggle('selected',item.place.id===place.id);
 }
 function renderList(){const q=search.value.trim().toLowerCase();list.replaceChildren();for(const place of places.filter(p=>(p.name+' '+(p.display||'')+' '+p.modern).toLowerCase().includes(q))){const button=document.createElement('button');button.type='button';button.textContent=place.display||place.name;if(place.id===selected.id)button.setAttribute('aria-current','true');button.onclick=()=>{select(place,true);closeSearch();setSheet('half')};list.append(button)}}
-function select(place,fly){history.replaceState(null,'','#'+encodeURIComponent(place.id));showDetail(place);if(map)for(const item of markers)if(item.place.id===place.id)item.element.hidden=false;if(map&&fly)map.flyTo({center:[place.lon,place.lat],zoom:Math.max(map.getZoom(),place.name==='Mount Sinai'?8:10),pitch:65,bearing:-15,essential:true,padding:wide()?{right:sheet.dataset.state==='hidden'?0:400}:{bottom:Math.min(sheetSpace(),innerHeight*.5)}})}
+function select(place,fly,{route=true,focus=false}={}){
+ if(route&&readPlaceID()!==place.id)history.pushState(null,'','#'+encodeURIComponent(place.id));
+ showDetail(place);if(focus)$('atlas-place-heading')?.focus({preventScroll:true});
+ for(const item of markers)if(item.place.id===place.id)item.element.hidden=false;
+ if(map&&fly){
+  const flat=mode==='offline'||mode==='ancient'||reduced();
+  const camera={center:[place.lon,place.lat],zoom:Math.max(map.getZoom(),place.name==='Mount Sinai'?8:10),pitch:flat?0:65,bearing:flat?0:-15,padding:wide()?{right:sheet.dataset.state==='hidden'?0:400}:{bottom:Math.min(sheetSpace(),innerHeight*.5)}};
+  if(reduced()||mode==='offline')map.jumpTo(camera);else map.flyTo(camera);
+ }
+}
 try{
- const response=await fetch('data/atlas-places.json?v=36');if(!response.ok)throw Error('Place data unavailable');places=(await response.json()).places;try{const more=await fetch('data/atlas-evidence.json');if(more.ok)evidence=(await more.json()).cards||{}}catch{}selected=places.find(p=>p.id===decodeURIComponent(location.hash.slice(1)))||places.find(p=>p.name==='Jerusalem')||places[0];$('place-count').textContent=places.length;search.addEventListener('input',renderList);showDetail(selected);setSheet('peek');
+ const response=await fetch('data/atlas-places.json?v=36');if(!response.ok)throw Error('Place data unavailable');places=(await response.json()).places;try{const more=await fetch('data/atlas-evidence.json');if(more.ok)evidence=(await more.json()).cards||{}}catch{}try{const ar=await fetch('data/atlas-articles.json?v=2');if(ar.ok){const payload=await ar.json();articles=payload.cards||{};nearbyPlaces=payload.nearby||{}}}catch{}const deepLink=places.find(p=>p.id===readPlaceID());selected=deepLink||places.find(p=>p.name==='Jerusalem')||places[0];$('place-count').textContent=places.length;search.addEventListener('input',renderList);showDetail(selected);setSheet('peek');window.addEventListener('popstate',()=>{const p=places.find(item=>item.id===readPlaceID())||places.find(item=>item.name==='Jerusalem')||places[0];if(p&&p.id!==selected?.id)select(p,true,{route:false,focus:true})});
  if(!window.maplibregl)throw Error('Map engine unavailable.');
  const ancientStyle={version:8,sources:{ancient:{type:'raster',tiles:['https://cawm.lib.uiowa.edu/tiles/{z}/{x}/{y}.png'],tileSize:256,maxzoom:12,attribution:'Consortium of Ancient World Mappers, University of Iowa Libraries · CC BY 4.0'}},layers:[{id:'ancient-bg',type:'background',paint:{'background-color':'#e9e1cf'}},{id:'ancient',type:'raster',source:'ancient',paint:{'raster-opacity':['interpolate',['linear'],['zoom'],12.5,1,14,0.25]}}]};
  const satelliteStyle={version:8,sources:{satellite:{type:'raster',tiles:['https://tiles.maps.eox.at/wmts/1.0.0/s2cloudless_3857/default/g/{z}/{y}/{x}.jpg'],tileSize:256,maxzoom:14,attribution:'EOxCloudless by EOX IT Services GmbH (modified Copernicus Sentinel data 2016 & 2017), CC BY 4.0'},elevation:{type:'raster-dem',url:'https://tiles.mapterhorn.com/tilejson.json',encoding:'terrarium'}},layers:[{id:'sea',type:'background',paint:{'background-color':'#a9c4cf'}},{id:'land',type:'fill',source:'land',paint:{'fill-color':'#efe6d2'}},{id:'coast',type:'line',source:'land',paint:{'line-color':'#8aa3ad','line-width':0.8}},{id:'lakes',type:'fill',source:'water',filter:['==',['get','kind'],'lake'],paint:{'fill-color':'#a9c4cf'}},{id:'rivers',type:'line',source:'water',filter:['==',['get','kind'],'river'],paint:{'line-color':'#7fa6b8','line-width':1}},{id:'satellite',type:'raster',source:'satellite'}],terrain:{source:'elevation',exaggeration:1.3}};
  /* Offline base map (Natural Earth, public domain) sits under the satellite layer, so the map stays usable when imagery can't load. */
  Object.assign(satelliteStyle.sources,{land:{type:'geojson',data:new URL('data/base-land.geojson?v=1',location.href).href},water:{type:'geojson',data:new URL('data/base-water.geojson?v=1',location.href).href}});
  const offlineStyle={version:8,sources:{land:satelliteStyle.sources.land,water:satelliteStyle.sources.water},layers:satelliteStyle.layers.filter(layer=>layer.id!=='satellite')};
- map=new maplibregl.Map({container:'terrain-map',center:[35.2,31.6],zoom:7.2,pitch:navigator.onLine?55:0,bearing:navigator.onLine?-12:0,maxPitch:80,minZoom:4,maxZoom:19,attributionControl:false,style:navigator.onLine?satelliteStyle:offlineStyle});
+ map=new maplibregl.Map({container:'terrain-map',center:deepLink?[deepLink.lon,deepLink.lat]:initialRegion,zoom:deepLink?9:7.2,pitch:navigator.onLine&&!reduced()?55:0,bearing:navigator.onLine&&!reduced()?-12:0,maxPitch:80,minZoom:4,maxZoom:19,attributionControl:false,style:navigator.onLine?satelliteStyle:offlineStyle});
  map.addControl(new maplibregl.NavigationControl({visualizePitch:true}), 'top-right');map.addControl(new maplibregl.ScaleControl({maxWidth:100,unit:'metric'}));
- let mode=navigator.onLine?'satellite':'offline';
+ mode=navigator.onLine?'satellite':'offline';
  /* Regional high-resolution imagery patches (data/atlas-imagery.json): each draws only inside its bounds, above Sentinel-2. */
  let patches=[];try{const r=await fetch('data/atlas-imagery.json?v=1');if(r.ok)patches=((await r.json()).patches||[]).filter(p=>p.enabled&&p.tiles&&p.bounds)}catch{}
  for(const p of patches){satelliteStyle.sources['patch-'+p.id]={type:'raster',tiles:[p.tiles],tileSize:p.tileSize||256,bounds:p.bounds,minzoom:p.minzoom||10,maxzoom:p.maxzoom||19,attribution:p.credit};satelliteStyle.layers.push({id:'patch-'+p.id,type:'raster',source:'patch-'+p.id,minzoom:p.minzoom||10})}
@@ -82,7 +99,7 @@ try{
        for(const layer of style.layers)if(layer.type==='symbol'&&layer.layout?.['text-field']&&layer.id!=='road_oneway'&&layer.id!=='road_oneway_opposite')layer.layout['text-field']=['coalesce',['get','name_en'],['get','name:en'],['get','name:latin'],['get','name']];
      }else style=next==='offline'?offlineStyle:next==='ancient'?ancientStyle:satelliteStyle;
      map.setStyle(style);mode=next;if(next!=='street')autoStreet=false;applyLimit();
-     if(next==='ancient'||next==='offline')map.easeTo({pitch:0,bearing:0,duration:500});
+     if(next==='ancient'||next==='offline'){const camera={pitch:0,bearing:0};if(reduced())map.jumpTo(camera);else map.easeTo({...camera,duration:500});}
      streetButton.textContent=next==='street'?'Satellite terrain':'Street detail · English labels';
      ancientButton.textContent=next==='ancient'?'Satellite terrain':'Ancient world · reconstructed';
      ancientButton.setAttribute('aria-pressed',String(next==='ancient'));
@@ -95,11 +112,11 @@ try{
  $('offline-map').onclick=()=>setMode(mode==='offline'?'satellite':'offline');
  $('map-layer').onclick=()=>{autoStreet=false;setMode(mode==='street'?'satellite':'street')};applyLimit();
  $('ancient-map').onclick=()=>setMode(mode==='ancient'?'satellite':'ancient');
- map.on('error',event=>{if(event.error){status.textContent=mode==='ancient'?'Ancient map tiles could not load from CAWM. Try another layer or the local place list.':mode==='satellite'?'Satellite imagery could not load, so the stored offline map is showing. Place cards and passages still work.':'Map imagery could not load. Try another layer or the local place list.'}});window.addEventListener('offline',()=>{status.textContent='Connection lost · map imagery may stop loading; place cards and passages still work.'});
+ map.on('error',event=>{if(event.error){status.textContent=mode==='ancient'?'Ancient map tiles could not load from CAWM. Try another layer or the local place list.':mode==='satellite'?'Satellite imagery could not load, so the stored offline map is showing. Place cards and passages still work.':'Map imagery could not load. Try another layer or the local place list.'}});window.addEventListener('offline',()=>{setMode('offline')});
  for(const place of places){const button=document.createElement('button');button.type='button';button.className='map-place';button.setAttribute('aria-label',(place.display||place.name)+', proposed location');button.title=place.display||place.name;button.textContent=place.name.replace(/ \d+$/,'');button.onclick=()=>{if(sheet.dataset.state==='hidden'||sheet.dataset.state==='peek')setSheet('half');select(place,true)};new maplibregl.Marker({element:button,anchor:'bottom'}).setLngLat([place.lon,place.lat]).addTo(map);markers.push({place,element:button})}
  const KEY=new Set(['Jerusalem','Bethlehem 1','Nazareth','Capernaum','Jericho 1','Hebron','Bethel 1','Shechem','Samaria 1','Beersheba 1','Joppa','Caesarea','Damascus','Gaza','Shiloh','Dan','Tyre','Sidon','Mount Sinai','Babylon 1','Nineveh','Antioch 1','Rome','Ephesus','Corinth','Athens','Philippi','Ur 1','Haran','Bethany 1','Emmaus','Megiddo','Hazor 1','Jezreel 2','Gibeon','Ashkelon','Alexandria']);const updateMarkers=()=>{const zoom=map.getZoom();for(const item of markers)item.element.hidden=zoom<8.5&&!KEY.has(item.place.name)&&item.place.id!==selected.id};map.on('zoom',updateMarkers);updateMarkers();
- select(selected,false);
- $('reset-map').onclick=()=>map.flyTo({center:[35.2,31.6],zoom:7.2,pitch:55,bearing:-12,essential:true});
- $('tilt-map').onclick=()=>map.easeTo({pitch:map.getPitch()>20?0:65,duration:500});
+
+ $('reset-map').onclick=()=>{const flat=mode==='offline'||mode==='ancient'||reduced(),camera={center:initialRegion,zoom:7.2,pitch:flat?0:55,bearing:flat?0:-12};if(flat)map.jumpTo(camera);else map.flyTo(camera)};
+ $('tilt-map').onclick=()=>{if(mode==='offline'||mode==='ancient'){status.textContent='This layer stays overhead.';return}const camera={pitch:map.getPitch()>20?0:65};if(reduced())map.jumpTo(camera);else map.easeTo({...camera,duration:500})};
 }catch(error){if(!places.length){status.textContent='Place data unavailable. Finish the offline download and retry.';return}displayOffline();status.textContent='The interactive map could not start ('+(error&&error.message||'unknown error')+'). Showing the offline overview; tap “Try the satellite map again”.';const why=document.createElement('p');why.className='atlas-error';why.textContent='Map error: '+(error&&error.message||'unknown')+' · please send this line to the developer.';fallback.prepend(why);console.error(error)}
 })();

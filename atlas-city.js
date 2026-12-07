@@ -6,7 +6,7 @@
 const PREVIEW=/[?&]preview=1\b/.test(location.search);
 let media=null,loading=null;
 const byPlace={};
-function load(){if(media)return Promise.resolve(media);if(loading)return loading;loading=fetch('data/atlas-media.json?v=1').then(r=>r.ok?r.json():null).then(j=>{media=j||{cities:{}};for(const [id,c] of Object.entries(media.cities||{})){c.id=id;byPlace[c.place]=c}return media}).catch(()=>{media={cities:{}};return media});return loading}
+function load(){if(media)return Promise.resolve(media);if(loading)return loading;loading=fetch('data/atlas-media.json?v=2').then(r=>r.ok?r.json():null).then(j=>{media=j||{cities:{}};for(const [id,c] of Object.entries(media.cities||{})){c.id=id;byPlace[c.place]=c}return media}).catch(()=>{media={cities:{}};return media});return loading}
 function el(tag,cls,text){const e=document.createElement(tag);if(cls)e.className=cls;if(text!=null)e.textContent=text;return e}
 // a period's playable files: approved -> its own; preview mode -> pending own files, else stand-in
 function files(p){if(p.review==='approved')return {still:p.still,depth:p.depth,preview:false};if(!PREVIEW)return null;if(p.review==='pending')return {still:p.still,depth:p.depth,preview:'Preview · not yet reviewed'};if(p.standin)return {still:p.standin.still,depth:p.standin.depth,preview:'Stand-in test art · '+p.standin.note};return null}
@@ -28,7 +28,7 @@ async function mountScene(box,city,period,opts){
    if(opts.autoplay&&motionWanted())scene.play()}
   catch(e){c.remove();scene=null}
  }
- const lab=media.label||'AI-assisted reconstruction · illustrative';const badge=el('span','cin-badge',!f.preview?lab:period.review==='pending'?'Preview · not yet reviewed · '+lab:'Stand-in test art · not a reconstruction');box.append(badge);
+ const lab=media.label||'Historical reconstruction';const badge=el('span','cin-badge',!f.preview?lab:period.review==='pending'?'Preview · not yet reviewed · '+lab:'Stand-in test art · not a reconstruction');box.append(badge);
  if(f.preview&&period.review!=='pending'&&period.standin&&opts.note!==false){const n=el('p','cin-note cin-standin',period.standin.note);(box.closest('.cin-card')||box.parentNode).insertBefore(n,box.nextSibling)}
  return scene}
 
@@ -46,7 +46,7 @@ async function attach(detail,place,ctx){
  const sec=el('section','cin-card');sec.setAttribute('aria-label','City reconstruction');
  if(!ps.length){ // research under way: say so, no media
   const waiting=(city.periods||[]).length;if(!waiting)return;
-  sec.append(el('h3',null,'City reconstruction'),el('p','cin-note','A documentary-style reconstruction of '+city.name+' ('+city.periods.map(p=>p.label).join(', ')+') is in preparation. It will be labelled as an AI-assisted illustration and list what is documented and what is inferred.'));
+  sec.append(el('h3',null,'City reconstruction'),el('p','cin-note','A documentary-style reconstruction of '+city.name+' ('+city.periods.map(p=>p.label).join(', ')+') is in preparation. Its notes will distinguish what is documented from what is inferred.'));
   insert(detail,sec);return}
  let period=ps[0];
  const head=el('div','cin-head');head.append(el('h3',null,'City reconstruction'));
