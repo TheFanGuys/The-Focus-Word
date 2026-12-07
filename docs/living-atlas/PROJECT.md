@@ -35,3 +35,7 @@ Repository inventory and workstream definition complete. Research, implementatio
 - Next candidate: a Jerusalem field guide linked from the Atlas home and Jerusalem city card, with six periods, six landmarks, daily life, and passage- and source-level links.
 - The 16 Journey routes retain their original stop records and map behavior. The traveler is a small portrait of the named figure where appropriate; collective stops use contextual symbols, and sea legs retain a boat badge. The portraits and field guide are available in the offline download.
 - This work does not assert a verified physical likeness or add new map locations. Physical iPhone Safari/airplane-mode testing remains distinct from browser and offline-cache simulations.
+
+## Expanding the field-guide pattern
+- Added four-stop field guides for Babylon and Capernaum, using the existing city illustrations. All three guides are reachable from the Atlas home and their respective place cards and are in the local cache manifest.
+- The two guides add landmark-level KJV links and specific historical sources, including the Met lion panel and Capernaum excavation reports. Labeled reconstructions remain separate from material evidence.
