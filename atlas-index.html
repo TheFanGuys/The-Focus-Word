@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#182c35">
+<meta name="description" content="Find biblical places by ancient name or proposed modern location. Browse KJV passages and open corresponding Place Atlas cards.">
+<title>Biblical Place Index — The Focus Word</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="atlas-index.css?v=1"><link rel="icon" href="icons/icon-192.png">
+<script src="theme.js"></script><script defer src="atlas-index.js?v=1"></script>
+</head><body>
+<header><div class="masthead"><a class="brand" href="./"><img class="brand-mark brand-image" src="icons/icon-192.png" width="44" height="44" alt=""><span><strong>The Focus Word</strong><small>EXPLORE SCRIPTURE IN CONTEXT</small></span></a></div>
+<nav class="topnav" aria-label="Primary"><a href="./">Read</a><a href="study.html">Study</a><a class="active" href="atlas-home.html">Atlas</a><a href="generations.html">Generations</a><a href="wall.html?rev=13">Wall</a><a href="sources.html">About</a></nav></header>
+<main class="gaz" id="gazetteer">
+ <nav aria-label="Atlas navigation" class="gaz-links"><a href="atlas-home.html">Atlas home</a><a href="atlas.html">Place Atlas map</a><a href="journeys.html">Bible Journeys</a></nav>
+ <section class="gaz-hero" aria-labelledby="gaz-title"><p class="gaz-kicker">The Focus Word · Atlas</p><h1 id="gaz-title">Biblical Place Index</h1><p>Find a place by its biblical name or proposed modern location. Read the passages that mention it, then open its Place Atlas card where available.</p>
+ <div class="gaz-stats"><span id="gaz-total">Loading the local index…</span><span id="gaz-atlas-count"></span></div></section>
+ <form id="gaz-filters" class="gaz-filters" role="search" aria-label="Search places" hidden>
+  <label for="gaz-query">Name or modern location<input id="gaz-query" type="search" placeholder="Try Jericho, Antioch, or Jordan" autocomplete="off"></label>
+  <label for="gaz-type">Place type<select id="gaz-type"><option value="">All types</option></select></label>
+  <label class="gaz-check"><input id="gaz-atlas-only" type="checkbox"> Only places with Atlas cards</label>
+ </form>
+ <section aria-label="Matching places"><p id="gaz-status" role="status" aria-live="polite"></p><ol id="gaz-results" class="gaz-results"></ol><button id="gaz-more" class="gaz-more" type="button" hidden>Show more places</button></section>
+ <details class="gaz-source"><summary>About these locations and their sources</summary><p>The index uses the place catalog bundled with <a href="journeys.html">Bible Journeys</a>, derived from <a href="https://www.openbible.info/geo/">OpenBible.info Bible Geocoding Data</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. A point represents a proposed location, not proof that the site is known or exactly mapped. Points for regions and geographic features are approximate representative locations, not boundaries. Distinct same-name records are kept separate. KJV links open the verse, not the modern identification. Source pages require internet.</p></details>
+ <noscript><p>JavaScript is required to search the bundled index. You can still open <a href="atlas-home.html">Atlas home</a>.</p></noscript>
+</main></body></html>

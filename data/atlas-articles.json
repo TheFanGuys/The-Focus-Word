@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "cards": {
     "a15257a": {
       "overview": "Jerusalem stands on the Judean hill country between the Kidron and Hinnom valleys. Its role as royal capital, Temple city and setting of the crucifixion and resurrection makes it central to the biblical narrative.",
@@ -24,7 +24,11 @@
               "16.6.15"
             ],
             [
-              "Jesus is crucified and the resurrection is proclaimed.",
+              "Jesus is crucified outside the city; Matthew describes the death of Jesus at Golgotha.",
+              "40.27.33"
+            ],
+            [
+              "The women at the tomb hear the announcement that Jesus is risen.",
               "40.28.6"
             ]
           ]
@@ -67,11 +71,23 @@
       "identification": "The city is securely identified with modern Jerusalem; the precise locations of individual biblical events can remain disputed.",
       "sources": [
         {
-          "label": "OpenBible geographic data",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based pilot; independent historical and archaeological review pending."
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
+      "archaeology": [
+        {
+          "description": "At the Giv’ati Parking Lot, excavation of a late Iron Age building found crushed pottery on floors and collapsed debris. The excavators associate this destruction with the Babylonian capture of Jerusalem in 586 BC. The excavated building is not the Temple mentioned in 2 Kings 25.",
+          "url": "https://hadashot.iaa.org.il/Report_Detail_Eng.aspx?id=26089",
+          "label": "Israel Antiquities Authority · Giv’ati Parking Lot field report"
+        },
+        {
+          "description": "A program of radiocarbon measurement from five excavation areas uses independently studied archaeological contexts to refine the chronology of Iron Age Jerusalem. The study distinguishes dated occupation evidence from later narratives about individual structures.",
+          "url": "https://doi.org/10.1073/pnas.2321024121",
+          "label": "PNAS · Radiocarbon chronology of Iron Age Jerusalem"
+        }
+      ]
     },
     "a231f80": {
       "overview": "An oasis near the Jordan Valley, Jericho stands at the approach from the Jordan crossing into the central hill country.",
@@ -81,8 +97,8 @@
           "title": "Biblical events and people",
           "items": [
             [
-              "Rahab shelters the Israelite spies.",
-              "6.2.1"
+              "Rahab hides the Israelite spies.",
+              "6.2.4"
             ],
             [
               "Israel crosses the Jordan opposite Jericho.",
@@ -97,15 +113,15 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
           "description": "Excavations at Tell es-Sultan document successive settlements, including substantial Middle Bronze Age ramparts. These remains do not by themselves establish the date of Joshua's conquest.",
-          "url": "https://whc.unesco.org/en/list/1687",
+          "url": "https://whc.unesco.org/en/list/1687/",
           "label": "UNESCO World Heritage Centre"
         }
       ]
@@ -134,16 +150,16 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
-          "description": "The monumental enclosure around the traditional Cave of Machpelah dates to the early Roman era and is probably Herodian. Tell Rumeida lies within the surrounding archaeological landscape. The enclosure is much later than the patriarchal narratives.",
-          "url": "https://whc.unesco.org/en/list/1565",
-          "label": "UNESCO World Heritage Centre"
+          "description": "The stone enclosure surrounding the traditional Cave of Machpelah is a later monumental complex, not a structure from the patriarchal period. Its archaeology and architecture document commemoration of the burial tradition; they do not establish whose remains lie beneath.",
+          "url": "https://whc.unesco.org/en/list/1565/",
+          "label": "UNESCO World Heritage Centre · Hebron/Al-Khalil Old Town"
         }
       ]
     },
@@ -171,11 +187,22 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
+        },
+        {
+          "label": "James L. Kelso et al. · The Excavation of Bethel (1934–1960)",
+          "url": "https://www.jstor.org/stable/i290735"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
+      "archaeology": [
+        {
+          "description": "Excavations at Beitin were published by James L. Kelso and colleagues. A reanalysis of the excavation pottery suggests stronger occupation in Iron Age I and IIB than in some intervening or later phases. This concerns the excavated settlement, not a securely identified location for Jacob’s pillar or Jeroboam’s sanctuary.",
+          "url": "https://cris.haifa.ac.il/en/publications/reevaluating-bethel-5/",
+          "label": "Finkelstein & Singer-Avitz · Reevaluating Bethel"
+        }
+      ]
     },
     "a075d61": {
       "overview": "At the southern edge of the settled hill country, Beersheba is associated with wells, pastoral life and patriarchal journeys.",
@@ -201,11 +228,11 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
           "description": "Tel Beer Sheba preserves an Iron Age urban plan and water collection works. These later remains should not be presented as Abraham's own settlement.",
@@ -222,8 +249,12 @@
           "title": "Biblical events and people",
           "items": [
             [
-              "Nebuchadnezzar takes Jerusalem's treasures and captives.",
+              "Babylon takes Jerusalem’s Temple and palace treasures.",
               "12.24.13"
+            ],
+            [
+              "Jehoiachin and other captives are taken to Babylon.",
+              "12.24.15"
             ],
             [
               "Daniel serves in the Babylonian court.",
@@ -238,15 +269,15 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
           "description": "Babylon was the Neo-Babylonian capital from 626 to 539 BC. Its surviving fortifications, palace remains and temple precincts illuminate the imperial setting of Judah’s exile. Modern reconstructions must be distinguished from original fabric.",
-          "url": "https://whc.unesco.org/en/list/278",
+          "url": "https://whc.unesco.org/en/list/278/",
           "label": "UNESCO"
         }
       ]
@@ -275,21 +306,21 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
-          "description": "Sennacherib's Southwest Palace contained carved stone panels depicting imperial campaigns, court activity and the transport of monumental sculptures. The reliefs illuminate Assyrian royal ideology and the setting of 2 Kings 18–19; they are royal representations, not neutral accounts.",
-          "url": "https://www.metmuseum.org/it/essays/nineveh",
-          "label": "Metropolitan Museum of Art"
+          "description": "Palace reliefs from the reign of Sennacherib depict the siege and capture of Lachish in 701 BC. They reflect the Assyrian court’s presentation of victory and should be read as a royal account, not a neutral record.",
+          "url": "https://www.britishmuseum.org/sites/default/files/2019-09/Arab_World_Resource_Web.pdf#page=27",
+          "label": "British Museum · Stone relief of the siege of Lachish"
         },
         {
           "description": "Excavations at the Nergal Gate and Nebi Yunus recovered royal inscriptions associated with Sennacherib, Esarhaddon and Ashurbanipal.",
-          "url": "https://doi.org/10.1017/irq.2017.7",
-          "label": "Iraq, peer-reviewed archaeological journal"
+          "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C39961A5169B023A5402BB767AB51FDD/S0021088917000079a.pdf/recently_discovered_neoassyrian_royal_inscriptions_from_the_review_palace_and_nergal_gate_of_nineveh_1.pdf",
+          "label": "Iraq · Neo-Assyrian royal inscriptions from Nineveh"
         }
       ]
     },
@@ -317,16 +348,21 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
           "description": "Ur forms part of the UNESCO-listed ancient urban landscape of southern Mesopotamia. Its archaeological remains provide context for early urban civilization, but do not identify Abraham's household.",
           "url": "https://whc.unesco.org/en/list/1481/",
           "label": "UNESCO World Heritage Centre"
+        },
+        {
+          "description": "Woolley’s excavations at Ur recovered an ornate headdress from Puabi’s burial in the Royal Cemetery. The object documents the wealth of the early Mesopotamian city; it is not associated with Abram’s family.",
+          "url": "https://collections.penn.museum/collections/highlights/neareast/puabi.php",
+          "label": "Penn Museum · Puabi’s headdress, Royal Cemetery at Ur"
         }
       ]
     },
@@ -354,11 +390,11 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
           "description": "The mound preserves multiple urban phases, temples and an underground water system. These remains illustrate the strategic and engineering importance of the city.",
@@ -391,16 +427,16 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
-          "description": "The Lachish letters are Hebrew ostraca from the final years of Judah’s monarchy. They illuminate military communication during the Babylonian crisis without identifying every event in Kings.",
-          "url": "https://www.biblicalarchaeology.org/exhibits-events/virtual-museum-tours/",
-          "label": "Biblical Archaeology Society"
+          "description": "Lachish Letter 4 is an ink-written Hebrew potsherd from the destruction debris of Level II. The military correspondence illuminates the final years of Judah’s monarchy; its wording is debated and does not by itself prove that Azekah had already fallen.",
+          "url": "https://doi.org/10.52486/01.00007.4",
+          "label": "Jerusalem Journal of Archaeology · A Proposed Reading of Lachish Letter 4"
         }
       ]
     },
@@ -428,15 +464,15 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
-          "description": "The Church of the Nativity commemorates a birthplace tradition attested from the second century. A fourth-century church preceded the largely sixth-century structure visible today. The surviving architecture documents Christian commemoration, not independent proof of the precise birth location.",
-          "url": "https://whc.unesco.org/en/list/1433",
+          "description": "The fourth-century Church of the Nativity was rebuilt in the sixth century. The surviving architecture documents Christian commemoration at the traditional birthplace, not independent proof of the exact birth location.",
+          "url": "https://whc.unesco.org/en/list/1433/",
           "label": "UNESCO World Heritage Centre"
         }
       ]
@@ -465,16 +501,16 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
-          "description": "Archaeological finds include rock-cut storage and water installations, pottery and household implements. These provide context for village life rather than identifying individual Gospel households.",
-          "url": "https://ctsfw.net/media/pdfs/schulerrecentarchaeology.pdf",
-          "label": "Concordia Theological Seminary — Galilean archaeology"
+          "description": "Excavation beside the Annunciation compound revealed building remains from the late Hellenistic and early Roman period, with pottery and subterranean pits. This supports settlement at Nazareth around the Gospel era without identifying a particular Gospel household.",
+          "url": "https://publications.iaa.org.il/atiqot/vol98/iss1/3/",
+          "label": "Israel Antiquities Authority · Yardenna Alexandre, Nazareth excavation"
         }
       ]
     },
@@ -502,20 +538,20 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
-          "description": "Excavations uncovered a later monumental synagogue and traces interpreted by excavators as an earlier synagogue. A domestic structure beneath the Byzantine octagonal church is traditionally associated with Peter; the personal identification remains interpretive.",
+          "description": "The later limestone synagogue was built over dark basalt foundations, interpreted by the excavators as an earlier synagogue. They also found a domestic structure beneath the Byzantine octagonal church. Its traditional association with Peter is an interpretation, not an identification demonstrated by the excavated remains.",
           "url": "https://www.custodia.org/en/sanctuaries/capernaum/",
           "label": "Custody of the Holy Land — excavation history"
         },
         {
           "description": "A 2025 GIS study models two possible ancient routes between Khirbet Qana and Capernaum, approximately 28–30 km, requiring an estimated seven to eight hours on foot. These are modeled routes, not documented itineraries of Jesus.",
-          "url": "https://doi.org/10.31743/ba.18331",
+          "url": "https://ruj.uj.edu.pl/entities/publication/324b3017-deb0-4a36-a234-d53e2e37032c",
           "label": "The Biblical Annals — Jesus’ Itineraries (2025)"
         }
       ]
@@ -544,11 +580,22 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
+        },
+        {
+          "label": "Sylvester J. Saller · Excavations at Bethany (1949–1953)",
+          "url": "https://sbf.custodia.org/en/publications/collectio-maior/excavations-at-bethany"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
+      "archaeology": [
+        {
+          "description": "Sylvester Saller’s excavations at al-Eizariya exposed earlier churches beneath the modern Franciscan complex. They document the history of Christian commemoration at Bethany, not archaeological identification of Lazarus or his tomb.",
+          "url": "https://www.custodia.org/en/sanctuaries/bethany/",
+          "label": "Custody of the Holy Land · Bethany excavation and sanctuary"
+        }
+      ]
     },
     "a031bda": {
       "overview": "A Galilean settlement remembered in John's Gospel for signs performed by Jesus.",
@@ -566,28 +613,28 @@
               "43.2.11"
             ],
             [
-              "Jesus heals a royal official's son from Cana.",
-              "43.4.46"
+              "A royal official at Cana hears from Jesus that his son, ill at Capernaum, will live.",
+              "43.4.50"
             ]
           ]
         }
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
-          "description": "Khirbet Qana preserves evidence of a Jewish village and a later synagogue. Other candidates for biblical Cana remain plausible; the excavated remains do not establish the precise location of the wedding in John 2.",
+          "description": "At Khirbet Qana, excavators identified a synagogue; the Bornblum site record assigns it to the Late Roman and/or Byzantine period. This is later than the Gospel era. Alongside other evidence for the Jewish village, it helps describe the site, but does not establish that John’s wedding took place there.",
           "url": "https://synagogues.kinneret.ac.il/synagogues/qana/",
           "label": "Bornblum Eretz Israel Synagogues database"
         },
         {
           "description": "A 2025 GIS study models two possible ancient routes between Khirbet Qana and Capernaum, approximately 28–30 km, requiring an estimated seven to eight hours on foot. These are modeled routes, not documented itineraries of Jesus.",
-          "url": "https://doi.org/10.31743/ba.18331",
+          "url": "https://ruj.uj.edu.pl/entities/publication/324b3017-deb0-4a36-a234-d53e2e37032c",
           "label": "The Biblical Annals — Jesus’ Itineraries (2025)"
         }
       ]
@@ -616,16 +663,16 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
-          "description": "A Latin inscription naming Pontius Pilate provides material evidence for the Roman official mentioned in the Gospels. It does not independently establish the details of Jesus’ trial.",
-          "url": "https://www.biblicalarchaeology.org/exhibits-events/virtual-museum-tours/",
-          "label": "Biblical Archaeology Society"
+          "description": "A Latin inscription naming Pontius Pilate, found reused in a staircase of the Roman theater, attests his office in Judea. The inscription is independent evidence for the official, not an account of Jesus’ trial.",
+          "url": "https://www.imj.org.il/en/node/6580989",
+          "label": "Israel Museum · Pilate inscription"
         }
       ]
     },
@@ -653,11 +700,18 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
+      "archaeology": [
+        {
+          "description": "A floor mosaic representing Spring was excavated at Antioch by the Princeton-led expedition. The museum dates it to the middle of the second century AD, after the early Christian mission described in Acts 11–13. It illustrates later Roman city life, not the location of the first congregation.",
+          "url": "https://artmuseum.princeton.edu/art/collections/objects/29508",
+          "label": "Princeton University Art Museum · Mosaic pavement depicting Spring"
+        }
+      ]
     },
     "a5feb15": {
       "overview": "A major city of Roman Asia, Ephesus was a center of commerce, religious life and Paul's ministry.",
@@ -683,15 +737,15 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
-          "description": "The excavated theater, harbor installations and later Roman monuments illustrate the city's urban development. The Library of Celsus postdates Paul's ministry.",
-          "url": "https://whc.unesco.org/en/list/1018",
+          "description": "UNESCO documents the Great Theatre, the Library of Celsus, and remnants of the ancient harbor system as evidence of the port city’s development. They represent different phases of Ephesus; the visible ruins should not be treated as a single snapshot of Paul’s visit.",
+          "url": "https://whc.unesco.org/en/list/1018/",
           "label": "UNESCO World Heritage Centre"
         }
       ]
@@ -720,11 +774,18 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review."
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
+      "archaeology": [
+        {
+          "description": "Excavators document a raised speaker’s platform in the Roman forum often associated with the judgment seat in Acts 18. The surviving platform fits the civic setting, but the identification of this precise spot with Paul’s hearing is interpretive.",
+          "url": "https://www.ascsa.edu.gr/excavations/ancient-corinth/about-the-excavations-1/history-timeline",
+          "label": "American School of Classical Studies at Athens · Roman Corinth"
+        }
+      ]
     },
     "afc8e7a": {
       "overview": "The imperial capital on the Tiber provides the final geographic setting of Acts and the destination of Paul's letter to Roman believers.",
@@ -750,18 +811,759 @@
       ],
       "sources": [
         {
-          "label": "OpenBible geographic index",
+          "label": "OpenBible geographic index · map data (not an archaeology citation)",
           "url": "https://www.openbible.info/geo/"
         }
       ],
-      "review": "Scripture-based editorial draft; geographic and historical claims await independent source review.",
+      "review": "Editorially checked against the cited evidence; this does not imply independent peer review of the place card.",
       "archaeology": [
         {
-          "description": "The Roman and Imperial Forums and Mausoleum of Augustus illustrate the capital’s political and monumental landscape. The Colosseum belongs to a later period than Paul’s arrival.",
-          "url": "https://whc.unesco.org/en/list/91",
+          "description": "The Roman and Imperial Forums and the Mausoleum of Augustus are part of the monumental landscape documented within the World Heritage property. They help situate Rome as an imperial capital, but the surviving remains do not identify the lodging described at the end of Acts.",
+          "url": "https://whc.unesco.org/en/list/91/",
           "label": "UNESCO"
         }
       ]
+    },
+    "adf74d4": {
+      "overview": "Shechem is a meeting place in the central highlands: a place where Abram builds an altar, Jacob acquires land, and Israel renews its covenant. Those episodes belong to different generations.",
+      "sections": [
+        {
+          "title": "Patriarchs in the highlands",
+          "items": [
+            [
+              "When Abram reaches the place of Sichem and the plain of Moreh, the text notes that the Canaanite was then in the land.",
+              "1.12.6"
+            ],
+            [
+              "Jacob buys land where he pitches his tent; the next verse records an altar he calls El-elohe-Israel.",
+              "1.33.19"
+            ]
+          ]
+        },
+        {
+          "title": "Covenant and memory",
+          "items": [
+            [
+              "Joshua gathers Israel’s tribes and leaders to Shechem before recounting God’s dealings with Israel.",
+              "6.24.1"
+            ],
+            [
+              "Joshua sets up a large stone as a witness; the narrative places it under an oak by the sanctuary.",
+              "6.24.26"
+            ]
+          ]
+        }
+      ],
+      "identification": "Tell Balatah is the mapped proposal for ancient Shechem. The pin does not locate Abram’s altar, Jacob’s property boundaries, or Joshua’s assembly.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "aa4680a": {
+      "overview": "Shiloh is the setting for Israel’s gathered worship in Joshua and for Hannah and Samuel in 1 Samuel. Its later appearance in Jeremiah is a warning against treating sacred space as a guarantee of safety.",
+      "sections": [
+        {
+          "title": "Sanctuary and inheritance",
+          "items": [
+            [
+              "Israel assembles at Shiloh and sets up the tabernacle of the congregation there.",
+              "6.18.1"
+            ],
+            [
+              "Joshua casts lots at Shiloh as the land is distributed among the remaining tribes.",
+              "6.18.10"
+            ]
+          ]
+        },
+        {
+          "title": "Hannah and Samuel",
+          "items": [
+            [
+              "Hannah takes Samuel to the house of the LORD at Shiloh after he is weaned.",
+              "9.1.24"
+            ],
+            [
+              "Jeremiah directs his hearers back to what happened to Shiloh, using it as a warning for Jerusalem.",
+              "24.7.12"
+            ]
+          ]
+        }
+      ],
+      "identification": "The geographic index places the sanctuary town at Khirbet Seilun. This article treats the town, not the disputed meaning of “Shiloh” in Genesis 49:10, and does not reconstruct the sanctuary’s footprint.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "a513646": {
+      "overview": "The northern town called Dan offers two distinct stories: Judges tells how the Danites took Laish and renamed it, while Kings describes Jeroboam making Dan a royal worship center.",
+      "sections": [
+        {
+          "title": "Laish becomes Dan",
+          "items": [
+            [
+              "The Danite party attacks Laish, a place the passage describes as quiet and secure.",
+              "7.18.27"
+            ],
+            [
+              "The rebuilt town is called Dan after the tribal ancestor; the verse gives its earlier name as Laish.",
+              "7.18.29"
+            ]
+          ]
+        },
+        {
+          "title": "Northern kingdom",
+          "items": [
+            [
+              "Jeroboam sets one calf at Bethel and the other at Dan; the narrative presents two distinct destinations.",
+              "11.12.29"
+            ],
+            [
+              "Even after removing Baal worship, Jehu does not turn away from the calves at Bethel and Dan.",
+              "12.10.29"
+            ]
+          ]
+        }
+      ],
+      "identification": "The mapped settlement is Tel Dan. The city’s name and location in Judges should not be used to settle every other biblical “Dan” reference; the tribe itself occupied land beyond this single point.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "a041bb3": {
+      "overview": "Samaria here means the royal city founded by Omri, not the whole region later known by the same name. Kings traces the capital from its establishment to its capture by Assyria.",
+      "sections": [
+        {
+          "title": "A royal capital",
+          "items": [
+            [
+              "Omri buys the hill from Shemer and names the city he builds on it Samaria.",
+              "11.16.24"
+            ],
+            [
+              "Ahab erects an altar for Baal in the temple he builds at Samaria.",
+              "11.16.32"
+            ]
+          ]
+        },
+        {
+          "title": "Siege and exile",
+          "items": [
+            [
+              "The king of Assyria besieges Samaria for three years.",
+              "12.17.5"
+            ],
+            [
+              "The city falls in Hoshea’s ninth year; the verse distinguishes the city’s capture from the removal of Israelites to named destinations.",
+              "12.17.6"
+            ]
+          ]
+        }
+      ],
+      "identification": "This is the index entry for the capital of the northern kingdom. Some biblical uses of Samaria refer to a wider territory or its people; those uses should not be read as locations within this city.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "aede336": {
+      "overview": "Gibeon connects three accounts: an oath to a neighboring people in Joshua, violence near its pool in Samuel, and Solomon’s prayer for wisdom at the high place.",
+      "sections": [
+        {
+          "title": "The oath",
+          "items": [
+            [
+              "The inhabitants of Gibeon hear about Jericho and Ai and send a delegation.",
+              "6.9.3"
+            ],
+            [
+              "Joshua makes peace with the delegation and Israel’s leaders swear an oath to them.",
+              "6.9.15"
+            ]
+          ]
+        },
+        {
+          "title": "From the pool to the high place",
+          "items": [
+            [
+              "Joab and Abner meet by the pool of Gibeon, their parties sitting on opposite sides.",
+              "10.2.13"
+            ],
+            [
+              "At Gibeon the LORD appears to Solomon in a dream; the surrounding passage recounts his request for understanding.",
+              "11.3.5"
+            ]
+          ]
+        }
+      ],
+      "identification": "The index proposes El Jib. The town is distinct from Gibeah, and the point does not identify the battlefield limits or a particular altar.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "a160272": {
+      "overview": "Tyre appears as a strong coastal city, a supplier through King Hiram, and a trading power addressed by Ezekiel. In Acts it is also a place where a traveling church finds hospitality.",
+      "sections": [
+        {
+          "title": "Kings and commerce",
+          "items": [
+            [
+              "Hiram agrees to provide cedar and fir timber for Solomon; the next verse describes moving the timber by sea.",
+              "11.5.8"
+            ],
+            [
+              "Ezekiel addresses Tyre as a merchant of peoples, beginning an account of its trading relationships rather than a modern shipping map.",
+              "26.27.3"
+            ]
+          ]
+        },
+        {
+          "title": "Jesus and the early church",
+          "items": [
+            [
+              "Mark locates an episode in Jesus’ ministry in the borders of Tyre and Sidon, not at a specified building in the city.",
+              "41.7.24"
+            ],
+            [
+              "Paul’s party lands at Tyre because the ship is to unload there; the following verses record their stay with disciples.",
+              "44.21.3"
+            ]
+          ]
+        }
+      ],
+      "identification": "The point represents Tyre on the coast of present-day Lebanon. It is not an outline of the port or the mainland and island locations associated with Tyre across different periods.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "a98e4d7": {
+      "overview": "Sidon is a Phoenician coastal place named in boundary descriptions, prophetic accounts and sea journeys. Its neighboring city Tyre is often named alongside it but remains a separate place.",
+      "sections": [
+        {
+          "title": "Coast and hinterland",
+          "items": [
+            [
+              "Genesis uses Sidon as one reference point in its description of Canaanite borders.",
+              "1.10.19"
+            ],
+            [
+              "Elijah is sent to Zarephath, which “belongeth to Zidon.” The verse does not place the widow’s home in Sidon itself.",
+              "11.17.9"
+            ]
+          ]
+        },
+        {
+          "title": "Routes of the New Testament",
+          "items": [
+            [
+              "Luke names people from the coast of Tyre and Sidon among those who come to hear Jesus.",
+              "42.6.17"
+            ],
+            [
+              "On the voyage toward Rome, Julius allows Paul to visit friends during the ship’s stop at Sidon.",
+              "44.27.3"
+            ]
+          ]
+        }
+      ],
+      "identification": "The mapped point is the source’s selected archaeological location within modern Sidon; it should not be used to identify a particular landing, house or city limit.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "ae023a9": {
+      "overview": "Joppa is a Mediterranean port associated with two departures: Jonah boards a ship to flee, while in Acts Peter leaves the town for Cornelius’s household after a vision and a summons.",
+      "sections": [
+        {
+          "title": "At the harbor",
+          "items": [
+            [
+              "Jonah goes down to Joppa and finds a ship going to Tarshish, away from the mission he has been given.",
+              "32.1.3"
+            ],
+            [
+              "The returned community arranges for timber from Lebanon to be brought by sea to Joppa for the temple project.",
+              "15.3.7"
+            ]
+          ]
+        },
+        {
+          "title": "Peter in Joppa",
+          "items": [
+            [
+              "Acts introduces Tabitha, also called Dorcas, as a disciple in Joppa known for good works.",
+              "44.9.36"
+            ],
+            [
+              "While Cornelius’s messengers approach the city, Peter goes to the rooftop to pray; the chapter follows his departure for Caesarea.",
+              "44.10.9"
+            ]
+          ]
+        }
+      ],
+      "identification": "Modern Jaffa represents the ancient port in the index. The indexed point does not locate Jonah’s boarding place, Tabitha’s room or Simon’s house.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "a69c1d4": {
+      "overview": "Damascus links two very different periods: the Syrians of Damascus appear in David’s wars, and Acts later presents the city as the intended destination of Saul’s campaign against disciples and the first setting of his public preaching.",
+      "sections": [
+        {
+          "title": "An Old Testament neighbor",
+          "items": [
+            [
+              "The Syrians of Damascus come to help Hadadezer king of Zobah in the account of David’s campaigns.",
+              "10.8.5"
+            ],
+            [
+              "Naaman contrasts the rivers of Damascus with Israel’s waters before obeying the prophetic instruction to wash in the Jordan.",
+              "12.5.12"
+            ]
+          ]
+        },
+        {
+          "title": "Saul and the disciples",
+          "items": [
+            [
+              "Saul draws near to Damascus when a light from heaven shines around him.",
+              "44.9.3"
+            ],
+            [
+              "Ananias enters the house, addresses Saul as brother and identifies Jesus as the one who sent him.",
+              "44.9.17"
+            ]
+          ]
+        }
+      ],
+      "identification": "The city is represented by modern Damascus. Acts locates Saul’s encounter near the city, but the plotted city point does not identify the location on the road.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "a1fe6e7": {
+      "overview": "Athens is the setting of Paul’s discussion in the synagogue and marketplace and his address at the Areopagus. Acts presents an encounter with the city’s worship and philosophical schools, not a tour of its monuments.",
+      "sections": [
+        {
+          "title": "Public discussion",
+          "items": [
+            [
+              "As Paul waits, his spirit is stirred by the city’s idolatry.",
+              "44.17.16"
+            ],
+            [
+              "Epicurean and Stoic philosophers encounter him as he preaches Jesus and the resurrection.",
+              "44.17.18"
+            ]
+          ]
+        },
+        {
+          "title": "The Areopagus address",
+          "items": [
+            [
+              "Paul takes the altar to the unknown God as a starting point and then speaks of the Maker of the world.",
+              "44.17.23"
+            ],
+            [
+              "The address ends with judgment and resurrection; the next verses describe sharply different responses.",
+              "44.17.31"
+            ]
+          ]
+        }
+      ],
+      "identification": "The ancient city is represented by modern Athens. The card does not locate the marketplace encounter or rule on whether the Areopagus reference emphasizes a venue or the assembled council.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "a49e1d0": {
+      "overview": "Philippi is the Macedonian colony where Acts links three settings: a riverside place of prayer, a prison, and the house of Lydia. The narrative moves from private hospitality to a public dispute over Paul and Silas’s treatment.",
+      "sections": [
+        {
+          "title": "A river and a household",
+          "items": [
+            [
+              "Acts identifies Philippi as a colony in Macedonia and notes that the travelers stay there several days.",
+              "44.16.12"
+            ],
+            [
+              "Lydia listens at the riverside gathering; the account says the Lord opens her heart and then recounts her hospitality.",
+              "44.16.14"
+            ]
+          ]
+        },
+        {
+          "title": "Prison and public accounting",
+          "items": [
+            [
+              "Paul and Silas pray and sing in prison while the other prisoners listen.",
+              "44.16.25"
+            ],
+            [
+              "Paul objects to being released privately after a public beating, invoking their Roman citizenship.",
+              "44.16.37"
+            ]
+          ]
+        }
+      ],
+      "identification": "The map identifies the ancient settlement of Philippi; it does not place Lydia’s house, the prison or the exact riverside prayer site.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "afa9d8e": {
+      "overview": "Thessalonica is the second Macedonian city featured after Philippi in Acts 17. The route passes through Amphipolis and Apollonia; Paul’s preaching in the synagogue then brings both belief and opposition.",
+      "sections": [
+        {
+          "title": "In the synagogue",
+          "items": [
+            [
+              "The party passes Amphipolis and Apollonia and reaches Thessalonica, where Acts mentions a synagogue.",
+              "44.17.1"
+            ],
+            [
+              "Paul argues from the Scriptures that Christ had to suffer and rise, and identifies Jesus as that Christ.",
+              "44.17.3"
+            ]
+          ]
+        },
+        {
+          "title": "A departure and a continuing relationship",
+          "items": [
+            [
+              "The brethren send Paul and Silas away to Berea by night.",
+              "44.17.10"
+            ],
+            [
+              "The letter to the Thessalonians describes their faith sounding out through Macedonia and Achaia; it describes reception of a message, not mapped travel.",
+              "52.1.8"
+            ]
+          ]
+        }
+      ],
+      "identification": "The index represents the ancient city with modern Thessaloniki. It does not identify the synagogue, the route through specific streets or Jason’s house.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "a666ea0": {
+      "overview": "Tarsus is the Cilician city Paul identifies as his birthplace. Acts also places him there after opposition in Jerusalem and records Barnabas seeking him there before bringing him to Antioch.",
+      "sections": [
+        {
+          "title": "Birthplace and background",
+          "items": [
+            [
+              "Paul identifies himself as a Jew of Tarsus in Cilicia in his exchange with the Roman commander.",
+              "44.21.39"
+            ],
+            [
+              "In his defense Paul names Tarsus as his birthplace and distinguishes it from his education in Jerusalem.",
+              "44.22.3"
+            ]
+          ]
+        },
+        {
+          "title": "Links to the apostolic journeys",
+          "items": [
+            [
+              "The brethren bring Saul to Caesarea and send him on to Tarsus.",
+              "44.9.30"
+            ],
+            [
+              "Barnabas goes to Tarsus to seek Saul; the following verse has both men teaching in Antioch.",
+              "44.11.25"
+            ]
+          ]
+        }
+      ],
+      "identification": "Modern Tarsus represents the ancient city. Acts distinguishes Paul’s birthplace from Jerusalem, where he says he was brought up and instructed.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "a8f60f3": {
+      "overview": "Patmos is the island where Revelation places John when he hears a voice and is told to write to the churches. The island is the setting of the account, not the location of the seven recipient communities.",
+      "sections": [
+        {
+          "title": "The island and the vision",
+          "items": [
+            [
+              "John says he was on Patmos for the word of God and the testimony of Jesus Christ.",
+              "66.1.9"
+            ],
+            [
+              "John says he was in the Spirit on the Lord’s day and heard a voice behind him.",
+              "66.1.10"
+            ]
+          ]
+        },
+        {
+          "title": "The message leaves the island",
+          "items": [
+            [
+              "The voice directs John to send what he sees to seven churches in Asia.",
+              "66.1.11"
+            ],
+            [
+              "The text interprets the seven candlesticks as the seven churches; the island is not itself among those addresses.",
+              "66.1.20"
+            ]
+          ]
+        }
+      ],
+      "identification": "The atlas identifies the island as Patmos, Greece. Revelation does not name a particular cave, building or precise point on the island.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "aab4a5f": {
+      "overview": "Sardis appears as one of the seven churches addressed in Revelation. Its message uses the contrast between a reputation for life and spiritual deadness, then calls the church to remember and keep what it received.",
+      "sections": [
+        {
+          "title": "A city on the letter’s route",
+          "items": [
+            [
+              "Sardis is named among the seven places to which the written vision is to be sent.",
+              "66.1.11"
+            ],
+            [
+              "The message to Sardis contrasts the church’s name for being alive with the speaker’s verdict.",
+              "66.3.1"
+            ]
+          ]
+        },
+        {
+          "title": "Watchfulness and promise",
+          "items": [
+            [
+              "The church is told to remember, hold fast and repent; the language of the thief underlines surprise.",
+              "66.3.3"
+            ],
+            [
+              "The concluding promise speaks of white raiment, the book of life and confession before the Father.",
+              "66.3.5"
+            ]
+          ]
+        }
+      ],
+      "identification": "The atlas pin represents ancient Sardis. Revelation addresses a community, not a surviving building; the article does not tie the language of watchfulness to a specific event in the city’s history.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "abfba2a": {
+      "overview": "Exodus places the camp of Israel before a mountain in the wilderness of Sinai. The narrative describes preparation, divine appearance and covenant; the text’s importance does not depend on identifying a modern summit.",
+      "sections": [
+        {
+          "title": "Camp and encounter",
+          "items": [
+            [
+              "Israel travels from Rephidim into the wilderness of Sinai and camps before the mount.",
+              "2.19.2"
+            ],
+            [
+              "Exodus describes smoke and shaking as the LORD descends on the mountain in fire.",
+              "2.19.18"
+            ]
+          ]
+        },
+        {
+          "title": "Covenant and later reflection",
+          "items": [
+            [
+              "Moses reads the book of the covenant aloud and the people answer that they will obey.",
+              "2.24.7"
+            ],
+            [
+              "Hebrews uses the mountain imagery in a theological contrast, moving toward Mount Sion in verse 22 rather than proposing a geographic identification.",
+              "58.12.18"
+            ]
+          ]
+        }
+      ],
+      "identification": "Jebel Musa is the atlas’s displayed proposal. The geographic source records numerous alternatives. Neither the marker nor the biblical sequence proves a specific route or peak.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "aa8edd2": {
+      "overview": "Gaza is one of the Philistine cities in the Old Testament and a landmark for a road in Acts. The accounts refer to different periods and do not locate every event at the same archaeological point.",
+      "sections": [
+        {
+          "title": "Philistine narratives",
+          "items": [
+            [
+              "Gaza is named among the seats of the five Philistine lords in the description of the land remaining.",
+              "6.13.3"
+            ],
+            [
+              "Judges describes Samson carrying the doors and posts of Gaza’s gate toward a hill before Hebron.",
+              "7.16.3"
+            ]
+          ]
+        },
+        {
+          "title": "A road out of Jerusalem",
+          "items": [
+            [
+              "Philip is told to take the road from Jerusalem toward Gaza; the verse describes the approach rather than naming an address in the city.",
+              "44.8.26"
+            ],
+            [
+              "On that road Philip begins from the Scripture the traveler is reading and preaches Jesus to him.",
+              "44.8.35"
+            ]
+          ]
+        }
+      ],
+      "identification": "The geographic index uses Tell Harube as its representative point. This is not a placement of Samson’s gate or temple, a map of later city limits, or the Ethiopian traveler’s exact meeting spot.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "a6d9af3": {
+      "overview": "Haran is a stop in Terah’s migration and the place from which Abram continues to Canaan. The Genesis family narrative later takes Jacob there in search of his mother’s relatives.",
+      "sections": [
+        {
+          "title": "Terah and Abram",
+          "items": [
+            [
+              "Terah’s household leaves Ur for Canaan but comes to Haran and settles there.",
+              "1.11.31"
+            ],
+            [
+              "Abram departs from Haran, accompanied by Lot, in response to the LORD’s call.",
+              "1.12.4"
+            ]
+          ]
+        },
+        {
+          "title": "Jacob and his kin",
+          "items": [
+            [
+              "Jacob leaves Beersheba and goes toward Haran; the journey includes the encounter at Bethel before he reaches his relatives.",
+              "1.28.10"
+            ],
+            [
+              "Jacob asks the shepherds where they are from; their answer is Haran, and the conversation leads to Laban’s household.",
+              "1.29.4"
+            ]
+          ]
+        }
+      ],
+      "identification": "The map represents the settlement with modern Harran. Distinguish the city from Haran, the person, named as Lot’s father; Genesis 11:31 contains both uses.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
+    },
+    "ae7274b": {
+      "overview": "Emmaus is the village Luke names in his account of two travelers who encounter the risen Jesus. The episode is built around a walk, an explanation of Scripture and recognition at a meal.",
+      "sections": [
+        {
+          "title": "The road and the Scriptures",
+          "items": [
+            [
+              "Luke names Emmaus and describes it as about sixty furlongs from Jerusalem in the KJV.",
+              "42.24.13"
+            ],
+            [
+              "Jesus begins with Moses and the prophets and explains what the Scriptures say concerning himself.",
+              "42.24.27"
+            ]
+          ]
+        },
+        {
+          "title": "Recognition and return",
+          "items": [
+            [
+              "As they sit at table Jesus blesses and breaks bread; the next verse records that they recognize him.",
+              "42.24.30"
+            ],
+            [
+              "The two return to Jerusalem the same hour and find the disciples gathered.",
+              "42.24.33"
+            ]
+          ]
+        }
+      ],
+      "identification": "The index plots Qalunya as one proposal and records others, including Emmaus Nicopolis and El Qubeibeh. Luke’s distance statement in the KJV is important evidence, not proof that the displayed site or a route is established.",
+      "sources": [
+        {
+          "label": "OpenBible.info Bible Geocoding Data (pinned source; CC BY 4.0)",
+          "url": "https://github.com/openbibleinfo/Bible-Geocoding-Data/tree/7eb18a5ee62f27b9b93bd6689ea272d76dd23b8f"
+        }
+      ],
+      "review": "Scripture and geographic editorial article; independent archaeological review not included."
     }
   },
   "nearby": {
