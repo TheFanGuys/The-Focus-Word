@@ -18,10 +18,10 @@ html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border
   * { -webkit-tap-highlight-color: transparent; }
   #backBtn {
     position: fixed; top: calc(env(safe-area-inset-top, 0px) + 12px); left: 14px; z-index: 9999;
-    width: 42px; height: 42px; border-radius: 50%;
+    min-width: 62px; height: 42px; padding:0 10px; border-radius: 21px;
     display: flex; align-items: center; justify-content: center;
     background: rgba(10,8,18,0.55); border: 1px solid rgba(212,184,120,0.55);
-    color: #f0dca2; font-size: 26px; line-height: 1; text-decoration: none;
+    color: #f0dca2; font:600 14px system-ui; line-height: 1; text-decoration: none;
     backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
     box-shadow: 0 2px 8px rgba(0,0,0,0.5);
   }
@@ -30,7 +30,7 @@ html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Focus Word"><meta property="og:title" content="The Focus Word — Bible Wall"><meta property="og:description" content="The King James Bible with maps, history, people, places and study tools. Explore Scripture in context."><meta property="og:url" content="https://thefocusword.com/wall.html"><meta property="og:image" content="https://thefocusword.com/images/share-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="The Focus Word — an open Bible before a map of the Holy Land"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://thefocusword.com/images/share-card.jpg"></head>
 <body>
 <div id="root"><div id="msg">Loading the Wall…</div></div>
-<a id="backBtn" href="index.html" aria-label="Back to The Focus Word">&#8249;</a><div data-theme-slot="wall-theme" style="position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:9999;display:flex;gap:8px;align-items:center"><a href="wall-collection.html" style="color:#f0dca2;background:#0a0818cc;padding:10px;border:1px solid #d4b87888;border-radius:6px;font:12px system-ui;text-decoration:none">My Wall collection</a></div>
+<a id="backBtn" href="./?return=1" aria-label="Home">Home</a><div data-theme-slot="wall-theme" style="position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:9999;display:flex;gap:8px;align-items:center"><a href="wall-collection.html" style="color:#f0dca2;background:#0a0818cc;padding:10px;border:1px solid #d4b87888;border-radius:6px;font:12px system-ui;text-decoration:none">My Wall collection</a></div>
 <div id="verTag" style="position:fixed;left:6px;bottom:5px;z-index:99999;font:600 12px system-ui;color:rgba(255,215,140,.55);letter-spacing:.5px;pointer-events:none">KJV · Wall · 10</div>
 <script src="user-images.js?v=2"></script><script src="reference-cards.js?v=82"></script><script crossorigin src="vendor/react.production.min.js"></script>
 <script crossorigin src="vendor/react-dom.production.min.js"></script>
@@ -41,7 +41,7 @@ html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border
   if(!window.React || !window.ReactDOM){ showErr("Couldn\u2019t load the Wall. Refresh or complete the offline download."); }
   (function(){ var b=document.getElementById("backBtn");
     if(window.self !== window.top){ if(b) b.style.display="none"; return; }
-    if(b) b.addEventListener("click", function(ev){ if(history.length>1){ ev.preventDefault(); history.back(); } }); })();
+    })();
 </script>
 <script>
 /* Light mode for the Wall's reading panels (theme.js). The painted Wall itself stays as artwork.

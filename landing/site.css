@@ -1,0 +1,117 @@
+@font-face{font-family:Scripture;src:url(fonts/source-serif-4-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Scripture;src:url(fonts/source-serif-4-latin-400-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:Field;src:url(fonts/source-sans-3-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:Field;src:url(fonts/source-sans-3-latin-600-normal.woff2) format("woff2");font-weight:600;font-display:swap}
+:root{color-scheme:dark;--bg:#111c1a;--deep:#0c1513;--panel:#172522;--cream:#f7efdf;--gold:#e8bc7b;--muted:#c7c8b8;--rule:#465047;--serif:Scripture,Georgia,serif;--sans:Field,system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font:400 18px/1.48 var(--sans);overflow-wrap:break-word}
+h1,h2,h3,p,figure,blockquote{margin:0}button{font:inherit;cursor:pointer}a{color:inherit;text-decoration:none}a:hover{text-decoration:underline;text-underline-offset:4px}:focus-visible{outline:3px solid #ffce8d;outline-offset:4px}[hidden]{display:none!important}
+.shell{width:min(100% - 84px,1240px);margin-inline:auto}.skip{position:absolute;top:0;left:0;transform:translateY(-130%);background:var(--cream);color:var(--deep);z-index:10;padding:10px}.skip:focus{transform:none}
+.masthead{height:77px;background:#0d1614;border-bottom:1px solid #4e513f;position:relative;z-index:2}.mast{height:100%;display:flex;justify-content:space-between;align-items:center;gap:15px}.brand{display:flex;align-items:center;gap:12px;font:400 25px/1 var(--serif);white-space:nowrap}.brand svg{width:38px;height:38px;color:var(--gold);flex:none}.brand small{display:block;font:600 10px/1.25 var(--sans);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-top:7px}.mast nav{display:flex;align-items:center;gap:26px;color:var(--muted);font-weight:600}.nav-read{padding:8px 13px;border:1px solid #816946;color:var(--cream)}
+.hero{position:relative;isolation:isolate;background:#0e1714;overflow:hidden;border-bottom:1px solid #69563a}
+.hero-art{position:absolute;inset:0 0 0 29%;background:url(art/cross.webp) center 56%/cover no-repeat;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#0e1714 18%,#0e1714 30%,#0e1714ee 37%,#0e171441 62%,transparent 78%),linear-gradient(0deg,#0e1714ee,transparent 23%)}
+.hero-inner{position:relative;min-height:clamp(520px,47vw,650px);display:grid;align-content:center;padding-block:62px 87px}.hero-copy{max-width:715px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--gold);font:600 13px/1.35 var(--sans);letter-spacing:.17em;text-transform:uppercase}.eyebrow span{width:24px;height:1px;background:#b58d57}.hero h1{font:400 clamp(61px,7.2vw,110px)/.99 var(--serif);letter-spacing:-.059em;margin:19px 0 21px;text-shadow:0 2px 24px #0e171477}.hero h1 em{color:#f2c785;font-weight:400}.hero-dek{max-width:37ch;font-size:clamp(18px,2vw,22px);color:#e0daca;line-height:1.47;text-shadow:0 1px 10px #0e1714}.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:9px 16px;border:1px solid transparent;border-radius:3px;font-weight:600;font-size:17px;text-align:center}.main-button{background:var(--gold);color:#1d2118;border-color:var(--gold)}.main-button:hover{background:#f4d399}.outline{border-color:#a59170;background:#16201ba6}.hero-caption{position:absolute;right:0;bottom:19px;display:flex;gap:9px;align-items:center;text-shadow:0 2px 4px #000;font-size:14px}.hero-caption span{width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}.hero-caption i{color:var(--muted);font-size:13px}
+.ribbon{background:#1b2924;border-bottom:1px solid var(--rule)}.ribbon-inner{display:flex;flex-wrap:wrap;align-items:center;gap:14px 26px;padding:14px 0}.ribbon-inner>a{font-size:16px;font-weight:600;color:#e9dbc0}.ribbon-inner>span{font-size:12px;color:var(--gold);letter-spacing:.12em;text-transform:uppercase;border-right:1px solid #657064;padding-right:20px}
+.explore{padding-block:65px 72px}.section-intro{margin-bottom:26px}.section-intro h2{font:400 clamp(36px,5vw,65px)/1.05 var(--serif);letter-spacing:-.043em;margin:9px 0 11px}.section-intro>p:not(.eyebrow){font-size:19px;color:var(--muted);max-width:52ch}
+.experience{border:1px solid #647060;background:#14211e}
+.experience-body{display:grid;grid-template-columns:minmax(0,1.62fr) minmax(300px,1fr)}.scene-figure{background:#0c1816;min-height:390px;position:relative;isolation:isolate;overflow:hidden}.scene-figure img{position:absolute;width:100%;height:100%;inset:0;object-fit:cover;object-position:center 53%}.scene-figure[data-era=eden] img,.scene-figure[data-era=bethlehem] img{object-position:center 58%}.scene-figure::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#091211da,transparent 32%);pointer-events:none}.scene-figure figcaption{position:absolute;bottom:15px;left:16px;color:#fbecce;font-size:14px;z-index:1}
+.scene-copy{padding:clamp(21px,3.8vw,43px) clamp(20px,3vw,37px);align-self:center}.scene-copy h3{font:400 clamp(34px,4.3vw,55px)/1.04 var(--serif);letter-spacing:-.041em;margin:7px 0 13px}.scene-copy>p:not(.eyebrow){color:#e2decd}.scene-copy .scene-reference{font-family:var(--serif);font-style:italic;margin-top:11px;color:var(--gold)!important}.scene-choices{display:flex;flex-wrap:wrap;gap:6px;margin:18px 0}.scene-choices button{border:1px solid #697163;background:#0f1c18;color:var(--cream);min-height:40px;padding:6px 10px;border-radius:3px;font-size:15px;font-weight:600}.scene-choices button[aria-pressed=true]{background:#314238;border-color:#c2ab82}.scene-links{display:flex;gap:10px 13px;align-items:center;flex-wrap:wrap}.scene-links a:last-child:not(.button){font-weight:600;color:var(--gold);font-size:16px;text-decoration:underline;text-underline-offset:3px}
+.library{background:#1b2823;border-block:1px solid #435045}.library-inner{padding-block:57px 63px}.library-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:32px}.reading{background:#22332b;border-top:1px solid #bca37a;padding:25px 29px}.reading h3{font:400 36px/1.05 var(--serif);margin:6px 0 10px}.reading blockquote{font:italic 400 clamp(22px,3vw,31px)/1.25 var(--serif);color:#fae7bf;margin:10px 0}.reading p:not(.eyebrow){color:var(--muted);font-size:17px}.reading .verse{letter-spacing:.095em;text-transform:uppercase;font-size:13px!important;margin-bottom:13px}.reading .verse span{color:var(--gold)}.reading a{display:inline-block;color:var(--gold);font-weight:600;text-decoration:underline;text-underline-offset:4px;margin-top:14px}
+.library-list{border-top:1px solid #69715e}.library-list a{display:grid;grid-template-columns:38px minmax(0,1fr) auto;align-items:center;border-bottom:1px solid #657060;padding:16px 0;gap:9px}.library-list .number,.link-mark{color:var(--gold)}.library-list strong{display:block;font:400 27px/1.05 var(--serif);margin-bottom:5px}.library-list small{display:block;color:var(--muted);font-size:16px}.link-mark{font:400 28px/1 var(--serif)}
+.confession{text-align:center;padding-block:46px 50px}.confession svg{width:34px;height:34px;color:var(--gold);margin-bottom:10px}.confession p{font:italic 400 clamp(23px,3vw,36px)/1.22 var(--serif);max-width:29ch;margin:auto}.confession>span{display:block;margin:12px 0 0;color:var(--gold);font-weight:600;text-transform:uppercase;letter-spacing:.13em;font-size:13px}
+.footer{background:#0c1613;border-top:1px solid #556050}.footer-inner{padding-block:20px;display:flex;justify-content:space-between;align-items:center;gap:9px 18px;flex-wrap:wrap;font-size:15px;color:var(--muted)}.footer-inner>span{font-family:var(--serif);color:var(--cream);font-size:21px}
+@media(max-width:950px){.shell{width:min(100% - 48px,1240px)}.hero-art{left:17%}.hero::after{background:linear-gradient(90deg,#0e1714 17%,#0e1714eb 31%,#0e171465 66%,transparent),linear-gradient(0deg,#0e1714ee,transparent 21%)}.hero-inner{min-height:530px}}
+@media(max-width:690px){.shell{width:calc(100% - 34px)}.masthead{height:66px}.brand{font-size:21px;gap:7px}.brand svg{width:29px;height:29px}.brand small{font-size:9px;margin-top:5px}.mast nav{gap:10px;font-size:15px}.mast nav>a:nth-child(2){display:none}.nav-read{padding:6px 8px}.hero-art{inset:0;background-position:56% 61%}.hero::after{background:linear-gradient(0deg,#0e1714 0%,#0e1714f3 21%,#0e1714da 41%,#0e17147a 63%,#0e17141c 100%),linear-gradient(90deg,#0e171444,transparent 89%)}.hero-inner{min-height:520px;align-content:end;padding-block:105px 48px}.hero h1{font-size:clamp(48px,11.9vw,74px);margin:11px 0 13px}.hero .eyebrow{font-size:12px}.hero-dek{font-size:18px}.hero-actions{margin-top:21px;gap:7px}.hero-actions .button{font-size:16px;padding-inline:10px}.hero-caption{bottom:12px;right:auto;left:0;font-size:12px}.hero-caption i{font-size:12px}.ribbon-inner{gap:6px 16px;padding-block:10px}.ribbon-inner>span{width:100%;border:0}.ribbon-inner>a{font-size:15px}.explore{padding-block:42px 48px}.experience-body{grid-template-columns:1fr}.scene-figure{min-height:220px;aspect-ratio:1.62}.scene-copy{padding:16px}.section-intro>p:not(.eyebrow){font-size:17px}.library-inner{padding-block:43px 47px}.library-grid{grid-template-columns:1fr;gap:22px}.reading{padding:20px}.confession{padding-block:37px}.footer-inner{align-items:flex-start}.footer-inner>p{order:3;width:100%}}
+@media(max-width:365px){.mast nav>a:first-child{display:none}.hero-inner{min-height:490px}.hero-actions .button{font-size:15px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Keep Bible Wall's portrait artwork framed like a book plate. */
+.scene-figure[data-era^="wall-"] img{object-fit:contain;object-position:center}
+.scene-figure[data-era^="wall-"]::before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at center,#344538,#0c1816 78%)}
+
+/* A small, readable prayer card between the hero and feature sampler. */
+.prayer-wrap{padding-top:clamp(23px,3.8vw,42px);scroll-margin-top:80px}
+.prayer-card{background:#eee5d0;color:#212922;border:1px solid #d9c394;border-top:3px solid #a9854f;border-radius:3px;padding:clamp(15px,2.4vw,27px) clamp(16px,3vw,34px)}
+.prayer-header{display:flex;align-items:center;gap:10px;padding-bottom:10px;border-bottom:1px solid #ae9c77;color:#574326}
+.prayer-header svg{width:24px;height:24px;flex:none}
+.prayer-header h2,.prayer-header time{font-family:var(--sans);font-weight:700;font-size:14px;line-height:1.2;letter-spacing:.09em;text-transform:uppercase}
+.prayer-header time{margin-left:auto;white-space:nowrap}
+.prayer-body{display:grid;grid-template-columns: minmax(0,.9fr) minmax(0,1.35fr);align-items:center;padding-top:15px}
+.prayer-scripture{margin:0;padding-inline-end:clamp(14px,3vw,30px)}
+.prayer-scripture blockquote{font:italic 400 clamp(20px,2.15vw,30px)/1.18 var(--serif);margin:0;color:#402c19}
+.prayer-scripture figcaption{margin-top:8px;font-size:14px;font-weight:700;color:#4d4737}
+.prayer-words{border-left:1px solid #ae9c77;padding-left:clamp(14px,3vw,30px)}
+.prayer-words h3{font:600 clamp(21px,2.1vw,28px)/1.12 var(--serif);margin:0 0 5px}
+.prayer-words p{font-size:clamp(16px,1.5vw,19px);line-height:1.45;margin:0}
+@media(max-width:600px){
+ .prayer-body{grid-template-columns:1fr;gap:11px;padding-top:10px}
+ .prayer-scripture{padding:0}
+ .prayer-scripture blockquote{font-size:20px;line-height:1.19}
+ .prayer-scripture figcaption{margin-top:5px}
+ .prayer-words{padding:9px 0 0;border-left:0;border-top:1px solid #b7a784}
+ .prayer-wrap + .explore{padding-top:31px}
+}
+.prayer-scripture figcaption a{color:#554019;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}
+
+/* Illustrated entry cards, with the full sampler tucked away until requested. */
+.feature-gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(10px,1.6vw,20px)}
+.feature-card{display:flex;flex-direction:column;align-items:stretch;min-width:0;padding:0;text-align:left;color:var(--cream);background:#1c2b25;border:1px solid #657464;border-radius:6px;overflow:hidden;transition:border-color .18s,background-color .18s,box-shadow .18s}
+.feature-card:hover,.feature-card[aria-expanded=true]{background:#26392e;border-color:#d4ad70;box-shadow:0 0 0 1px #d4ad70}
+.feature-card img{display:block;width:100%;height:auto;aspect-ratio:1.8;object-fit:cover;background:#101a17;border-bottom:1px solid #70806e}
+.feature-card-copy{display:flex;flex-direction:column;gap:3px;padding:clamp(10px,1.45vw,17px)}
+.feature-card strong{font:600 clamp(20px,2.25vw,29px)/1.06 var(--serif);letter-spacing:-.024em}
+.feature-card small{color:#ded8c7;font:500 clamp(14px,1.33vw,17px)/1.26 var(--sans)}
+#feature-preview{margin-top:22px;scroll-margin-top:14px}
+.experience-bar{display:flex;gap:12px;align-items:center;justify-content:space-between;background:#1d2a23;color:#f4d9ad;padding:5px 14px;border-bottom:1px solid #647060;font-size:14px;font-weight:700}
+.experience-bar button{background:#18251e;color:var(--cream);padding:3px 10px;min-height:44px;border:1px solid #637463;border-radius:3px;font-weight:600}
+#scene-title:focus:not(:focus-visible){outline:none}
+@media(max-width:760px){
+ .feature-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .feature-card-copy{min-height:75px}
+ .feature-card img{aspect-ratio:1.95}
+}
+@media(prefers-reduced-motion:reduce){.feature-card{transition:none}}
+
+/* The opening is always readable; the rest is a native disclosure. */
+.masthead{position:sticky;top:0;z-index:10}
+.mast nav>.nav-home{display:inline-flex;min-height:44px;align-items:center;font-weight:700}
+.prayer-opening{padding-top:11px}
+.prayer-opening h3{font:600 clamp(21px,2.15vw,28px)/1.13 var(--serif);margin:0 0 4px}
+.prayer-opening p{font-size:clamp(16px,1.5vw,19px);line-height:1.45}
+.prayer-disclosure summary{display:inline-flex;align-items:center;gap:7px;cursor:pointer;min-height:44px;padding-right:6px;font-size:15px;font-weight:700;color:#5a3b19;list-style:none;text-decoration:underline;text-underline-offset:3px}
+.prayer-disclosure summary::-webkit-details-marker{display:none}
+.prayer-disclosure summary::before{content:"+";width:14px;text-align:center;text-decoration:none}
+.prayer-disclosure[open] summary::before{content:"−"}
+.prayer-disclosure:not([open]) .prayer-collapse,.prayer-disclosure[open] .prayer-expand{display:none}
+.prayer-disclosure summary:focus-visible,.prayer-card a:focus-visible{outline-color:#775225}
+.prayer-disclosure .prayer-body{grid-template-columns:1fr;gap:13px;align-items:start;padding-top:0}
+.prayer-disclosure .prayer-words{padding:0;border:0}
+.prayer-disclosure .prayer-scripture{padding:12px 0 1px;border-top:1px solid #b7a784}
+.prayer-disclosure .prayer-scripture blockquote{font-size:clamp(18px,2vw,24px)}
+#explore,#library,#feature-preview,#daily-prayer{scroll-margin-top:85px}
+#headline:focus{outline:none}
+@media(max-width:690px){.landing .mast nav>a[href="#explore"],.landing .mast nav>a[href*="study"]{display:none}}
+.tool-view{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+.tool-view .masthead{position:static;flex:none}
+.tool-view .masthead nav{font-size:14px}
+.tool-view #live-tool{border:0;background:#f8f5ee;width:100%;flex:1;min-height:0;display:block}
+.tool-view #tool-unavailable{padding-top:36px}
+@media(max-width:690px){.tool-view .mast nav>a.tool-direct{display:inline-flex;align-items:center;min-height:44px}.tool-view .masthead{height:59px}}
+@media(max-width:350px){.tool-view .mast .tool-direct{font-size:12px}.landing .nav-read{font-size:13px}}
+.scene-figure[data-era="live-wall"] img,.scene-figure[data-era="live-atlas"] img{object-fit:contain;object-position:center}
+
+/* The artwork changes only at launch/re-entry; the page never runs a carousel. */
+.hero-art{background-image:var(--hero-art,url(art/cross.webp))}
+.hero-caption b{font-weight:600}
+:root[data-hero-artwork="jerusalem"] .hero-art{background-position:64% 46%}
+:root[data-hero-artwork="exodus"] .hero-art{background-position:48% 54%}
+:root[data-hero-artwork="history"] .hero-art{background-position:73% 52%}
+:root[data-hero-artwork="gospels"] .hero-art{background-position:62% 52%}
+@media(max-width:690px){
+ :root[data-hero-artwork="jerusalem"] .hero-art{background-position:68% 52%}
+ :root[data-hero-artwork="gospels"] .hero-art{background-position:60% 52%}
+ :root[data-hero-artwork="history"] .hero-art{background-position:78% 53%}
+ :root[data-hero-artwork="exodus"] .hero-art{background-position:54% 55%}
+}
+@media(max-width:690px){.landing .nav-read-tail{display:none}.landing .nav-read{white-space:nowrap}}
