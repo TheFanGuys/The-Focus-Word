@@ -2,7 +2,7 @@
 (async()=>{
 const root=document.getElementById('religions');
 const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
-let d;try{d=await fetch('data/religions/religions.json?v=2').then(r=>r.json())}catch{root.textContent='Could not load. Check your connection.';return}
+let d;try{d=await fetch('data/religions/religions.json?v=3').then(r=>r.json())}catch{root.textContent='Could not load. Check your connection.';return}
 const by=Object.fromEntries(d.religions.map(r=>[r.id,r]));
 function sourcePanel(record){
   const section=el('section','faith-key');section.append(el('h2',null,record.title),el('p',null,record.text));
@@ -27,6 +27,7 @@ function index(){
     el('p','doctrine-lede','What the major religions teach about God, the human problem, the way to be made right and life after death, side by side, with their own scriptures to read.'));
   if(d.confession)root.append(sourcePanel(d.confession));
   root.append(jesusComparison());
+  if(d.crucifixion)root.append(sourcePanel(d.crucifixion));
   const grid=el('div','doctrine-cards');
   for(const r of d.religions){const c=el('a','doctrine-card religion-card');c.href='#'+r.id;const t=el('strong');t.append(el('span','religion-icon',r.icon),' '+r.name);c.append(t,el('span',null,r.followers+' · '+r.origin));grid.append(c)}
   root.append(grid);
@@ -37,7 +38,7 @@ function index(){
   for(const [k,label] of d.rows){const tr=el('tr');tr.append(el('th',null,label));for(const r of d.religions)tr.append(el('td',null,r[k]));body.append(tr)}
   tb.append(body);wrap.append(tb);sec.append(wrap);root.append(sec);
   const lib=el('section');lib.append(el('h2',null,'Read their scriptures'));const p=el('p');const a=el('a',null,'Open the sacred texts library →');a.href='texts.html';p.append(a);lib.append(p);root.append(lib);
-  const src=el('p','doctrine-status');const pl=el('a',null,d.population.source);pl.href=d.population.url;pl.target='_blank';pl.rel='noopener noreferrer';src.append('Followers: ',pl,'. '+d.population.other+' '+d.note);root.append(src);
+  const src=el('p','doctrine-status');const pl=el('a',null,d.population.source);pl.href=d.population.url;pl.target='_blank';pl.rel='noopener noreferrer';src.append('Followers: ',pl,'. '+d.population.other);root.append(src);
   scrollTo(0,0);
 }
 function profile(r){
@@ -50,6 +51,7 @@ function profile(r){
   root.append(facts);
   if(r.christian){const s=el('section','doctrine-differ');s.append(el('h2',null,'Compared with Christianity'));const dv=el('div','doctrine-diff');dv.append(el('p',null,r.christian));s.append(dv);root.append(s)}
   if(r.id==='christianity'&&d.confession)root.append(sourcePanel(d.confession));
+  if((r.id==='christianity'||r.id==='judaism')&&d.crucifixion)root.append(sourcePanel(d.crucifixion));
   if(r.sourceNote)root.append(sourcePanel(r.sourceNote));
   if(r.reading?.length){const s=el('nav','doctrine-related');s.append(el('h2',null,'Read'));for(const x of r.reading){const l=el('a','doctrine-chip',x.label);l.href=x.href;s.append(l)}root.append(s)}
   root.append(el('p','doctrine-status',d.note));scrollTo(0,0);
