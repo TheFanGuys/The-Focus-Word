@@ -22,7 +22,7 @@ window.addEventListener('resize',toggleReadingLocation);
 
 const id=()=>`${state.book+1}.${state.chapter+1}.${state.verse+1}`;
 function fillChapters(select,bookIndex,chapter){select.replaceChildren();for(let i=0;i<books[bookIndex].chapters;i++)select.add(new Option(String(i+1),i));select.value=chapter}
-function populateChapter(){fillChapters($('chapter'),state.book,state.chapter);$('book').value=state.book;$('jump-book').value=state.book;fillChapters($('jump-chapter'),state.book,state.chapter)}
+function populateChapter(){fillChapters($('chapter'),state.book,state.chapter);$('book').value=state.book;$('jump-book').value=state.book;fillChapters($('jump-chapter'),state.book,state.chapter);window.ReaderBookPicker?.sync()}
 async function getBook(b){if(!cache.has(b)){const response=await fetch(`data/${books[b].file}`);if(!response.ok)throw Error('Bible text is unavailable. Finish the offline download while connected.');cache.set(b,await response.json())}return cache.get(b)}
 async function normalize(){while(true){let data=await getBook(state.book);if(state.verse<data[state.chapter].length)return;if(state.chapter+1<data.length){state.chapter++;state.verse=0;continue}if(state.book+1<books.length){state.book++;state.chapter=0;state.verse=0;continue}state.verse=data[state.chapter].length-1;return}}
 async function move(direction){
