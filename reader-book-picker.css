@@ -1,0 +1,20 @@
+.reader-bar #book-picker-toggle{display:flex;align-items:center;justify-content:space-between;gap:7px;flex:1 1 auto;min-width:0;min-height:44px;padding:0 10px;border:1px solid #b9c6c9;border-radius:10px;background:#fff;color:#172c39;font:600 16px "Source Sans 3",system-ui,sans-serif;text-align:left}
+#book-picker-toggle[hidden],#jump-book[hidden]{display:none!important}
+#book-picker-current{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#book-picker-toggle svg{flex:none}
+html[data-theme=dark] .reader-bar #book-picker-toggle{border-color:#3f4648;background:#1a1a1a;color:#c6dbe8}
+#book-picker{--picker-ink:#172c39;--picker-bg:#faf8f3;--picker-line:#b8c5c7;--picker-item:#fff;--picker-active:#e5eeeb;position:fixed;inset-inline:0;top:min(11dvh,84px);bottom:auto;margin:0 auto;width:min(480px,calc(100% - 24px));max-height:min(78dvh,640px);border:1px solid var(--picker-line);border-radius:16px;background:var(--picker-bg);color:var(--picker-ink);padding:14px;overflow:hidden;box-shadow:0 16px 54px #0d192a4a}
+#book-picker[open]{display:flex;flex-direction:column}
+html[data-theme=dark] #book-picker{--picker-ink:#e4eaf1;--picker-bg:#202622;--picker-line:#52635f;--picker-item:#262e2b;--picker-active:#34463e}
+#book-picker::backdrop{background:#111b22a0}
+.book-picker-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:10px}
+.book-picker-head h2{margin:0;color:inherit;font-size:1.35rem;line-height:1.15}
+#book-picker-close,#book-picker-results button{min-height:44px;border:1px solid var(--picker-line);border-radius:8px;background:var(--picker-item);color:inherit;font:600 16px "Source Sans 3",system-ui,sans-serif}
+#book-picker-close{padding:0 13px}
+#book-picker-search{width:100%;min-height:46px;padding:8px 12px;background:var(--picker-item);color:inherit;border:1px solid var(--picker-line);border-radius:9px;font:600 16px "Source Sans 3",system-ui,sans-serif}
+#book-picker-status{min-height:20px;margin:8px 0 5px;font:500 14px "Source Sans 3",system-ui,sans-serif;color:inherit}
+#book-picker-results{min-height:0;max-height:46dvh;overflow:auto;overscroll-behavior:contain;list-style:none;padding:3px;margin:0;display:grid;gap:5px}
+#book-picker-results button{width:100%;text-align:left;padding:6px 12px}
+#book-picker-results button:hover,#book-picker-results button[aria-current="true"]{background:var(--picker-active)}
+#book-picker button:focus-visible,#book-picker input:focus-visible{outline:2px solid #558b9e;outline-offset:2px}
+@media(max-width:560px){#book-picker{top:max(env(safe-area-inset-top,0px),5dvh);max-height:58dvh}#book-picker-results{max-height:32dvh}}
