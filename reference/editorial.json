@@ -634,865 +634,748 @@
   "step-04138": {
     "summary": "In Revelation, Abaddon is the Hebrew name of the angel of the bottomless pit. The same verse calls him Apollyon in Greek.",
     "detail": "The angel is named as king over the locusts in the fifth-trumpet vision. The verse identifies the figure by his two names; it does not name him Satan.",
-    "evidence": [
-      {
-        "ref": "66.9.11",
-        "label": "Revelation 9:11"
-      }
+    "refs": [
+      "66.9.11"
     ],
     "status": ""
   },
   "step-04139": {
     "summary": "Abib is the month in which Israel came out of Egypt. The corresponding month is called Nisan in later biblical books.",
     "detail": "Deuteronomy tells Israel to keep the Passover in Abib because the LORD brought them out in that month. Esther calls Nisan the first month.",
-    "evidence": [
-      {
-        "ref": "2.13.4",
-        "label": "Exodus 13:4"
-      },
-      {
-        "ref": "5.16.1",
-        "label": "Deuteronomy 16:1"
-      },
-      {
-        "ref": "17.3.7",
-        "label": "Esther 3:7"
-      }
+    "refs": [
+      "2.13.4",
+      "5.16.1",
+      "17.3.7",
+      "2.23.15",
+      "2.34.18",
+      "16.2.1"
     ],
     "status": ""
   },
   "step-04140": {
     "summary": "Adar is the twelfth month in the calendar used in Esther.",
     "detail": "Haman’s lot fell on Adar. Esther 9 recounts the reversal of his plot and sets the annual observance of Purim on the fourteenth and fifteenth days of the month.",
-    "evidence": [
-      {
-        "ref": "17.3.7",
-        "label": "Esther 3:7"
-      },
-      {
-        "ref": "17.9.21",
-        "label": "Esther 9:21"
-      }
+    "refs": [
+      "17.3.7",
+      "17.9.21",
+      "17.3.13",
+      "17.8.12",
+      "17.9.1",
+      "17.9.15",
+      "17.9.17",
+      "17.9.19"
     ],
     "status": ""
   },
   "step-04141": {
     "summary": "Alamoth appears as a direction for musicians in the account of bringing the ark to Jerusalem.",
     "detail": "First Chronicles mentions psalteries played ‘on Alamoth.’ The term also occurs in the heading of Psalm 46. The passages do not tell us exactly how the music was performed.",
-    "evidence": [
-      {
-        "ref": "13.15.20",
-        "label": "1 Chronicles 15:20"
-      },
-      {
-        "ref": "19.46.1",
-        "label": "Psalms 46:1"
-      }
+    "refs": [
+      "13.15.20",
+      "19.46.1"
     ],
     "status": ""
   },
   "step-04142": {
     "summary": "Alpha is the first letter of the Greek alphabet. In Revelation it is paired with Omega, the last.",
     "detail": "Revelation explains the pair as ‘the beginning and the ending.’ The letters work together as a title, rather than naming two separate figures.",
-    "evidence": [
-      {
-        "ref": "66.1.8",
-        "label": "Revelation 1:8"
-      },
-      {
-        "ref": "66.22.13",
-        "label": "Revelation 22:13"
-      }
+    "refs": [
+      "66.1.8",
+      "66.22.13",
+      "66.21.6"
     ],
     "status": ""
   },
   "step-04148": {
     "summary": "Ashima is named among the gods made by settlers brought into Samaria after the Assyrian conquest.",
     "detail": "The people from Hamath made Ashima. The same passage assigns different gods to other groups, so Ashima is not another name for every idol mentioned in the list.",
-    "evidence": [
-      {
-        "ref": "12.17.24",
-        "label": "2 Kings 17:24"
-      },
-      {
-        "ref": "12.17.30",
-        "label": "2 Kings 17:30"
-      }
+    "refs": [
+      "12.17.24",
+      "12.17.30"
     ],
     "status": ""
   },
   "step-04149": {
     "summary": "Ashtaroth is a name used for objects of worship associated with Ashtoreth; it is also a place name in other passages.",
     "detail": "Here the spelling refers to worship, not to a town. Judges says Israel forsook the LORD and served Baal and Ashtaroth; in 1 Samuel the Israelites put them away.",
-    "evidence": [
-      {
-        "ref": "7.2.13",
-        "label": "Judges 2:13"
-      },
-      {
-        "ref": "9.7.3",
-        "label": "1 Samuel 7:3"
-      }
+    "refs": [
+      "7.2.13",
+      "9.7.3",
+      "7.10.6",
+      "9.7.4",
+      "9.12.10",
+      "9.31.10"
     ],
     "status": ""
   },
   "step-04150": {
     "summary": "Ashtoreth is called the goddess of the Zidonians, or Sidonians, in the account of Solomon.",
     "detail": "First Kings names her among the gods Solomon followed. Second Kings records that Josiah defiled the high place Solomon had built for her.",
-    "evidence": [
-      {
-        "ref": "11.11.5",
-        "label": "1 Kings 11:5"
-      },
-      {
-        "ref": "12.23.13",
-        "label": "2 Kings 23:13"
-      }
+    "refs": [
+      "11.11.5",
+      "12.23.13",
+      "11.11.33"
     ],
     "status": ""
   },
   "step-04152": {
     "summary": "Baal is a title meaning ‘lord’ or ‘master,’ used in many biblical passages for a deity Israel was forbidden to worship.",
     "detail": "Baal-peor is the form named in Numbers 25. In the story of Gideon, Baal has an altar that Gideon is told to tear down. Compound names and local settings matter.",
-    "evidence": [
-      {
-        "ref": "4.25.3",
-        "label": "Numbers 25:3"
-      },
-      {
-        "ref": "7.6.25",
-        "label": "Judges 6:25"
-      }
+    "refs": [
+      "4.25.3",
+      "7.6.25",
+      "4.25.5",
+      "5.4.3",
+      "7.2.13",
+      "7.6.28",
+      "7.6.30",
+      "7.6.31",
+      "7.6.32",
+      "7.8.33",
+      "11.16.31",
+      "11.16.32",
+      "11.18.19",
+      "11.18.21",
+      "11.18.22",
+      "11.18.25",
+      "11.18.26",
+      "11.18.40",
+      "11.19.18",
+      "11.22.53",
+      "12.3.2",
+      "12.10.18",
+      "12.10.19",
+      "12.10.20",
+      "12.10.21",
+      "12.10.22",
+      "12.10.23",
+      "12.10.25",
+      "12.10.26",
+      "12.10.27",
+      "12.10.28",
+      "12.11.18",
+      "12.17.16",
+      "12.21.3",
+      "12.23.4",
+      "12.23.5",
+      "14.23.17",
+      "19.106.28",
+      "24.2.8",
+      "24.7.9",
+      "24.11.13",
+      "24.11.17",
+      "24.12.16",
+      "24.19.5",
+      "24.23.13",
+      "24.23.27",
+      "24.32.29",
+      "24.32.35",
+      "28.2.8",
+      "28.9.10",
+      "28.13.1",
+      "36.1.4"
     ],
     "status": ""
   },
   "step-04153": {
     "summary": "Baal-berith is the god the Israelites turned to after Gideon’s death; the name means ‘lord of the covenant.’",
     "detail": "Judges next mentions a house of Baal-berith. The men of Shechem take silver from it and give it to Abimelech, who uses it to hire followers.",
-    "evidence": [
-      {
-        "ref": "7.8.33",
-        "label": "Judges 8:33"
-      },
-      {
-        "ref": "7.9.4",
-        "label": "Judges 9:4"
-      }
+    "refs": [
+      "7.8.33",
+      "7.9.4"
     ],
     "status": ""
   },
   "step-04155": {
     "summary": "Behemoth is the powerful creature God describes near the end of Job.",
     "detail": "It eats grass, has great strength, and is described beside rivers and reeds. The passage’s point is the creature’s power under its Maker; it does not name a modern species.",
-    "evidence": [
-      {
-        "ref": "18.40.15",
-        "label": "Job 40:15"
-      },
-      {
-        "ref": "18.40.23",
-        "label": "Job 40:23"
-      }
+    "refs": [
+      "18.40.15",
+      "18.40.23"
     ],
     "status": ""
   },
   "step-04156": {
     "summary": "Bel is a Babylonian deity named in prophecies against Babylon.",
     "detail": "Isaiah pictures Bel and Nebo bowing down and their idols becoming burdens for animals. The contrast in the next verses is with the LORD, who carries his people.",
-    "evidence": [
-      {
-        "ref": "23.46.1",
-        "label": "Isaiah 46:1"
-      },
-      {
-        "ref": "23.46.4",
-        "label": "Isaiah 46:4"
-      },
-      {
-        "ref": "24.50.2",
-        "label": "Jeremiah 50:2"
-      }
+    "refs": [
+      "23.46.1",
+      "23.46.4",
+      "24.50.2",
+      "24.51.44"
     ],
     "status": ""
   },
   "step-04157": {
     "summary": "Here Boaz is the name of a pillar at Solomon’s temple, not the person in the book of Ruth.",
     "detail": "The temple account puts Boaz on the left of the porch and Jachin on the right. The account in Chronicles also names both pillars.",
-    "evidence": [
-      {
-        "ref": "11.7.21",
-        "label": "1 Kings 7:21"
-      },
-      {
-        "ref": "14.3.17",
-        "label": "2 Chronicles 3:17"
-      }
+    "refs": [
+      "11.7.21",
+      "14.3.17"
     ],
     "status": ""
   },
   "step-04159": {
     "summary": "Bul is named as the eighth month in the account of Solomon’s temple.",
     "detail": "The temple was finished in Bul in Solomon’s eleventh year. The verse says construction took seven years.",
-    "evidence": [
-      {
-        "ref": "11.6.38",
-        "label": "1 Kings 6:38"
-      }
+    "refs": [
+      "11.6.38"
     ],
     "status": ""
   },
   "step-04160": {
     "summary": "Chemosh is the deity associated with Moab in Scripture.",
     "detail": "Numbers calls Moab the ‘people of Chemosh.’ Later, Josiah defiles the high place Solomon had built for Chemosh, which the KJV calls the abomination of the Moabites.",
-    "evidence": [
-      {
-        "ref": "4.21.29",
-        "label": "Numbers 21:29"
-      },
-      {
-        "ref": "12.23.13",
-        "label": "2 Kings 23:13"
-      }
+    "refs": [
+      "4.21.29",
+      "12.23.13",
+      "7.11.24",
+      "11.11.7",
+      "11.11.33",
+      "24.48.7",
+      "24.48.13",
+      "24.48.46"
     ],
     "status": ""
   },
   "step-04163": {
     "summary": "Dagon is named as a god of the Philistines.",
     "detail": "The Philistine rulers gather to sacrifice to Dagon after capturing Samson. In a separate account, Dagon’s image falls before the ark of the LORD in Ashdod.",
-    "evidence": [
-      {
-        "ref": "7.16.23",
-        "label": "Judges 16:23"
-      },
-      {
-        "ref": "9.5.2",
-        "label": "1 Samuel 5:2"
-      },
-      {
-        "ref": "9.5.4",
-        "label": "1 Samuel 5:4"
-      }
+    "refs": [
+      "7.16.23",
+      "9.5.2",
+      "9.5.4",
+      "9.5.3",
+      "9.5.5",
+      "9.5.7",
+      "13.10.10"
     ],
     "status": ""
   },
   "step-04166": {
     "summary": "Elul is the month in which Jerusalem’s wall was completed in Nehemiah’s account.",
     "detail": "Nehemiah gives the exact day: the twenty-fifth of Elul. He says the work took fifty-two days.",
-    "evidence": [
-      {
-        "ref": "16.6.15",
-        "label": "Nehemiah 6:15"
-      }
+    "refs": [
+      "16.6.15"
     ],
     "status": ""
   },
   "step-04168": {
     "summary": "Ethanim is the seventh month named in the account of Solomon bringing the ark into the temple.",
     "detail": "The people gather at a feast in Ethanim, the priests carry in the ark, and the cloud fills the house. The month name dates that gathering.",
-    "evidence": [
-      {
-        "ref": "11.8.2",
-        "label": "1 Kings 8:2"
-      },
-      {
-        "ref": "11.8.6",
-        "label": "1 Kings 8:6"
-      },
-      {
-        "ref": "11.8.10",
-        "label": "1 Kings 8:10"
-      }
+    "refs": [
+      "11.8.2",
+      "11.8.6",
+      "11.8.10"
     ],
     "status": ""
   },
   "step-04171": {
     "summary": "Gabriel is the messenger named in Daniel and Luke.",
     "detail": "Gabriel helps Daniel understand a vision. In Luke he announces John’s birth to Zacharias and is later sent to Mary with the announcement of Jesus’ birth.",
-    "evidence": [
-      {
-        "ref": "27.8.16",
-        "label": "Daniel 8:16"
-      },
-      {
-        "ref": "42.1.19",
-        "label": "Luke 1:19"
-      },
-      {
-        "ref": "42.1.26",
-        "label": "Luke 1:26"
-      }
+    "refs": [
+      "27.8.16",
+      "42.1.19",
+      "42.1.26",
+      "27.9.21"
     ],
     "status": ""
   },
   "step-04175": {
     "summary": "Higgaion is a Hebrew term the KJV leaves untranslated beside Selah in Psalm 9.",
     "detail": "It follows a line about the wicked being caught by their own actions. It may be a musical or reflective direction, but the text does not specify its use.",
-    "evidence": [
-      {
-        "ref": "19.9.16",
-        "label": "Psalms 9:16"
-      }
+    "refs": [
+      "19.9.16"
     ],
     "status": ""
   },
   "step-04176": {
     "summary": "Hosanna comes from a plea meaning ‘save, please’ and is used as a cry of welcome and praise in the Gospels.",
     "detail": "The crowd calls out ‘Hosanna to the Son of David’ as Jesus enters Jerusalem. The blessing that follows echoes Psalm 118:25–26, where the appeal begins ‘Save now.’",
-    "evidence": [
-      {
-        "ref": "40.21.9",
-        "label": "Matthew 21:9"
-      },
-      {
-        "ref": "19.118.25",
-        "label": "Psalms 118:25"
-      },
-      {
-        "ref": "43.12.13",
-        "label": "John 12:13"
-      }
+    "refs": [
+      "40.21.9",
+      "19.118.25",
+      "43.12.13",
+      "40.21.15",
+      "41.11.9",
+      "41.11.10"
     ],
     "status": ""
   },
   "step-04177": {
     "summary": "Jachin is the name given to the right-hand pillar at the porch of Solomon’s temple.",
     "detail": "The left-hand pillar is named Boaz. Other people named Jachin appear elsewhere in the Bible; this entry is about the pillar.",
-    "evidence": [
-      {
-        "ref": "11.7.21",
-        "label": "1 Kings 7:21"
-      },
-      {
-        "ref": "14.3.17",
-        "label": "2 Chronicles 3:17"
-      }
+    "refs": [
+      "11.7.21",
+      "14.3.17"
     ],
     "status": ""
   },
   "step-04181": {
     "summary": "Legion is the name given by the unclean spirits speaking through the man Jesus encounters; the word also denotes a large Roman military unit.",
     "detail": "The passage gives its own reason for the name: ‘for we are many.’ It is not a census of the spirits or a claim that a Roman unit was present.",
-    "evidence": [
-      {
-        "ref": "41.5.9",
-        "label": "Mark 5:9"
-      },
-      {
-        "ref": "42.8.30",
-        "label": "Luke 8:30"
-      }
+    "refs": [
+      "41.5.9",
+      "42.8.30"
     ],
     "status": ""
   },
   "step-04182": {
     "summary": "Leviathan is a mighty creature in Job, the Psalms, and Isaiah. Its role changes with the passage.",
     "detail": "Job asks whether a person can catch it with a hook. Psalm 104 pictures it in the sea as part of God’s creation; Isaiah portrays it as a serpent the LORD will punish.",
-    "evidence": [
-      {
-        "ref": "18.41.1",
-        "label": "Job 41:1"
-      },
-      {
-        "ref": "19.104.26",
-        "label": "Psalms 104:26"
-      },
-      {
-        "ref": "23.27.1",
-        "label": "Isaiah 27:1"
-      }
+    "refs": [
+      "18.41.1",
+      "19.104.26",
+      "23.27.1",
+      "19.74.14"
     ],
     "status": ""
   },
   "step-04183": {
     "summary": "In Jesus’ cry from the cross, ‘Eli’ means ‘my God.’ It is not the name of Eli the priest.",
     "detail": "Matthew translates the cry as ‘My God, my God, why hast thou forsaken me?’ and it echoes the opening of Psalm 22. Mark’s account spells the first word ‘Eloi.’",
-    "evidence": [
-      {
-        "ref": "40.27.46",
-        "label": "Matthew 27:46"
-      },
-      {
-        "ref": "41.15.34",
-        "label": "Mark 15:34"
-      },
-      {
-        "ref": "19.22.1",
-        "label": "Psalms 22:1"
-      }
+    "refs": [
+      "40.27.46",
+      "41.15.34",
+      "19.22.1"
     ],
     "status": ""
   },
   "step-04188": {
     "summary": "Mazzaroth is a Hebrew term in Job 38:32, commonly understood as referring to constellations or their seasonal appearance.",
     "detail": "God asks Job whether he can bring it forth ‘in his season.’ The verse does not give a list of stars or specify exactly which constellations the term includes.",
-    "evidence": [
-      {
-        "ref": "18.38.32",
-        "label": "Job 38:32"
-      }
+    "refs": [
+      "18.38.32"
     ],
     "status": ""
   },
   "step-04189": {
     "summary": "Merodach, also called Marduk, is the Babylonian deity named in Jeremiah’s oracle against Babylon.",
     "detail": "Jeremiah pictures Merodach broken and the city’s idols confounded when Babylon is taken. The name is not a person acting in that scene.",
-    "evidence": [
-      {
-        "ref": "24.50.2",
-        "label": "Jeremiah 50:2"
-      }
+    "refs": [
+      "24.50.2"
     ],
     "status": ""
   },
   "step-04192": {
     "summary": "Molech is named in laws forbidding Israelites to give their children to him or make them pass through fire.",
     "detail": "Leviticus forbids the practice, and 2 Kings says Josiah defiled Topheth so that it could not continue there. The KJV also names Molech in its account of Solomon’s high places.",
-    "evidence": [
-      {
-        "ref": "3.18.21",
-        "label": "Leviticus 18:21"
-      },
-      {
-        "ref": "12.23.10",
-        "label": "2 Kings 23:10"
-      },
-      {
-        "ref": "11.11.7",
-        "label": "1 Kings 11:7"
-      }
+    "refs": [
+      "3.18.21",
+      "12.23.10",
+      "11.11.7",
+      "3.20.2",
+      "3.20.3",
+      "3.20.4",
+      "3.20.5",
+      "11.11.5",
+      "11.11.33",
+      "12.23.13",
+      "24.32.35"
     ],
     "status": ""
   },
   "step-04195": {
     "summary": "In Isaiah 46, Nebo is a Babylonian deity paired with Bel. This is not Mount Nebo.",
     "detail": "The prophet depicts the idols as burdens on weary animals, then contrasts them with the LORD, who bears and delivers his people.",
-    "evidence": [
-      {
-        "ref": "23.46.1",
-        "label": "Isaiah 46:1"
-      },
-      {
-        "ref": "23.46.4",
-        "label": "Isaiah 46:4"
-      }
+    "refs": [
+      "23.46.1",
+      "23.46.4"
     ],
     "status": ""
   },
   "step-04196": {
     "summary": "Nehushtan is what Hezekiah called the bronze serpent Moses had made.",
     "detail": "In Numbers, Moses makes the serpent at the LORD’s instruction. Generations later people are burning incense to it, so Hezekiah breaks it in pieces. The story distinguishes its original use from later worship.",
-    "evidence": [
-      {
-        "ref": "12.18.4",
-        "label": "2 Kings 18:4"
-      },
-      {
-        "ref": "4.21.8",
-        "label": "Numbers 21:8"
-      },
-      {
-        "ref": "4.21.9",
-        "label": "Numbers 21:9"
-      }
+    "refs": [
+      "12.18.4",
+      "4.21.8",
+      "4.21.9"
     ],
     "status": ""
   },
   "step-04197": {
     "summary": "Nergal is the god associated with the settlers from Cuth in 2 Kings.",
     "detail": "The verse distinguishes Nergal from Ashima of Hamath and Succoth-benoth of Babylon. They occur in the account of the peoples resettled in Samaria.",
-    "evidence": [
-      {
-        "ref": "12.17.24",
-        "label": "2 Kings 17:24"
-      },
-      {
-        "ref": "12.17.30",
-        "label": "2 Kings 17:30"
-      }
+    "refs": [
+      "12.17.24",
+      "12.17.30"
     ],
     "status": ""
   },
   "step-04198": {
     "summary": "The new moon marked the beginning of a month and was observed in Israel’s calendar.",
     "detail": "Numbers describes offerings at the beginnings of months. Paul includes the new moon, festivals, and sabbaths among the observances about which believers should not let others judge them.",
-    "evidence": [
-      {
-        "ref": "4.28.11",
-        "label": "Numbers 28:11"
-      },
-      {
-        "ref": "51.2.16",
-        "label": "Colossians 2:16"
-      }
+    "refs": [
+      "4.28.11",
+      "51.2.16"
     ],
     "status": ""
   },
   "step-04199": {
     "summary": "Nibhaz is one of two gods or idols made by the Avites in the account of Samaria’s resettlement.",
     "detail": "The verse pairs Nibhaz with Tartak. It does not describe either figure’s appearance or identify the forms of their worship.",
-    "evidence": [
-      {
-        "ref": "12.17.31",
-        "label": "2 Kings 17:31"
-      }
+    "refs": [
+      "12.17.31"
     ],
     "status": ""
   },
   "step-04201": {
     "summary": "Nisroch is the god Sennacherib was worshipping when his sons killed him.",
     "detail": "Second Kings and Isaiah both name the house of Nisroch. The passages do not identify Nisroch under another name.",
-    "evidence": [
-      {
-        "ref": "12.19.37",
-        "label": "2 Kings 19:37"
-      },
-      {
-        "ref": "23.37.38",
-        "label": "Isaiah 37:38"
-      }
+    "refs": [
+      "12.19.37",
+      "23.37.38"
     ],
     "status": ""
   },
   "step-04202": {
     "summary": "Omega is the last letter of the Greek alphabet. Revelation pairs it with Alpha, the first.",
     "detail": "The same passages explain the force of the title with phrases such as ‘the beginning and the ending’ and ‘the first and the last.’",
-    "evidence": [
-      {
-        "ref": "66.1.8",
-        "label": "Revelation 1:8"
-      },
-      {
-        "ref": "66.22.13",
-        "label": "Revelation 22:13"
-      }
+    "refs": [
+      "66.1.8",
+      "66.22.13",
+      "66.1.11",
+      "66.21.6"
     ],
     "status": ""
   },
   "step-04203": {
     "summary": "Orion is the constellation name used in the KJV in Job and Amos.",
     "detail": "Job names Orion among the works of God and asks whether a person can loosen its bands. Amos also names Orion in a call to seek the LORD who made it.",
-    "evidence": [
-      {
-        "ref": "18.9.9",
-        "label": "Job 9:9"
-      },
-      {
-        "ref": "18.38.31",
-        "label": "Job 38:31"
-      },
-      {
-        "ref": "30.5.8",
-        "label": "Amos 5:8"
-      }
+    "refs": [
+      "18.9.9",
+      "18.38.31",
+      "30.5.8"
     ],
     "status": ""
   },
   "step-04205": {
     "summary": "A Pharisee was a member of a Jewish religious movement active in the time of Jesus.",
     "detail": "The Gospels show Pharisees in several roles, including Jesus’ critics and dinner hosts. John names Nicodemus as a Pharisee who comes to speak with Jesus. The name is a group designation, not a synonym for ‘hypocrite.’",
-    "evidence": [
-      {
-        "ref": "40.23.26",
-        "label": "Matthew 23:26"
-      },
-      {
-        "ref": "42.7.36",
-        "label": "Luke 7:36"
-      },
-      {
-        "ref": "43.3.1",
-        "label": "John 3:1"
-      }
+    "refs": [
+      "40.23.26",
+      "42.7.36",
+      "43.3.1",
+      "42.7.37",
+      "42.7.39",
+      "42.11.37",
+      "42.11.38",
+      "42.18.10",
+      "42.18.11",
+      "44.5.34",
+      "44.23.6",
+      "44.26.5",
+      "50.3.5"
     ],
     "status": ""
   },
   "step-04206": {
     "summary": "Pleiades is the name the KJV uses for a cluster of stars, also called the Seven Sisters.",
     "detail": "Job names the Pleiades with other heavenly formations God made. Later God asks Job whether he can bind their ‘sweet influences,’ contrasting human power with God’s.",
-    "evidence": [
-      {
-        "ref": "18.9.9",
-        "label": "Job 9:9"
-      },
-      {
-        "ref": "18.38.31",
-        "label": "Job 38:31"
-      }
+    "refs": [
+      "18.9.9",
+      "18.38.31"
     ],
     "status": ""
   },
   "step-04207": {
     "summary": "The Preparation is a day of getting ready for a Sabbath or festival. It dates events in the Gospel accounts of Jesus’ death and burial.",
     "detail": "Mark explicitly calls it the day before the Sabbath. John uses ‘the preparation of the passover’ in the trial narrative, so the wording should be read in each Gospel’s own context.",
-    "evidence": [
-      {
-        "ref": "41.15.42",
-        "label": "Mark 15:42"
-      },
-      {
-        "ref": "42.23.54",
-        "label": "Luke 23:54"
-      },
-      {
-        "ref": "43.19.14",
-        "label": "John 19:14"
-      }
+    "refs": [
+      "41.15.42",
+      "42.23.54",
+      "43.19.14",
+      "40.27.62",
+      "43.19.31",
+      "43.19.42"
     ],
     "status": ""
   },
   "step-04209": {
     "summary": "Raca is a contemptuous insult, roughly ‘empty-head’ or ‘worthless person.’",
     "detail": "In the Sermon on the Mount, Jesus goes beyond the act of murder to address anger and the way people speak about one another. ‘Raca’ is the insult in the middle of that warning.",
-    "evidence": [
-      {
-        "ref": "40.5.22",
-        "label": "Matthew 5:22"
-      }
+    "refs": [
+      "40.5.22"
     ],
     "status": ""
   },
   "step-04210": {
     "summary": "Here Rahab is a poetic image of an enemy God subdues, not Rahab the woman of Jericho.",
     "detail": "Psalm 89 sets the defeat of Rahab beside God’s rule over the sea. Isaiah uses the same image, then recalls the drying of the sea and the crossing of the redeemed.",
-    "evidence": [
-      {
-        "ref": "19.89.9",
-        "label": "Psalms 89:9"
-      },
-      {
-        "ref": "19.89.10",
-        "label": "Psalms 89:10"
-      },
-      {
-        "ref": "23.51.9",
-        "label": "Isaiah 51:9"
-      },
-      {
-        "ref": "23.51.10",
-        "label": "Isaiah 51:10"
-      }
+    "refs": [
+      "19.89.9",
+      "19.89.10",
+      "23.51.9",
+      "23.51.10"
     ],
     "status": ""
   },
   "step-04212": {
     "summary": "Here Rimmon is the god worshipped by Naaman’s master, not one of the places or people called Rimmon.",
     "detail": "Naaman asks pardon for his situation at court: his master relies on his arm when bowing in the house of Rimmon. This follows Naaman’s declaration that he will offer sacrifices only to the LORD.",
-    "evidence": [
-      {
-        "ref": "12.5.17",
-        "label": "2 Kings 5:17"
-      },
-      {
-        "ref": "12.5.18",
-        "label": "2 Kings 5:18"
-      }
+    "refs": [
+      "12.5.17",
+      "12.5.18"
     ],
     "status": ""
   },
   "step-04213": {
     "summary": "The Sabbath is the seventh-day rest set apart to the LORD in Israel’s law.",
     "detail": "Exodus 16 connects it to gathering manna: the people are to prepare ahead of the day of rest. Exodus 20 gives the Sabbath command. In the Gospels Jesus teaches that the Sabbath was made for man.",
-    "evidence": [
-      {
-        "ref": "2.16.23",
-        "label": "Exodus 16:23"
-      },
-      {
-        "ref": "2.20.8",
-        "label": "Exodus 20:8"
-      },
-      {
-        "ref": "41.2.27",
-        "label": "Mark 2:27"
-      }
+    "refs": [
+      "2.16.23",
+      "2.20.8",
+      "41.2.27",
+      "2.16.25",
+      "2.16.26",
+      "2.16.29",
+      "2.20.10",
+      "2.20.11",
+      "2.31.14",
+      "2.31.15",
+      "2.31.16",
+      "2.35.2",
+      "2.35.3",
+      "3.16.31",
+      "3.23.3",
+      "3.23.11",
+      "3.23.15",
+      "3.23.16",
+      "3.23.32",
+      "3.24.8",
+      "3.25.2",
+      "3.25.4",
+      "3.25.6",
+      "4.15.32",
+      "4.28.9",
+      "4.28.10",
+      "5.5.12",
+      "5.5.14",
+      "5.5.15",
+      "12.4.23",
+      "12.11.5",
+      "12.11.7",
+      "12.11.9",
+      "12.16.18",
+      "13.9.32",
+      "14.23.4",
+      "14.23.8",
+      "14.36.21",
+      "16.9.14",
+      "16.10.31",
+      "16.13.15",
+      "16.13.16",
+      "16.13.17",
+      "16.13.18",
+      "16.13.19",
+      "16.13.21",
+      "16.13.22",
+      "23.56.2",
+      "23.56.6",
+      "23.58.13",
+      "23.66.23",
+      "24.17.21",
+      "24.17.22",
+      "24.17.24",
+      "24.17.27",
+      "26.46.1",
+      "26.46.4",
+      "26.46.12",
+      "30.8.5",
+      "41.15.42"
     ],
     "status": ""
   },
   "step-04216": {
     "summary": "Selah is a Hebrew term left untranslated in many Psalms and in Habakkuk 3.",
     "detail": "It often appears after a line or group of lines. It may have marked a musical or liturgical break, but the exact instruction is not known; ‘pause’ is a possible reading, not a certain translation.",
-    "evidence": [
-      {
-        "ref": "19.3.2",
-        "label": "Psalms 3:2"
-      },
-      {
-        "ref": "19.3.4",
-        "label": "Psalms 3:4"
-      },
-      {
-        "ref": "35.3.3",
-        "label": "Habakkuk 3:3"
-      }
+    "refs": [
+      "19.3.2",
+      "19.3.4",
+      "35.3.3",
+      "19.3.8",
+      "19.4.2",
+      "19.4.4",
+      "19.7.5",
+      "19.9.16",
+      "19.9.20",
+      "19.20.3",
+      "19.21.2",
+      "19.24.6",
+      "19.24.10",
+      "19.32.4",
+      "19.32.5",
+      "19.32.7",
+      "19.39.5",
+      "19.39.11",
+      "19.44.8",
+      "19.46.3",
+      "19.46.7",
+      "19.46.11",
+      "19.47.4",
+      "19.48.8",
+      "19.49.13",
+      "19.49.15",
+      "19.50.6",
+      "19.52.3",
+      "19.52.5",
+      "19.54.3",
+      "19.55.7",
+      "19.55.19",
+      "19.57.3",
+      "19.57.6",
+      "19.59.5",
+      "19.59.13",
+      "19.60.4",
+      "19.61.4",
+      "19.62.4",
+      "19.62.8",
+      "19.66.4",
+      "19.66.7",
+      "19.66.15",
+      "19.67.1",
+      "19.67.4",
+      "19.68.7",
+      "19.68.19",
+      "19.68.32",
+      "19.75.3",
+      "19.76.3",
+      "19.76.9",
+      "19.77.3",
+      "19.77.9",
+      "19.77.15",
+      "19.81.7",
+      "19.82.2",
+      "19.83.8",
+      "19.84.4",
+      "19.84.8",
+      "19.85.2",
+      "19.87.3",
+      "19.87.6",
+      "19.88.7",
+      "19.88.10",
+      "19.89.4",
+      "19.89.37",
+      "19.89.45",
+      "19.89.48",
+      "19.140.3",
+      "19.140.5",
+      "19.140.8",
+      "19.143.6",
+      "35.3.9",
+      "35.3.13"
     ],
     "status": ""
   },
   "step-04218": {
     "summary": "Sheminith is an instruction associated with instruments in the account of bringing the ark to Jerusalem.",
     "detail": "First Chronicles names harps played ‘on the Sheminith,’ and the heading of Psalm 6 uses the term too. Its form suggests ‘eighth,’ but the precise musical effect is uncertain.",
-    "evidence": [
-      {
-        "ref": "13.15.21",
-        "label": "1 Chronicles 15:21"
-      },
-      {
-        "ref": "19.6.1",
-        "label": "Psalms 6:1"
-      }
+    "refs": [
+      "13.15.21",
+      "19.6.1"
     ],
     "status": ""
   },
   "step-04219": {
     "summary": "Shibboleth was the word used at the Jordan crossings in Judges to distinguish Ephraimites by their speech.",
     "detail": "The men being questioned pronounced it ‘Sibboleth’ instead. The modern use of ‘shibboleth’ for a word or habit that identifies an insider comes from this story.",
-    "evidence": [
-      {
-        "ref": "7.12.5",
-        "label": "Judges 12:5"
-      },
-      {
-        "ref": "7.12.6",
-        "label": "Judges 12:6"
-      }
+    "refs": [
+      "7.12.5",
+      "7.12.6"
     ],
     "status": ""
   },
   "step-04221": {
     "summary": "Shigionoth is a Hebrew term in the heading of Habakkuk’s prayer.",
     "detail": "The chapter closes with a direction to the chief singer about stringed instruments. That supports reading the prayer in a musical setting, but it does not establish the exact meaning of Shigionoth.",
-    "evidence": [
-      {
-        "ref": "35.3.1",
-        "label": "Habakkuk 3:1"
-      },
-      {
-        "ref": "35.3.19",
-        "label": "Habakkuk 3:19"
-      }
+    "refs": [
+      "35.3.1",
+      "35.3.19"
     ],
     "status": ""
   },
   "step-04225": {
     "summary": "Sivan is the third month in the calendar named in Esther.",
     "detail": "On the twenty-third of Sivan, the king’s scribes are called to write Mordecai’s decree, which permits the Jews to defend themselves.",
-    "evidence": [
-      {
-        "ref": "17.8.9",
-        "label": "Esther 8:9"
-      },
-      {
-        "ref": "17.8.11",
-        "label": "Esther 8:11"
-      }
+    "refs": [
+      "17.8.9",
+      "17.8.11"
     ],
     "status": ""
   },
   "step-04228": {
     "summary": "Succoth-benoth is the name given to an object of worship made by settlers from Babylon in Samaria.",
     "detail": "Second Kings mentions it alongside, but distinguishes it from, the gods made by settlers from Cuth and Hamath. This is not the place called Succoth.",
-    "evidence": [
-      {
-        "ref": "12.17.30",
-        "label": "2 Kings 17:30"
-      }
+    "refs": [
+      "12.17.30"
     ],
     "status": ""
   },
   "step-04229": {
     "summary": "Tammuz is the figure mourned by women in Ezekiel’s temple vision. It is not a month name in this verse.",
     "detail": "Ezekiel sees the women at the north gate of the LORD’s house. Their mourning is one of several practices shown to the prophet as the vision moves through the temple.",
-    "evidence": [
-      {
-        "ref": "26.8.14",
-        "label": "Ezekiel 8:14"
-      },
-      {
-        "ref": "26.8.15",
-        "label": "Ezekiel 8:15"
-      }
+    "refs": [
+      "26.8.14",
+      "26.8.15"
     ],
     "status": ""
   },
   "step-04231": {
     "summary": "Tartak is named with Nibhaz among the gods or idols made by the Avites in Samaria.",
     "detail": "The verse gives the name and the people associated with it, but does not describe Tartak’s form or worship.",
-    "evidence": [
-      {
-        "ref": "12.17.31",
-        "label": "2 Kings 17:31"
-      }
+    "refs": [
+      "12.17.31"
     ],
     "status": ""
   },
   "step-04232": {
     "summary": "Tebeth is the tenth month in the calendar named in Esther.",
     "detail": "Esther is taken to Ahasuerus in Tebeth in the seventh year of his reign. The next verse recounts her being made queen in Vashti’s place.",
-    "evidence": [
-      {
-        "ref": "17.2.16",
-        "label": "Esther 2:16"
-      },
-      {
-        "ref": "17.2.17",
-        "label": "Esther 2:17"
-      }
+    "refs": [
+      "17.2.16",
+      "17.2.17"
     ],
     "status": ""
   },
   "step-04233": {
     "summary": "Thummim is named with Urim among the things put in Aaron’s breastplate of judgment.",
     "detail": "Exodus says they are carried before the LORD. Ezra later refers to a priest standing up with Urim and Thummim to resolve a question about priestly eligibility. Scripture does not explain their exact form.",
-    "evidence": [
-      {
-        "ref": "2.28.30",
-        "label": "Exodus 28:30"
-      },
-      {
-        "ref": "15.2.63",
-        "label": "Ezra 2:63"
-      }
+    "refs": [
+      "2.28.30",
+      "15.2.63",
+      "3.8.8",
+      "5.33.8",
+      "16.7.65"
     ],
     "status": ""
   },
   "step-04235": {
     "summary": "Urim is named with Thummim in Aaron’s breastplate and is associated with seeking judgment from the LORD.",
     "detail": "Numbers says Joshua should stand before Eleazar, who is to ask counsel for him by the judgment of Urim. First Samuel lists Urim as one way Saul sought an answer and did not receive one.",
-    "evidence": [
-      {
-        "ref": "2.28.30",
-        "label": "Exodus 28:30"
-      },
-      {
-        "ref": "4.27.21",
-        "label": "Numbers 27:21"
-      },
-      {
-        "ref": "9.28.6",
-        "label": "1 Samuel 28:6"
-      }
+    "refs": [
+      "2.28.30",
+      "4.27.21",
+      "9.28.6",
+      "3.8.8",
+      "5.33.8",
+      "15.2.63",
+      "16.7.65"
     ],
     "status": ""
   },
   "step-04236": {
     "summary": "The Feast of Weeks was a harvest feast associated with the firstfruits. Its New Testament name is Pentecost.",
     "detail": "The feast was counted by weeks from the beginning of harvest. Leviticus connects it to a count of fifty days; Acts places the coming of the Holy Spirit on the day of Pentecost.",
-    "evidence": [
-      {
-        "ref": "2.34.22",
-        "label": "Exodus 34:22"
-      },
-      {
-        "ref": "5.16.9",
-        "label": "Deuteronomy 16:9"
-      },
-      {
-        "ref": "3.23.16",
-        "label": "Leviticus 23:16"
-      },
-      {
-        "ref": "44.2.1",
-        "label": "Acts 2:1"
-      }
+    "refs": [
+      "2.34.22",
+      "5.16.9",
+      "3.23.16",
+      "44.2.1",
+      "4.28.26",
+      "5.16.10",
+      "5.16.16",
+      "14.8.13"
     ],
     "status": ""
   },
