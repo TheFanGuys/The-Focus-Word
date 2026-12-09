@@ -45,3 +45,13 @@
   }
   if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',mount);else mount();
 })();
+
+/* Shared loading mark for pages using the site theme. */
+(function(){
+  const base=document.currentScript?.src;
+  if(!base)return;
+  const loader=document.createElement('script');
+  loader.async=true;
+  loader.src=new URL('page-loading.js?v=1',base).href;
+  document.head.append(loader);
+})();

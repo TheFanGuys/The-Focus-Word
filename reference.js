@@ -2,7 +2,7 @@
  const $=id=>document.getElementById(id);
  const list=$('reference-list'),input=$('reference-search'),count=$('reference-count');
  const groupBox=$('reference-groups'),controls=$('reference-controls'),subgroup=$('reference-subgroup'),letter=$('reference-letter'),letters=$('reference-letters');
- const pages=$('reference-pages'),pageStatus=$('page-status'),pagePicker=$('reference-page-picker'),pageSelect=$('reference-page-select');
+ const pages=$('reference-pages'),pageStatus=$('page-status'),pagePicker=$('reference-page-picker'),pageSelect=$('reference-page-select'),pageNumbers=$('reference-page-numbers');
  const groups=[['people','People'],['places','Places'],['words','Words & titles'],['dictionaries','Historic dictionary']];
  let all=[],group='',selectedLetter='',page=0,filtered=[],routeRevision=0;
  const pageSize=100;
@@ -29,23 +29,40 @@
   function matches(e){const q=input.value.trim().toLowerCase();if(!q&&!inGroup(e,group))return false;if(selectedLetter&&!e.title.toLowerCase().startsWith(selectedLetter))return false;if(!q&&subgroup.value&&!(group==='dictionaries'?e.subgroup===subgroup.value:e.category===subgroup.value))return false;return !q||(e.title+' '+e.identity+' '+e.category).toLowerCase().includes(q)}
   function updatePages(total){
    const totalPages=Math.ceil(total/pageSize);
-   pagePicker.hidden=pages.hidden=totalPages<=1;
-   if(pageSelect.options.length!==(totalPages>1?totalPages:0)){
+   pages.hidden=totalPages<=1;
+   pagePicker.hidden=totalPages<=9;
+   const pickerSize=pagePicker.hidden?0:totalPages;
+   if(pageSelect.options.length!==pickerSize){
     pageSelect.replaceChildren();
-    if(totalPages>1)for(let i=1;i<=totalPages;i++)pageSelect.add(new Option(i+' of '+totalPages,String(i)));
+    for(let i=1;i<=pickerSize;i++)pageSelect.add(new Option(i+' of '+totalPages,String(i)));
    }
-   if(totalPages>1)pageSelect.value=String(page+1);
+   if(pickerSize)pageSelect.value=String(page+1);
+   pageNumbers.replaceChildren();
+   if(totalPages>1){
+    const visible=totalPages<=9?Array.from({length:totalPages},(_,i)=>i+1):
+     [...new Set([1,2,Math.max(2,page),page+1,Math.min(totalPages,page+2),totalPages-1,totalPages])].sort((a,b)=>a-b);
+    let previous=0;
+    for(const number of visible){
+     if(number>previous+1){const more=document.createElement('span');more.textContent='…';more.setAttribute('aria-hidden','true');pageNumbers.append(more)}
+     const button=document.createElement('button');button.type='button';button.className='secondary';button.textContent=String(number);
+     button.setAttribute('aria-label','Page '+number);
+     if(number===page+1)button.setAttribute('aria-current','page');
+     button.onclick=()=>goToPage(number-1);pageNumbers.append(button);previous=number;
+    }
+   }
    pageStatus.textContent=`Page ${page+1} of ${totalPages||1}`;
    $('page-previous').disabled=page===0;
-   $('page-next').disabled=page+1>=totalPages;
+   $('page-next').disabled=$('page-last').disabled=page+1>=totalPages;
   }
-  pageSelect.onchange=()=>{
-   const next=Number(pageSelect.value)-1;
-   if(Number.isInteger(next)&&next>=0&&next<Math.ceil(filtered.length/pageSize)){page=next;render()}
-  };
+  function goToPage(next){
+   if(!Number.isInteger(next)||next<0||next>=Math.ceil(filtered.length/pageSize)||next===page)return;
+   page=next;showResults();list.focus({preventScroll:true});list.scrollIntoView({block:'start'});
+  }
+  pageSelect.onchange=()=>goToPage(Number(pageSelect.value)-1);
   function render(){if(hashId()&&!pageSection(hashId()))return;updateOptions();list.replaceChildren();const q=input.value.trim();if(!group&&!q&&!selectedLetter){count.textContent='Choose a group, search, or select a first letter to begin.';filtered=[];updatePages(0);return}filtered=all.filter(matches);const total=filtered.length;page=Math.min(page,Math.max(0,Math.ceil(total/pageSize)-1));const start=page*pageSize;count.textContent=`${total.toLocaleString()} matching entries${total?` · showing ${start+1}–${Math.min(start+pageSize,total)}`:''}`;for(const e of filtered.slice(start,start+pageSize)){const row=document.createElement('article');row.className='reference-card';const a=document.createElement('a');a.href='#'+encodeURIComponent(e.id);a.textContent=e.title;const info=document.createElement('span');info.textContent=` · ${e.subgroup||e.category}${e.identity!==e.title?' · '+e.identity:''}${reviewed(e.id)?' · ✓ reviewed':''}`;row.append(a,info);list.append(row)}updatePages(total)}
-  $('page-previous').onclick=()=>{if(page){page--;render();list.scrollIntoView()}};
-  $('page-next').onclick=()=>{if((page+1)*pageSize<filtered.length){page++;render();list.scrollIntoView()}};
+  $('page-previous').onclick=()=>goToPage(page-1);
+  $('page-next').onclick=()=>goToPage(page+1);
+  $('page-last').onclick=()=>goToPage(Math.ceil(filtered.length/pageSize)-1);
   $('next-unreviewed').onclick=()=>{const current=all.findIndex(e=>e.id===decodeURIComponent(location.hash.slice(1)));for(let step=1;step<=all.length;step++){const e=all[(current+step+all.length)%all.length];if(reviewed(e.id))continue;location.hash=encodeURIComponent(e.id);return}$('review-progress').textContent='Every entry is marked reviewed on this device'};
   document.addEventListener('reference-review-saved',()=>{updateProgress();if(!location.hash)render()});
   async function show(id,isCurrent){
@@ -86,5 +103,6 @@
   window.addEventListener('hashchange',()=>route().catch(e=>count.textContent='Entry unavailable: '+e.message));
   updateProgress();updateOptions();await route();
  }catch(e){count.textContent='The local reference data did not load. Complete the offline download and retry.';console.error(e)}
+ finally{document.documentElement.dataset.libraryReady='1';window.dispatchEvent(new Event('focus-library-ready'))}
 })();
 
