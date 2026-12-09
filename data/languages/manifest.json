@@ -1,0 +1,99 @@
+{
+  "sources": {
+    "hebrew": {
+      "repo": "https://github.com/openscriptures/morphhb",
+      "commit": "6a5db284c715c18b239422e57bb89684e6a19f00",
+      "edition": "OSHB v2.2, native Masoretic numbering"
+    },
+    "greek": {
+      "repo": "https://github.com/Faithlife/SBLGNT",
+      "commit": "1c804c41b98a92f4d3be04260d2e03e4cf7654fc",
+      "edition": "SBL Greek New Testament, publisher main text; native numbering"
+    },
+    "step": {
+      "repo": "https://github.com/STEPBible/STEPBible-Data",
+      "commit": "5de0a47f35f0fc13dfe1430d104e5db8a4285f9c",
+      "edition": "TBESH and TBESG; gloss, spelling, transliteration and grammar code; no longer definition field"
+    }
+  },
+  "books": {
+    "H": [
+      "Gen",
+      "Exod",
+      "Lev",
+      "Num",
+      "Deut",
+      "Josh",
+      "Judg",
+      "Ruth",
+      "1Sam",
+      "2Sam",
+      "1Kgs",
+      "2Kgs",
+      "1Chr",
+      "2Chr",
+      "Ezra",
+      "Neh",
+      "Esth",
+      "Job",
+      "Ps",
+      "Prov",
+      "Eccl",
+      "Song",
+      "Isa",
+      "Jer",
+      "Lam",
+      "Ezek",
+      "Dan",
+      "Hos",
+      "Joel",
+      "Amos",
+      "Obad",
+      "Jonah",
+      "Mic",
+      "Nah",
+      "Hab",
+      "Zeph",
+      "Hag",
+      "Zech",
+      "Mal"
+    ],
+    "G": [
+      "Matt",
+      "Mark",
+      "Luke",
+      "John",
+      "Acts",
+      "Rom",
+      "1Cor",
+      "2Cor",
+      "Gal",
+      "Eph",
+      "Phil",
+      "Col",
+      "1Thess",
+      "2Thess",
+      "1Tim",
+      "2Tim",
+      "Titus",
+      "Phlm",
+      "Heb",
+      "Jas",
+      "1Pet",
+      "2Pet",
+      "1John",
+      "2John",
+      "3John",
+      "Jude",
+      "Rev"
+    ]
+  },
+  "verses": {
+    "H": 23213,
+    "G": 7939
+  },
+  "lexiconEntries": {
+    "H": 11682,
+    "G": 11033
+  }
+}
