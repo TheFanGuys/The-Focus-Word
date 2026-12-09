@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'">
+<meta name="description" content="Read the Hebrew Bible and the SBL Greek New Testament. Look up Hebrew and Greek words by Strong’s number.">
+<title>Original languages | The Focus Word</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="languages.css?v=1">
+<script src="theme.js"></script><script src="languages.js?v=1" defer></script></head>
+<body><a href="#language-main" class="skip">Skip to study</a>
+<header><div class="masthead"><a class="brand" href="./?return=1"><img class="brand-mark brand-image" src="icons/icon-192.png" width="44" height="44" alt=""><span><strong>The Focus Word</strong><small>EXPLORE SCRIPTURE IN CONTEXT</small></span></a></div><nav class="topnav" aria-label="Primary"><a href="./?return=1">Home</a><a href="reader.html">Read KJV</a><a href="parallel.html">Compare</a><a href="reference.html#research-sources">Library</a></nav></header>
+<main class="language-main" id="language-main">
+<section class="language-intro"><p class="language-kicker">Scripture study</p><h1>Original languages.</h1><p>Read the Hebrew Bible or the SBL Greek New Testament in its own verse numbering. Tap a Hebrew word for its Strong’s numbers and grammar.</p><button class="secondary" type="button" id="open-lex">Look up a Strong’s number</button></section>
+<div class="language-tabs" role="group" aria-label="Text edition"><button type="button" id="pick-hebrew" aria-pressed="true">Hebrew Bible</button><button type="button" id="pick-greek" aria-pressed="false">Greek New Testament</button></div>
+<div class="language-controls"><label for="language-book">Book<select id="language-book" disabled></select></label><label for="language-chapter">Chapter<select id="language-chapter" disabled></select></label></div>
+<p role="status" id="language-status"></p><h2 id="language-chapter-title" tabindex="-1"></h2><ol id="language-verses" aria-labelledby="language-chapter-title"></ol>
+<nav class="language-paging" aria-label="Chapter navigation"><button class="secondary" id="language-prev" type="button" disabled>Previous chapter</button><button class="secondary" id="language-next" type="button" disabled>Next chapter</button></nav>
+<details class="language-sources" id="language-credits"><summary>Editions and source credits</summary>
+<p><strong>Hebrew:</strong> Westminster Leningrad Codex, public-domain text. Original work of the <a href="https://github.com/openscriptures/morphhb/tree/6a5db284c715c18b239422e57bb89684e6a19f00">Open Scriptures Hebrew Bible</a>, version 2.2. Lemmas and morphology are <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. This reading view keeps the source’s verse labels, omits alternate-reading notes, and joins the printed word segments.</p>
+<p><strong>Greek:</strong> The Greek New Testament: SBL Edition, edited by Michael W. Holmes. Copyright 2010 Society of Biblical Literature and Logos Bible Software, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. This is the <a href="https://github.com/Faithlife/SBLGNT/tree/1c804c41b98a92f4d3be04260d2e03e4cf7654fc">publisher’s main text</a>, without its critical apparatus. The SBL edition is not the Greek text used by the KJV translators.</p>
+<p><strong>Word lookup:</strong> Translators Brief Lexicons (TBESH and TBESG), by <a href="https://STEPBible.github.io/STEPBible-Data">STEPBible.org</a> based on work at Tyndale House Cambridge (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>). This index shows short glosses and grammatical labels, not the source files’ longer definitions. Hebrew word taps look up the base Strong’s numbers rather than guessing which of several senses fits.</p></details>
+</main>
+<dialog id="lex-dialog" aria-labelledby="lex-title"><div class="lex-head"><h2 id="lex-title">Strong’s word lookup</h2><button id="close-lex" class="secondary" type="button">Done</button></div>
+<div id="lex-word" hidden></div>
+<form id="lex-form"><label for="lex-query">Strong’s number</label><div><input id="lex-query" type="search" placeholder="H7225 or G3056" autocomplete="off" spellcheck="false" enterkeyhint="search"><button class="secondary" type="submit">Look up</button></div></form>
+<p id="lex-status" role="status">Start with H for Hebrew or G for Greek.</p><ul id="lex-results"></ul>
+<p class="lex-credit">Short glosses from <a href="https://STEPBible.github.io/STEPBible-Data">STEPBible.org and Tyndale House Cambridge</a> (<a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>).</p></dialog>
+</body></html>
