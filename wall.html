@@ -76,6 +76,20 @@ html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border
     .wall-dimmer{bottom:32px;padding-inline:8px}.wall-dimmer-row{gap:6px}
     .wall-legend{font-size:9px!important;right:10px!important;bottom:calc(9px + env(safe-area-inset-bottom))!important}
   }
+
+  .wall-dimmer-top{display:flex;align-items:center;justify-content:space-between;width:100%}
+  .wall-dimmer-toggle{display:grid;place-items:center;width:44px;height:44px;padding:0;border:0;
+    color:#f5d89d;background:transparent;border-radius:11px;cursor:pointer;touch-action:manipulation
+  }
+  .wall-dimmer-grip{height:44px}
+  .wall-dimmer-toggle svg{height:19px;width:19px;pointer-events:none}
+  .wall-dimmer-toggle .wall-light-icon{display:none}
+  .wall-dimmer[data-dock]{padding-inline:0}
+  .wall-dimmer[data-dock] .wall-dimmer-grip{height:44px}
+  .wall-dimmer[data-minimized]{padding:0;border-radius:50%}
+  .wall-dimmer[data-minimized] :is(.wall-dimmer-grip,.wall-dimmer-row,.wall-minimize-icon){display:none}
+  .wall-dimmer[data-minimized] .wall-light-icon{display:block}
+  .wall-dimmer[data-minimized] .wall-dimmer-toggle{border-radius:50%}
 </style>
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Focus Word"><meta property="og:title" content="The Focus Word — Bible Wall"><meta property="og:description" content="The King James Bible with maps, history, people, places and study tools. Explore Scripture in context."><meta property="og:url" content="https://thefocusword.com/wall.html"><meta property="og:image" content="https://thefocusword.com/images/share-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="The Focus Word — an open Bible before a map of the Holy Land"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://thefocusword.com/images/share-card.jpg"></head>
 <body>
@@ -6191,10 +6205,16 @@ try {
 <div class="wall-dimmer-viewport">
 <div class="wall-dimmer-bounds">
   <div class="wall-dimmer" hidden>
+    <div class="wall-dimmer-top">
     <button type="button" class="wall-dimmer-grip" aria-label="Move wall light. Arrow keys move it; Home resets it." title="Drag to move · Home to reset">
       <svg viewBox="0 0 22 12" fill="currentColor" aria-hidden="true"><circle cx="5" cy="3" r="1.5"/><circle cx="11" cy="3" r="1.5"/><circle cx="17" cy="3" r="1.5"/><circle cx="5" cy="9" r="1.5"/><circle cx="11" cy="9" r="1.5"/><circle cx="17" cy="9" r="1.5"/></svg>
     </button>
-    <div class="wall-dimmer-row">
+    <button type="button" class="wall-dimmer-toggle" aria-label="Minimize wall light" aria-controls="wall-dimmer-controls" aria-expanded="true" title="Minimize wall light">
+      <svg class="wall-minimize-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M6 12h12"/></svg>
+      <svg class="wall-light-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.4 1.4m11.2 11.2L19 19m0-14-1.4 1.4M6.4 17.6 5 19"/></svg>
+    </button>
+    </div>
+    <div class="wall-dimmer-row" id="wall-dimmer-controls">
       <label for="wall-light-level">Wall light</label>
       <input id="wall-light-level" type="range" min="0" max="100" step="5" value="60" aria-orientation="horizontal">
       <output id="wall-light-value" for="wall-light-level" aria-hidden="true">60%</output>
@@ -6208,12 +6228,16 @@ try {
   const output = document.getElementById("wall-light-value");
   const panel = input.closest(".wall-dimmer");
   const grip = panel.querySelector(".wall-dimmer-grip");
+  const toggle = panel.querySelector(".wall-dimmer-toggle");
   const bounds = panel.parentElement;
   const chrome = bounds.parentElement;
   const viewport = window.visualViewport;
   const positionKey = "tfw.wall.light.position";
   const clamp = (n, lo, hi) => Math.max(lo, Math.min(n, hi));
-  let position, drag, horizontalWidth;
+  const minimizedKey = "tfw.wall.light.minimized";
+  let position, drag, horizontalWidth, expandedSize;
+  let initiallyMinimized = false;
+  try { initiallyMinimized = localStorage.getItem(minimizedKey) === "1"; } catch {}
   try {
     const p = JSON.parse(localStorage.getItem(positionKey));
     if (p && ["free", "left", "right"].includes(p.side) && Number.isFinite(p.x) && Number.isFinite(p.y)) {
@@ -6248,11 +6272,35 @@ try {
   }
   function restorePosition() {
     if (panel.hidden || !panel.offsetWidth) return;
+    if (panel.hasAttribute("data-minimized")) {
+      if (!position || !expandedSize) return;
+      const max = measure();
+      const fullX = Math.max(0, bounds.clientWidth-expandedSize.width);
+      const fullY = Math.max(0, bounds.clientHeight-expandedSize.height);
+      const x = position.side === "left" ? 0 : position.side === "right" ? max.x :
+        clamp(position.x*fullX+expandedSize.width-panel.offsetWidth,0,max.x);
+      panel.style.left = x+"px";
+      panel.style.top = clamp(position.y*fullY,0,max.y)+"px";
+      return;
+    }
     if (!position) { horizontalWidth = panel.offsetWidth; return; }
     orient(position.side);
     const max = measure();
     place(position.side, position.x*max.x, position.y*max.y);
   }
+  function setMinimized(minimized, persist) {
+    if (minimized) expandedSize = {width:panel.offsetWidth,height:panel.offsetHeight};
+    panel.toggleAttribute("data-minimized", minimized);
+    const text = minimized ? "Expand wall light" : "Minimize wall light";
+    toggle.setAttribute("aria-label", text);
+    toggle.setAttribute("aria-expanded", String(!minimized));
+    toggle.title = text;
+    restorePosition();
+    if (persist) {
+      try { localStorage.setItem(minimizedKey, minimized ? "1" : "0"); } catch {}
+    }
+  }
+  toggle.addEventListener("click", () => setMinimized(!panel.hasAttribute("data-minimized"), true));
   // Pinching belongs to the Wall. Lay these controls out in visible, unscaled
   // screen units, then undo the browser's magnification on this overlay alone.
   function syncViewport() {
@@ -6375,6 +6423,7 @@ try {
     if (!root.querySelector(".wall-stage-light")) return false;
     panel.hidden = false;
     restorePosition();
+    if (initiallyMinimized) setMinimized(true, false);
     return true;
   };
   if (!reveal()) {
