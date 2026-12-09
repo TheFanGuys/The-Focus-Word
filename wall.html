@@ -42,21 +42,38 @@ html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border
   .wall-stage-light::after{content:"";opacity:var(--wall-boost,0);mix-blend-mode:screen;background:
     radial-gradient(ellipse 72% 64% at 57% 35%,rgba(241,186,105,.20),transparent 94%)
   }
-  .wall-dimmer{position:fixed;z-index:60;left:max(14px,env(safe-area-inset-left));bottom:calc(24px + env(safe-area-inset-bottom));
-    color:#f9e8c3;background:#15111dec;border:1px solid #cba66d8c;border-radius:16px;
-    box-shadow:0 10px 28px #0008;padding:3px 12px;display:flex;align-items:center;gap:8px;font:600 13px system-ui
+  .wall-dimmer-bounds{
+    position:fixed;z-index:60;pointer-events:none;
+    inset:calc(8px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right))
+      calc(8px + env(safe-area-inset-bottom)) calc(8px + env(safe-area-inset-left))
   }
+  .wall-dimmer{position:absolute;left:6px;bottom:16px;pointer-events:auto;
+    color:#f9e8c3;background:#15111dec;border:1px solid #cba66d8c;border-radius:16px;
+    box-shadow:0 10px 28px #0008;display:grid;justify-items:center;
+    padding:0 11px 2px;font:600 13px system-ui
+  }
+  .wall-dimmer[data-placed]{bottom:auto}
   .wall-dimmer[hidden],body.wall-book-open .wall-dimmer{display:none}
-  .wall-dimmer svg{width:17px;height:17px;color:#e7bd78;flex:none}
-  .wall-dimmer input{width:clamp(65px,22vw,115px);height:42px;margin:0;accent-color:#e8bb74;cursor:pointer;touch-action:none}
-  .wall-dimmer input:focus-visible{outline:2px solid #f6d69a;outline-offset:2px;border-radius:4px}
-  .wall-dimmer output{width:4ch;color:#f6d89f;text-align:right;font-variant-numeric:tabular-nums}
-  @media(max-height:420px) and (min-width:431px){.wall-dimmer{bottom:calc(24px + env(safe-area-inset-bottom));}.wall-dimmer input{height:32px}}
+  .wall-dimmer-grip{display:grid;place-items:center;width:44px;height:24px;border:0;padding:0;
+    background:transparent;color:#e7bd78;border-radius:6px;touch-action:none;cursor:grab;user-select:none
+  }
+  .wall-dimmer-grip svg{width:22px;height:12px;pointer-events:none}
+  .wall-dimmer[data-dragging] .wall-dimmer-grip{cursor:grabbing}
+  .wall-dimmer-row{display:flex;align-items:center;gap:8px;white-space:nowrap}
+  .wall-dimmer input{width:clamp(65px,22vw,115px);height:28px;margin:0;accent-color:#e8bb74;cursor:pointer;touch-action:none}
+  .wall-dimmer :is(input,button):focus-visible{outline:2px solid #f6d69a;outline-offset:0;border-radius:4px}
+  .wall-dimmer output{width:4ch;color:#f6d89f;text-align:center;font-variant-numeric:tabular-nums}
+  .wall-dimmer[data-dock]{padding:1px 7px 8px;border-radius:15px}
+  .wall-dimmer[data-dock] .wall-dimmer-grip{height:34px}
+  .wall-dimmer[data-dock] .wall-dimmer-row{flex-direction:column;gap:4px;font-size:12px}
+  .wall-dimmer[data-dock] input{
+    writing-mode:vertical-lr;direction:rtl;width:36px;height:clamp(52px,19vh,132px)
+  }
+  .wall-note{bottom:calc(82px + env(safe-area-inset-bottom))!important}
   @media(max-width:430px){
-    .wall-dimmer{gap:6px;padding-inline:9px;bottom:calc(40px + env(safe-area-inset-bottom))}
-    .wall-dimmer svg{display:none}
+    .wall-dimmer{bottom:32px;padding-inline:8px}.wall-dimmer-row{gap:6px}
     .wall-legend{font-size:9px!important;right:10px!important;bottom:calc(9px + env(safe-area-inset-bottom))!important}
-    .wall-note{bottom:calc(95px + env(safe-area-inset-bottom))!important}
+    .wall-note{bottom:calc(99px + env(safe-area-inset-bottom))!important}
   }
 </style>
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Focus Word"><meta property="og:title" content="The Focus Word — Bible Wall"><meta property="og:description" content="The King James Bible with maps, history, people, places and study tools. Explore Scripture in context."><meta property="og:url" content="https://thefocusword.com/wall.html"><meta property="og:image" content="https://thefocusword.com/images/share-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="The Focus Word — an open Bible before a map of the Holy Land"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://thefocusword.com/images/share-card.jpg"></head>
@@ -6172,16 +6189,129 @@ try {
 <script>ScriptureCards.load().then(() => { document.dispatchEvent(new Event("scripture-cards-ready")); });</script>
 <div role="note" class="wall-note" style="position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 78px);left:8px;z-index:50;font:12px system-ui;color:#f0dca2;background:#0a0818cc;padding:4px">Illustration — not a historical depiction.</div>
 
-<div class="wall-dimmer" hidden>
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 4 7-1 5 6-7 5-6-5 1-5Zm10 11 2 4m2-7 4 1m-11 3v5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-  <label for="wall-light-level">Wall light</label>
-  <input id="wall-light-level" type="range" min="0" max="100" step="5" value="60">
-  <output id="wall-light-value" for="wall-light-level" aria-hidden="true">60%</output>
+<div class="wall-dimmer-bounds">
+  <div class="wall-dimmer" hidden>
+    <button type="button" class="wall-dimmer-grip" aria-label="Move wall light. Arrow keys move it; Home resets it." title="Drag to move · Home to reset">
+      <svg viewBox="0 0 22 12" fill="currentColor" aria-hidden="true"><circle cx="5" cy="3" r="1.5"/><circle cx="11" cy="3" r="1.5"/><circle cx="17" cy="3" r="1.5"/><circle cx="5" cy="9" r="1.5"/><circle cx="11" cy="9" r="1.5"/><circle cx="17" cy="9" r="1.5"/></svg>
+    </button>
+    <div class="wall-dimmer-row">
+      <label for="wall-light-level">Wall light</label>
+      <input id="wall-light-level" type="range" min="0" max="100" step="5" value="60" aria-orientation="horizontal">
+      <output id="wall-light-value" for="wall-light-level" aria-hidden="true">60%</output>
+    </div>
+  </div>
 </div>
 <script>
 (() => {
   const input = document.getElementById("wall-light-level");
   const output = document.getElementById("wall-light-value");
+  const panel = input.closest(".wall-dimmer");
+  const grip = panel.querySelector(".wall-dimmer-grip");
+  const bounds = panel.parentElement;
+  const positionKey = "tfw.wall.light.position";
+  const clamp = (n, lo, hi) => Math.max(lo, Math.min(n, hi));
+  let position, drag, horizontalWidth;
+  try {
+    const p = JSON.parse(localStorage.getItem(positionKey));
+    if (p && ["free", "left", "right"].includes(p.side) && Number.isFinite(p.x) && Number.isFinite(p.y)) {
+      position = { side:p.side, x:clamp(p.x,0,1), y:clamp(p.y,0,1) };
+    }
+  } catch {}
+  function savePosition() {
+    try {
+      if (position) localStorage.setItem(positionKey, JSON.stringify(position));
+      else localStorage.removeItem(positionKey);
+    } catch {}
+  }
+  function orient(side) {
+    if (side === "free") delete panel.dataset.dock;
+    else panel.dataset.dock = side;
+    input.setAttribute("aria-orientation", side === "free" ? "horizontal" : "vertical");
+  }
+  function measure() {
+    const w = bounds.clientWidth, h = bounds.clientHeight;
+    return { x:Math.max(0, w-panel.offsetWidth), y:Math.max(0, h-panel.offsetHeight) };
+  }
+  function place(side, left, top) {
+    orient(side);
+    const max = measure();
+    const x = side === "left" ? 0 : side === "right" ? max.x : clamp(left,0,max.x);
+    const y = clamp(top,0,max.y);
+    panel.dataset.placed = "";
+    panel.style.left = x+"px";
+    panel.style.top = y+"px";
+    position = {side, x:max.x ? x/max.x : 0, y:max.y ? y/max.y : 0};
+    if (side === "free") horizontalWidth = panel.offsetWidth;
+  }
+  function restorePosition() {
+    if (panel.hidden || !panel.offsetWidth) return;
+    if (!position) { horizontalWidth = panel.offsetWidth; return; }
+    orient(position.side);
+    const max = measure();
+    place(position.side, position.x*max.x, position.y*max.y);
+  }
+  function current() {
+    const r = panel.getBoundingClientRect(), box = bounds.getBoundingClientRect();
+    return { x:r.left-box.left, y:r.top-box.top, width:box.width, panelWidth:r.width };
+  }
+  function reset() {
+    position = null;
+    orient("free");
+    delete panel.dataset.placed;
+    panel.style.removeProperty("left");
+    panel.style.removeProperty("top");
+    restorePosition();
+    savePosition();
+  }
+  function moveTo(x, y, width) {
+    const limits = Math.max(0, bounds.clientWidth-width);
+    const gap = Math.min(8, limits/4);
+    const side = x <= gap ? "left" : x >= limits-gap ? "right" : "free";
+    place(side, x, y);
+  }
+  grip.addEventListener("pointerdown", event => {
+    if (!event.isPrimary || event.button !== 0 || drag) return;
+    const now = current();
+    const side = panel.dataset.dock;
+    const width = Math.min(horizontalWidth || 232, now.width * 0.9);
+    const x = side === "left" ? 0 : side === "right" ? now.width-width : now.x;
+    drag = {id:event.pointerId, px:event.clientX, py:event.clientY, x, y:now.y, width, moved:false};
+    grip.setPointerCapture(event.pointerId);
+  });
+  grip.addEventListener("pointermove", event => {
+    if (drag?.id !== event.pointerId) return;
+    const dx = event.clientX-drag.px, dy = event.clientY-drag.py;
+    if (!drag.moved && Math.hypot(dx,dy) < 5) return;
+    drag.moved = true;
+    panel.dataset.dragging = "";
+    moveTo(drag.x+dx, drag.y+dy, drag.width);
+  });
+  function finish(event) {
+    if (drag?.id !== event.pointerId) return;
+    if (drag.moved) savePosition();
+    drag = null;
+    delete panel.dataset.dragging;
+  }
+  for (const type of ["pointerup","pointercancel","lostpointercapture"]) grip.addEventListener(type, finish);
+  grip.addEventListener("keydown", event => {
+    const key = event.key;
+    if (!["ArrowLeft","ArrowRight","ArrowUp","ArrowDown","Home","Escape"].includes(key)) return;
+    event.preventDefault();
+    event.stopPropagation();
+    if (key === "Home" || key === "Escape") { reset(); return; }
+    const now = current();
+    const side = panel.dataset.dock || "free";
+    const width = Math.min(horizontalWidth || 232, now.width * 0.9);
+    const step = 24;
+    if (key === "ArrowUp" || key === "ArrowDown") place(side, now.x, now.y + (key === "ArrowUp" ? -step : step));
+    else {
+      const x = side === "left" ? 0 : side === "right" ? now.width-width : now.x;
+      moveTo(x+(key === "ArrowLeft" ? -step : step),now.y,width);
+    }
+    savePosition();
+  });
+  grip.addEventListener("dblclick", reset);
+  addEventListener("resize", restorePosition);
   const key = "tfw.wall.light";
   try {
     const stored = localStorage.getItem(key);
@@ -6205,10 +6335,13 @@ try {
     if (event.key.startsWith("Arrow") || ["Home","End","PageUp","PageDown"].includes(event.key)) event.stopPropagation();
   });
   apply();
+  // The panel is hidden while a book is open; clamp again when returning to the wall.
+  new MutationObserver(restorePosition).observe(document.body, {attributes:true, attributeFilter:["class"]});
   const root = document.getElementById("root");
   const reveal = () => {
     if (!root.querySelector(".wall-stage-light")) return false;
-    input.closest(".wall-dimmer").hidden = false;
+    panel.hidden = false;
+    restorePosition();
     return true;
   };
   if (!reveal()) {
