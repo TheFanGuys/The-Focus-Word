@@ -20,18 +20,18 @@
   audio.preload='none';
   /* Verse timing from data/audio-timing/NN.json (tools/align_audio.py). Without it the player works as before. */
   const timing={},timingReq={};
-  const loadTiming=book=>timingReq[book]||(timingReq[book]=fetch('data/audio-timing/'+String(book).padStart(2,'0')+'.json').then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{timing[book]=d;return d}));
+  const loadTiming=book=>timingReq[book]||(timingReq[book]=fetch('data/audio-timing/'+String(book).padStart(2,'0')+'.json'+(Number(book)===43?'?v=1':'')).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{timing[book]=d;return d}));
   // Recognition confidence is not editorial review. Only explicitly reviewed
   // intervals may seek, turn the reader's chapter, or highlight spoken text.
   const reviewed=c=>c?.review?.status==='verified'&&c.review.sourceSha1===sections.find(s=>s.section===c.section&&s.file===c.file)?.sha1;
   const chapterTiming=(book,chapter,section)=>{const c=timing[book]?.chapters?.[chapter];return c&&c.section===section?.section&&reviewed(c)&&Number.isFinite(c.start)?c:null};
   const covers=r=>!!(r&&sections.some(x=>x.book===r.book&&r.chapter>=x.chapterStart&&r.chapter<=x.chapterEnd&&chapterTiming(r.book,String(r.chapter),x)));
   const seekWhenReady=t=>{if(audio.readyState>=1)audio.currentTime=t;else audio.addEventListener('loadedmetadata',()=>{audio.currentTime=t},{once:true})};
-  const chapterBounds=(book,chapter,section)=>{const c=chapterTiming(book,String(chapter),section);if(!c)return null;const n=chapterTiming(book,String(chapter+1),section);return [c.start,n?n.start:Infinity]};
+  const chapterBounds=(book,chapter,section)=>{const c=chapterTiming(book,String(chapter),section);if(!c)return null;const n=chapterTiming(book,String(chapter+1),section);return [c.start,Number.isFinite(c.end)&&c.end>c.start?c.end:n?n.start:Infinity]};
   const play=$('audio-play'),seek=$('audio-seek'),status=$('audio-status');
   const rate=[.75,1,1.25,1.5,2].includes(saved.rate)?saved.rate:1;
   audio.playbackRate=rate;$('audio-rate').value=String(rate);
-  const ref=()=>{const m=location.hash.match(/^#(\d+)\.(\d+)\.\d+$/);return m?{book:Number(m[1]),chapter:Number(m[2])}:null};
+  const ref=()=>{const m=location.hash.match(/^#(\d+)\.(\d+)\.(\d+)$/);return m?{book:Number(m[1]),chapter:Number(m[2]),verse:Number(m[3])}:null};
   const candidates=r=>sections.filter(s=>r&&s.book===r.book&&r.chapter>=s.chapterStart&&r.chapter<=s.chapterEnd);
   const chosen=r=>{const matches=candidates(r);return matches.find(s=>s.section===current?.section)||matches[0]||null};
   const offlineStatus=$('audio-offline-status');
@@ -74,14 +74,63 @@
     $('audio-clock').textContent=fmt(audio.currentTime)+' / '+fmt(audio.duration);
     window.dispatchEvent(new Event('scripture-audio-update'));
   }
-  function load(s){
+  function load(s,restorePosition=true){
     if(current?.section===s.section)return;
     audio.pause();current=s;audio.src=prepared?.section===s.section?preparedUrl:audioUrl(s);audio.load();
-    if(saved.sourceId===sourceId&&saved.section===s.section&&saved.file===s.file&&Number.isFinite(saved.time)&&saved.time>0){
+    if(restorePosition&&saved.sourceId===sourceId&&saved.section===s.section&&saved.file===s.file&&Number.isFinite(saved.time)&&saved.time>0){
       audio.addEventListener('loadedmetadata',function restore(){if(saved.time<audio.duration-1)audio.currentTime=saved.time;update();},{once:true});
     }
     update();
   }
+  // Use an explicit control for checked verse cues. The normal Play
+  // button remains a resume control, and ordinary word taps are untouched.
+  const verseBar=document.createElement('div');
+  verseBar.className='audio-verse-start';verseBar.hidden=true;
+  const verseLabel=document.createElement('label');verseLabel.textContent='Start at verse ';
+  const verseSelect=document.createElement('select');verseLabel.append(verseSelect);
+  const versePlay=document.createElement('button');versePlay.type='button';versePlay.className='secondary';
+  versePlay.textContent='Play from verse';
+  verseBar.append(verseLabel,versePlay);panel.querySelector('.audio-transport').after(verseBar);
+  let verseCue=null,verseKey=null,verseTicket=0;
+  async function refreshVerseCue(){
+    const ticket=++verseTicket,r=ref();
+    if(document.querySelector('.timing-page-note')||r?.book!==43||r.chapter!==3||!candidates(r).length){
+      verseCue=null;verseKey=null;verseBar.hidden=true;return;
+    }
+    await loadTiming(r.book);
+    const fresh=ref();if(ticket!==verseTicket||fresh?.book!==r.book||fresh.chapter!==r.chapter)return;
+    for(const section of candidates(r)){
+      const c=chapterTiming(r.book,String(r.chapter),section);
+      if(!c?.review?.chapterEndVerified||c.review.verseStartsVerified!==c.verses?.length)continue;
+      verseCue={section,chapter:c};
+      const key=r.book+'.'+r.chapter+'.'+r.verse;
+      if(key!==verseKey){
+        verseSelect.replaceChildren(...c.verses.map((_,i)=>new Option(i+1,i+1)));
+        verseSelect.value=String(Math.max(1,Math.min(r.verse,c.verses.length)));verseKey=key;
+      }
+      verseBar.hidden=false;return;
+    }
+    verseCue=null;verseKey=null;verseBar.hidden=true;
+  }
+  versePlay.onclick=async()=>{
+    const r=ref();
+    if(!verseCue||r?.book!==43||r.chapter!==3)return;
+    const {section,chapter}=verseCue, t=chapter.verses[Number(verseSelect.value)-1]?.[0];
+    if(!Number.isFinite(t)||t<chapter.start||t>=chapter.end)return;
+    const changed=current?.section!==section.section;
+    load(section,false);
+    // Set playback position in the Play gesture for iPhone. Metadata can
+    // arrive later on a cold stream; the deferred seek is scoped to this cue.
+    const id=++seekTicket;
+    if(audio.readyState<1)audio.addEventListener('loadedmetadata',()=>{
+      if(id===seekTicket&&current?.section===section.section&&t<audio.duration)audio.currentTime=t;
+    },{once:true});
+    try{audio.currentTime=t;}catch{}
+    try{await audio.play();}catch{status.textContent='Playback failed. Check your connection and tap Play again.';return;}
+    if(changed)persist();update();
+  };
+  let seekTicket=0;
+  new MutationObserver(refreshVerseCue).observe(document.querySelector('#title'),{childList:true});
   play.onclick=async()=>{
     if(!audio.paused){audio.pause();persist();return;}
     const r=ref(),s=chosen(r);if(!s)return;
@@ -149,7 +198,13 @@
   new MutationObserver(async()=>{
     lit=null;if(followNav){followNav=false;return}
     const r=ref();if(!r||!current)return;await loadTiming(r.book);
-    const target=chosen(r)||sections.find(x=>x.book===r.book&&r.chapter>=x.chapterStart&&r.chapter<=x.chapterEnd);const b=target&&chapterBounds(r.book,r.chapter,target);if(!b)return;
+    const target=chosen(r)||sections.find(x=>x.book===r.book&&r.chapter>=x.chapterStart&&r.chapter<=x.chapterEnd);const b=target&&chapterBounds(r.book,r.chapter,target);if(!b){
+      // A manual jump out of a tracked chapter must not get pulled back by the next follow frame.
+      const now=audio.currentTime;
+      const tracked=Object.values(timing[current?.book]?.chapters||{}).some(ch=>ch.section===current?.section&&reviewed(ch)&&now>=ch.start&&now<(ch.end??Infinity));
+      if(tracked&&!audio.paused){playIntent=false;audio.pause();persist();}
+      return;
+    }
     const wasPlaying=!audio.paused||playIntent;
     if(target.section!==current.section){if(!wasPlaying)return;load(target);seekWhenReady(b[0]);audio.play().catch(()=>{});}
     else if(!(audio.currentTime>=b[0]&&audio.currentTime<b[1]))seekWhenReady(b[0]);
@@ -166,7 +221,7 @@
     if(audio.paused||!current)return;
     const data=timing[current.book];if(!data){loadTiming(current.book);return requestAnimationFrame(follow)}
     const t=audio.currentTime;let ch=null,cn=0;
-    for(const [k,c] of Object.entries(data.chapters))if(c.section===current.section&&reviewed(c)&&c.start<=t&&Number(k)>=cn){ch=c;cn=Number(k)}
+    for(const [k,c] of Object.entries(data.chapters))if(c.section===current.section&&reviewed(c)&&c.start<=t&&t<(c.end??Infinity)&&Number(k)>=cn){ch=c;cn=Number(k)}
     if(ch){
       const r=ref();
       if(r&&(r.book!==current.book||r.chapter!==cn)&&!followNav){followNav=true;const book=document.querySelector('#jump-book'),chapter=document.querySelector('#jump-chapter');if(book.value!==String(current.book-1)){book.value=String(current.book-1);book.dispatchEvent(new Event('change'))}chapter.value=String(cn-1);document.querySelector('#jump-go').click();}
@@ -175,17 +230,17 @@
       if(span){
         if(lit!==span){lit?.classList.remove('verse-playing');span.classList.add('verse-playing');lit=span;
           const rc=span.getBoundingClientRect();if(Date.now()-userScroll>5000&&(rc.top<130||rc.bottom>innerHeight-40))span.scrollIntoView({block:'center',behavior:'smooth'});}
-        if(HL){let w=0;const ws=ch.verses[v];while(w+1<ws.length&&ws[w+1]<=t)w++;const key=v+':'+w;if(key!==litWord){litWord=key;const range=wordRange(span,w);HL.clear();if(range)HL.add(range)}}
+        if(HL&&ch.review.wordStartsVerified===true){let w=0;const ws=ch.verses[v];while(w+1<ws.length&&ws[w+1]<=t)w++;const key=v+':'+w;if(key!==litWord){litWord=key;const range=wordRange(span,w);HL.clear();if(range)HL.add(range)}}
       }
       const name=document.querySelector('#jump-book').options[current.book-1]?.textContent||'';status.textContent='Playing '+name+' '+cn+':'+(v+1);
-    }
+    }else if(lit){lit.classList.remove('verse-playing');lit=null;HL?.clear();litWord='';}
     requestAnimationFrame(follow);
   }
   audio.addEventListener('play',()=>{loadTiming(current?.book);requestAnimationFrame(follow)});
   audio.addEventListener('pause',()=>{HL?.clear();lit?.classList.remove('verse-playing');lit=null});
   fetch('audio/source-inventory.json').then(r=>{if(!r.ok)throw Error('Catalog unavailable');return r.json()}).then(data=>{
     if(data.schema!=='scripture-atlas-audio-source-inventory-v1'||data.sections?.length!==127||data.chapterOffsetsVerified!==false)throw Error('Unexpected audio inventory');
-    sections=data.sections;update();
+    sections=data.sections;update();refreshVerseCue();
   }).catch(e=>{status.textContent=e.message;play.disabled=true;});
   window.ScriptureAtlasAudio={inventory:()=>sections.slice(),snapshot:()=>({sourceId,section:current,selected:chosen(ref()),time:audio.currentTime,duration:audio.duration,loaded:!!current&&Number.isFinite(audio.duration)}),seek:(section,t)=>{if(current?.section!==section||!Number.isFinite(audio.duration)||!Number.isFinite(t)||t<0||t>=audio.duration)return false;audio.currentTime=t;return true;},play:()=>current?audio.play():Promise.reject(Error('No recording loaded')),pause:()=>{audio.pause();persist()},paused:()=>audio.paused};
   update();
