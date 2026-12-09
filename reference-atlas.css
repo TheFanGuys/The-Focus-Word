@@ -1,0 +1,11 @@
+.reference-atlas {margin:1.35rem 0 1.65rem;min-width:0}
+.reference-atlas-links {
+  display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.35rem .75rem;
+  padding:.65rem .8rem;background:#233e39;color:#fff4df;border:1px solid #74644b;border-radius:.55rem;
+}
+#reference-list .reference-article .reference-atlas .reference-atlas-links > a[href],
+html[data-theme=dark] #reference-list .reference-article .reference-atlas .reference-atlas-links > a[href] {
+  color:#ffe2ab;font-weight:650;text-decoration-color:currentColor;
+}
+.reference-atlas > .atlas-article {margin-top:.5rem}
+.reference-atlas .atlas-article-nearby-button {min-height:44px}
