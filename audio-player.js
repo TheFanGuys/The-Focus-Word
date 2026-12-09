@@ -20,7 +20,7 @@
   audio.preload='none';
   /* Verse timing from data/audio-timing/NN.json (tools/align_audio.py). Without it the player works as before. */
   const timing={},timingReq={};
-  const loadTiming=book=>timingReq[book]||(timingReq[book]=fetch('data/audio-timing/'+String(book).padStart(2,'0')+'.json'+(Number(book)===43?'?v=1':'')).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{timing[book]=d;return d}));
+  const loadTiming=book=>timingReq[book]||(timingReq[book]=fetch('data/audio-timing/'+String(book).padStart(2,'0')+'.json'+(Number(book)===43?'?v=2':'')).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{timing[book]=d;return d}));
   // Recognition confidence is not editorial review. Only explicitly reviewed
   // intervals may seek, turn the reader's chapter, or highlight spoken text.
   const reviewed=c=>c?.review?.status==='verified'&&c.review.sourceSha1===sections.find(s=>s.section===c.section&&s.file===c.file)?.sha1;
