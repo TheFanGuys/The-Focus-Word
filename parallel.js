@@ -37,21 +37,6 @@
    if(!text)line.setAttribute("aria-label",edition+": not printed at this number.");
    section.append(line);return section;
  }
- function related(items){
-   const details=node("details","parallel-links"), summary=node("summary",null,"Related passages ("+items.length+")");
-   details.append(summary);
-   details.addEventListener("toggle",()=>{
-     if(!details.open||details.childElementCount>1)return;
-     const list=node("ul");
-     for(const ref of items){
-       const [start,end]=ref.split("-"), [b,c,v]=start.split(".").map(Number);
-       let label=books[b-1].name+" "+c+":"+v;
-       if(end){const [eb,ec,ev]=end.split(".").map(Number);label+="–"+(eb!==b?books[eb-1].name+" ":"")+(ec!==c?ec+":":"")+ev}
-       const li=node("li"), a=node("a",null,label);a.href=kjvUrl(b,c,v);li.append(a);list.append(li);
-     }
-     details.append(list);
-   });return details;
- }
  async function update(b,c,v,historyPush=false){
    const token=++loaded;
    book.value=b;chapterOptions(b,c);
@@ -72,7 +57,7 @@
        const number=Number(label), li=node("li","parallel-verse"),pair=node("div","parallel-pair");
        li.id="v"+label;
        pair.append(node("span","parallel-number",label),forVerse("KJV","King James Version",verseTexts[number-1]),forVerse("BSB","Berean Standard Bible",other[label]));
-       li.append(pair); if(refs[label]?.length)li.append(related(refs[label]));return li;
+       li.append(pair); const hasKjv=Number.isInteger(number)&&Boolean(verseTexts[number-1]); if(hasKjv||refs[label]?.length)li.append(window.FocusTreasury.comparison(books,b,c,number,refs[label]||[],hasKjv));return li;
      });
      verses.replaceChildren(...rows);
      status.textContent="Verse numbers as published in each edition.";
