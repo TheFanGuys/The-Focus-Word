@@ -1,0 +1,5 @@
+.audio-panel .audio-verse-start{display:flex;gap:.45rem;align-items:center;flex-wrap:wrap;margin:.5rem 0}
+.audio-panel .audio-verse-start[hidden]{display:none}
+.audio-panel .audio-verse-start label{display:flex;gap:.4rem;align-items:center;font-size:.9rem;font-weight:650}
+.audio-panel .audio-verse-start select,.audio-panel .audio-verse-start button{min-height:42px}
+.audio-panel .audio-verse-start button{color:#182b33;background:#f1eddf;border-color:#384b51;font-weight:700}
