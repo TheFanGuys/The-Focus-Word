@@ -1,0 +1,158 @@
+/* The Reference Library is a paper-and-ink reading room. All artwork is drawn from the site's existing collection. */
+.tfw-library {
+  --lib-text:#26322f; --lib-muted:#4e5a52; --lib-accent:#70512e; --lib-link:#21504d;
+  --lib-line:#cfc5b3; --lib-paper:#f7f1e6; --lib-card:#fffcf4; --lib-active:#eee1c8;
+  --lib-results-line:#d6c8af; --lib-focus:#885820;
+}
+html[data-theme=dark] .tfw-library {
+  --lib-text:#efe8d8; --lib-muted:#cfc5af; --lib-accent:#e9b87a; --lib-link:#a3d7d4;
+  --lib-line:#625744; --lib-paper:#282822; --lib-card:#322f27; --lib-active:#413629;
+  --lib-results-line:#514938; --lib-focus:#f2c891;
+}
+.tfw-library .library-main {max-width:1180px;padding:24px 18px 64px;color:var(--lib-text);line-height:1.56}
+.tfw-library .library-main a:focus-visible,.tfw-library .library-main button:focus-visible,
+.tfw-library .library-main input:focus-visible,.tfw-library .library-main select:focus-visible {outline:3px solid var(--lib-focus);outline-offset:3px}
+.tfw-library .library-hero {
+  isolation:isolate;position:relative;overflow:hidden;
+  min-height:350px;display:flex;align-items:center;
+  background:#162525 url("images/wall/environments/pauline_letters.webp") 58% 58%/cover no-repeat;
+  border:1px solid #8c7656;border-radius:22px;color:#fff5df;
+  box-shadow:0 14px 28px #180e0620;
+}
+.tfw-library .library-hero::before {
+  content:"";position:absolute;z-index:-1;inset:0;
+  background:linear-gradient(90deg,rgba(13,27,29,.99) 0%,rgba(13,25,27,.94) 28%,rgba(13,25,27,.67) 55%,rgba(15,24,24,.06) 86%),
+    linear-gradient(0deg,rgba(15,25,24,.55),transparent 60%);
+}
+.library-hero-inner {width:min(100%,615px);padding:clamp(24px,5vw,68px)}
+.tfw-library .library-kicker,.tfw-library .library-section-no {
+  font:700 11px/1.4 'Source Sans 3',system-ui,sans-serif;letter-spacing:.18em;text-transform:uppercase;
+}
+.library-kicker {display:flex;align-items:center;gap:.52rem;color:#f2cd91}
+.library-kicker span:first-child {width:26px;height:1px;background:currentColor}
+.library-kicker-slash {color:#b89259}
+.tfw-library .library-hero h1 {
+  font:normal clamp(2.4rem,6.5vw,4.9rem)/.98 Georgia,serif;letter-spacing:-.055em;
+  color:#fff5df;margin:14px 0 13px;text-wrap:balance;
+}
+.tfw-library .library-hero p {color:#f3e8ce;margin:0;max-width:25rem;font:normal 1.08rem/1.45 'Source Sans 3',system-ui,sans-serif}
+.tfw-library .library-search {max-width:31rem;margin-top:25px}
+.tfw-library .library-search label {margin:0 0 6px;color:#fff5df;font-size:13px;letter-spacing:.012em}
+.tfw-library .library-search-field {
+  display:flex;align-items:center;gap:7px;padding:0 12px;background:#fff9ea;border:1px solid #f1ce8d;
+  border-radius:10px;color:#674c2b;box-shadow:0 4px 20px #0003
+}
+.tfw-library .library-search-field:focus-within {outline:3px solid #f7d28d;outline-offset:3px}
+.tfw-library .library-search-field svg {flex:none}
+.tfw-library .library-main #reference-search {
+  min-width:0;min-height:48px;max-width:100%;width:100%;margin:0;padding:11px 0;outline:0;
+  border:0;background:transparent;color:#20332c;font:600 16px 'Source Sans 3',system-ui,sans-serif
+}
+.tfw-library .library-main #reference-search::placeholder {color:#5b6257;opacity:1}
+.tfw-library .library-columns {display:grid;grid-template-columns:minmax(0,1fr);gap:30px;margin-top:34px}
+.tfw-library .library-section-no {color:var(--lib-accent);margin:0 0 6px}
+.tfw-library .library-columns h2,.tfw-library .research-directory>h2 {
+  color:var(--lib-text);font:normal clamp(1.8rem,3vw,2.4rem)/1.08 Georgia,serif;
+  letter-spacing:-.035em;margin:0 0 15px
+}
+.tfw-library .library-main .reference-groups {
+  grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:0 0 11px;
+}
+.tfw-library .library-main .reference-group {
+  border:1px solid var(--lib-line);background:var(--lib-card);color:var(--lib-text);
+  border-radius:9px;padding:.72rem .76rem;min-height:65px;font-size:.93rem;line-height:1.18;
+}
+.tfw-library .library-main .reference-group small {font-weight:600;color:var(--lib-muted);font-size:.75rem}
+.tfw-library .library-main .reference-group:hover,.tfw-library .library-main .reference-group.selected {
+  background:var(--lib-active);border-color:var(--lib-accent)
+}
+.tfw-library .library-main .reference-controls {background:var(--lib-paper);border:1px solid var(--lib-line);padding:8px 10px}
+.tfw-library .library-main .reference-controls label {color:var(--lib-text);font-size:.76rem}
+.tfw-library .library-main .reference-controls select {min-height:33px;border-radius:5px}
+.tfw-library .library-main .reference-letters {gap:5px}
+.tfw-library .library-main .reference-letters button {min-width:29px;min-height:33px;padding:2px 5px}
+.tfw-library #reference-count {min-height:1.5em;color:var(--lib-muted);font:600 .9rem/1.4 'Source Sans 3',system-ui,sans-serif;margin:.85rem 0}
+.tfw-library #reference-list>.reference-card {
+  border:1px solid var(--lib-results-line);border-left:3px solid var(--lib-accent);
+  color:var(--lib-text);background:var(--lib-card);border-radius:0 9px 9px 0;padding:10px 13px;margin:8px 0;
+}
+.tfw-library #reference-list>.reference-article {padding:14px clamp(14px,3vw,30px)}
+.tfw-library #reference-list>.reference-card a:not(.secondary),
+.tfw-library .research-directory a {color:var(--lib-link)}
+.tfw-library #reference-list>.reference-card span,.tfw-library .reference-evidence {color:var(--lib-muted)}
+.tfw-library #reference-list>.reference-card .eyebrow {color:var(--lib-accent)}
+.tfw-library .library-shelf {display:grid;gap:8px}
+.tfw-library .library-book {
+  --book-edge:#9f773f;display:grid;grid-template-columns:26px minmax(0,1fr) 17px;gap:10px;align-items:center;
+  position:relative;isolation:isolate;overflow:hidden;padding:12px 13px;border:1px solid #a0876a;
+  border-left:4px solid var(--book-edge);border-radius:8px;background:#142020;min-height:82px;
+  color:#fff6e2;text-decoration:none;
+}
+.tfw-library .library-book::before {
+  content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,#172523 18%,#172523e8 61%,#1725236b),var(--book-art) 67% 44%/cover no-repeat
+}
+.tfw-library .library-book:hover,.tfw-library .library-book:focus-visible {border-color:#c9a86b}
+.tfw-library .library-book--topics {--book-edge:#d7ab62;--book-art:url("images/wall/environments/wisdom.webp")}
+.tfw-library .library-book--classics {--book-edge:#b97963;--book-art:url("images/wall/environments/history.webp")}
+.tfw-library .library-book--languages {--book-edge:#8bb2aa;--book-art:url("images/wall/environments/general_epistles.webp")}
+.library-book-index {color:#efc988;font:normal 1.15rem Georgia,serif;text-align:center}
+.library-book-body {display:grid;gap:4px;line-height:1.19}
+.library-book-body strong {font:normal 1.22rem Georgia,serif;color:#fff6e2}
+.library-book-body span {font:600 .8rem/1.4 'Source Sans 3',system-ui,sans-serif;color:#efe6d2}
+.library-book-arrow {color:#efc988;font-size:1rem}
+.tfw-library .library-secondary-link {color:var(--lib-link);font-weight:700;font-size:.95rem;display:flex;justify-content:space-between;gap:10px;padding:7px 3px;border-bottom:1px solid var(--lib-line);text-decoration:none}
+.tfw-library .library-secondary-link:hover {text-decoration:underline}
+.tfw-library .research-directory {margin-top:40px;padding:22px 0 0;border-top:1px solid var(--lib-line);scroll-margin-top:16px}
+.tfw-library .research-directory>p:not(.library-section-no) {color:var(--lib-muted);margin-top:0}
+.tfw-library .research-directory>section {
+  background:var(--lib-paper);color:var(--lib-text);border:1px solid var(--lib-line);
+  border-radius:10px;margin-top:10px;padding:13px clamp(12px,2.5vw,25px);scroll-margin-top:16px
+}
+.tfw-library .research-directory>section :is(h2,h3) {font:normal 1.34rem Georgia,serif;color:var(--lib-text);margin:.1em 0 .55em}
+.tfw-library .research-directory>section h4 {color:var(--lib-text)}
+.tfw-library .research-directory>section li {margin:.46rem 0}
+.tfw-library .research-directory>section ul {padding-left:1.25rem}
+.tfw-library .library-main [hidden] {display:none!important}
+@media (min-width:830px) {
+  .tfw-library .library-main {padding-inline:32px}
+  .tfw-library .library-columns {grid-template-columns:minmax(0,2.1fr) minmax(285px,1fr);gap:36px}
+  .tfw-library .library-main .reference-groups {grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media (max-width:500px) {
+  .tfw-library .library-main {padding-inline:12px}
+  .tfw-library .library-hero {min-height:295px;background-position:61% 52%}
+  .tfw-library .library-hero::before {background:linear-gradient(90deg,#0e2325f2,#0b1d1fc9 65%,#1021236e),linear-gradient(0deg,#0d1b1cf0,transparent)}
+  .tfw-library .library-hero h1 {font-size:clamp(2.45rem,11vw,3.25rem)}
+  .tfw-library .library-hero p {font-size:1rem;max-width:15rem}
+  .tfw-library .library-search-field {padding-inline:8px;gap:5px}
+  .tfw-library .library-search-field svg {width:17px}
+}
+/* Allow long source-link labels to wrap without making the whole page drift. */
+.tfw-library .research-directory a {white-space:normal;overflow-wrap:anywhere}
+.tfw-library .research-directory li {min-width:0}
+@media(max-width:430px) {
+  .tfw-library .study-tabs {padding-inline:6px;justify-content:space-between}
+  .tfw-library .study-tabs :is(a,span) {padding-inline:8px;font-size:14px}
+}
+
+/* Original Focus Word artwork, distinct for each route into the index. */
+.tfw-library .library-main .reference-group[data-group] {
+  --art-focus:center;min-height:123px;display:flex;flex-direction:column;
+  align-items:flex-start;justify-content:flex-end;gap:4px;text-align:left;
+  background-image:linear-gradient(180deg,transparent 8%,#10171516 24%,#101715d9 70%,#101715 100%),var(--group-art);
+  background-size:cover;background-position:center,var(--art-focus);
+  background-color:#152522;color:#fff7e6;border-color:#8d795f;
+  box-shadow:0 5px 12px #140f1230;overflow:hidden;padding:.64rem .65rem;
+}
+.tfw-library .reference-group[data-group="people"] {--group-art:url("images/atlas/journey-people/moses.webp");--art-focus:50% 28%}
+.tfw-library .reference-group[data-group="places"] {--group-art:url("images/atlas/cities/jerusalem-ad30.webp");--art-focus:50% 42%}
+.tfw-library .reference-group[data-group="words"] {--group-art:url("images/wall/placards/proverbs.webp");--art-focus:46% 46%}
+.tfw-library .reference-group[data-group="dictionaries"] {--group-art:url("images/wall/placards/1-chronicles.webp");--art-focus:50% 44%}
+.tfw-library .library-main .reference-group[data-group] small {color:#f1dbb5}
+.tfw-library .library-main .reference-group[data-group]:is(:hover,.selected) {
+  border-color:#e2b263;box-shadow:inset 0 0 0 2px #e2b263,0 6px 13px #211a1a40
+}
+.tfw-library .library-main .reference-group[data-group].selected strong {text-decoration:underline;text-underline-offset:4px}
+@media(max-width:500px) {
+  .tfw-library .library-main .reference-group[data-group] {min-height:112px}
+}
