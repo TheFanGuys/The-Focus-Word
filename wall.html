@@ -51,8 +51,13 @@ html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border
   .wall-dimmer input{width:clamp(65px,22vw,115px);height:42px;margin:0;accent-color:#e8bb74;cursor:pointer;touch-action:none}
   .wall-dimmer input:focus-visible{outline:2px solid #f6d69a;outline-offset:2px;border-radius:4px}
   .wall-dimmer output{width:4ch;color:#f6d89f;text-align:right;font-variant-numeric:tabular-nums}
-  @media(max-width:410px){.wall-dimmer{gap:6px;padding-inline:9px}.wall-dimmer svg{display:none}.wall-legend{font-size:9px!important;right:10px!important;bottom:calc(18px + env(safe-area-inset-bottom))!important}}
-  @media(max-height:420px){.wall-dimmer{bottom:calc(6px + env(safe-area-inset-bottom));}.wall-dimmer input{height:32px}}
+  @media(max-height:420px) and (min-width:431px){.wall-dimmer{bottom:calc(24px + env(safe-area-inset-bottom));}.wall-dimmer input{height:32px}}
+  @media(max-width:430px){
+    .wall-dimmer{gap:6px;padding-inline:9px;bottom:calc(40px + env(safe-area-inset-bottom))}
+    .wall-dimmer svg{display:none}
+    .wall-legend{font-size:9px!important;right:10px!important;bottom:calc(9px + env(safe-area-inset-bottom))!important}
+    .wall-note{bottom:calc(95px + env(safe-area-inset-bottom))!important}
+  }
 </style>
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Focus Word"><meta property="og:title" content="The Focus Word — Bible Wall"><meta property="og:description" content="The King James Bible with maps, history, people, places and study tools. Explore Scripture in context."><meta property="og:url" content="https://thefocusword.com/wall.html"><meta property="og:image" content="https://thefocusword.com/images/share-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="The Focus Word — an open Bible before a map of the Holy Land"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://thefocusword.com/images/share-card.jpg"></head>
 <body>
