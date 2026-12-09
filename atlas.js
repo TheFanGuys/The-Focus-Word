@@ -8,6 +8,7 @@ const readPlaceID=()=>{try{return decodeURIComponent(location.hash.slice(1))}cat
 const fallback=$('terrain-fallback');
 // ---- Bottom sheet (peek / half / full / hidden), search panel, layers menu, fading status ----
 const sheet=$('place-sheet'),restore=$('sheet-restore'),shell=$('atlas-shell'),panel=$('search-panel');
+let placeSubset=null, searchOpener=null, relayout=()=>{};
 const ORDER=['peek','half','full'];const wide=()=>innerWidth>=900;
 function sheetSpace(){const st=sheet.dataset.state;return st==='hidden'||wide()?0:sheet.getBoundingClientRect().height}
 function setSheet(state){sheet.dataset.state=state;restore.hidden=state!=='hidden';document.body.classList.toggle('atlas-sheet-hidden',state==='hidden');$('sheet-handle').setAttribute('aria-expanded',String(state==='full'));setTimeout(()=>{shell.style.setProperty('--sheet-peek',sheetSpace()+'px');map?.resize()},280)}
@@ -16,9 +17,22 @@ $('sheet-handle').onclick=()=>{const st=sheet.dataset.state;setSheet(st==='full'
 $('sheet-min').onclick=()=>setSheet('hidden');restore.onclick=()=>setSheet('half');
 {let y0=null;const bar=sheet.querySelector('.atlas-sheet-bar');bar.addEventListener('touchstart',e=>{y0=e.touches[0].clientY},{passive:true});bar.addEventListener('touchend',e=>{if(y0==null)return;const dy=e.changedTouches[0].clientY-y0;y0=null;if(Math.abs(dy)>35){e.preventDefault();step(dy<0?1:-1)}})}
 detail.addEventListener('click',e=>{if(sheet.dataset.state==='peek'&&!e.target.closest('a,button'))setSheet('half')});
-function openSearch(){panel.hidden=false;$('layers-menu').hidden=true;setTimeout(()=>search.focus(),50)}
-function closeSearch(){panel.hidden=true;$('open-search').focus()}
-$('open-search').onclick=openSearch;$('close-search').onclick=closeSearch;panel.addEventListener('keydown',e=>{if(e.key==='Escape')closeSearch()});
+function openSearch(subset=null,opener=$('open-search')){
+ placeSubset=subset;searchOpener=opener;panel.hidden=false;$('layers-menu').hidden=true;
+ if(subset)search.value='';
+ $('place-search-label').textContent=subset?'Places at these pins':'Find a place';
+ $('show-all-places').hidden=!subset;
+ renderList();(subset?list.querySelector('button')||search:search).focus({preventScroll:true});
+}
+function closeSearch(){
+ panel.hidden=true;placeSubset=null;
+ const trigger=searchOpener;
+ (trigger&&trigger.getClientRects().length&&!trigger.classList.contains('atlas-pin-hidden')?trigger:$('open-search')).focus({preventScroll:true});
+}
+$('open-search').onclick=()=>openSearch();
+$('close-search').onclick=closeSearch;
+$('show-all-places').onclick=()=>{search.value='';openSearch(null)};
+panel.addEventListener('keydown',e=>{if(e.key==='Escape'){e.preventDefault();closeSearch()}});
 $('open-layers').onclick=()=>{const m=$('layers-menu');m.hidden=!m.hidden;$('open-layers').setAttribute('aria-expanded',String(!m.hidden))};
 $('layers-menu').addEventListener('click',e=>{if(e.target.closest('button'))setTimeout(()=>{$('layers-menu').hidden=true;$('open-layers').setAttribute('aria-expanded','false')},150)});
 {let t;new MutationObserver(()=>{status.classList.remove('faded');clearTimeout(t);t=setTimeout(()=>status.classList.add('faded'),4500)}).observe(status,{childList:true,characterData:true,subtree:true});t=setTimeout(()=>status.classList.add('faded'),6000)}
@@ -62,11 +76,21 @@ function syncSelectedMarker(){
  for(const {place,element} of markers){
   const active=place.id===selected?.id;
   element.classList.toggle('selected',active);
-  if(active){element.setAttribute('aria-current','location');element.hidden=false}
+  if(active)element.setAttribute('aria-current','location');
   else element.removeAttribute('aria-current');
  }
+ relayout();
 }
-function renderList(){const q=search.value.trim().toLowerCase();list.replaceChildren();for(const place of places.filter(p=>(p.name+' '+(p.display||'')+' '+p.modern).toLowerCase().includes(q))){const button=document.createElement('button');button.type='button';button.textContent=place.display||place.name;if(place.id===selected.id)button.setAttribute('aria-current','true');button.onclick=()=>{select(place,true);closeSearch();setSheet('half')};list.append(button)}}
+function renderList(){
+ const q=search.value.trim().toLowerCase();
+ const found=(placeSubset||places).filter(p=>(p.name+' '+(p.display||'')+' '+p.modern).toLowerCase().includes(q));
+ $('place-count').textContent=String(found.length);
+ list.replaceChildren();for(const place of found){
+  const button=document.createElement('button');button.type='button';button.textContent=place.display||place.name;
+  if(place.id===selected?.id)button.setAttribute('aria-current','true');
+  button.onclick=()=>{closeSearch();setSheet('half');select(place,true,{focus:true})};list.append(button);
+ }
+}
 function cityPadding(){
  return wide()?{top:0,right:sheet.dataset.state==='hidden'?0:sheet.offsetWidth,bottom:0,left:0}:{top:0,right:0,bottom:Math.min(sheet.dataset.state==='half'?Math.ceil(shell.clientHeight*.48):sheetSpace(),Math.floor(shell.clientHeight*.5)),left:0};
 }
@@ -131,8 +155,46 @@ try{
  $('map-layer').onclick=()=>{autoStreet=false;setMode(mode==='street'?'satellite':'street')};applyLimit();
  $('ancient-map').onclick=()=>setMode(mode==='ancient'?'satellite':'ancient');
  map.on('error',event=>{if(event.error){status.textContent=mode==='ancient'?'Ancient map tiles could not load from CAWM. Try another layer or the local place list.':mode==='satellite'?'Satellite imagery could not load, so the stored offline map is showing. Place cards and passages still work.':'Map imagery could not load. Try another layer or the local place list.'}});window.addEventListener('offline',()=>{setMode('offline')});
- for(const place of places){const button=document.createElement('button');button.type='button';button.className='map-place';button.setAttribute('aria-label',(place.display||place.name)+', proposed location');button.title=place.display||place.name;button.textContent=place.name.replace(/ \d+$/,'');button.onclick=()=>{if(sheet.dataset.state==='hidden'||sheet.dataset.state==='peek')setSheet('half');select(place,true)};new maplibregl.Marker({element:button,anchor:'bottom'}).setLngLat([place.lon,place.lat]).addTo(map);markers.push({place,element:button})}
- const KEY=new Set(['Jerusalem','Bethlehem 1','Nazareth','Capernaum','Jericho 1','Hebron','Bethel 1','Shechem','Samaria 1','Beersheba 1','Joppa','Caesarea','Damascus','Gaza','Shiloh','Dan','Tyre','Sidon','Mount Sinai','Babylon 1','Nineveh','Antioch 1','Rome','Ephesus','Corinth','Athens','Philippi','Ur 1','Haran','Bethany 1','Emmaus','Megiddo','Hazor 1','Jezreel 2','Gibeon','Ashkelon','Alexandria']);const updateMarkers=()=>{const zoom=map.getZoom();for(const item of markers)item.element.hidden=zoom<8.5&&!KEY.has(item.place.name)&&item.place.id!==selected.id};map.on('zoom',updateMarkers);syncSelectedMarker();updateMarkers();
+ for(const place of places){
+  const button=document.createElement('button');button.type='button';button.className='map-place';
+  const name=place.display||place.name;
+  const face=document.createElement('span');face.textContent=place.name.replace(/ \d+$/,'');
+  const badge=document.createElement('span');badge.className='atlas-pin-count';badge.hidden=true;badge.setAttribute('aria-hidden','true');
+  button.append(face,badge);
+  const item={place,element:button,badge,label:name,group:null};markers.push(item);
+  button.onclick=()=>{
+   if(item.group?.length>1){openSearch(item.group,button);return}
+   if(sheet.dataset.state==='hidden'||sheet.dataset.state==='peek')setSheet('half');select(place,true);
+  };
+  new maplibregl.Marker({element:button,anchor:'bottom'}).setLngLat([place.lon,place.lat]).addTo(map);
+ }
+ const KEY=new Set(['Jerusalem','Bethlehem 1','Nazareth','Capernaum','Jericho 1','Hebron','Bethel 1','Shechem','Samaria 1','Beersheba 1','Joppa','Caesarea','Damascus','Gaza','Shiloh','Dan','Tyre','Sidon','Mount Sinai','Babylon 1','Nineveh','Antioch 1','Rome','Ephesus','Corinth','Athens','Philippi','Ur 1','Haran','Bethany 1','Emmaus','Megiddo','Hazor 1','Jezreel 2','Gibeon','Ashkelon','Alexandria']);let queued=false;
+ const updateMarkers=()=>{
+  queued=false;const zoom=map.getZoom(),box=map.getContainer().getBoundingClientRect(),active=selected?.id;
+  const ranks=m=>m.place.id===active?0:KEY.has(m.place.name)?1:2;
+  // Measure before mutating visibility; hidden markers keep their dimensions.
+  const eligible=markers.filter(m=>zoom>=8.5||ranks(m)<2).sort((a,b)=>ranks(a)-ranks(b));
+  const items=[];
+  for(const item of eligible){
+   const r=item.element.getBoundingClientRect();
+   if(r.right<box.left||r.left>box.right||r.bottom<box.top||r.top>box.bottom)continue;
+   items.push({item,left:r.left-5,right:r.right+27,top:r.top-5,bottom:r.bottom+5});
+  }
+  const groups=window.AtlasPinLayout.groupPins(items);
+  const visible=new Map(groups.map(g=>[g.leader.item,g.members.map(m=>m.item.place)]));
+  for(const m of markers){
+   const places=visible.get(m);m.element.classList.toggle('atlas-pin-hidden',!places);
+   if(!places)continue;
+   m.group=places;m.badge.hidden=places.length<=1;
+   const label=places.length>1?m.label+', '+(places.length-1)+' more nearby — choose a place':m.label+', proposed location';
+   if(m.element.getAttribute('aria-label')!==label){m.element.setAttribute('aria-label',label);m.element.title=label}
+   if(places.length>1)m.badge.textContent='+'+(places.length-1);
+  }
+ };
+ relayout=()=>{if(!queued){queued=true;requestAnimationFrame(updateMarkers)}};
+ map.on('move',relayout);map.on('moveend',relayout);map.on('resize',relayout);
+ if(document.fonts)document.fonts.ready.then(relayout);
+ syncSelectedMarker();relayout();
 
  $('reset-map').onclick=()=>{const flat=mode==='offline'||mode==='ancient'||reduced(),camera={center:initialRegion,zoom:7.2,pitch:flat?0:55,bearing:flat?0:-12,padding:{top:0,right:0,bottom:0,left:0}};if(flat)map.jumpTo(camera);else map.flyTo(camera)};
  $('tilt-map').onclick=()=>{if(mode==='offline'||mode==='ancient'){status.textContent='This layer stays overhead.';return}const camera={pitch:map.getPitch()>20?0:65};if(reduced())map.jumpTo(camera);else map.easeTo({...camera,duration:500})};

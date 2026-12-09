@@ -11,6 +11,11 @@
 .sa-images-live-only { position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap; }
 html[data-theme=dark] .sa-images-place .sa-image-fit { background:#282b2d; }
 html[data-theme=dark] .sa-images-warning { background:#352719;color:#fae7c1; }
+</style><style>
+.atlas-shell .map-place.atlas-pin-hidden{visibility:hidden;pointer-events:none}
+.atlas-pin-count{position:absolute;left:calc(100% - 4px);top:50%;transform:translateY(-50%);background:#efbd78;color:#2e2114;border:1px solid #2e2114;border-radius:999px;min-width:24px;padding:2px 3px;font:800 11px system-ui;line-height:1.15}
+#show-all-places{display:block;min-height:44px;margin:4px 0;border:0;background:transparent;color:inherit;text-decoration:underline}
+#show-all-places[hidden],.atlas-pin-count[hidden]{display:none}
 </style></head><body class="atlas-app"><header><div class="masthead"><a class="brand" href="./?return=1"><img class="brand-mark brand-image" src="icons/icon-192.png" width="44" height="44" alt=""><span><strong>The Focus Word</strong><small>EXPLORE SCRIPTURE IN CONTEXT</small></span></a></div><nav class="topnav" aria-label="Primary"><a href="./?return=1">Home</a><a href="reader.html">Read</a><a href="study.html">Study</a><a class="active" href="atlas-home.html">Atlas</a><a href="generations.html">Generations</a><a href="wall.html?rev=13">Wall</a><a href="sources.html">About</a></nav></header><main class="atlas-shell" id="atlas-shell">
 <div id="terrain-map" role="application" aria-label="Interactive satellite terrain map of the eastern Mediterranean and Levant"></div>
 <div id="terrain-fallback" hidden aria-label="Offline geographic overview"></div>
@@ -35,8 +40,9 @@ html[data-theme=dark] .sa-images-warning { background:#352719;color:#fae7c1; }
  <p>Location data: <a href="https://github.com/openbibleinfo/Bible-Geocoding-Data" target="_blank" rel="noopener noreferrer">OpenBible.info Bible Geocoding Data</a>, CC BY 4.0. The atlas distinguishes the biblical text, proposed modern locations, and archaeological evidence. Satellite and terrain tiles are streamed online and are not included in the offline download. External source links are online only.</p>
 </div></details>
 <section id="search-panel" class="atlas-search" role="dialog" aria-modal="false" aria-labelledby="search-title" hidden>
- <div class="atlas-search-head"><h2 id="search-title">Find a place · <span id="place-count">273</span></h2><button id="close-search" type="button" class="atlas-icon" aria-label="Close search">×</button></div>
+ <div class="atlas-search-head"><h2 id="search-title"><span id="place-search-label">Find a place</span> · <span id="place-count">273</span></h2><button id="close-search" type="button" class="atlas-icon" aria-label="Close search">×</button></div>
  <input id="place-search" type="search" placeholder="Search by name or modern site" autocomplete="off" aria-label="Search places">
+ <button id="show-all-places" type="button" hidden>Search all places</button>
  <div id="place-list" class="place-list" aria-label="Places"></div>
 </section>
 <section id="place-sheet" class="atlas-sheet" data-state="peek" aria-label="Place card">
@@ -47,4 +53,4 @@ html[data-theme=dark] .sa-images-warning { background:#352719;color:#fae7c1; }
  <article id="place-detail" class="place-detail" aria-live="polite"></article>
 </section>
 <button id="sheet-restore" type="button" class="atlas-fab atlas-restore" hidden>Show place card</button>
-</main><link rel="stylesheet" href="vendor/maplibre-gl-5.17.0/maplibre-gl.css"><script src="vendor/maplibre-gl-5.17.0/maplibre-gl.js" defer></script><script src="user-images.js?v=3" defer></script><script src="atlas-cinema.js?v=1" defer></script><script src="atlas-city.js?v=2" defer></script><script src="atlas-article.js?v=2"></script><script src="atlas.js?v=56" defer></script></body></html>
+</main><link rel="stylesheet" href="vendor/maplibre-gl-5.17.0/maplibre-gl.css"><script src="vendor/maplibre-gl-5.17.0/maplibre-gl.js" defer></script><script src="user-images.js?v=3" defer></script><script src="atlas-cinema.js?v=1" defer></script><script src="atlas-city.js?v=2" defer></script><script src="atlas-article.js?v=2"></script><script src="atlas-pin-layout.js?v=1" defer></script><script src="atlas.js?v=57" defer></script></body></html>
