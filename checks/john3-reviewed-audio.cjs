@@ -3,7 +3,7 @@ const timings=require('../data/audio-timing/43.json'),inv=require('../audio/sour
 const c=timings.chapters['3'],s=inv.sections.find(s=>s.section===99);
 assert.equal(c.file,s.file);assert.equal(c.review.sourceSha1,s.sha1);assert.equal(c.review.verseStartsVerified,36);
 assert.equal(c.verses.length,text.length);assert.equal(c.verses[15][0],889.39);
-assert.equal(c.start,c.verses[0][0]);assert.equal(c.end,1083.69);assert(c.end>c.verses[35][0]&&c.end<timings.chapters['4'].start);
+assert.equal(c.start,754.14);assert.equal(c.start,c.verses[0][0]);assert.equal(c.end,1083.69);assert(c.end>c.verses[35][0]&&c.end<timings.chapters['4'].start);
 assert(c.verses.every((v,i)=>Number.isFinite(v[0])&&v[0]>=c.start&&v[0]<c.end&&(!i||v[0]>c.verses[i-1][0])));
 assert(!c.review.wordStartsVerified);assert(c.review.chapterEndVerified);assert.equal(c.review.status,'verified');
 assert.deepEqual(Object.keys(timings.chapters).filter(k=>timings.chapters[k].review?.status==='verified'),['3']);
