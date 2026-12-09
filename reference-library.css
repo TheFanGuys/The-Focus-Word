@@ -71,8 +71,14 @@ html[data-theme=dark] .tfw-library {
 .tfw-library .library-main .reference-controls select {min-height:33px;border-radius:5px}
 .tfw-library .library-main .reference-letters {gap:5px}
 .tfw-library .library-main .reference-letters button {min-width:29px;min-height:33px;padding:2px 5px}
-.tfw-library .reference-result-tools {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.35rem .85rem;margin:.65rem 0}
-.tfw-library #reference-count {min-height:1.5em;color:var(--lib-muted);font:600 .9rem/1.4 'Source Sans 3',system-ui,sans-serif;margin:.2rem 0}
+.tfw-library #reference-count {min-height:1.5em;color:var(--lib-muted);font:600 .9rem/1.4 'Source Sans 3',system-ui,sans-serif;margin:.85rem 0}
+.tfw-library #reference-list {scroll-margin-top:1rem}
+.tfw-library .reference-pages {display:grid;justify-content:center;justify-items:center;gap:.55rem}
+.tfw-library .reference-page-numbers,.tfw-library .reference-page-actions {display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:.3rem}
+.tfw-library .reference-page-numbers button {min-width:44px;min-height:44px;padding:.4rem;border-color:var(--lib-line);background:var(--lib-paper);color:var(--lib-text);font-weight:700}
+.tfw-library .reference-page-numbers button[aria-current="page"] {border-color:var(--lib-text);background:var(--lib-text);color:var(--lib-paper)}
+.tfw-library .reference-page-actions button {min-height:44px}
+.tfw-library .reference-page-actions #page-status {padding-inline:.3rem;font:600 .82rem/1.25 'Source Sans 3',system-ui,sans-serif;white-space:nowrap}
 .tfw-library #reference-page-picker {display:inline-flex;align-items:center;gap:.45rem;color:var(--lib-text);font:600 .9rem/1.4 'Source Sans 3',system-ui,sans-serif}
 .tfw-library #reference-page-select {width:auto;min-width:5.8rem;min-height:44px;border:1px solid var(--lib-line);border-radius:6px;padding:.25rem .5rem;background:var(--lib-paper);color:var(--lib-text);font:inherit}
 .tfw-library #reference-list>.reference-card {
