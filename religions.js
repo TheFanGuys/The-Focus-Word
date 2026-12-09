@@ -2,7 +2,7 @@
 (async()=>{
 const root=document.getElementById('religions');
 const el=(t,c,x)=>{const n=document.createElement(t);if(c)n.className=c;if(x!=null)n.textContent=x;return n};
-let d;try{d=await fetch('data/religions/religions.json?v=3').then(r=>r.json())}catch{root.textContent='Could not load. Check your connection.';return}
+let d;try{d=await fetch('data/religions/religions.json?v=4').then(r=>r.json())}catch{root.textContent='Could not load. Check your connection.';return}
 const by=Object.fromEntries(d.religions.map(r=>[r.id,r]));
 function sourcePanel(record){
   const section=el('section','faith-key');section.append(el('h2',null,record.title),el('p',null,record.text));
@@ -49,6 +49,7 @@ function profile(r){
   const facts=el('dl','religion-facts');
   for(const [k,label] of [['founder','Founder'],['god','God'],['problem','The human problem'],['way','The way'],['afterlife','After death'],['jesus','Jesus'],['texts','Scriptures'],['branches','Main branches'],['practices','Practices']]){if(!r[k])continue;facts.append(el('dt',null,label),el('dd',null,r[k]))}
   root.append(facts);
+  if(r.researchEdition)root.append(sourcePanel(r.researchEdition));
   if(r.christian){const s=el('section','doctrine-differ');s.append(el('h2',null,'Compared with Christianity'));const dv=el('div','doctrine-diff');dv.append(el('p',null,r.christian));s.append(dv);root.append(s)}
   if(r.id==='christianity'&&d.confession)root.append(sourcePanel(d.confession));
   if((r.id==='christianity'||r.id==='judaism')&&d.crucifixion)root.append(sourcePanel(d.crucifixion));
