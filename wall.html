@@ -4,7 +4,7 @@
 <meta charset="utf-8" /><script src="theme.js"></script><meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https:; font-src 'self' data:; connect-src 'self' https:; media-src 'self' https: blob:; worker-src 'self' blob:; child-src 'self' blob:; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <title>The Focus Word — Bible Wall</title>
-<style>body.wall-book-open #backBtn,body.wall-book-open #verTag,body.wall-book-open [data-theme-slot] a,body.wall-book-open .wall-note{display:none!important}
+<style>body.wall-book-open #backBtn,body.wall-book-open #verTag,body.wall-book-open [data-theme-slot] a{display:none!important}
 html[data-theme=light] .verse-term{color:#7a560e;border-bottom-color:#a8842f}
 html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border-color:#c9ad73}html[data-theme=light] .reference-dialog a{color:#7a560e}
 .theme-toggle.wall-theme{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;padding:0;background:rgba(10,8,18,0.55);border:1px solid rgba(212,184,120,0.55);color:#f0dca2;font-size:18px;cursor:pointer;-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
@@ -42,8 +42,11 @@ html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border
   .wall-stage-light::after{content:"";opacity:var(--wall-boost,0);mix-blend-mode:screen;background:
     radial-gradient(ellipse 72% 64% at 57% 35%,rgba(241,186,105,.20),transparent 94%)
   }
+  .wall-dimmer-viewport{
+    position:fixed;inset:0;z-index:60;pointer-events:none;transform-origin:top left
+  }
   .wall-dimmer-bounds{
-    position:fixed;z-index:60;pointer-events:none;
+    position:absolute;pointer-events:none;
     inset:calc(8px + env(safe-area-inset-top)) calc(8px + env(safe-area-inset-right))
       calc(8px + env(safe-area-inset-bottom)) calc(8px + env(safe-area-inset-left))
   }
@@ -69,11 +72,9 @@ html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border
   .wall-dimmer[data-dock] input{
     writing-mode:vertical-lr;direction:rtl;width:36px;height:clamp(52px,19vh,132px)
   }
-  .wall-note{bottom:calc(82px + env(safe-area-inset-bottom))!important}
   @media(max-width:430px){
     .wall-dimmer{bottom:32px;padding-inline:8px}.wall-dimmer-row{gap:6px}
     .wall-legend{font-size:9px!important;right:10px!important;bottom:calc(9px + env(safe-area-inset-bottom))!important}
-    .wall-note{bottom:calc(99px + env(safe-area-inset-bottom))!important}
   }
 </style>
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Focus Word"><meta property="og:title" content="The Focus Word — Bible Wall"><meta property="og:description" content="The King James Bible with maps, history, people, places and study tools. Explore Scripture in context."><meta property="og:url" content="https://thefocusword.com/wall.html"><meta property="og:image" content="https://thefocusword.com/images/share-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="The Focus Word — an open Bible before a map of the Holy Land"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://thefocusword.com/images/share-card.jpg"></head>
@@ -6187,8 +6188,7 @@ try {
 }
 </script>
 <script>ScriptureCards.load().then(() => { document.dispatchEvent(new Event("scripture-cards-ready")); });</script>
-<div role="note" class="wall-note" style="position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 78px);left:8px;z-index:50;font:12px system-ui;color:#f0dca2;background:#0a0818cc;padding:4px">Illustration — not a historical depiction.</div>
-
+<div class="wall-dimmer-viewport">
 <div class="wall-dimmer-bounds">
   <div class="wall-dimmer" hidden>
     <button type="button" class="wall-dimmer-grip" aria-label="Move wall light. Arrow keys move it; Home resets it." title="Drag to move · Home to reset">
@@ -6201,6 +6201,7 @@ try {
     </div>
   </div>
 </div>
+</div>
 <script>
 (() => {
   const input = document.getElementById("wall-light-level");
@@ -6208,6 +6209,8 @@ try {
   const panel = input.closest(".wall-dimmer");
   const grip = panel.querySelector(".wall-dimmer-grip");
   const bounds = panel.parentElement;
+  const chrome = bounds.parentElement;
+  const viewport = window.visualViewport;
   const positionKey = "tfw.wall.light.position";
   const clamp = (n, lo, hi) => Math.max(lo, Math.min(n, hi));
   let position, drag, horizontalWidth;
@@ -6250,9 +6253,32 @@ try {
     const max = measure();
     place(position.side, position.x*max.x, position.y*max.y);
   }
+  // Pinching belongs to the Wall. Lay these controls out in visible, unscaled
+  // screen units, then undo the browser's magnification on this overlay alone.
+  function syncViewport() {
+    if (viewport) {
+      const scale = viewport.scale || 1;
+      chrome.style.width = viewport.width * scale + "px";
+      chrome.style.height = viewport.height * scale + "px";
+      chrome.style.transform = `translate(${viewport.offsetLeft}px, ${viewport.offsetTop}px) scale(${1/scale})`;
+    }
+    if (!drag) restorePosition();
+  }
+  let viewportFrame = 0;
+  function scheduleViewportSync() {
+    if (viewportFrame) return;
+    viewportFrame = requestAnimationFrame(() => {
+      viewportFrame = 0;
+      syncViewport();
+    });
+  }
   function current() {
-    const r = panel.getBoundingClientRect(), box = bounds.getBoundingClientRect();
-    return { x:r.left-box.left, y:r.top-box.top, width:box.width, panelWidth:r.width };
+    return { x:panel.offsetLeft, y:panel.offsetTop, width:bounds.clientWidth };
+  }
+  function pointerInBounds(event) {
+    const box = bounds.getBoundingClientRect();
+    const scale = viewport?.scale || 1;
+    return { x:(event.clientX-box.left)*scale, y:(event.clientY-box.top)*scale };
   }
   function reset() {
     position = null;
@@ -6275,12 +6301,14 @@ try {
     const side = panel.dataset.dock;
     const width = Math.min(horizontalWidth || 232, now.width * 0.9);
     const x = side === "left" ? 0 : side === "right" ? now.width-width : now.x;
-    drag = {id:event.pointerId, px:event.clientX, py:event.clientY, x, y:now.y, width, moved:false};
+    const pointer = pointerInBounds(event);
+    drag = {id:event.pointerId, px:pointer.x, py:pointer.y, x, y:now.y, width, moved:false};
     grip.setPointerCapture(event.pointerId);
   });
   grip.addEventListener("pointermove", event => {
     if (drag?.id !== event.pointerId) return;
-    const dx = event.clientX-drag.px, dy = event.clientY-drag.py;
+    const pointer = pointerInBounds(event);
+    const dx = pointer.x-drag.px, dy = pointer.y-drag.py;
     if (!drag.moved && Math.hypot(dx,dy) < 5) return;
     drag.moved = true;
     panel.dataset.dragging = "";
@@ -6288,8 +6316,10 @@ try {
   });
   function finish(event) {
     if (drag?.id !== event.pointerId) return;
-    if (drag.moved) savePosition();
+    const moved = drag.moved;
     drag = null;
+    restorePosition();
+    if (moved) savePosition();
     delete panel.dataset.dragging;
   }
   for (const type of ["pointerup","pointercancel","lostpointercapture"]) grip.addEventListener(type, finish);
@@ -6311,7 +6341,10 @@ try {
     savePosition();
   });
   grip.addEventListener("dblclick", reset);
-  addEventListener("resize", restorePosition);
+  addEventListener("resize", scheduleViewportSync);
+  viewport?.addEventListener("resize", scheduleViewportSync);
+  viewport?.addEventListener("scroll", scheduleViewportSync);
+  syncViewport();
   const key = "tfw.wall.light";
   try {
     const stored = localStorage.getItem(key);

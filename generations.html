@@ -892,7 +892,7 @@ function openCard(p){
   const mref=(p.refs||[]).map(r=>r.replace(/ \d.*$/,'')).find(b=>MAPS[b]);
   if(p.refs&&p.refs.length)h+='<h3>SCRIPTURE (KJV)</h3>'+versesHTML(p.refs);
   if(hasP&&p.refs&&p.refs[0])h+=heroHTML(p.refs[0]);
-  if(mref){const bk=D.verses[p.refs.find(r=>r.startsWith(mref+' '))].t.replace(/ \d.*$/,'');h+='<div class="art"><img loading="lazy" src="'+CFG.maps+MAPS[mref]+'.webp" alt="Illustrated map of '+esc(bk)+'"><div>'+esc(bk)+' · illustrated map from The Focus Word Bible Wall (artwork, not a survey map)</div></div>';}
+  if(mref){const bk=D.verses[p.refs.find(r=>r.startsWith(mref+' '))].t.replace(/ \d.*$/,'');h+='<div class="art"><img loading="lazy" src="'+CFG.maps+MAPS[mref]+'.webp" alt="Illustrated map of '+esc(bk)+'"><div>'+esc(bk)+' · illustrated map from The Focus Word Bible Wall</div></div>';}
   let si=steps.findIndex(s=>s.p===p);if(si<0&&!p.gap){si=steps.findIndex(s=>s.y1>p.B);}
   h+='<div class="btns">'+(si>=0?'<button class="btn p" data-jump="'+si+'">Jump to '+esc(p.n)+'</button>':'')+'<a class="btn" target="_blank" rel="noopener noreferrer" href="https://duckduckgo.com/?q='+encodeURIComponent(p.n+' Bible '+(p.refs&&p.refs[0]||''))+'">Search the web ↗</a><a class="btn" target="_blank" rel="noopener noreferrer" href="https://duckduckgo.com/?q='+encodeURIComponent(p.n+' Bible')+'&iax=images&ia=images">Search images ↗</a></div><p class="small">Web and image searches are online-only, show third-party results, and are not part of this reference or depictions of ancient history.</p>';
   $('#cBody').innerHTML=h;show('#shCard');
@@ -950,13 +950,13 @@ $('#bSet').onclick=()=>{renderSet();show('#shSet')};
 $('#iBody').innerHTML='<p>Before Abraham, every date comes straight from the ages in Genesis 5 and 11 (the Hebrew text that the KJV follows). Those are counted as years of the world from Adam and then tied to a calendar.</p>'+
  '<ul><li><b>Abraham born 2166 BC.</b> Counted back from an Exodus in 1446 BC (480 years before Solomon\'s temple, 1 Ki 6:1), 430 years in Egypt (Ex 12:40), Jacob 130 when he arrived (Gen 47:9), Isaac 60 at Jacob\'s birth (Gen 25:26) and Abraham 100 at Isaac\'s (Gen 21:5).</li>'+
  '<li><b>Terah 130 or 70.</b> Your choice in Settings. It moves everything before Abraham by 60 years.</li>'+
- '<li><b>Ages after Jacob</b> are mostly not recorded. Dates marked "c." are estimates spread evenly between known points, so treat them as placeholders, not history.</li>'+
+ '<li><b>Ages after Jacob</b> are mostly not recorded. Dates marked "c." are estimates spaced evenly between known dates.</li>'+
  '<li><b>The kings</b> use common reign dates (Thiele) with the ages Scripture gives when each began to reign. Scholars still debate several of these.</li>'+
  '<li><b>David</b> reigned about 1010–970 BC. <b>Zerubbabel</b> returned about 538 BC. <b>Jesus</b> is placed at about 5 BC, since Herod the Great died about 4 BC (Matt 2:1).</li>'+
  '<li><b>Gaps.</b> Hebrew genealogies sometimes skip generations ("begat" can mean "was ancestor of"). Matthew skips three kings in 1:8 and one in 1:11, and Luke 3:36 adds a Cainan not in Genesis 11. Ruth 4 may compress Egypt and the Judges period.</li>'+
  '<li><b>Two records.</b> Matthew follows the kings through Solomon; Luke goes through Nathan. Explanations differ: Mary\'s line in Luke, or adoption and levirate marriage within Joseph\'s family.</li></ul>'+
 '<p><b>After Jesus.</b> The timeline continues through the apostles and church history to today. Apostles\' lines start when they were called or converted, and their death years come from early church tradition. The church is drawn as one line until East and West divided in 1054; the branches show common starting dates for each tradition, and each tradition tells its own story of where it began. Captions marked History link to their sources.</p>'+
- '<p><b>Pictures.</b> Every portrait is an imagined painting made for this timeline. No portraits of these people survive, so faces, clothing and settings are artistic, not likenesses or historical evidence. People known only by name were given an invented age and trade. The book paintings and maps come from The Focus Word Bible Wall.</p>'+
+ '<p><b>Pictures.</b> The portraits are timeline artwork. Where Scripture gives only a name, the age and trade shown are artistic choices. The book paintings and maps come from The Focus Word Bible Wall.</p>'+
  '<p>Other chronologies (Ussher\'s 4004 BC creation, a late Exodus, or the longer Greek Septuagint numbers) give different dates. The ages and the order of names are what Scripture gives; the calendar years are the estimate.</p>';
 $('#bInfo').onclick=()=>show('#shInfo');
 // intro
