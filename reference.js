@@ -4,7 +4,7 @@
  const groupBox=$('reference-groups'),controls=$('reference-controls'),subgroup=$('reference-subgroup'),letter=$('reference-letter'),letters=$('reference-letters');
  const pages=$('reference-pages'),pageStatus=$('page-status');
  const groups=[['people','People'],['places','Places'],['words','Words & titles'],['dictionaries','Historic dictionary']];
- let all=[],group='',selectedLetter='',page=0,filtered=[];
+ let all=[],group='',selectedLetter='',page=0,filtered=[],routeRevision=0;
  const pageSize=100;
  const authorMode=new URLSearchParams(location.search).get('author')==='1';
  const research=$('research-sources');
@@ -19,22 +19,23 @@
   all.sort((a,b)=>a.title.localeCompare(b.title,undefined,{sensitivity:'base'})||a.id.localeCompare(b.id));
   const inGroup=(e,g)=>!g||g==='people'&&e.category==='Person'||g==='places'&&e.category==='Place'||g==='words'&&['KJV wording','KJV English','Name or title'].includes(e.category)||g==='dictionaries'&&e.category==='Historic dictionary';
   function updateProgress(){if(!authorMode)return;const checked=all.filter(e=>reviewed(e.id)).length;$('review-progress').textContent=`${checked.toLocaleString()} of ${all.length.toLocaleString()} entries marked reviewed on this device`}
-  function updateGroups(){groupBox.replaceChildren();for(const [id,title] of groups){const button=document.createElement('button');button.type='button';button.className='reference-group'+(group===id?' selected':'');button.dataset.group=id;button.setAttribute('aria-pressed',String(group===id));const heading=document.createElement('strong');heading.textContent=title;const total=document.createElement('small');total.textContent=`${all.filter(e=>inGroup(e,id)).length.toLocaleString()} entries`;button.append(heading,total);button.onclick=()=>{group=group===id?'':id;page=0;subgroup.value='';updateOptions();render()};groupBox.append(button)}}
+  function updateGroups(){groupBox.replaceChildren();for(const [id,title] of groups){const button=document.createElement('button');button.type='button';button.className='reference-group'+(group===id?' selected':'');button.dataset.group=id;button.setAttribute('aria-pressed',String(group===id));const heading=document.createElement('strong');heading.textContent=title;const total=document.createElement('small');total.textContent=`${all.filter(e=>inGroup(e,id)).length.toLocaleString()} entries`;button.append(heading,total);button.onclick=()=>{group=group===id?'':id;page=0;subgroup.value='';showResults()};groupBox.append(button)}}
   function updateOptions(){const options=group==='people'?['All people','Person']:group==='places'?['All places','Place']:group==='words'?['All words','KJV English','KJV wording','Name or title']:group==='dictionaries'?['All Smith entries','Smith']:['All entries'];const previous=subgroup.value;subgroup.replaceChildren();for(const [i,value] of options.entries())subgroup.add(new Option(value,i===0?'':value));subgroup.value=[...subgroup.options].some(o=>o.value===previous)?previous:'';controls.hidden=false;updateGroups()}
   for(const value of ['',...'ABCDEFGHIJKLMNOPQRSTUVWXYZ'])letter.add(new Option(value||'All letters',value.toLowerCase()));
-  for(const value of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'){const button=document.createElement('button');button.className='secondary';button.type='button';button.textContent=value;button.setAttribute('aria-label','Browse '+value);button.onclick=()=>{selectedLetter=value.toLowerCase();letter.value=selectedLetter;page=0;render()};letters.append(button)}
-  subgroup.onchange=()=>{page=0;render()};letter.onchange=()=>{selectedLetter=letter.value;page=0;render()};
-  input.oninput=()=>{page=0;if(location.hash)history.replaceState(null,'',location.pathname+location.search);updateOptions();render()};
+  function showResults(){routeRevision++;if(hashId()&&!pageSection(hashId()))history.replaceState(null,'',location.pathname+location.search);render()}
+  function selectLetter(value){selectedLetter=value;letter.value=value;for(const button of letters.children)button.setAttribute('aria-pressed',String(button.textContent.toLowerCase()===value));page=0;showResults()}
+  for(const value of 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'){const button=document.createElement('button');button.className='secondary';button.type='button';button.textContent=value;button.setAttribute('aria-label','Browse '+value);button.setAttribute('aria-pressed','false');button.onclick=()=>selectLetter(value.toLowerCase());letters.append(button)}
+  subgroup.onchange=input.oninput=()=>{page=0;showResults()};letter.onchange=()=>selectLetter(letter.value);
   function matches(e){const q=input.value.trim().toLowerCase();if(!q&&!inGroup(e,group))return false;if(selectedLetter&&!e.title.toLowerCase().startsWith(selectedLetter))return false;if(!q&&subgroup.value&&!(group==='dictionaries'?e.subgroup===subgroup.value:e.category===subgroup.value))return false;return !q||(e.title+' '+e.identity+' '+e.category).toLowerCase().includes(q)}
   function render(){if(hashId()&&!pageSection(hashId()))return;updateOptions();list.replaceChildren();const q=input.value.trim();if(!group&&!q&&!selectedLetter){count.textContent='Choose a group, search, or select a first letter to begin.';pages.hidden=true;return}filtered=all.filter(matches);const total=filtered.length;const start=page*pageSize;count.textContent=`${total.toLocaleString()} matching entries${total?` · showing ${start+1}–${Math.min(start+pageSize,total)}`:''}`;for(const e of filtered.slice(start,start+pageSize)){const row=document.createElement('article');row.className='reference-card';const a=document.createElement('a');a.href='#'+encodeURIComponent(e.id);a.textContent=e.title;const info=document.createElement('span');info.textContent=` · ${e.subgroup||e.category}${e.identity!==e.title?' · '+e.identity:''}${reviewed(e.id)?' · ✓ reviewed':''}`;row.append(a,info);list.append(row)}pages.hidden=total<=pageSize;pageStatus.textContent=`Page ${page+1} of ${Math.ceil(total/pageSize)||1}`;$('page-previous').disabled=page===0;$('page-next').disabled=start+pageSize>=total}
   $('page-previous').onclick=()=>{if(page){page--;render();list.scrollIntoView()}};
   $('page-next').onclick=()=>{if((page+1)*pageSize<filtered.length){page++;render();list.scrollIntoView()}};
   $('next-unreviewed').onclick=()=>{const current=all.findIndex(e=>e.id===decodeURIComponent(location.hash.slice(1)));for(let step=1;step<=all.length;step++){const e=all[(current+step+all.length)%all.length];if(reviewed(e.id))continue;location.hash=encodeURIComponent(e.id);return}$('review-progress').textContent='Every entry is marked reviewed on this device'};
   document.addEventListener('reference-review-saved',()=>{updateProgress();if(!location.hash)render()});
-  async function show(id){
-   const raw=await ScriptureCards.getEntry(id);if(!raw){count.textContent='Entry unavailable.';return}
+  async function show(id,isCurrent){
+   const raw=await ScriptureCards.getEntry(id);if(!isCurrent())return;if(!raw){count.textContent='Entry unavailable.';return}
    const entry=await ScriptureCards.enriched(raw),card=document.createElement('article');card.className='reference-card reference-article';card.id=entry.id;
-   const back=document.createElement('button');back.className='secondary';back.type='button';back.textContent='← Back to results';back.onclick=()=>{history.replaceState(null,'',location.pathname+location.search);render()};
+   const back=document.createElement('button');back.className='secondary';back.type='button';back.textContent='← Back to results';back.onclick=showResults;
    const type=document.createElement('div');type.className='eyebrow';type.textContent=entry.subgroup||entry.category;if(authorMode&&entry.status)type.textContent+=' · '+entry.status;
    const title=document.createElement('h1');title.textContent=entry.title;
    const summary=document.createElement('p');summary.textContent=entry.summary||'See the indexed Bible passages below.';card.append(back,type,title);ScriptureCards.editControls(entry,card);card.append(summary);
@@ -56,11 +57,13 @@
    if(entry.source&&!entry.article){const p=document.createElement('p');p.className='reference-evidence';p.textContent='Source: '+entry.source;card.append(p)}
    if(window.SACite)card.append(SACite.element(entry.title,encodeURIComponent(entry.id)));
    ScriptureCards.externalSearch(entry,card);
+   if(!isCurrent())return;
    ScriptureCards.reviewControls(entry,card);list.replaceChildren(card);pages.hidden=true;count.textContent='Reference entry';card.scrollIntoView();
   }
   async function route(){
-   const id=hashId(), section=pageSection(id);
-   if(id&&!section){await show(id);return}
+   const id=hashId(), section=pageSection(id), revision=++routeRevision;
+   const isCurrent=()=>revision===routeRevision&&hashId()===id;
+   if(id&&!section){try{await show(id,isCurrent)}catch(e){if(isCurrent())count.textContent='Entry unavailable: '+e.message}return}
    render();
    if(section)requestAnimationFrame(()=>{if(hashId()===id)section.scrollIntoView()});
   }
