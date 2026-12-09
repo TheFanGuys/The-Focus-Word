@@ -82,9 +82,39 @@
     }
     update();
   }
+  const wordCue=window.FocusAudioCue?.connect({
+    panel,passage:document.querySelector('#passage'),
+    getChapter:async()=>{
+      const here=ref();if(!here||!chosen(here))return null;
+      await loadTiming(here.book);
+      const now=ref();if(now?.book!==here.book||now.chapter!==here.chapter)return null;
+      // The word data must be reviewed independently, not merely generated
+      // or covered by a verified chapter/verse boundary.
+      for(const section of candidates(here)){
+        const timing=chapterTiming(here.book,String(here.chapter),section);
+        if(timing?.review?.wordStartsVerified===true)return {...here,section,timing};
+      }
+      return null;
+    },
+    onQueued:()=>{if(!audio.paused){playIntent=false;audio.pause();persist();}}
+  });
+  new MutationObserver(()=>wordCue?.resetIfChanged(ref())).observe(document.querySelector('#title'),{childList:true});
   play.onclick=async()=>{
     if(!audio.paused){audio.pause();persist();return;}
-    const r=ref(),s=chosen(r);if(!s)return;
+    const r=ref(),point=wordCue?.take(r);
+    if(point){
+      load(point.section);
+      const sectionId=point.section.section;
+      if(audio.readyState<1)audio.addEventListener('loadedmetadata',()=>{
+        if(current?.section===sectionId&&point.time<audio.duration)audio.currentTime=point.time;
+      },{once:true});
+      // Set the default start time now, in the Play gesture; the metadata
+      // callback restores it after any saved-position listener.
+      try{audio.currentTime=point.time;}catch{}
+      try{await audio.play();}catch{status.textContent='Playback failed. Check your connection and tap Play again.';return;}
+      update();return;
+    }
+    const s=chosen(r);if(!s)return;
     await loadTiming(s.book);
     load(s);
     const b=chapterBounds(s.book,r.chapter,s);if(b){const pos=audio.readyState>=1?audio.currentTime:(saved.section===s.section?saved.time:0);if(!(pos>=b[0]&&pos<b[1]))seekWhenReady(b[0]);}

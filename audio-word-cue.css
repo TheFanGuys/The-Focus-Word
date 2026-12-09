@@ -1,0 +1,11 @@
+.audio-cue{display:grid;gap:.3rem;margin:.4rem 0}
+.audio-cue>button{justify-self:start;min-height:40px}
+.audio-cue-status{margin:0;font-size:.9rem;min-height:1.1em}
+.audio-cue-status:empty,.audio-cue [hidden]{display:none!important}
+.audio-cue-fields{display:flex;align-items:end;gap:.55rem;flex-wrap:wrap;padding-top:.4rem}
+.audio-cue-fields label{display:grid;gap:.22rem}
+.audio-cue-fields select,.audio-cue-fields button{min-height:42px}
+#passage.audio-cue-active .verse{cursor:crosshair}
+::highlight(sa-audio-cue){background:#ddab4a;color:#1c1710}
+.audio-panel .audio-cue>button{color:#182b33;background:#f1eddf;border-color:#384b51;font-weight:700}
+.audio-panel .audio-cue>button[aria-pressed="true"]{background:#f2d890}
