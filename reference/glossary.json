@@ -13,8 +13,11 @@
       "49.3.3"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “afore” can mean before. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Before; earlier than a stated event.",
+    "status": "",
+    "passageSenses": {
+      "12.20.4": "The word of the LORD comes to Isaiah before he has left the middle court. ‘Afore Isaiah was gone out’ means ‘before Isaiah had gone out.’"
+    }
   },
   {
     "id": "kjv-anon",
@@ -25,8 +28,12 @@
       "41.1.30"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “anon” can mean at once or soon. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "At once; immediately.",
+    "status": "",
+    "passageSenses": {
+      "40.13.20": "In the parable of the sower, the rocky-ground hearer receives the word with joy right away. The contrast is with what happens afterward: the joy does not give the hearer roots.",
+      "41.1.30": "Here it means at once: the people tell Jesus about Simon’s mother-in-law as soon as they arrive."
+    }
   },
   {
     "id": "kjv-asswaged",
@@ -37,8 +44,11 @@
       "18.16.6"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “asswaged” can mean subsided or became less severe. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Subsided; became less intense. Today usually spelled ‘assuaged.’",
+    "status": "",
+    "passageSenses": {
+      "1.8.1": "After God sends a wind over the earth, the floodwaters recede. The subject is the waters: ‘the waters asswaged’ means they went down."
+    }
   },
   {
     "id": "kjv-begat",
@@ -59,8 +69,11 @@
       "1.5.18"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “begat” can mean became the father of. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Became the father of; an older past form of ‘beget.’",
+    "status": "",
+    "passageSenses": {
+      "1.4.18": "The names in this genealogy are linked one generation at a time. ‘Irad begat Mehujael’ names Irad as Mehujael’s father."
+    }
   },
   {
     "id": "kjv-beseech",
@@ -81,8 +94,11 @@
       "12.20.3"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “beseech” can mean earnestly ask. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "To ask earnestly; to plead or appeal.",
+    "status": "",
+    "passageSenses": {
+      "2.3.18": "Moses and the elders are to ask Pharaoh to let Israel go into the wilderness to sacrifice. ‘We beseech thee’ is an earnest ‘we ask you.’"
+    }
   },
   {
     "id": "kjv-betwixt",
@@ -103,8 +119,11 @@
       "22.1.13"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “betwixt” can mean between. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Between; an older form still found in ‘betwixt and between.’",
+    "status": "",
+    "passageSenses": {
+      "1.17.11": "Circumcision is called a sign of the covenant ‘betwixt me and you’: between God and Abraham’s people."
+    }
   },
   {
     "id": "kjv-bruit",
@@ -115,8 +134,11 @@
       "34.3.19"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “bruit” can mean report or news spread abroad. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "News, a report, or word of an event spreading.",
+    "status": "",
+    "passageSenses": {
+      "24.10.22": "‘The noise of the bruit’ announces an uproar from the north threatening Judah’s cities. The word is about news of the threat, not the unrelated word ‘brute.’"
+    }
   },
   {
     "id": "kjv-chide",
@@ -128,8 +150,11 @@
       "19.103.9"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “chide” can mean argue or rebuke. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "To contend with, scold, or rebuke someone.",
+    "status": "",
+    "passageSenses": {
+      "2.17.2": "The Israelites demand water from Moses and he asks why they contend with him. ‘Chide’ here describes a quarrel, not a mild correction."
+    }
   },
   {
     "id": "kjv-cometh",
@@ -141,9 +166,12 @@
       "1.30.11"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “cometh” means comes. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Comes; the old third-person singular form of ‘come.’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.24.43": "Abraham’s servant speaks of a young woman who ‘cometh forth’ to draw water: she comes out to the well."
+    }
   },
   {
     "id": "kjv-concupiscence",
@@ -155,8 +183,11 @@
       "52.4.5"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “concupiscence” can mean strong desire, often desire condemned in context. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Strong craving or desire, especially a sinful craving in these passages.",
+    "status": "",
+    "passageSenses": {
+      "45.7.8": "Paul describes sin using the commandment to stir up ‘all manner of concupiscence.’ It is the coveting or craving the command exposes, not a healthy desire."
+    }
   },
   {
     "id": "kjv-conversation",
@@ -178,7 +209,12 @@
     ],
     "allVerses": true,
     "summary": "In KJV English, “conversation” can mean conduct or way of life in many KJV passages. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "status": "Original glossary draft · context review pending",
+    "passageSenses": {
+      "19.37.14": "‘Upright conversation’ means upright conduct or manner of life.",
+      "50.1.27": "Paul calls for a way of life that fits the gospel.",
+      "50.3.20": "‘Our conversation is in heaven’ refers to heavenly citizenship, not speech."
+    }
   },
   {
     "id": "kjv-countenance",
@@ -200,7 +236,11 @@
     ],
     "allVerses": true,
     "summary": "In KJV English, “countenance” can mean face, facial expression, or favor depending on context. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "status": "Original glossary draft · context review pending",
+    "passageSenses": {
+      "1.4.5": "Cain’s ‘countenance fell’: his face showed his displeasure.",
+      "4.6.26": "To ‘lift up his countenance upon thee’ pictures the LORD turning his face toward someone with favor."
+    }
   },
   {
     "id": "kjv-despitefully",
@@ -212,8 +252,11 @@
       "44.14.5"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “despitefully” can mean spitefully or with deliberate contempt. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "With malice, contempt, or abuse.",
+    "status": "",
+    "passageSenses": {
+      "40.5.44": "To ‘despitefully use’ someone is to mistreat them. Jesus tells his listeners to pray for those who treat them that way."
+    }
   },
   {
     "id": "kjv-didst",
@@ -225,9 +268,12 @@
       "1.20.6"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “didst” means did, addressed to one person. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Did, with the singular subject ‘thou.’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.12.18": "Pharaoh is speaking to Abram alone: ‘Why didst thou not tell me?’ reads today as ‘Why did you not tell me?’"
+    }
   },
   {
     "id": "kjv-divers",
@@ -248,8 +294,12 @@
       "19.78.45"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “divers” can mean various or several. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Various; several different kinds. Not people who dive.",
+    "status": "",
+    "passageSenses": {
+      "5.22.9": "‘Divers seeds’ are different kinds of seed sown together. In nearby laws, ‘divers weights’ means differing weights kept for use in trade.",
+      "5.25.13": "The ‘divers weights’ are a large and a small weight kept in the same bag. The following verses call instead for a just weight."
+    }
   },
   {
     "id": "kjv-doeth",
@@ -261,9 +311,12 @@
       "2.31.15"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “doeth” means does. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Does; the old third-person singular form of ‘do.’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.31.12": "‘All that Laban doeth unto thee’ refers to everything Laban does to Jacob. Laban is the subject, and ‘thee’ is Jacob."
+    }
   },
   {
     "id": "kjv-doth",
@@ -275,9 +328,12 @@
       "1.45.3"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “doth” means does. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Does; an older form often used before another verb.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.3.5": "The serpent says ‘God doth know,’ meaning ‘God does know.’ This is the serpent’s claim within the story, not the narrator’s endorsement of it."
+    }
   },
   {
     "id": "kjv-draught",
@@ -317,8 +373,11 @@
       "65.1.9"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “durst” can mean dared. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Dared; an old past form of ‘dare.’",
+    "status": "",
+    "passageSenses": {
+      "17.7.5": "After Esther reveals the danger to her people, Ahasuerus asks who dared to plan such a thing."
+    }
   },
   {
     "id": "kjv-ensample",
@@ -330,8 +389,12 @@
       "61.2.6"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “ensample” can mean example. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "An example or pattern, either to follow or to learn from.",
+    "status": "",
+    "passageSenses": {
+      "50.3.17": "Paul tells believers to notice those whose way of life follows the example he and his companions set. Elsewhere an ‘ensample’ can warn rather than invite imitation.",
+      "61.2.6": "Sodom and Gomorrha are an example of judgment, a warning rather than a model to follow."
+    }
   },
   {
     "id": "kjv-entreat",
@@ -342,8 +405,12 @@
       "44.7.6"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “entreat” can mean ask earnestly or treat in a stated way, depending on context. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "To plead with someone, or in older usage to treat someone in a particular way.",
+    "status": "",
+    "passageSenses": {
+      "24.15.11": "‘Entreat thee well’ means treat you well. Here the LORD speaks of how Jeremiah will be treated by the enemy in a time of trouble.",
+      "44.7.6": "‘Entreat them evil’ means treat them badly; Stephen is recounting the prediction that Abraham’s descendants would be oppressed in a foreign land."
+    }
   },
   {
     "id": "kjv-fain",
@@ -354,8 +421,12 @@
       "42.15.16"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “fain” can mean gladly, eagerly, or wishing to. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Gladly, willingly, or with a strong wish to do something.",
+    "status": "",
+    "passageSenses": {
+      "18.27.22": "‘He would fain flee’ means he would gladly escape if he could. Job is describing the fate of the wicked, not describing a successful escape.",
+      "42.15.16": "The prodigal son would gladly have eaten what the pigs ate. The word shows how hungry he had become."
+    }
   },
   {
     "id": "kjv-feigned",
@@ -367,8 +438,11 @@
       "61.2.3"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “feigned” can mean pretended or not sincere. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Pretended; put on an appearance that was not genuine.",
+    "status": "",
+    "passageSenses": {
+      "9.21.13": "David ‘feigned himself mad’ before his captors. The story says he acted like a madman, not that he became one."
+    }
   },
   {
     "id": "kjv-forthwith",
@@ -380,9 +454,12 @@
       "40.26.49"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “forthwith” means immediately. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Immediately; without delay.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "15.6.8": "Darius orders building expenses to be given to the Jewish elders promptly so that work on the temple is not hindered."
+    }
   },
   {
     "id": "kjv-froward",
@@ -403,8 +480,11 @@
       "20.8.13"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “froward” can mean contrary, stubborn, or perverse. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Perverse, rebellious, or willfully contrary. Not the same word as ‘forward.’",
+    "status": "",
+    "passageSenses": {
+      "5.32.20": "In Moses’ song, a ‘froward generation’ is a people whose conduct runs contrary to God. The next phrase describes them as children in whom there is no faith."
+    }
   },
   {
     "id": "kjv-gainsay",
@@ -414,8 +494,11 @@
       "42.21.15"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “gainsay” can mean contradict or speak against. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "To contradict, deny, or speak against.",
+    "status": "",
+    "passageSenses": {
+      "42.21.15": "Jesus promises his followers words and wisdom their opponents will not be able to contradict or resist."
+    }
   },
   {
     "id": "kjv-goeth",
@@ -427,9 +510,12 @@
       "1.33.14"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “goeth” means goes. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Goes; the old third-person singular form of ‘go.’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.2.14": "The Hiddekel ‘goeth toward the east of Assyria’: the word describes the course of the river."
+    }
   },
   {
     "id": "kjv-hast",
@@ -441,9 +527,12 @@
       "1.3.14"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “hast” means have, addressed to one person. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Have, with the singular subject ‘thou.’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.3.11": "‘Hast thou eaten?’ is a question addressed to one person: ‘Have you eaten?’ ‘Has’ would not fit this modern sentence."
+    }
   },
   {
     "id": "kjv-hasted",
@@ -464,8 +553,11 @@
       "9.25.34"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “hasted” can mean hurried. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Hurried; made haste.",
+    "status": "",
+    "passageSenses": {
+      "1.18.7": "Abraham gives a calf to a young man who ‘hasted to dress it’: he hurried to prepare it for the meal."
+    }
   },
   {
     "id": "kjv-hath",
@@ -477,9 +569,12 @@
       "1.3.3"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “hath” means has. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Has; the old third-person singular form of ‘have.’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.1.20": "A creature ‘that hath life’ is a creature that has life. In other sentences ‘hath’ can also help form a verb phrase, as in ‘hath said’ for ‘has said.’"
+    }
   },
   {
     "id": "kjv-henceforth",
@@ -491,9 +586,12 @@
       "5.17.16"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “henceforth” means from now on. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "From now on; from this point forward.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.4.12": "After Cain kills Abel, the ground will no longer yield its strength to him from that time onward."
+    }
   },
   {
     "id": "kjv-hither",
@@ -505,9 +603,12 @@
       "1.45.5"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “hither” means to here. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "To here; toward the place in view.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.15.16": "‘They shall come hither again’ refers to Abram’s descendants coming back to the land where he is."
+    }
   },
   {
     "id": "kjv-holpen",
@@ -521,8 +622,12 @@
       "42.1.54"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “holpen” can mean helped. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Helped; an old past participle of ‘help,’ often used with ‘have’ or ‘hath.’",
+    "status": "",
+    "passageSenses": {
+      "19.83.8": "‘They have holpen the children of Lot’ means that they have helped or supported Lot’s descendants.",
+      "42.1.54": "‘He hath holpen his servant Israel’ means that God has helped Israel. Mary connects that help with his remembrance of mercy."
+    }
   },
   {
     "id": "kjv-howbeit",
@@ -534,9 +639,12 @@
       "7.16.22"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “howbeit” means however. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "However; nevertheless.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "7.4.17": "Sisera’s army has fallen, but Sisera himself escapes on foot to Jael’s tent. ‘Howbeit’ signals that contrast."
+    }
   },
   {
     "id": "kjv-husbandman",
@@ -552,8 +660,12 @@
       "59.5.7"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “husbandman” can mean farmer or cultivator. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "A farmer or cultivator. The word does not mean a married man here.",
+    "status": "",
+    "passageSenses": {
+      "1.9.20": "Noah becomes ‘an husbandman’ and plants a vineyard. The next action shows what the word means: he cultivates the land.",
+      "43.15.1": "The ‘husbandman’ is the vine grower. Jesus calls himself the true vine and his Father the one who tends it."
+    }
   },
   {
     "id": "kjv-kine",
@@ -574,8 +686,11 @@
       "5.28.18"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “kine” can mean cattle, especially cows. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Cows or cattle; an old plural form.",
+    "status": "",
+    "passageSenses": {
+      "1.32.15": "Jacob’s gift lists ‘forty kine, and ten bulls’ separately. In this list ‘kine’ denotes the cows."
+    }
   },
   {
     "id": "kjv-kinsfolk",
@@ -586,8 +701,11 @@
       "42.2.44"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “kinsfolk” can mean relatives. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Relatives; members of one’s family or kin.",
+    "status": "",
+    "passageSenses": {
+      "18.19.14": "Job says his relatives have let him down and his close friends have forgotten him. ‘Kinsfolk’ refers to the family group, in contrast to the friends."
+    }
   },
   {
     "id": "kjv-lest",
@@ -608,8 +726,11 @@
       "1.38.9"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “lest” can mean so that something does not happen. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "So that something does not happen, or for fear that it might happen.",
+    "status": "",
+    "passageSenses": {
+      "1.3.3": "‘Lest ye die’ names the feared consequence in the woman’s account of the command about the tree."
+    }
   },
   {
     "id": "kjv-loins",
@@ -630,8 +751,12 @@
       "11.18.46"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “loins” can mean the lower back or hips; also a figurative reference to descendants. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "The lower part of the torso around the waist and hips; figuratively, one’s offspring or line of descent.",
+    "status": "",
+    "passageSenses": {
+      "1.35.11": "Kings coming ‘out of thy loins’ are kings descended from Jacob. This is about his family line, not a physical description.",
+      "2.12.11": "‘Loins girded’ means clothing fastened around the waist. The Israelites are to eat the Passover ready to leave."
+    }
   },
   {
     "id": "kjv-meat",
@@ -653,7 +778,11 @@
     ],
     "allVerses": true,
     "summary": "In KJV English, “meat” can mean food generally, not necessarily animal flesh. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "status": "Original glossary draft · context review pending",
+    "passageSenses": {
+      "1.1.29": "Here ‘meat’ is food, specifically the seed-bearing plants and fruit God provides.",
+      "1.9.3": "Here it includes animals: the moving things are given as food, just as the green plants had been."
+    }
   },
   {
     "id": "kjv-meet",
@@ -674,8 +803,12 @@
       "1.46.29"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “meet” can mean suitable or fitting when used as an adjective. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "As an adjective, suitable or fitting; as a verb, to come together or encounter.",
+    "status": "",
+    "passageSenses": {
+      "1.2.18": "In ‘an help meet for him,’ ‘meet’ describes a helper suited to the man. It is not the verb ‘to meet,’ and ‘help meet’ is not originally a single word in this verse.",
+      "1.18.2": "Here it is the ordinary verb: Abraham runs to meet his visitors after seeing them."
+    }
   },
   {
     "id": "kjv-nay",
@@ -687,9 +820,12 @@
       "1.23.11"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “nay” means no. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "No; often used to reject or correct what was just said.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.18.15": "Sarah denies laughing. ‘Nay; but thou didst laugh’ corrects that denial: ‘No, you did laugh.’"
+    }
   },
   {
     "id": "kjv-nigh",
@@ -710,8 +846,11 @@
       "3.25.49"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “nigh” can mean near. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Near; close in place or time.",
+    "status": "",
+    "passageSenses": {
+      "1.47.29": "The time ‘drew nigh’ for Israel to die. Here ‘near’ describes time rather than physical distance."
+    }
   },
   {
     "id": "kjv-peradventure",
@@ -732,8 +871,11 @@
       "1.38.11"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “peradventure” can mean perhaps. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Perhaps; suppose that something might be so.",
+    "status": "",
+    "passageSenses": {
+      "1.18.24": "Abraham asks what God would do if fifty righteous people were found in the city. He is posing a possibility, not asserting the count."
+    }
   },
   {
     "id": "kjv-quick",
@@ -786,8 +928,11 @@
       "2.22.27"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “raiment” can mean clothing. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Clothing or garments.",
+    "status": "",
+    "passageSenses": {
+      "1.24.53": "Abraham’s servant gives Rebekah silver, gold, and ‘raiment.’ The raiment is the clothing included among the gifts."
+    }
   },
   {
     "id": "kjv-reins",
@@ -808,8 +953,12 @@
       "24.17.10"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “reins” can mean kidneys in older English; sometimes a figure for inner thoughts. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Kidneys in older English; also a figure for inward feelings or motives.",
+    "status": "",
+    "passageSenses": {
+      "18.16.13": "Job’s image of an attack on his body uses ‘reins’ for his kidneys. This is not a reference to the straps used to guide a horse.",
+      "24.17.10": "The LORD searches the heart and tests the ‘reins.’ Here the bodily image points to the inward thoughts and motives God examines."
+    }
   },
   {
     "id": "kjv-saith",
@@ -821,9 +970,12 @@
       "1.41.55"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “saith” means says. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Says; the old third-person singular form of ‘say.’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.22.16": "‘Saith the LORD’ identifies the speaker of the oath: ‘says the LORD.’"
+    }
   },
   {
     "id": "kjv-shalt",
@@ -835,9 +987,12 @@
       "1.3.14"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “shalt” means shall or will, addressed to one person. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Shall or will, with the singular subject ‘thou.’ Context tells whether it is a command or a prediction.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.2.17": "‘Thou shalt not eat’ is a prohibition. ‘Thou shalt surely die,’ in the same verse, states the consequence."
+    }
   },
   {
     "id": "kjv-shew",
@@ -858,8 +1013,11 @@
       "2.25.9"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “shew” can mean show. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Show; an older spelling, also found as ‘shewed’ or ‘sheweth.’",
+    "status": "",
+    "passageSenses": {
+      "1.12.1": "God tells Abram to go to a land ‘that I will shew thee’: a land God will show him."
+    }
   },
   {
     "id": "kjv-shewed",
@@ -880,8 +1038,11 @@
       "3.13.19"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “shewed” can mean showed. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Showed; the old past form of ‘shew.’ After ‘hast,’ it means ‘have shown.’",
+    "status": "",
+    "passageSenses": {
+      "1.19.19": "Lot speaks of mercy that ‘thou hast shewed unto me’ by saving his life: mercy ‘you have shown me.’"
+    }
   },
   {
     "id": "kjv-smote",
@@ -902,8 +1063,11 @@
       "4.3.13"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “smote” can mean struck. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Struck; the past tense of ‘smite.’ It can describe a blow or a military defeat.",
+    "status": "",
+    "passageSenses": {
+      "1.14.5": "Chedorlaomer and his allies ‘smote’ several peoples. The passage describes them attacking and defeating those groups."
+    }
   },
   {
     "id": "kjv-sojourn",
@@ -924,8 +1088,11 @@
       "4.9.14"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “sojourn” can mean live temporarily away from one’s home. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "To stay or live somewhere as a temporary resident.",
+    "status": "",
+    "passageSenses": {
+      "1.12.10": "Abram goes to Egypt ‘to sojourn there’ because of famine. The word describes a stay away from home, not a claim to the land."
+    }
   },
   {
     "id": "kjv-spake",
@@ -937,9 +1104,12 @@
       "1.16.13"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “spake” means spoke. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Spoke; the older past tense of ‘speak.’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.8.15": "‘God spake unto Noah, saying’ introduces what God says to Noah next. ‘Spake’ tells who spoke."
+    }
   },
   {
     "id": "kjv-speaketh",
@@ -951,9 +1121,12 @@
       "4.23.26"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “speaketh” means speaks. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Speaks; the old third-person singular form of ‘speak.’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.45.12": "Joseph tells his brothers that it is his own mouth speaking to them, as he makes himself known."
+    }
   },
   {
     "id": "kjv-straightway",
@@ -965,9 +1138,12 @@
       "20.7.22"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “straightway” means immediately. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Immediately; at once. It has nothing to do with the shape of the road.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "9.9.13": "Saul and his servant are told they will find Samuel right after entering the city, before he goes to the high place."
+    }
   },
   {
     "id": "kjv-succour",
@@ -979,8 +1155,12 @@
       "58.2.18"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “succour” can mean help or relief. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Help or relief; as a verb, to come to someone’s aid.",
+    "status": "",
+    "passageSenses": {
+      "10.8.5": "The Syrians of Damascus came to help Hadadezer in battle. ‘Succour’ describes the assistance they came to give.",
+      "58.2.18": "Here it means help: because Jesus suffered when tempted, he is able to help those who are tempted."
+    }
   },
   {
     "id": "kjv-sundry",
@@ -990,8 +1170,11 @@
       "58.1.1"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “sundry” can mean various. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Various; several or differing.",
+    "status": "",
+    "passageSenses": {
+      "58.1.1": "‘At sundry times and in divers manners’ means at various times and in different ways. Hebrews introduces how God spoke through the prophets."
+    }
   },
   {
     "id": "kjv-thee",
@@ -1012,8 +1195,11 @@
       "1.6.21"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “thee” can mean you, as the object of an action. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "You, when one person is the object of a verb or preposition.",
+    "status": "",
+    "passageSenses": {
+      "1.3.11": "‘Who told thee?’ means ‘Who told you?’ In the same sentence, ‘thou wast naked’ uses ‘thou’ because the same person is now the subject."
+    }
   },
   {
     "id": "kjv-thence",
@@ -1025,9 +1211,12 @@
       "1.11.9"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “thence” means from there. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "From there; from that place. ‘From thence’ has the same force.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.2.10": "The river waters the garden and ‘from thence’ is divided. The phrase points back to the place just described."
+    }
   },
   {
     "id": "kjv-thenceforth",
@@ -1039,9 +1228,12 @@
       "40.5.13"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “thenceforth” means from then on. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "From then on; beginning at the time just named.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "3.22.27": "An animal stays with its mother for seven days and may be accepted for an offering from the eighth day onward. ‘Thenceforth’ points back to the eighth day."
+    }
   },
   {
     "id": "kjv-therein",
@@ -1053,9 +1245,12 @@
       "1.23.11"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “therein” means in that or in it. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "In it; in the place or thing just mentioned.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.9.7": "In ‘multiply therein,’ ‘therein’ points back to the earth. It means ‘multiply in it.’"
+    }
   },
   {
     "id": "kjv-thereof",
@@ -1067,9 +1262,12 @@
       "1.2.21"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “thereof” means of that or of it. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Of it, of that, or from it, depending on the sentence.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.2.17": "‘Eatest thereof’ means ‘eat of it.’ ‘It’ refers to the tree of the knowledge of good and evil."
+    }
   },
   {
     "id": "kjv-therewith",
@@ -1081,9 +1279,12 @@
       "2.38.30"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “therewith” means with that. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "With it, or by means of it.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "2.22.6": "Crops ‘consumed therewith’ are crops consumed by the fire. The word identifies what caused the loss."
+    }
   },
   {
     "id": "kjv-thine",
@@ -1104,8 +1305,11 @@
       "1.31.32"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “thine” can mean yours; also “your” before some vowel sounds. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Yours; also ‘your’ before some nouns, particularly ones beginning with a vowel sound.",
+    "status": "",
+    "passageSenses": {
+      "1.13.14": "‘Lift up now thine eyes’ means ‘lift up your eyes.’ Here ‘thine’ comes before the noun rather than standing alone as ‘yours.’"
+    }
   },
   {
     "id": "kjv-thither",
@@ -1126,8 +1330,11 @@
       "4.35.15"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “thither” can mean to that place. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "To there; to that place.",
+    "status": "",
+    "passageSenses": {
+      "1.19.20": "Lot asks to escape ‘thither,’ meaning to the small city he has just pointed out."
+    }
   },
   {
     "id": "kjv-thou",
@@ -1148,8 +1355,11 @@
       "1.3.19"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “thou” can mean you, as the subject of a sentence. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "You, when one person is the subject of the sentence. Compare ‘thee’ for the object and ‘ye’ for plural address.",
+    "status": "",
+    "passageSenses": {
+      "1.2.16": "‘Thou mayest freely eat’ is addressed to the man. Both ‘thou’ and the ending on ‘mayest’ mark the singular address."
+    }
   },
   {
     "id": "kjv-thy",
@@ -1170,8 +1380,11 @@
       "1.6.18"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “thy” can mean your. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Your, when addressing one person; normally placed before a noun.",
+    "status": "",
+    "passageSenses": {
+      "1.3.10": "When Adam says ‘I heard thy voice,’ ‘thy’ identifies the voice as God’s. Compare ‘thine eyes,’ where the KJV uses ‘thine’ before ‘eyes.’"
+    }
   },
   {
     "id": "kjv-twain",
@@ -1192,8 +1405,11 @@
       "41.10.8"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “twain” can mean two. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Two; an older form commonly used without a following noun.",
+    "status": "",
+    "passageSenses": {
+      "9.18.21": "‘One of the twain’ means ‘one of the two.’ Saul is speaking about his two daughters as he tells David he will become his son-in-law."
+    }
   },
   {
     "id": "kjv-verily",
@@ -1214,8 +1430,11 @@
       "19.73.13"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “verily” can mean truly. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Truly; certainly; or indeed.",
+    "status": "",
+    "passageSenses": {
+      "1.42.21": "‘We are verily guilty’ is the brothers’ admission that they are indeed guilty concerning Joseph, whose distress they ignored."
+    }
   },
   {
     "id": "kjv-vex",
@@ -1236,8 +1455,11 @@
       "23.11.13"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “vex” can mean trouble or distress. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "To trouble or distress. In commands about strangers, it can mean mistreat or harass.",
+    "status": "",
+    "passageSenses": {
+      "2.22.21": "The command not to ‘vex a stranger’ forbids mistreating a foreign resident. The reason given is Israel’s own experience as strangers in Egypt."
+    }
   },
   {
     "id": "kjv-wast",
@@ -1249,9 +1471,12 @@
       "1.33.10"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “wast” means were, addressed to one person. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Were, in past-tense statements with the singular subject ‘thou.’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.3.11": "‘Thou wast naked’ becomes ‘you were naked.’ In modern English ‘you were’ can refer to one person or many."
+    }
   },
   {
     "id": "kjv-wert",
@@ -1263,9 +1488,12 @@
       "45.11.17"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “wert” means were, addressed to one person. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Were, usually with ‘thou’ in conditions or suppositions.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "18.8.6": "Bildad’s ‘if thou wert pure and upright’ means ‘if you were pure and upright.’ The ‘if’ makes it a condition, not a statement that Job lacked integrity."
+    }
   },
   {
     "id": "kjv-whence",
@@ -1277,9 +1505,12 @@
       "1.24.5"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “whence” means from where. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "From where. ‘From whence’ also occurs in the KJV.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.3.23": "The man is sent to till the ground ‘from whence he was taken’: the ground he was taken from."
+    }
   },
   {
     "id": "kjv-whereby",
@@ -1291,9 +1522,12 @@
       "3.22.5"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “whereby” means by which or by means of which. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "By what means, or by which.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.15.8": "Abram asks, ‘By what means will I know that I will inherit it?’ ‘Whereby’ asks for the means of assurance."
+    }
   },
   {
     "id": "kjv-wherein",
@@ -1305,9 +1539,12 @@
       "1.7.15"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “wherein” means in which. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "In which; sometimes ‘in what’ when used as a question.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.1.30": "‘Wherein there is life’ means ‘in which there is life.’ It describes the creatures that receive green plants for food."
+    }
   },
   {
     "id": "kjv-wherewith",
@@ -1319,9 +1556,12 @@
       "2.4.17"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “wherewith” means with which. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "With which, or by means of which. As a question, ‘with what?’",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.27.41": "‘The blessing wherewith his father blessed him’ means ‘the blessing with which his father blessed him.’ The blessing is the thing Esau resents."
+    }
   },
   {
     "id": "kjv-wherewithal",
@@ -1332,9 +1572,12 @@
       "40.6.31"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “wherewithal” means with what or by what means. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "With what? By what means? Here it asks how something can be done.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "19.119.9": "The psalm asks how a young man can keep his way clean. The answer in the same verse is to take heed to it according to God’s word."
+    }
   },
   {
     "id": "kjv-whither",
@@ -1346,9 +1589,12 @@
       "1.28.15"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “whither” means to where. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "To where; where to. Compare ‘whence,’ which asks where from.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.16.8": "The angel asks Hagar both ‘whence camest thou?’ and ‘whither wilt thou go?’ The first asks where she came from; the second asks where she is going."
+    }
   },
   {
     "id": "kjv-wist",
@@ -1369,8 +1615,11 @@
       "44.12.9"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “wist” can mean knew. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Knew; an older past form of ‘wit’ or ‘wot.’",
+    "status": "",
+    "passageSenses": {
+      "2.16.15": "‘They wist not what it was’ means the Israelites did not know what the manna was when they first saw it."
+    }
   },
   {
     "id": "kjv-wot",
@@ -1389,8 +1638,11 @@
       "50.1.22"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “wot” can mean know. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "Know or be aware of; an older English verb.",
+    "status": "",
+    "passageSenses": {
+      "1.21.26": "Abimelech says ‘I wot not who hath done this thing’: he does not know who is responsible."
+    }
   },
   {
     "id": "kjv-wouldest",
@@ -1402,9 +1654,12 @@
       "1.31.31"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “wouldest” means would, addressed to one person. The surrounding passage determines how the form is used in its sentence.",
+    "summary": "Would, with the singular subject ‘thou.’ Depending on context, it can express willingness or intention.",
     "sourceTrail": "Original English gloss checked against the bundled KJV occurrence references; grammatical and contextual review remains pending.",
-    "status": "Original glossary draft · context review pending"
+    "status": "",
+    "passageSenses": {
+      "1.30.15": "Leah asks Rachel whether she would also take her son’s mandrakes. ‘Wouldest thou’ is ‘would you’ addressed to one person."
+    }
   },
   {
     "id": "kjv-ye",
@@ -1425,8 +1680,11 @@
       "1.19.8"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “ye” can mean you, usually as the subject in older English. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "You, commonly used as the subject when more than one person is addressed. Compare singular ‘thou.’",
+    "status": "",
+    "passageSenses": {
+      "1.3.1": "‘Ye shall not eat’ is plural in the serpent’s wording. The KJV can show a difference between singular and plural that modern ‘you’ leaves unstated."
+    }
   },
   {
     "id": "kjv-yoke",
@@ -1447,8 +1705,11 @@
       "11.12.11"
     ],
     "allVerses": true,
-    "summary": "In KJV English, “yoke” can mean a wooden harness for draft animals; also a figure for a burden or bond. Read the surrounding sentence to check the sense in each passage.",
-    "status": "Original glossary draft · context review pending"
+    "summary": "A harness for draft animals; figuratively, a burden, obligation, or rule imposed on others.",
+    "status": "",
+    "passageSenses": {
+      "1.27.40": "‘Break his yoke from off thy neck’ pictures escaping another’s rule. Isaac is speaking to Esau about service to his brother and eventual release.",
+      "40.11.29": "Jesus offers his own yoke to those who come and learn from him. The harness is a picture of discipleship; the next verse calls his yoke easy and his burden light."
+    }
   }
 ]
-
