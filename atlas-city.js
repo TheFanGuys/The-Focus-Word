@@ -75,7 +75,9 @@ function insert(detail,sec){const h=detail.querySelector('h2');const after=h&&h.
 function renderInfo(info,city,p){info.replaceChildren();const s=el('summary',null,'What is documented, and what is inferred');info.append(s);
  const ul=el('ul','cin-doc');for(const d of p.documented||[]){const li=el('li');li.append('Documented: '+d.item+' ');if(d.source){const a=el('a',null,'source ↗');a.href=d.source;a.target='_blank';a.rel='noopener noreferrer';li.append(a)}ul.append(li)}
  for(const d of p.inferred||[])ul.append(el('li','inf','Inferred: '+d));
- info.append(ul,el('p','cin-note','Made with: '+(p.method||[]).join(' · ')+'. An illustration for study, not a photograph or an archaeological finding.'))}
+ info.append(ul);
+ const depthCredit=(p.method||[]).find(item=>item.startsWith('Depth:'));
+ if(depthCredit)info.append(el('p','cin-note',depthCredit));}
 
 /* ---------- map-to-city flight ---------- */
 function flyInto(city,place,period,ctx){
