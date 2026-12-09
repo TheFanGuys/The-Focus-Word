@@ -26,6 +26,33 @@ html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border
     box-shadow: 0 2px 8px rgba(0,0,0,0.5);
   }
   #backBtn:active { background: rgba(30,24,46,0.8); }
+
+  /* Light the view, not the 3-D shelf: its projection and gesture surface stay intact. */
+  .wall-stage-light,.wall-stage-light::before,.wall-stage-light::after{
+    position:absolute;inset:0;pointer-events:none
+  }
+  .wall-stage-light{z-index:7;background:
+    radial-gradient(ellipse 63% 71% at 58% 13%,transparent 20%,rgba(0,0,0,var(--wall-shadow,.16)) 100%),
+    linear-gradient(180deg,rgba(0,0,0,var(--wall-dim,.08)),rgba(0,0,0,var(--wall-dim,.08)))
+  }
+  .wall-stage-light::before{content:"";opacity:var(--wall-glow,.48);mix-blend-mode:screen;background:
+    radial-gradient(ellipse 47% 72% at 55% -4%,rgba(255,216,157,.44),rgba(233,173,96,.16) 48%,transparent 95%),
+    conic-gradient(from 147deg at 51% -24%,transparent 0deg,rgba(245,197,132,.055) 11deg,rgba(255,219,172,.14) 29deg,rgba(245,197,132,.055) 48deg,transparent 61deg)
+  }
+  .wall-stage-light::after{content:"";opacity:var(--wall-boost,0);mix-blend-mode:screen;background:
+    radial-gradient(ellipse 72% 64% at 57% 35%,rgba(241,186,105,.20),transparent 94%)
+  }
+  .wall-dimmer{position:fixed;z-index:60;left:max(14px,env(safe-area-inset-left));bottom:calc(24px + env(safe-area-inset-bottom));
+    color:#f9e8c3;background:#15111dec;border:1px solid #cba66d8c;border-radius:16px;
+    box-shadow:0 10px 28px #0008;padding:3px 12px;display:flex;align-items:center;gap:8px;font:600 13px system-ui
+  }
+  .wall-dimmer[hidden],body.wall-book-open .wall-dimmer{display:none}
+  .wall-dimmer svg{width:17px;height:17px;color:#e7bd78;flex:none}
+  .wall-dimmer input{width:clamp(65px,22vw,115px);height:42px;margin:0;accent-color:#e8bb74;cursor:pointer;touch-action:none}
+  .wall-dimmer input:focus-visible{outline:2px solid #f6d69a;outline-offset:2px;border-radius:4px}
+  .wall-dimmer output{width:4ch;color:#f6d89f;text-align:right;font-variant-numeric:tabular-nums}
+  @media(max-width:410px){.wall-dimmer{gap:6px;padding-inline:9px}.wall-dimmer svg{display:none}.wall-legend{font-size:9px!important;right:10px!important;bottom:calc(18px + env(safe-area-inset-bottom))!important}}
+  @media(max-height:420px){.wall-dimmer{bottom:calc(6px + env(safe-area-inset-bottom));}.wall-dimmer input{height:32px}}
 </style>
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Focus Word"><meta property="og:title" content="The Focus Word — Bible Wall"><meta property="og:description" content="The King James Bible with maps, history, people, places and study tools. Explore Scripture in context."><meta property="og:url" content="https://thefocusword.com/wall.html"><meta property="og:image" content="https://thefocusword.com/images/share-card.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="675"><meta property="og:image:alt" content="The Focus Word — an open Bible before a map of the Holy Land"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://thefocusword.com/images/share-card.jpg"></head>
 <body>
@@ -5961,6 +5988,10 @@ function FocusWordBibleWall() {
       background: "linear-gradient(to top, rgba(2,3,10,0.9), transparent)"
     }
   }), /*#__PURE__*/React.createElement("div", {
+    className: "wall-stage-light",
+    "aria-hidden": true
+  }), /*#__PURE__*/React.createElement("div", {
+    className: "wall-legend",
     style: {
       position: "absolute",
       right: 20,
@@ -6134,7 +6165,54 @@ try {
 }
 </script>
 <script>ScriptureCards.load().then(() => { document.dispatchEvent(new Event("scripture-cards-ready")); });</script>
-<div role="note" class="wall-note" style="position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 66px);left:8px;z-index:50;font:12px system-ui;color:#f0dca2;background:#0a0818cc;padding:4px">Illustration — not a historical depiction.</div>
+<div role="note" class="wall-note" style="position:fixed;bottom:calc(env(safe-area-inset-bottom,0px) + 78px);left:8px;z-index:50;font:12px system-ui;color:#f0dca2;background:#0a0818cc;padding:4px">Illustration — not a historical depiction.</div>
+
+<div class="wall-dimmer" hidden>
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m4 4 7-1 5 6-7 5-6-5 1-5Zm10 11 2 4m2-7 4 1m-11 3v5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <label for="wall-light-level">Wall light</label>
+  <input id="wall-light-level" type="range" min="0" max="100" step="5" value="60">
+  <output id="wall-light-value" for="wall-light-level" aria-hidden="true">60%</output>
+</div>
+<script>
+(() => {
+  const input = document.getElementById("wall-light-level");
+  const output = document.getElementById("wall-light-value");
+  const key = "tfw.wall.light";
+  try {
+    const stored = localStorage.getItem(key);
+    if (/^(?:100|[0-9]{1,2})$/.test(stored || "")) input.value = stored;
+  } catch {}
+  const apply = () => {
+    const level = Number(input.value) / 100;
+    const style = document.documentElement.style;
+    style.setProperty("--wall-shadow", (0.40 * (1 - level)).toFixed(3));
+    style.setProperty("--wall-dim", (0.45 * (1 - level) ** 2).toFixed(3));
+    style.setProperty("--wall-glow", (0.80 * level).toFixed(3));
+    style.setProperty("--wall-boost", Math.max(0, (level - 0.60) / 0.40).toFixed(3));
+    output.value = input.value + "%";
+    input.setAttribute("aria-valuetext", output.value);
+  };
+  input.addEventListener("input", apply);
+  input.addEventListener("change", () => {
+    try { localStorage.setItem(key, input.value); } catch {}
+  });
+  input.addEventListener("keydown", event => {
+    if (event.key.startsWith("Arrow") || ["Home","End","PageUp","PageDown"].includes(event.key)) event.stopPropagation();
+  });
+  apply();
+  const root = document.getElementById("root");
+  const reveal = () => {
+    if (!root.querySelector(".wall-stage-light")) return false;
+    input.closest(".wall-dimmer").hidden = false;
+    return true;
+  };
+  if (!reveal()) {
+    const observer = new MutationObserver(() => { if (reveal()) observer.disconnect(); });
+    observer.observe(root, { childList: true, subtree: true });
+  }
+})();
+</script>
+
 </body>
 </html>
 
