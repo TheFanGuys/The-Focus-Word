@@ -1,0 +1,45 @@
+/* The open-book reader. book-view.js sets the page sizes. Without html.book the passage scrolls as it always has. */
+html:not(.book) :is(.b-stage,.b-window,.b-flow){display:contents}
+html:not(.book) :is(.b-desk,.b-paper,.b-hold,.b-air,.b-bar,.b-chapter){display:none}
+.book .b-stage{position:relative;height:clamp(420px,calc(100svh - 138px),980px);margin:4px 0 0;touch-action:pan-y pinch-zoom;scroll-margin-top:68px;-webkit-tap-highlight-color:transparent}
+@media(max-width:750px){.book .b-stage,.book .b-bar{margin-inline:calc(50% - 50vw)}}
+/* With the player open there is no room for a book under a fixed bar, so the bar scrolls away with the page. */
+.book .reader-top:has(#listen-slot:not([hidden])),.book .reader-top:has(~#reader-settings:not([hidden])){position:static}
+.book .b-desk{position:absolute;left:0;top:0}
+.book .b-window{position:absolute;overflow:hidden}
+.book .b-paper,.book .b-hold{position:absolute;top:0;pointer-events:none}
+.book .b-air{position:absolute;left:0;top:0;pointer-events:none;visibility:hidden;z-index:3}
+.book .b-air.on{visibility:visible}
+.book .b-flow{position:absolute;left:var(--px);top:var(--pt);width:var(--tw);height:var(--th);column-width:var(--tw);column-gap:calc(var(--px)*2);column-fill:auto}
+
+.book .b-flow #passage{margin:0;padding:0;border:0;background:none;box-shadow:none;max-width:none;min-height:0;outline:none;color:#2b2015;line-height:1.5;text-align:justify;hyphens:auto;-webkit-hyphens:auto;hyphenate-limit-chars:7 3 3;orphans:2;widows:2}
+.book[data-paper=white] .b-flow #passage,.book[data-paper=white] .b-chapter{color:#211d17}
+.book .b-flow #passage .verse{display:block;margin:0 0 .22em;padding:0;text-indent:1.1em}
+.book .b-flow #passage .verse sup{text-indent:0;color:#8a4a1c}
+.book .b-flow #passage .verse-term{color:inherit;background:none;border-width:0;box-shadow:none;border-radius:0;text-align:inherit;text-indent:0;hyphens:inherit;text-decoration:underline dotted #a5702f;text-underline-offset:3px}
+html.book[data-theme=dark] .b-flow #passage .verse-term{background:none;border-width:0;color:inherit}
+.b-chapter{break-inside:avoid;break-after:avoid;text-align:center;color:#2b2015;font-family:'Source Serif 4',Georgia,serif;margin:0 0 .9em;padding:.2em 0 .7em;border-bottom:1px solid rgba(110,70,30,.35)}
+.b-chapter b{display:block;font-weight:700;font-size:1.5rem;line-height:1.15;letter-spacing:.02em;text-wrap:balance}
+.b-chapter.opens b{font-size:clamp(1.9rem,9vw,2.7rem);padding-top:.25em}
+.b-chapter span{display:block;margin-top:.25em;font-size:.95rem;font-style:italic;opacity:.85}
+html.book[data-theme=dark] .b-flow #passage,html.book[data-theme=dark] .b-chapter{color:#cfc5b3}
+html.book[data-theme=dark] .b-flow #passage .verse sup{color:#d3a269}
+html.book[data-theme=dark] .b-chapter{border-color:rgba(207,197,179,.3)}
+.book .b-flow #passage .verse.verse-playing{background:rgba(150,170,90,.32);box-shadow:none}
+.book .b-flow #passage .verse-target{background:rgba(214,160,60,.34);box-shadow:none;animation:b-flash 3s ease-out 1.5s forwards}
+@keyframes b-flash{to{background:transparent}}
+
+.b-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:4px 12px 0}
+.b-bar button{min-width:92px;min-height:46px;border-radius:10px;font:600 15px 'Source Sans 3',system-ui,sans-serif}
+.b-bar button:disabled{opacity:.35}
+.b-bar span{font:600 14px 'Source Sans 3',system-ui,sans-serif;text-align:center;font-variant-numeric:tabular-nums}
+.book .headline{align-items:center;margin-block:2px 6px;padding:0}
+.book .headline h1{font-size:1.35rem;margin:0}
+.book #reading-location{display:none!important}
+.b-choice{display:flex;gap:8px;flex-wrap:wrap}
+.b-choice button[aria-pressed=true]{outline:2px solid #a94926;outline-offset:1px}
+.reader-setting .b-paper-choice{display:none}.book .reader-setting .b-paper-choice{display:flex}
+html:not(.book) .b-paper-row,html[data-theme=dark] .b-paper-row{display:none}
+@media print{.b-desk,.b-paper,.b-hold,.b-air,.b-bar{display:none!important}}
+/* Room for two facing pages on a computer. */
+@media(min-width:1180px){.book .shell{max-width:1420px;grid-template-columns:250px minmax(0,1040px)}.book .reader-main{max-width:1040px}}
