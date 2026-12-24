@@ -112,13 +112,13 @@ function createLamp(scene) {
   for (const e of [room, light, glow]) e.setAttribute('aria-hidden', 'true'); room.append(glow, foot); scene.prepend(room); scene.append(light);
   return v => {
     const {b, w, x} = clean(v), t=b/100, h=w/100, mix=(p,q,k)=>p+(q-p)*k;
-    // Warm key light and broad neutral ambient light. All shadows stay legible;
-    // the same falloff crosses desk, paper, ink, and moving page.
-    const px=50+x*.48, near=mix(.46,1,t**.58), far=mix(.24,.98,t**1.9), soft=mix(.13,.035,t);
-    const c=(k,warm)=>'rgb('+[k*255,k*mix(252,226,h*warm),k*mix(249,181,h*warm)].map(n=>Math.round(n)).join(',')+')';
-    light.style.background=`radial-gradient(ellipse 94% 121% at ${px}% 4%, ${c(near,1)} 0%, ${c(mix(near,far,.10),.92)} 24%, ${c(mix(near,far,.42),.72)} 61%, ${c(far,.40)} 100%)`;
-    glow.style.background=`radial-gradient(ellipse 48% 68% at ${px}% 2%, rgba(255,${Math.round(mix(253,221,h))},${Math.round(mix(250,166,h))},${soft}), transparent)`;
-    foot.style.left = (50+x*.53)+'%'; foot.style.setProperty('--flip',x<0?-1:1);
+    // A reading lamp illuminates a finite area. Add neutral ambient reflection and
+    // a broad, asymmetrical key-light falloff. The dark edge is deliberately not black.
+    const px=50+x*.52, near=mix(.58,1,t**.45), far=mix(.26,.91,t**3.15);
+    const c=(k,warm)=>'rgb('+[k*255,k*mix(253,230,h*warm),k*mix(250,174,h*warm)].map(n=>Math.round(n)).join(',')+')';
+    light.style.background=`radial-gradient(ellipse 78% 137% at ${px}% -6%, ${c(near,1)} 0%, ${c(mix(near,far,.03),.90)} 17%, ${c(mix(near,far,.35),.65)} 41%, ${c(mix(near,far,.81),.24)} 78%, ${c(far,.08)} 100%)`;
+    glow.style.background=`radial-gradient(ellipse 82% 105% at ${px}% 3%, rgba(255,${Math.round(mix(250,210,h))},${Math.round(mix(243,151,h))},${mix(.08,.72,t)}), rgba(210,177,121,${mix(.02,.15,t)}) 43%, transparent 100%)`;
+    foot.style.left = (50+x*.60)+'%'; foot.style.setProperty('--flip',x<0?-1:1); foot.style.setProperty('--lamp-lit',t.toFixed(3));
   };
 }
 function lampPanel(value, on, zoom) {

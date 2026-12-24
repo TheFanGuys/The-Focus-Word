@@ -44,3 +44,16 @@ html.book[data-paper=night] .b-light,html.book[data-theme=dark] .b-light{opacity
 /* The slight warm-grey grain should read as a desk, not a painted backdrop. */
 .b-room{background:linear-gradient(115deg,rgba(142,140,132,.95),rgba(187,177,152,.94)),url(reader-art/desk.webp) 50% 40%/cover;background-color:#a8a297}
 .b-foot{--l:clamp(160px,22vw,300px);top:calc(var(--free,0px) - var(--l)*.80);filter:drop-shadow(0 10px 12px rgba(15,12,8,.15))}
+
+/* Photographic neutral surface, with the adjustable light painted above it. */
+.b-room{
+ background:#55534e url(reader-art/desk-real.webp) center center/cover no-repeat;
+}
+.b-foot{
+ --l:clamp(180px,25vw,340px);
+ top:calc(var(--free,0px) - var(--l)*.93);width:var(--l);
+ background-image:url(reader-art/lamp-real.webp);
+ filter:drop-shadow(-7px 13px 9px rgba(20,16,9,.25)) brightness(calc(.65 + var(--lamp-lit,.8)*.35));
+}
+.b-glow{mix-blend-mode:screen}
+html.book[data-theme=dark] .b-room{filter:brightness(.74)}

@@ -55,7 +55,7 @@ function showBook(target,dir){
  box.className='b-chapter'+(opens?' opens':'');box.replaceChildren(h,...(s.textContent?[s]:[]));
  bookView.show({page:bookAt[state.book]+state.chapter+1,total:bookAt[65]+books[65].chapters,title:`${name} ${state.chapter+1}`,prev:!$('prev').disabled,next:!$('next').disabled,at:dir?null:target});
  // The book opens filling the screen. The site menu is a scroll up, the study tools a scroll down.
- if(!dir&&(target||!sceneSeen)) { const scene=$('book-scene'),top=document.querySelector('.reader-top'); const align=()=>{if(!bookView?.on)return;const delta=scene.getBoundingClientRect().top-top.getBoundingClientRect().height;if(Math.abs(delta)>1)window.scrollBy({top:delta,behavior:'instant'});};requestAnimationFrame(()=>requestAnimationFrame(align)); }sceneSeen=true;
+ if(!dir&&(target||!sceneSeen)) { const scene=$('book-scene'),top=document.querySelector('.reader-top'); const align=()=>{if(!bookView?.on)return;const delta=scene.getBoundingClientRect().top;if(Math.abs(delta)>1)window.scrollBy({top:delta,behavior:'instant'});};requestAnimationFrame(()=>requestAnimationFrame(align)); }sceneSeen=true;
 }
 function bookTurn(d){if(!bookView?.on)return;const r=$('book-scene').getBoundingClientRect();if(r.top<0||r.bottom>innerHeight+60)$('book-scene').scrollIntoView({block:'start',behavior:'smooth'});bookView.turn(d)}
 if(bookView&&marks){
@@ -70,7 +70,7 @@ if(bookView&&marks){
 }
 if(bookView){
  // The book takes whatever height the bar leaves, so it moves down and shrinks while the player is open.
- {const bar=document.querySelector('.reader-top'),scene=$('book-scene');let was=0;new ResizeObserver(()=>{const h=Math.round(bar.offsetHeight);if(h===was)return;const first=!was;was=h;scene.style.setProperty('--bar',h+'px');const r=scene.getBoundingClientRect();if(!first&&bookView.on&&r.top<innerHeight*.7&&r.bottom>innerHeight*.4)window.scrollBy({top:r.top-h,behavior:'instant'})}).observe(bar)}
+ {const bar=document.querySelector('.reader-top'),scene=$('book-scene');let was=0;new ResizeObserver(()=>{const h=Math.round(bar.offsetHeight);if(h===was)return;const first=!was;was=h;scene.style.setProperty('--bar',h+'px');bar.style.setProperty('--reading-bar',h+'px');const r=scene.getBoundingClientRect();if(!first&&bookView.on&&r.top<innerHeight*.7&&r.bottom>innerHeight*.4)window.scrollBy({top:r.top,behavior:'instant'})}).observe(bar)}
  $('page-back').onclick=()=>bookTurn(-1);$('page-on').onclick=()=>bookTurn(1);
  document.addEventListener('keydown',e=>{if(!bookView.on||e.metaKey||e.ctrlKey||e.altKey||document.querySelector('dialog[open]')||e.target.closest?.('input,select,textarea,summary,.reader-map-map'))return;const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();bookTurn(d)}});
  const mark=()=>{const on=bookView.on,white=document.documentElement.dataset.paper==='white';$('as-book').setAttribute('aria-pressed',on);$('as-scroll').setAttribute('aria-pressed',!on);$('paper-aged').setAttribute('aria-pressed',!white);$('paper-white').setAttribute('aria-pressed',white)};
