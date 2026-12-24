@@ -126,7 +126,7 @@ function createBook({main, stage, body, head, go, onLeaf, layer, onLayout, paint
     if (!night) for (let k = 0; k < 9 * p.grain; k++) { const x = rnd() * pw, y = rnd() * ph; g.fillStyle = st(.05 + rnd() * .12); g.beginPath(); g.arc(x, y, .5 + rnd() * rnd() * 2.2, 0, 7); g.fill(); }
     g.globalAlpha = p.grain * .48; g.fillStyle = g.createPattern(grain(), 'repeat'); g.fillRect(0, 0, pw, ph); g.globalAlpha = 1;
     const behind = ghosts.get(side === 'l' ? i - 1 : i + 1);
-    if (behind) { g.save(); g.globalAlpha = night ? .025 : G.wide ? .052 : .034; g.translate(pw, 0); g.scale(-1, 1); g.drawImage(behind, 0, 0, pw, ph); g.restore(); }
+    if (behind) { g.save(); g.globalAlpha = night ? .016 : G.wide ? .029 : .020; g.translate(pw, 0); g.scale(-1, 1); g.drawImage(behind, 0, 0, pw, ph); g.restore(); }
     // A deep narrow crease and broad, gentle ambient occlusion at the gutter. The
     // right leaf catches the desk lamp; the opposite one rolls into softer light.
     const k = night ? 1.15 : 1, ink = night ? 'rgba(0,0,0,' : 'rgba(45,38,27,';
@@ -196,7 +196,7 @@ function createBook({main, stage, body, head, go, onLeaf, layer, onLayout, paint
     front(right,R,mid,1);
     const sh=g.createLinearGradient(mid-26,0,mid+26,0);sh.addColorStop(0,'rgba(22,18,12,0)');sh.addColorStop(.48,'rgba(22,18,12,.55)');sh.addColorStop(.5,'rgba(22,18,12,.72)');sh.addColorStop(.54,'rgba(22,18,12,.36)');sh.addColorStop(1,'rgba(22,18,12,0)');g.fillStyle=sh;g.fillRect(mid-26,y+ph-curve*.4,52,B+curve*.4+1);
     // Under the tiny curved paper margin, show the binding, not the desk beneath it.
-    g.fillStyle='#514b3e';g.fillRect(mid-(two?pw*.23:2),y,pw*.23*(two?2:1),curve+1);
+    g.fillStyle='#534b3c';g.fillRect(mid-(two?pw*.23:2),y,pw*.23*(two?2:1),curve+1);
     if(!two){const q=g.createLinearGradient(x,0,x-46,0);q.addColorStop(0,'rgba(44,34,19,.63)');q.addColorStop(.14,'rgba(44,34,19,.33)');q.addColorStop(.62,'rgba(44,34,19,.10)');q.addColorStop(1,'rgba(44,34,19,0)');g.fillStyle=q;g.fillRect(-O,y,x+O,ph);}
   }
   function dress() {
