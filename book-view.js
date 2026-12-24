@@ -112,7 +112,7 @@ function createBook({main, stage, body, head, go, onLeaf, layer, onLayout, paint
     g.clearRect(0, 0, pw, ph); g.save();
     // At the binding a relaxed sheet dips softly, then flattens towards the fore-edge.
     // The clip only touches the outer paper margin; live text stays in the same columns.
-    const inner = side === 'l' ? pw : 0, sign = side === 'l' ? -1 : 1, bend = Math.min(8, ph * .012);
+    const inner = side === 'l' ? pw : 0, sign = side === 'l' ? -1 : 1, bend = Math.min(10, ph * .015);
     g.beginPath(); g.moveTo(inner, bend); g.bezierCurveTo(inner+sign*pw*.055, bend, inner+sign*pw*.10, 0, inner+sign*pw*.23, 0);
     g.lineTo(inner+sign*(pw-1.5),0); g.quadraticCurveTo(inner+sign*pw,0,inner+sign*pw,1.5);
     g.lineTo(inner+sign*pw,ph-1.5); g.quadraticCurveTo(inner+sign*pw,ph,inner+sign*(pw-1.5),ph);
@@ -172,7 +172,7 @@ function createBook({main, stage, body, head, go, onLeaf, layer, onLayout, paint
     const done = clamp((meta.page-1+leaf/leaves)/meta.total,0,1), most = two?12:wide?10:5;
     const L = two?3+(most-3)*done:0, R=3+(most-3)*(1-done), B=two?11:wide?8:5, lip=wide?6:3;
     const leftEdge=two?x-L:-O, bx=leftEdge-lip, br=right+R+lip, by=y-lip*.65, bottom=y+ph+B+lip;
-    const curve = Math.min(8,ph*.012), thick=wide?4:3;
+    const curve = Math.min(10,ph*.015), thick=wide?4:3;
     const board = d => { g.beginPath(); g.roundRect(bx,by+d,br-bx,bottom-by,wide?4:2.5); };
     // Contact shadow hugs the cover; much softer and shorter bounce shadow below it.
     for(const [blur,dx,dy,a] of [[26,-15,16,.23],[12,-7,6,.42],[3,-2,2,.68]]){

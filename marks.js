@@ -114,10 +114,14 @@ function createLamp(scene) {
     const {b, w, x} = clean(v), t=b/100, h=w/100, mix=(p,q,k)=>p+(q-p)*k;
     // A reading lamp illuminates a finite area. Add neutral ambient reflection and
     // a broad, asymmetrical key-light falloff. The dark edge is deliberately not black.
-    const px=50+x*.52, near=mix(.58,1,t**.45), far=mix(.26,.91,t**3.15);
-    const c=(k,warm)=>'rgb('+[k*255,k*mix(253,230,h*warm),k*mix(250,174,h*warm)].map(n=>Math.round(n)).join(',')+')';
-    light.style.background=`radial-gradient(ellipse 78% 137% at ${px}% -6%, ${c(near,1)} 0%, ${c(mix(near,far,.03),.90)} 17%, ${c(mix(near,far,.35),.65)} 41%, ${c(mix(near,far,.81),.24)} 78%, ${c(far,.08)} 100%)`;
-    glow.style.background=`radial-gradient(ellipse 82% 105% at ${px}% 3%, rgba(255,${Math.round(mix(250,210,h))},${Math.round(mix(243,151,h))},${mix(.08,.72,t)}), rgba(210,177,121,${mix(.02,.15,t)}) 43%, transparent 100%)`;
+    const px=50+x*.52, near=mix(.60,1,t**.28), far=mix(.24,.91,t**3.0);
+    const deskNear=[mix(102,235,t),mix(103,222,t)-16*h,mix(108,204,t)-42*h],deskFar=[mix(31,76,t),mix(34,78,t),mix(37,80,t)];
+    const rgb=a=>'rgb('+a.map(Math.round).join(',')+')', dist=q=>rgb(deskNear.map((a,i)=>mix(a,deskFar[i],q)));
+    // Position the lamp's pool of light separately from the book; a dark desk stays dark outside that pool.
+    room.style.backgroundImage=`radial-gradient(ellipse 87% 127% at ${px+Math.sign(x)*6}% -2%, ${dist(0)} 0%, ${dist(.08)} 24%, ${dist(.38)} 54%, ${dist(.81)} 88%, ${dist(1)} 100%)`;
+    const c=(k,warm)=>'rgb('+[k*255,k*mix(253,232,h*warm),k*mix(250,180,h*warm)].map(n=>Math.round(n)).join(',')+')';
+    light.style.background=`radial-gradient(ellipse 76% 137% at ${px}% -5%, ${c(near,1)} 0%, ${c(mix(near,far,.015),.90)} 17%, ${c(mix(near,far,.26),.65)} 38%, ${c(mix(near,far,.80),.24)} 76%, ${c(far,.08)} 100%)`;
+    glow.style.background=`radial-gradient(ellipse 82% 95% at ${px}% 3%, rgba(255,${Math.round(mix(250,210,h))},${Math.round(mix(243,151,h))},${mix(.04,.18,t)}), rgba(210,177,121,${mix(.02,.08,t)}) 43%, transparent 100%)`;
     foot.style.left = (50+x*.60)+'%'; foot.style.setProperty('--flip',x<0?-1:1); foot.style.setProperty('--lamp-lit',t.toFixed(3));
   };
 }
