@@ -3,7 +3,7 @@ html:not(.book) :is(.b-scene,.b-dock,.b-stage,.b-window,.b-flow){display:content
 html:not(.book) :is(.b-desk,.b-paper,.b-hold,.b-air,.b-bar,.b-chapter,#open-lamp,#lamp-panel){display:none}
 /* the desk fills the width of the window, and with the bar above it the height too */
 .book .b-scene{position:relative;order:1;width:100vw;margin-inline:calc(50% - 50vw);height:max(400px,calc(100svh - var(--bar,61px)));scroll-margin-top:calc(var(--bar,61px) - 1px);overflow:hidden;background:#20150d}
-.book .b-stage{position:absolute;inset:0;padding:10px 0 calc(env(safe-area-inset-bottom) + 66px);touch-action:pan-y pinch-zoom;-webkit-tap-highlight-color:transparent}
+.book .b-stage{position:absolute;inset:0;padding:10px 0 calc(env(safe-area-inset-bottom) + 66px);touch-action:pan-y;-webkit-tap-highlight-color:transparent}
 html.book:not([data-theme=dark]) .b-flow{mix-blend-mode:multiply}
 html.book{overflow-x:clip}
 .book .shell{display:flex;flex-direction:column;gap:0;max-width:none;padding:0 18px 60px}

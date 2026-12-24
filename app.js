@@ -33,8 +33,9 @@ const marks=window.ReaderMarks?.createMarks({stage:$('book-stage'),layer:markLay
  get:()=>hlAll()[hlKey()]||[],set:list=>{const all=hlAll();if(list.length)all[hlKey()]=list.map(({v,s,e,c,id})=>({v,s,e,c,id}));else delete all[hlKey()];try{localStorage.setItem(WALL_HL,JSON.stringify(all))}catch{alert('This browser could not save that highlight.')}},
  turn:d=>bookView?.on?bookTurn(d):move(d),measure:f=>bookView?bookView.flat(f):f(),point:(x,y)=>bookView?bookView.point(x,y):[x,y]});
 let marksFor='';
-const bookView=window.FocusBookView&&$('book-stage')?window.FocusBookView.create({art:'reader-art/',main:$('book-scene'),stage:$('book-stage'),body:$('passage'),head:$('book-chapter'),go:d=>move(d),onLeaf:bookLeaf,layer:markLayer,onLayout:()=>marks?.draw(),paint:marks?.paint}):null;
-bookView?.use(document.documentElement.classList.contains('book'));window.FocusBook=bookView;
+let lampBox=null;const savedZoom=()=>{try{return Number(localStorage.getItem('sa-reader-zoom'))||1}catch{return 1}};
+const bookView=window.FocusBookView&&$('book-stage')?window.FocusBookView.create({art:'reader-art/',onPinch:()=>marks?.cancel(),onZoom:z=>{try{localStorage.setItem('sa-reader-zoom',String(z))}catch{}lampBox?.showZoom()},main:$('book-scene'),stage:$('book-stage'),body:$('passage'),head:$('book-chapter'),go:d=>move(d),onLeaf:bookLeaf,layer:markLayer,onLayout:()=>marks?.draw(),paint:marks?.paint}):null;
+bookView?.zoomTo(savedZoom(),true);bookView?.use(document.documentElement.classList.contains('book'));window.FocusBook=bookView;
 function bookLeaf(l){
  $('page-count').textContent=`${l.leaf+1}${l.last>l.leaf+1?'–'+l.last:''} / ${l.leaves}`;
  $('page-back').disabled=!bookView.can(-1);$('page-on').disabled=!bookView.can(1);
@@ -62,7 +63,7 @@ if(bookView&&marks){
  // The reading lamp: brightness, warmth and side. An older light setting carries over.
  const R=window.ReaderMarks,shine=R.createLamp($('book-scene')),lit=v=>{shine(v);$('lamp-level').textContent=Math.round(v.b)+'%'};let lamp;
  try{lamp=JSON.parse(localStorage.getItem('sa-reader-lamp'))||R.fromOld(localStorage.getItem('sa-reader-light'))}catch{lamp=R.fromOld(0)}
- lit(lamp);$('lamp-panel').append(R.lampPanel(lamp,v=>{lit(v);try{localStorage.setItem('sa-reader-lamp',JSON.stringify(v))}catch{}}));R.popover($('open-lamp'),$('lamp-panel'));
+ lampBox=R.lampPanel(lamp,v=>{lit(v);try{localStorage.setItem('sa-reader-lamp',JSON.stringify(v))}catch{}},{get:savedZoom,set:z=>bookView.zoomTo(z)});lit(lamp);$('lamp-panel').append(lampBox);R.popover($('open-lamp'),$('lamp-panel'));
  new ResizeObserver(()=>{if(!bookView.on)marks.draw()}).observe($('passage'));
  window.addEventListener('storage',e=>{if(e.key===WALL_HL)marks.draw()});window.addEventListener('themechange',()=>marks.draw());
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&marks.on)marks.close()});

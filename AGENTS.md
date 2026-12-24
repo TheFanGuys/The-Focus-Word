@@ -143,3 +143,8 @@ Generations background (December 6, 2026, cache v143): before the birth of Jesus
 - In book view the player is a strip in `#book-dock` that takes the pens' place while `html.listening` is set. The book never changes size for it.
 - The strip is built at the end of `audio-player.js`. The original audio panel is moved into `#player-more` (the "…" window) in book view and back to `#listen-slot` in scroll view. `#listen-slot[hidden]` is still the open or closed state.
 - Play starts at the first verse on the open page, using the same opt-in verse starts as Play from verse. Estimated starts still never scroll, turn pages or highlight.
+
+## Zoom — December 24, 2026 (cache v195)
+
+- Pinch, Ctrl+wheel or the Zoom slider in the lamp window zooms the open book from 0.36 to 2.6, saved as `sa-reader-zoom`. The words on each page never change with zoom. Text size does that.
+- Zoomed out on a phone or upright tablet, the book shows two facing pages. The lamp stands behind the book and slides into view as the book shrinks (`--free` and `--z` on `#book-scene`).
