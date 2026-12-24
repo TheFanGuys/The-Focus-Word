@@ -16,8 +16,10 @@
   panel.innerHTML='<div class="eyebrow">HUMAN NARRATION · ONLINE AUDIO</div><h2>Listen while you read</h2><p id="audio-status" role="status" aria-live="polite">Loading audio catalog…</p><div class="audio-transport" aria-label="Playback and text navigation"><button id="audio-prev" class="audio-chapter-nav" type="button"><span class="audio-nav-face" aria-hidden="true">←</span><span>Last chapter</span></button><button id="audio-play" class="audio-play-button" type="button" aria-label="Play recording" disabled><span class="audio-play-face" aria-hidden="true">▶︎</span></button><button id="audio-next" class="audio-chapter-nav" type="button"><span class="audio-nav-face" aria-hidden="true">→</span><span>Next chapter</span></button></div><div class="audio-tools"><div class="audio-recording-nav"><button id="audio-prev-section" type="button" disabled>‹ Previous recording</button><button id="audio-next-section" type="button" disabled>Next recording ›</button></div><button id="audio-skip" type="button" disabled>+30 sec</button><label for="audio-rate">Speed <select id="audio-rate"><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label></div><div class="audio-seek-wrap"><label for="audio-seek">Recording position <input id="audio-seek" type="range" min="0" max="1000" value="0" disabled></label><div id="audio-markers" aria-hidden="true"></div></div><div id="audio-clock">0:00 / —</div><details class="audio-details"><summary>Audio downloads and details</summary><div class="audio-controls"><button id="audio-download" type="button" disabled>Save this section offline</button><button id="audio-delete" type="button" disabled>Remove saved section</button></div><p id="audio-offline-status" role="status" aria-live="polite">Checking offline audio…</p><p class="audio-note">Each recording spans several chapters. Use Play from verse to jump to a checked or estimated verse start. Regular Play resumes your recording or uses its starting position. Use Skip ahead 30s to pass spoken introductions or seek manually to follow along. Audio streams online unless you save this section separately. Saved sections may use 20–70 MB each; your browser can remove stored files if storage runs low.</p><p class="audio-note">Michael Armenta reads for <a href="https://librivox.org/bible-complete-king-james-version/" target="_blank" rel="noopener noreferrer">LibriVox</a>; files stream from Internet Archive. US public domain.</p></details>';
   const slot=document.querySelector('#listen-slot');if(slot){slot.append(panel);panel.classList.add('audio-compact')}else document.querySelector('#passage').before(panel);
   const $=id=>panel.querySelector('#'+id), audio=new Audio();
-  {const lt=document.querySelector('#listen-toggle');if(lt){const upd=()=>{lt.textContent=audio.paused?'▶ Listen':'❚❚ Listening';lt.classList.toggle('is-playing',!audio.paused)};audio.addEventListener('play',upd);audio.addEventListener('pause',upd);audio.addEventListener('ended',upd)}}
+  {const lt=document.querySelector('#listen-toggle');if(lt){const upd=()=>{lt.textContent=audio.paused?'▶ Listen':'❚❚ Pause';lt.classList.toggle('is-playing',!audio.paused)};audio.addEventListener('play',upd);audio.addEventListener('pause',upd);audio.addEventListener('ended',upd)}}
   audio.preload='none';
+  // Every pause button goes through here, so a page turn or a slow load cannot start the sound again.
+  const pauseAudio=()=>{++seekTicket;playIntent=false;audio.pause();persist()};
   /* Verse timing from data/audio-timing/NN.json (tools/align_audio.py). Without it the player works as before. */
   const timing={},timingReq={};
   const loadTiming=book=>timingReq[book]||(timingReq[book]=fetch('data/audio-timing/'+String(book).padStart(2,'0')+'.json'+(Number(book)===43?'?v=2':'')).then(r=>r.ok?r.json():null).catch(()=>null).then(d=>{timing[book]=d;return d}));
@@ -163,13 +165,23 @@
     verseStatus.textContent=cue.checked?'Playing from verse '+verse:'Playing from about verse '+verse;
   }
   const listenToggle=document.querySelector('#listen-toggle');
+  // The Listen button shows a pause sign while sound plays, so that tap must pause, not just hide the player.
+  // Runs before the button's own open/close handler in app.js.
+  let startFromPage=null;
+  if(listenToggle)window.addEventListener('click',e=>{
+    if(!listenToggle.contains(e.target))return;
+    if(!audio.paused)pauseAudio();
+    else if(startFromPage&&window.FocusBook?.on&&!slot.hidden)startFromPage();
+    else return;
+    e.stopImmediatePropagation();e.preventDefault();
+  },true);
   listenToggle?.addEventListener('click',()=>queueMicrotask(refreshVerseCue));
   let seekTicket=0;
   new MutationObserver(refreshVerseCue).observe(document.querySelector('#title'),{childList:true});
   play.onclick=async()=>{
-    if(!audio.paused){++seekTicket;audio.pause();persist();return;}
+    if(!audio.paused){pauseAudio();return;}
     const r=ref(),s=chosen(r);if(!s)return;
-    await loadTiming(s.book);
+    const id=++seekTicket;await loadTiming(s.book);if(id!==seekTicket)return;
     load(s);
     const b=chapterBounds(s.book,r.chapter,s);if(b){const pos=audio.readyState>=1?audio.currentTime:(saved.section===s.section?saved.time:0);if(!(pos>=b[0]&&pos<b[1]))seekWhenReady(b[0]);}
     try{await audio.play();}catch{status.textContent='Playback failed. Check your connection and tap Play again.';}
@@ -295,9 +307,10 @@
       if(r&&cue&&cue.book===r.book&&cue.chapter===r.chapter&&Number.isSafeInteger(cue.starts[r.verse-1])){playFrom(r.verse);return}
       play.onclick();
     };
-    go.onclick=()=>{if(audio.paused)start();else{++seekTicket;audio.pause();persist()}};
+    go.onclick=()=>{if(audio.paused)start();else pauseAudio()};
     back.onclick=()=>{if(current&&audio.readyState>=1){audio.currentTime=Math.max(0,audio.currentTime-15);persist();update()}};
-    shut.onclick=()=>listenToggle.click();
+    startFromPage=start;
+    shut.onclick=()=>{slot.hidden=true;listenToggle.setAttribute('aria-expanded','false');try{localStorage.setItem('sa-listen-open','0')}catch{}};
     // One tap on Listen opens the strip and starts reading aloud. Hiding the strip leaves the sound on.
     listenToggle.addEventListener('click',()=>{if(window.FocusBook?.on&&!slot.hidden&&audio.paused)start()});
     audio.addEventListener('pause',()=>{stoppedAt=spot()});
@@ -316,6 +329,6 @@
     addEventListener('scripture-audio-update',draw);for(const e of ['play','pause','playing','waiting','error'])audio.addEventListener(e,()=>setTimeout(draw,0));
     new MutationObserver(draw).observe(status,{childList:true});settle();
   }
-  window.ScriptureAtlasAudio={inventory:()=>sections.slice(),snapshot:()=>({sourceId,section:current,selected:chosen(ref()),time:audio.currentTime,duration:audio.duration,loaded:!!current&&Number.isFinite(audio.duration)}),seek:(section,t)=>{if(current?.section!==section||!Number.isFinite(audio.duration)||!Number.isFinite(t)||t<0||t>=audio.duration)return false;audio.currentTime=t;return true;},play:()=>current?audio.play():Promise.reject(Error('No recording loaded')),pause:()=>{audio.pause();persist()},paused:()=>audio.paused};
+  window.ScriptureAtlasAudio={inventory:()=>sections.slice(),snapshot:()=>({sourceId,section:current,selected:chosen(ref()),time:audio.currentTime,duration:audio.duration,loaded:!!current&&Number.isFinite(audio.duration)}),seek:(section,t)=>{if(current?.section!==section||!Number.isFinite(audio.duration)||!Number.isFinite(t)||t<0||t>=audio.duration)return false;audio.currentTime=t;return true;},play:()=>current?audio.play():Promise.reject(Error('No recording loaded')),pause:pauseAudio,paused:()=>audio.paused};
   update();
 })();
