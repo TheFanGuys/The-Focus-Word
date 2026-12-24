@@ -149,3 +149,13 @@ html.book[data-theme=dark] .b-flow #passage{color:#cfc5b3}
   html.book .reader-bar .reader-pill{padding-inline:8px}
 }
 @media(prefers-reduced-motion:reduce){html.book .m-tray svg{transition:none}}
+
+/* Keep the top of the book clear of the fixed-height sticky reading toolbar. */
+html.book .b-scene{scroll-margin-top:calc(var(--bar,66px) + 1px);flex-shrink:0;}
+html.book .reader-top{position:sticky;top:0;flex-shrink:0}
+html.book .reader-bar #jump-book{width:150px;min-width:130px;max-width:245px}
+html.book #book-picker-toggle{width:155px;min-width:130px;max-width:245px}
+html.book .b-flow #passage{text-align:start;hyphens:none}
+@media(max-width:480px){
+ html.book #book-picker-toggle,html.book .reader-bar #jump-book{width:auto;min-width:80px;max-width:none}
+}
