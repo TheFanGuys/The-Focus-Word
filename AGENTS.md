@@ -129,3 +129,11 @@ Generations background (December 6, 2026, cache v143): before the birth of Jesus
 - `marks.js` and `marks.css` (shared with TheFanGuys/Forgotten-Library; keep the two copies the same) add a highlighter, eraser and undo to the reader, in both the book and scroll views. The pencil button beside the ★ opens the colour bar.
 - Highlights are saved in the Bible Wall's own list, `scripture-atlas-wall-highlights-v1`, under `"<Book> <chapter>"` as `{v,s,e,c,id}` only, so the reader, the Wall and the backup share them. `s` and `e` count letters in the verse text without its number. Do not add fields: the backup check rejects them.
 - The Aa menu has a Light slider from daylight to lamp for the open book (`sa-reader-light`).
+
+## Desk, reading lamp and pens — December 24, 2026 (cache v193)
+
+- In book view the book lies tilted on a wooden desk (`#book-scene`) that fills the window. `book-view.js` and `marks.js`/`marks.css` share their code with TheFanGuys/Forgotten-Library.
+- The page is tilted with CSS, so any code that measures words must run inside `FocusBook.flat(() => ...)`, and pointer positions must go through `FocusBook.point(x, y)`.
+- The lamp button sets brightness, warmth and side, saved as `sa-reader-lamp`. The older `sa-reader-light` is read once and left alone.
+- `reader-art/` holds the desk, lamp and cloth pictures. They were generated for this project.
+- The side menu sits below the book in book view and beside the text in scroll view, as before.

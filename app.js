@@ -31,12 +31,12 @@ const hlAll=()=>{try{return JSON.parse(localStorage.getItem(WALL_HL)||'{}')||{}}
 const markLayer=document.createElement('div');markLayer.className='b-marks';markLayer.setAttribute('aria-hidden','true');
 const marks=window.ReaderMarks?.createMarks({stage:$('book-stage'),layer:markLayer,skip:'sup',units:()=>[...$('passage').querySelectorAll('.verse')],key:e=>Number(e.id.slice(1)),
  get:()=>hlAll()[hlKey()]||[],set:list=>{const all=hlAll();if(list.length)all[hlKey()]=list.map(({v,s,e,c,id})=>({v,s,e,c,id}));else delete all[hlKey()];try{localStorage.setItem(WALL_HL,JSON.stringify(all))}catch{alert('This browser could not save that highlight.')}},
- turn:d=>bookView?.on?bookTurn(d):move(d)});
+ turn:d=>bookView?.on?bookTurn(d):move(d),measure:f=>bookView?bookView.flat(f):f(),point:(x,y)=>bookView?bookView.point(x,y):[x,y]});
 let marksFor='';
-const bookView=window.FocusBookView&&$('book-stage')?window.FocusBookView.create({main:$('book-stage'),stage:$('book-stage'),body:$('passage'),head:$('book-chapter'),go:d=>move(d),onLeaf:bookLeaf,layer:markLayer,onLayout:()=>marks?.draw(),paint:marks?.paint}):null;
+const bookView=window.FocusBookView&&$('book-stage')?window.FocusBookView.create({art:'reader-art/',main:$('book-scene'),stage:$('book-stage'),body:$('passage'),head:$('book-chapter'),go:d=>move(d),onLeaf:bookLeaf,layer:markLayer,onLayout:()=>marks?.draw(),paint:marks?.paint}):null;
 bookView?.use(document.documentElement.classList.contains('book'));window.FocusBook=bookView;
 function bookLeaf(l){
- $('page-count').textContent=l.leaves>1?`Page ${l.leaf+1}${l.last>l.leaf+1?'–'+l.last:''} of ${l.leaves}`:'';
+ $('page-count').textContent=`${l.leaf+1}${l.last>l.leaf+1?'–'+l.last:''} / ${l.leaves}`;
  $('page-back').disabled=!bookView.can(-1);$('page-on').disabled=!bookView.can(1);
  if(state.view!=='chapter')return;
  // Bookmarks, notes, the saved place and the audio start follow the first verse on the open page.
@@ -45,6 +45,7 @@ function bookLeaf(l){
  state.verse=v-1;updateReadingLocation();$('bookmark').textContent=personal.bookmarks.includes(id())?'★':'☆';$('note').value=personal.notes[id()]||'';
  personal.positions[state.slot]={book:state.book,chapter:state.chapter,verse:state.verse};save();history.replaceState(null,'',`#${id()}`);
 }
+let sceneSeen=false;
 function showBook(target,dir){
  if(!bookView?.on)return;
  if(!bookAt.length)books.reduce((n,b,i)=>(bookAt[i]=n,n+b.chapters),0);
@@ -52,18 +53,23 @@ function showBook(target,dir){
  h.textContent=opens?name:`${name} ${state.chapter+1}`;s.textContent=state.view==='chapter'?(opens?(books[state.book].chapters>1?'Chapter 1':''):''):$('range').textContent;
  box.className='b-chapter'+(opens?' opens':'');box.replaceChildren(h,...(s.textContent?[s]:[]));
  bookView.show({page:bookAt[state.book]+state.chapter+1,total:bookAt[65]+books[65].chapters,title:`${name} ${state.chapter+1}`,prev:!$('prev').disabled,next:!$('next').disabled,at:dir?null:target});
- if(target&&!dir)$('book-stage').scrollIntoView({block:'start'});
+ // The book opens filling the screen. The site menu is a scroll up, the study tools a scroll down.
+ if(!dir&&(target||!sceneSeen))$('book-scene').scrollIntoView({block:'start'});sceneSeen=true;
 }
-function bookTurn(d){if(!bookView?.on)return;const r=$('book-stage').getBoundingClientRect();if(r.top<0||r.bottom>innerHeight+60)$('book-stage').scrollIntoView({block:'start',behavior:'smooth'});bookView.turn(d)}
+function bookTurn(d){if(!bookView?.on)return;const r=$('book-scene').getBoundingClientRect();if(r.top<0||r.bottom>innerHeight+60)$('book-scene').scrollIntoView({block:'start',behavior:'smooth'});bookView.turn(d)}
 if(bookView&&marks){
- document.querySelector('.b-bar').after(marks.makeTray());$('mark-toggle').onclick=()=>marks.on?marks.close():marks.open();
- const light=window.ReaderMarks.createLight($('book-stage')),saved=()=>{try{return Number(localStorage.getItem('sa-reader-light'))||0}catch{return 0}};light(saved());
- $('light-slot').append(window.ReaderMarks.lightSlider(saved(),v=>{light(v);try{localStorage.setItem('sa-reader-light',String(v))}catch{}}));
+ $('book-dock').append(marks.makeTray());$('mark-toggle').onclick=()=>marks.on?marks.close():marks.open();
+ // The reading lamp: brightness, warmth and side. An older light setting carries over.
+ const R=window.ReaderMarks,shine=R.createLamp($('book-scene')),lit=v=>{shine(v);$('lamp-level').textContent=Math.round(v.b)+'%'};let lamp;
+ try{lamp=JSON.parse(localStorage.getItem('sa-reader-lamp'))||R.fromOld(localStorage.getItem('sa-reader-light'))}catch{lamp=R.fromOld(0)}
+ lit(lamp);$('lamp-panel').append(R.lampPanel(lamp,v=>{lit(v);try{localStorage.setItem('sa-reader-lamp',JSON.stringify(v))}catch{}}));R.popover($('open-lamp'),$('lamp-panel'));
  new ResizeObserver(()=>{if(!bookView.on)marks.draw()}).observe($('passage'));
  window.addEventListener('storage',e=>{if(e.key===WALL_HL)marks.draw()});window.addEventListener('themechange',()=>marks.draw());
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&marks.on)marks.close()});
 }
 if(bookView){
+ // The book takes whatever height the bar leaves, so it moves down and shrinks while the player is open.
+ {const bar=document.querySelector('.reader-top'),scene=$('book-scene');let was=0;new ResizeObserver(()=>{const h=Math.round(bar.offsetHeight);if(h===was)return;const first=!was;was=h;scene.style.setProperty('--bar',h+'px');const r=scene.getBoundingClientRect();if(!first&&bookView.on&&r.top<innerHeight*.7&&r.bottom>innerHeight*.4)scene.scrollIntoView({block:'start'})}).observe(bar)}
  $('page-back').onclick=()=>bookTurn(-1);$('page-on').onclick=()=>bookTurn(1);
  document.addEventListener('keydown',e=>{if(!bookView.on||e.metaKey||e.ctrlKey||e.altKey||document.querySelector('dialog[open]')||e.target.closest?.('input,select,textarea,summary,.reader-map-map'))return;const d=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(d){e.preventDefault();bookTurn(d)}});
  const mark=()=>{const on=bookView.on,white=document.documentElement.dataset.paper==='white';$('as-book').setAttribute('aria-pressed',on);$('as-scroll').setAttribute('aria-pressed',!on);$('paper-aged').setAttribute('aria-pressed',!white);$('paper-white').setAttribute('aria-pressed',white)};
