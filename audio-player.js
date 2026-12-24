@@ -111,7 +111,7 @@
   }
   async function refreshVerseCue(){
     const ticket=++verseTicket,r=ref();
-    if(timingPage||!r||!candidates(r).length||slot?.hidden){
+    if(timingPage||!r||!candidates(r).length||(slot?.hidden&&!window.FocusBook?.on)){
       verseCue=null;verseKey=null;verseBar.hidden=true;return;
     }
     if(verseCue&&(verseCue.book!==r.book||verseCue.chapter!==r.chapter))verseCue=null;
@@ -143,10 +143,11 @@
     verseStatus.textContent=checked===1?'Checked verse starts':'Estimated verse starts';
     verseBar.hidden=false;
   }
-  versePlay.onclick=async()=>{
+  versePlay.onclick=()=>playFrom(Number(verseSelect.value));
+  async function playFrom(verse){
     const r=ref(),cue=verseCue;
     if(!cue||r?.book!==cue.book||r.chapter!==cue.chapter)return;
-    const verse=Number(verseSelect.value),ms=cue.starts[verse-1],section=cue.section;
+    const ms=cue.starts[verse-1],section=cue.section;
     if(!Number.isSafeInteger(ms)||ms<0||ms>=section.durationSec*1000)return;
     const t=ms/1000,changed=current?.section!==section.section;
     load(section,false);
@@ -160,7 +161,7 @@
     if(id!==seekTicket)return;
     if(changed)persist();update();
     verseStatus.textContent=cue.checked?'Playing from verse '+verse:'Playing from about verse '+verse;
-  };
+  }
   const listenToggle=document.querySelector('#listen-toggle');
   listenToggle?.addEventListener('click',()=>queueMicrotask(refreshVerseCue));
   let seekTicket=0;
@@ -276,6 +277,45 @@
     if(data.schema!=='scripture-atlas-audio-source-inventory-v1'||data.sections?.length!==127||data.chapterOffsetsVerified!==false)throw Error('Unexpected audio inventory');
     sections=data.sections;update();refreshVerseCue();
   }).catch(e=>{status.textContent=e.message;play.disabled=true;});
+  // In the open book the player is a slim strip in the bottom bar, in the place of the pens. The book keeps its size.
+  // Everything else (start at a verse, speed, position, saving for offline) is the same panel, opened from its "…" button.
+  const dock=document.querySelector('#book-dock');
+  if(dock&&slot&&listenToggle){
+    const page=document.documentElement,make=(tag,cls,label,html)=>{const e=document.createElement(tag);e.className=cls;if(label){e.type='button';e.setAttribute('aria-label',label);e.title=label}if(html)e.innerHTML=html;return e};
+    const icon=d=>'<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+d+'</svg>';
+    const strip=make('div','p-strip'),go=make('button','p-play','Play from this page'),back=make('button','p-back','Back 15 seconds',icon('<path d="M4 12a8 8 0 1 0 2.600-5.900M4 4v4.500h4.500"/><text x="12" y="15.500" text-anchor="middle" font-size="8.500" font-weight="700" fill="currentColor" stroke="none" font-family="system-ui">15</text>')),
+      text=make('div','p-text'),place=document.createElement('b'),clock=document.createElement('small'),more=make('button','p-more','More audio controls',icon('<path d="M5 12h.01M12 12h.01M19 12h.01" stroke-width="3.500"/>')),shut=make('button','p-shut','Hide player',icon('<path d="M6 6l12 12M18 6 6 18"/>')),line=make('i','p-line'),sheet=make('div','p-sheet');
+    strip.setAttribute('role','group');strip.setAttribute('aria-label','Audio Bible');text.append(place,clock);strip.append(go,back,text,more,shut);dock.append(strip,line);
+    sheet.id='player-more';dock.after(sheet);const showMore=window.ReaderMarks.popover(more,sheet);
+    let stoppedAt='';const spot=()=>{const r=ref();return r?r.book+'.'+r.chapter+'.'+r.verse:''};
+    // Play starts at the open page, unless this is the page where it was paused.
+    const start=()=>{
+      const r=ref(),cue=verseCue;
+      if(current&&stoppedAt&&stoppedAt===spot()&&audio.readyState>=1){audio.play().catch(()=>{status.textContent='Playback failed. Check your connection and tap Play again.';draw()});return}
+      if(r&&cue&&cue.book===r.book&&cue.chapter===r.chapter&&Number.isSafeInteger(cue.starts[r.verse-1])){playFrom(r.verse);return}
+      play.onclick();
+    };
+    go.onclick=()=>{if(audio.paused)start();else{++seekTicket;audio.pause();persist()}};
+    back.onclick=()=>{if(current&&audio.readyState>=1){audio.currentTime=Math.max(0,audio.currentTime-15);persist();update()}};
+    shut.onclick=()=>listenToggle.click();
+    // One tap on Listen opens the strip and starts reading aloud. Hiding the strip leaves the sound on.
+    listenToggle.addEventListener('click',()=>{if(window.FocusBook?.on&&!slot.hidden&&audio.paused)start()});
+    audio.addEventListener('pause',()=>{stoppedAt=spot()});
+    function draw(){
+      const r=ref(),name=r?document.querySelector('#jump-book').options[r.book-1]?.textContent||'':'',said=status.textContent,live=/^Playing /.test(said)&&!audio.paused,bad=/fail|unavailable|No catalog/i.test(said),wait=!audio.paused&&audio.readyState<3;
+      const full=live?said.slice(8):r?name+' '+r.chapter:'';if(place.dataset.full!==full){place.dataset.full=full;const cut=full.lastIndexOf(' '),a=document.createElement('span'),n=document.createElement('span');a.textContent=full.slice(0,cut);n.textContent='\u00a0'+full.slice(cut+1);place.replaceChildren(a,n)}
+      const note=bad?(/No catalog/.test(said)?'No recording':'Can’t play. Check connection.'):wait?'Loading…':current&&Number.isFinite(audio.duration)?fmt(audio.currentTime):audio.paused?'Tap to listen':'';if(clock.textContent!==note)clock.textContent=note;
+      const on=!audio.paused;if(go.dataset.on!==String(on)){go.dataset.on=on;go.setAttribute('aria-label',on?'Pause':'Play from this page');go.title=go.getAttribute('aria-label')}
+      go.disabled=play.disabled&&!on;back.disabled=!current||!Number.isFinite(audio.duration);
+      line.style.width=current&&audio.duration>0?100*audio.currentTime/audio.duration+'%':'0';
+    }
+    // The full panel lives in the small window while the book is open, and in its old place in scroll view.
+    function settle(){const book=page.classList.contains('book'),home=book?sheet:slot;if(panel.parentNode!==home)home.append(panel);const on=book&&!slot.hidden;page.classList.toggle('listening',on);if(!on)showMore(false);draw()}
+    new MutationObserver(settle).observe(slot,{attributes:true,attributeFilter:['hidden']});
+    let wasBook=null;new MutationObserver(()=>{const b=page.classList.contains('book');if(b!==wasBook){wasBook=b;settle();refreshVerseCue()}}).observe(page,{attributes:true,attributeFilter:['class']});
+    addEventListener('scripture-audio-update',draw);for(const e of ['play','pause','playing','waiting','error'])audio.addEventListener(e,()=>setTimeout(draw,0));
+    new MutationObserver(draw).observe(status,{childList:true});settle();
+  }
   window.ScriptureAtlasAudio={inventory:()=>sections.slice(),snapshot:()=>({sourceId,section:current,selected:chosen(ref()),time:audio.currentTime,duration:audio.duration,loaded:!!current&&Number.isFinite(audio.duration)}),seek:(section,t)=>{if(current?.section!==section||!Number.isFinite(audio.duration)||!Number.isFinite(t)||t<0||t>=audio.duration)return false;audio.currentTime=t;return true;},play:()=>current?audio.play():Promise.reject(Error('No recording loaded')),pause:()=>{audio.pause();persist()},paused:()=>audio.paused};
   update();
 })();
