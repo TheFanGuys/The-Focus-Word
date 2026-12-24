@@ -148,3 +148,8 @@ Generations background (December 6, 2026, cache v143): before the birth of Jesus
 
 - Pinch, Ctrl+wheel or the Zoom slider in the lamp window zooms the open book from 0.36 to 2.6, saved as `sa-reader-zoom`. The words on each page never change with zoom. Text size does that.
 - Zoomed out on a phone or upright tablet, the book shows two facing pages. The lamp stands behind the book and slides into view as the book shrinks (`--free` and `--z` on `#book-scene`).
+
+## Pause button — December 24, 2026 (cache v196)
+
+- `#listen-toggle` shows a pause sign while sound plays, and tapping it pauses. In the open book, tapping it again plays. ✕ on the strip hides the player and leaves the sound on.
+- Every pause control calls `pauseAudio()` in `audio-player.js`, which also clears `playIntent` so a later page turn cannot restart the sound.
