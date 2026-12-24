@@ -137,3 +137,9 @@ Generations background (December 6, 2026, cache v143): before the birth of Jesus
 - The lamp button sets brightness, warmth and side, saved as `sa-reader-lamp`. The older `sa-reader-light` is read once and left alone.
 - `reader-art/` holds the desk, lamp and cloth pictures. They were generated for this project.
 - The side menu sits below the book in book view and beside the text in scroll view, as before.
+
+## Audio strip in the open book — December 24, 2026 (cache v194)
+
+- In book view the player is a strip in `#book-dock` that takes the pens' place while `html.listening` is set. The book never changes size for it.
+- The strip is built at the end of `audio-player.js`. The original audio panel is moved into `#player-more` (the "…" window) in book view and back to `#listen-slot` in scroll view. `#listen-slot[hidden]` is still the open or closed state.
+- Play starts at the first verse on the open page, using the same opt-in verse starts as Play from verse. Estimated starts still never scroll, turn pages or highlight.
