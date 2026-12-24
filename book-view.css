@@ -110,3 +110,42 @@ html.marking[data-theme=dark]:not(.book) .m-tray{background:#1a2026;color:#dfe7e
 .p-sheet .audio-panel #audio-skip{background:rgba(255,255,255,.1)!important;color:#f1e8d9!important;border-color:transparent!important}
 .p-sheet .audio-details summary{color:#eebf62!important;font:600 13px 'Source Sans 3',system-ui,sans-serif}.p-sheet a{color:#ffd98a!important}
 .p-sheet .audio-transport .audio-chapter-nav{width:100%!important;max-width:none}
+
+/* The reading desk: restrained leather-black controls over a quiet, natural desk.
+   Selectable Bible text, gestures and the page layout remain in the original DOM. */
+html.book .reader-top,html.book[data-theme=dark] .reader-top{
+  background:linear-gradient(105deg,#4a4946 0%,#777166 55%,#bdb099 100%);
+  border:0;box-shadow:none;padding:8px 0 6px;
+}
+html.book .reader-top .reader-bar{
+  width:fit-content;max-width:calc(100% - 18px);padding:3px 7px;
+  gap:5px;border-radius:28px;background:#252321;color:#f5f1e8;
+  border:1px solid rgba(255,255,255,.13);
+  box-shadow:0 4px 12px rgba(19,15,12,.38),inset 0 1px 0 rgba(255,255,255,.08);
+}
+html.book .reader-bar :is(select,#book-picker-toggle,.reader-pill),html.book[data-theme=dark] .reader-bar :is(select,#book-picker-toggle,.reader-pill){
+  min-height:42px;border-radius:21px;border-color:transparent;background:rgba(255,255,255,.04);
+}
+html.book .reader-bar :is(select,#book-picker-toggle,.reader-pill):hover{background:rgba(255,255,255,.1)}
+html.book .reader-bar :is(select,#book-picker-toggle,.reader-pill):focus-visible{outline:2px solid #e5c793;outline-offset:-2px}
+html.book .reader-bar .reader-pill[aria-expanded=true]{background:#e4c894;color:#251e16}
+html.book .reader-bar .reader-pill.is-playing{background:#a94926;color:#fff}
+html.book .reader-bar #jump-chapter{flex-basis:62px}
+html.book .reader-bar #jump-book{max-width:min(245px,28vw)}
+html.book #book-picker-toggle{max-width:min(245px,38vw)}
+html.book .reader-top .reader-settings:not([hidden]){top:calc(100% + 8px)}
+html.book .b-dock{border-radius:24px;background:rgba(36,33,30,.94);color:#f4eee5;border-color:rgba(255,255,255,.09);box-shadow:0 6px 18px rgba(18,13,8,.48),inset 0 1px 0 rgba(255,255,255,.1)}
+html.book .b-dock button:focus-visible{outline:2px solid #e4c894;outline-offset:-3px;border-radius:10px}
+html.book .b-scene{background:#55534d}
+html.book .b-flow #passage{color:#302c24}
+html.book[data-theme=dark] .b-flow #passage{color:#cfc5b3}
+@media(min-width:751px){html.book .reader-top .reader-bar{gap:8px;padding-inline:10px}}
+@media(max-width:480px){
+  html.book .reader-top{padding:6px 0}
+  html.book .reader-top .reader-bar{width:calc(100% - 14px);max-width:none;gap:2px;padding-inline:4px}
+  html.book #book-picker-toggle{flex:1 1 auto;min-width:0;max-width:none}
+  html.book .reader-bar #jump-book{max-width:none}
+  html.book .reader-bar #jump-chapter{flex:0 0 55px!important;padding-inline:6px}
+  html.book .reader-bar .reader-pill{padding-inline:8px}
+}
+@media(prefers-reduced-motion:reduce){html.book .m-tray svg{transition:none}}
