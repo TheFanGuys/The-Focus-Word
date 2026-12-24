@@ -228,3 +228,7 @@ html.book .b-chapter b{font-weight:600;font-size:1.45rem;letter-spacing:.005em}
  html.book .b-chapter{margin-top:.15em;margin-bottom:.7em}
 }
 html.book .reading-group :is(button,a,select):focus-visible{outline:2px solid #e8cf9a;outline-offset:-2px}
+
+/* The latest audio player owns the button text and pause state. Use the real text on wide screens. */
+html.book #listen-toggle::before{content:none}
+@media(max-width:700px){html.book #listen-toggle{font-size:0!important}html.book #listen-toggle::before{content:"";width:9px;height:11px;clip-path:polygon(0 0,100% 50%,0 100%);background:currentColor}html.book #listen-toggle.is-playing::before{clip-path:none;background:linear-gradient(to right,currentColor 0 35%,transparent 35% 65%,currentColor 65%)}}
