@@ -123,3 +123,9 @@ Generations background (December 6, 2026, cache v143): before the birth of Jesus
 - `book-view.js` (no library) lays the real `#passage` text out in CSS columns, so exact KJV text, name cards, italics, bookmarks and audio highlighting are unchanged. A page is drawn to a WebGL texture only while it is moving. Without WebGL or with Reduce Motion, pages change without the curl. The same engine is used in TheFanGuys/Forgotten-Library.
 - In the book, the saved place, bookmark, note and "Play from verse" follow the first verse on the open page, unless a linked verse is on it. The Listen panel starts closed in book view unless the visitor has opened it before.
 - Tested in phone- and desktop-sized Chromium only. Real iPhone Safari, VoiceOver, live audio follow-along and the offline update remain open checks.
+
+## Highlighter and reading light — December 24, 2026 (cache v192)
+
+- `marks.js` and `marks.css` (shared with TheFanGuys/Forgotten-Library; keep the two copies the same) add a highlighter, eraser and undo to the reader, in both the book and scroll views. The pencil button beside the ★ opens the colour bar.
+- Highlights are saved in the Bible Wall's own list, `scripture-atlas-wall-highlights-v1`, under `"<Book> <chapter>"` as `{v,s,e,c,id}` only, so the reader, the Wall and the backup share them. `s` and `e` count letters in the verse text without its number. Do not add fields: the backup check rejects them.
+- The Aa menu has a Light slider from daylight to lamp for the open book (`sa-reader-light`).

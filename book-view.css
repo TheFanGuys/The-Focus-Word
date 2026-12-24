@@ -43,3 +43,14 @@ html:not(.book) .b-paper-row,html[data-theme=dark] .b-paper-row{display:none}
 @media print{.b-desk,.b-paper,.b-hold,.b-air,.b-bar{display:none!important}}
 /* Room for two facing pages on a computer. */
 @media(min-width:1180px){.book .shell{max-width:1420px;grid-template-columns:250px minmax(0,1040px)}.book .reader-main{max-width:1040px}}
+/* highlighter */
+.headline{gap:6px}.headline>div:first-child{flex:1;min-width:0}
+#mark-toggle svg{display:block;margin:auto}
+.marking #mark-toggle{color:#a94926}
+html:not(.book) .b-light-row{display:none}#light-slot{flex:1;min-width:0}#light-slot .m-light{margin:0}
+.reader-main .m-tray button{background:none;color:inherit;border:0;box-shadow:none}
+.reader-main .m-tray button[aria-pressed=true]{background:rgba(128,128,128,.28);box-shadow:inset 0 0 0 2px currentColor}
+.reader-main .m-tray i{display:block}
+.marking .b-bar{display:none}
+html.marking:not(.book) .m-tray{position:fixed;left:50%;bottom:0;transform:translateX(-50%);z-index:40;padding-bottom:calc(env(safe-area-inset-bottom) + 4px);background:#f4f1ea;color:#20343c;border-radius:12px 12px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.25)}
+html.marking[data-theme=dark]:not(.book) .m-tray{background:#1a2026;color:#dfe7ea}
