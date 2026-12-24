@@ -263,7 +263,7 @@
       const span=document.getElementById('v'+(v+1));
       if(span){
         if(lit!==span){lit?.classList.remove('verse-playing');span.classList.add('verse-playing');lit=span;
-          const rc=span.getBoundingClientRect();if(Date.now()-userScroll>5000&&(rc.top<130||rc.bottom>innerHeight-40))span.scrollIntoView({block:'center',behavior:'smooth'});}
+          const rc=span.getBoundingClientRect();if(window.FocusBook?.on){if(Date.now()-userScroll>5000)window.FocusBook.follow(span)}else if(Date.now()-userScroll>5000&&(rc.top<130||rc.bottom>innerHeight-40))span.scrollIntoView({block:'center',behavior:'smooth'});}
         if(HL&&ch.review.wordStartsVerified===true){let w=0;const ws=ch.verses[v];while(w+1<ws.length&&ws[w+1]<=t)w++;const key=v+':'+w;if(key!==litWord){litWord=key;const range=wordRange(span,w);HL.clear();if(range)HL.add(range)}}
       }
       const name=document.querySelector('#jump-book').options[current.book-1]?.textContent||'';status.textContent='Playing '+name+' '+cn+':'+(v+1);
