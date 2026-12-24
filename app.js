@@ -63,7 +63,7 @@ if(bookView&&marks){
  // The reading lamp: brightness, warmth and side. An older light setting carries over.
  const R=window.ReaderMarks,shine=R.createLamp($('book-scene')),lit=v=>{shine(v);$('lamp-level').textContent=Math.round(v.b)+'%'};let lamp;
  try{lamp=JSON.parse(localStorage.getItem('sa-reader-lamp'))||R.fromOld(localStorage.getItem('sa-reader-light'))}catch{lamp=R.fromOld(0)}
- lampBox=R.lampPanel(lamp,v=>{lit(v);try{localStorage.setItem('sa-reader-lamp',JSON.stringify(v))}catch{}},{get:savedZoom,set:z=>bookView.zoomTo(z)});lit(lamp);$('lamp-panel').append(lampBox);R.popover($('open-lamp'),$('lamp-panel'));
+ lampBox=R.lampPanel(lamp,v=>{lit(v);try{localStorage.setItem('sa-reader-lamp',JSON.stringify(v))}catch{}},{get:savedZoom,set:z=>bookView.zoomTo(z)});lit(lamp);$('lamp-panel').append(lampBox);{const show=R.popover($('open-lamp'),$('lamp-panel'));$('book-scene').addEventListener('reader-lamp-open',()=>show(true));}
  new ResizeObserver(()=>{if(!bookView.on)marks.draw()}).observe($('passage'));
  window.addEventListener('storage',e=>{if(e.key===WALL_HL)marks.draw()});window.addEventListener('themechange',()=>marks.draw());
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&marks.on)marks.close()});
