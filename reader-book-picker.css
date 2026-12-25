@@ -18,3 +18,6 @@ html[data-theme=dark] #book-picker{--picker-ink:#e4eaf1;--picker-bg:#202622;--pi
 #book-picker-results button:hover,#book-picker-results button[aria-current="true"]{background:var(--picker-active)}
 #book-picker button:focus-visible,#book-picker input:focus-visible{outline:2px solid #558b9e;outline-offset:2px}
 @media(max-width:560px){#book-picker{top:max(env(safe-area-inset-top,0px),5dvh);max-height:58dvh}#book-picker-results{max-height:32dvh}}
+
+#book-picker-results button.category-coded{border-inline-start:4px solid var(--book-category)}
+#book-picker-toggle{box-shadow:inset 3px 0 var(--book-category,transparent)}
