@@ -153,3 +153,8 @@ Generations background (December 6, 2026, cache v143): before the birth of Jesus
 
 - `#listen-toggle` shows a pause sign while sound plays, and tapping it pauses. In the open book, tapping it again plays. ✕ on the strip hides the player and leaves the sound on.
 - Every pause control calls `pauseAudio()` in `audio-player.js`, which also clears `playIntent` so a later page turn cannot restart the sound.
+
+## Touching the lamp — December 24, 2026 (cache v204)
+
+- Tapping the lamp on the desk steps through five brightness levels (30, 50, 65, 80, 100, then 30 again). Touch and hold, then slide, moves it left or right. The lamp button in the top bar opens the full menu; the lamp itself no longer does.
+- The gestures are `draw.touch(box)` in `marks.js`, the same in TheFanGuys/Forgotten-Library.
