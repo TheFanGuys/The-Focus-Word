@@ -98,3 +98,8 @@ html:not(.book) .b-foot{display:none!important}
    The fixture box remains above the book, so it never intercepts reading gestures. */
 .b-foot,.b-foot[data-style=bar],.b-foot[data-style=spot],.b-foot[data-style=twin]{clip-path:none}
 .b-foot:focus-visible{outline:2px solid #f5ce83;outline-offset:2px;border-radius:12px}
+/* Tap the lamp for brightness, hold and slide to move it. */
+.b-foot{touch-action:pan-y;-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;-webkit-tap-highlight-color:transparent;transition:scale .15s}
+.b-foot.held{scale:1.05;cursor:grabbing}
+.lamp-touch .b-stage,.lamp-touch .b-stage *{-webkit-user-select:none;user-select:none}
+.b-foot:not(:focus-visible){outline:0!important}
