@@ -158,3 +158,8 @@ Generations background (December 6, 2026, cache v143): before the birth of Jesus
 
 - Tapping the lamp on the desk steps through five brightness levels (30, 50, 65, 80, 100, then 30 again). Touch and hold, then slide, moves it left or right. The lamp button in the top bar opens the full menu; the lamp itself no longer does.
 - The gestures are `draw.touch(box)` in `marks.js`, the same in TheFanGuys/Forgotten-Library.
+
+## Quick find — December 24, 2026 (cache v204)
+
+- `#quick-find-toggle` in the reader's top bar opens `quick-find.js`: all 66 books on colour-coded shelves by kind, each with a one-line main idea. The owner had the earlier page-edge category tabs (PR #193) removed; do not bring those back.
+- Thessalonians are listed with Paul's letters to churches and Philemon with the prison letters. Run `node --test checks/quick-find.cjs` after changing shelves.
