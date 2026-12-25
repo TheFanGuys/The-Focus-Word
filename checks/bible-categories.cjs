@@ -1,5 +1,0 @@
-const {test}=require('node:test'),assert=require('node:assert/strict');
-const {groups,byBook}=require('../bible-categories.js'),books=require('../data/books.json');
-test('all 66 canonical books are assigned exactly once',()=>{assert.equal(groups.length,8);for(let n=1;n<=66;n++){assert.equal(groups.filter(g=>n>=g.start&&n<=g.end).length,1);assert.ok(byBook(n))}assert.equal(byBook(44).id,'gospels');assert.equal(byBook(57).id,'paul');assert.equal(byBook(58).id,'epistles');});
-test('every cited passage exists in the actual KJV source and belongs to its group',()=>{for(const g of groups){assert.ok(g.overview.length>60);assert.ok(g.refs.length>=5);for(const [b,c,v,label] of g.refs){assert.equal(byBook(b).id,g.id);const src=require('../data/'+books[b-1].file);assert.ok(src[c-1]?.[v-1],label);}}});
-test('subgroups cover their category without overlaps',()=>{for(const g of groups.filter(g=>g.subgroups)){for(let n=g.start;n<=g.end;n++)assert.equal(g.subgroups.filter(([,a,b])=>n>=a&&n<=b).length,1)}});

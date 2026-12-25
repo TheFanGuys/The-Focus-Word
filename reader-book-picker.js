@@ -22,9 +22,6 @@
     if(label)label.hidden=true;
     select.hidden=true;
     toggle.hidden=false;
-    const category=window.BibleCategories?.byBook(Number(option.value)+1);
-    if(category)toggle.style.setProperty("--book-category",category.light);
-    window.BibleCategoryTabs?.sync();
   }
   function choose(value){
     const changed=select.value!==value;
@@ -39,8 +36,6 @@
       button.type="button";
       button.dataset.bookValue=option.value;
       button.textContent=option.textContent;
-      const category=window.BibleCategories?.byBook(Number(option.value)+1);
-      if(category){button.style.setProperty("--book-category",category.light);button.classList.add("category-coded");}
       if(option.value===select.value)button.setAttribute("aria-current","true");
       item.append(button);
       return item;
