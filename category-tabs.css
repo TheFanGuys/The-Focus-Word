@@ -36,3 +36,28 @@ html[data-theme=dark] #category-sheet .category-overview,html[data-theme=dark] #
 html[data-theme=dark] #category-sheet button[aria-current=true]{background:#594d3d}
 
 #category-sheet .verse-quote{font-style:italic;line-height:1.5;display:block;margin-top:.25rem}#category-sheet .verse-quote:empty{display:none}#category-sheet .verse-link span:not(.verse-quote){font:600 12px system-ui;color:inherit;opacity:.78}#category-edge button[hidden]{display:none}
+/* Match the existing physical Bible: Source Serif text, linen tabs, a lit
+   parchment study leaf and small leather-black controls rather than app cards. */
+#category-edge button{font-family:'Source Serif 4',Georgia,serif}
+#category-edge button.small{font-family:'Source Sans 3',system-ui,sans-serif;font-weight:700;letter-spacing:-.4px}
+#category-sheet{--card-paper:#efe5d0;--card-ink:#302c24;--card-muted:#705c43;--card-rule:#baa588;--card-tile:#fffcf229;
+ padding:0 17px 15px;border:1px solid #b6a383;border-radius:12px;background:radial-gradient(ellipse at 81% 0%,#fff3d5b5,transparent 74%),linear-gradient(135deg,#d4c7ad30,transparent 40%),var(--card-paper);color:var(--card-ink);
+ box-shadow:0 18px 55px #0c0907ae,inset 0 1px 0 #fff9,inset 0 0 28px #9b79501c;
+ font-family:'Source Serif 4',Georgia,serif;scroll-padding-top:98px;overscroll-behavior:contain}
+#category-sheet header{position:sticky;top:0;z-index:1;margin:0 -17px 13px;padding:15px 17px 13px;background:linear-gradient(110deg,#efe3cb,#fbefd6);border-bottom:1px solid var(--card-rule);box-shadow:inset 0 4px 0 var(--section-color),0 2px 5px #3e2d1510}
+#category-sheet header h2{font:700 23px/1.15 'Source Serif 4',Georgia,serif}
+#category-sheet :is(small,.category-count){font-family:'Source Sans 3',system-ui,sans-serif;color:var(--card-muted)}
+#category-sheet header button{flex:none;min-width:62px;padding:0 13px;border-radius:24px;background:#252321;border:1px solid #453c2f;color:#f5eee4;font:600 14px 'Source Sans 3',system-ui,sans-serif;box-shadow:0 2px 4px #0003}
+#category-sheet .category-overview{font:400 16px/1.55 'Source Serif 4',Georgia,serif;color:var(--card-ink)}
+#category-sheet h3{font:600 15px 'Source Serif 4',Georgia,serif;color:var(--card-muted)}
+#category-sheet :is(.book-grid button,.verse-link){font-family:'Source Serif 4',Georgia,serif;background:var(--card-tile);color:var(--card-ink);border-color:#bcab8c8c;border-inline-start:3px solid var(--section-color);border-radius:5px;box-shadow:0 1px 1px #5c462b0b}
+#category-sheet button[aria-current=true]{background:#d4bd951f;border-color:#ab9064;border-inline-start:3px solid var(--section-color)}
+#category-sheet .category-key{border-color:var(--card-rule)}
+#category-sheet .verse-link strong{font:600 16px 'Source Serif 4',Georgia,serif}
+#category-sheet .verse-link span:not(.verse-quote){font:600 12px 'Source Sans 3',system-ui,sans-serif;color:var(--card-muted)}
+#category-sheet .verse-quote{font:400 15px/1.55 'Source Serif 4',Georgia,serif;color:var(--card-ink)}
+html[data-theme=dark] #category-sheet{--card-paper:#29241e;--card-ink:#ebdfcc;--card-muted:#d2bfa1;--card-rule:#6a5843;--card-tile:#fff5db08;background:radial-gradient(ellipse at 80% 0%,#59473144,transparent 74%),var(--card-paper);border-color:#75654f;color:var(--card-ink);box-shadow:0 18px 55px #080605bd,inset 0 1px 0 #fff1}
+html[data-theme=dark] #category-sheet header{background:linear-gradient(110deg,#332a21,#3d3024)}
+html[data-theme=dark] #category-sheet header button{background:#1f1c18;border-color:#625039;color:#f5eee4}
+html[data-theme=dark] #category-sheet :is(.book-grid button,.verse-link){background:var(--card-tile);color:var(--card-ink);border-color:#685a46;border-inline-start-color:var(--section-color)}
+html[data-theme=dark] #category-sheet button[aria-current=true]{background:#a5926740}
