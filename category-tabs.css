@@ -1,0 +1,63 @@
+html.book #category-edge{position:absolute;inset:0;z-index:5;pointer-events:none}
+html:not(.book) #category-edge{display:none}
+#category-edge button{
+ position:absolute;pointer-events:auto;width:109px;height:42px;min-height:0;appearance:none;border:0;border-radius:1px 4px 4px 1px;padding:5px 7px 5px 12px;cursor:pointer;
+ color:#30251c;font:700 12px/1.12 Georgia,serif;text-align:left;letter-spacing:.015em;
+ background:linear-gradient(90deg,#37251437 0%,#0000 15%,#fff2 62%,#0001 100%),repeating-linear-gradient(0deg,#fff1 0px,#fff0 1px,#0001 2px,#fff0 3px),linear-gradient(165deg,var(--tab-light),var(--tab));
+ box-shadow:2px 3px 4px #0006,inset 0 1px 0 #fff9,inset 0 -2px 1px #472b273a,inset -1px 0 #fff6;
+ transform:perspective(300px) rotateY(-2deg);
+}
+#category-edge button::before{content:"";position:absolute;left:0;top:1px;bottom:1px;width:8px;background:linear-gradient(90deg,#34251740,transparent);border-right:1px solid #fff3}
+#category-edge button[aria-current=true]{box-shadow:2px 3px 4px #0007,inset 0 1px 0 #fff9,inset 0 -2px 1px #472b273a,0 0 8px #efcf8755;color:#21180f}
+#category-edge button[aria-current=true]::after{content:"";position:absolute;right:3px;top:8px;bottom:8px;width:2px;background:#f1d5a1;border-radius:2px}
+#category-edge button:focus-visible{outline:2px solid #f7deb8;outline-offset:2px}
+#category-edge button.small{width:40px;height:37px;text-align:center;padding:5px 2px 5px 3px;font:700 10px/1.04 Georgia,serif;letter-spacing:-.34px}
+#category-edge button.small::before{width:4px}
+#category-sheet{width:min(420px,calc(100% - 28px));max-height:70dvh;overflow:auto;border:1px solid #917b5e;border-radius:12px;background:#f8eedb;color:#392b1e;padding:16px;box-shadow:0 15px 45px #0008;font-family:Georgia,serif}
+#category-sheet::backdrop{background:#17130d85}
+#category-sheet header{display:flex;justify-content:space-between;align-items:center;gap:10px;border-bottom:1px solid #c4ad8d;padding-bottom:12px;margin-bottom:12px;background:transparent;color:inherit;position:static}
+#category-sheet h2{font:700 23px Georgia;margin:0}
+#category-sheet h3{font:700 15px Georgia;color:#806b51;margin:12px 0 7px}
+#category-sheet small{font:600 10px system-ui;letter-spacing:1px;color:#806b51}
+#category-sheet button{font:600 16px Georgia;color:#392b1e;background:#fff8eb;border:1px solid #d8c7ac;border-radius:6px;min-height:44px;cursor:pointer}
+#category-sheet .book-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+#category-sheet .book-grid button{border-left:4px solid var(--section-color)}
+#category-sheet button[aria-current=true]{background:#e8d5af;border-color:#bc9e69}
+#category-sheet .category-overview{font:400 16px/1.55 Georgia,serif;margin:0 0 16px;color:#5e4a36}
+#category-sheet .category-count{display:block;color:#806b51;font:600 12px system-ui;margin-top:5px}
+#category-sheet .category-key{margin:20px 0 8px;border-top:1px solid #c4ad8d;padding-top:15px}
+#category-sheet .verse-link{display:flex;flex-direction:column;align-items:flex-start;text-align:left;gap:4px;padding:10px 12px;margin:0 0 8px;width:100%;border-left:4px solid var(--section-color)}
+#category-sheet .verse-link strong{font:700 15px Georgia}
+#category-sheet .verse-link span{font:400 14px/1.35 Georgia;color:#5e4a36}
+#category-sheet .verse-link:focus-visible,#category-sheet .book-grid button:focus-visible{outline:2px solid #9b7139;outline-offset:2px}
+html[data-theme=dark] #category-sheet{background:#29241e;color:#f1e6d4;border-color:#75654f}
+html[data-theme=dark] #category-sheet button{background:#383027;color:#f5e8d6;border-color:#685a46}
+html[data-theme=dark] #category-sheet .category-overview,html[data-theme=dark] #category-sheet .verse-link span,html[data-theme=dark] #category-sheet small,html[data-theme=dark] #category-sheet h3,html[data-theme=dark] #category-sheet .category-count{color:#d5c5ab}
+html[data-theme=dark] #category-sheet button[aria-current=true]{background:#594d3d}
+
+#category-sheet .verse-quote{font-style:italic;line-height:1.5;display:block;margin-top:.25rem}#category-sheet .verse-quote:empty{display:none}#category-sheet .verse-link span:not(.verse-quote){font:600 12px system-ui;color:inherit;opacity:.78}#category-edge button[hidden]{display:none}
+/* Match the existing physical Bible: Source Serif text, linen tabs, a lit
+   parchment study leaf and small leather-black controls rather than app cards. */
+#category-edge button{font-family:'Source Serif 4',Georgia,serif}
+#category-edge button.small{font-family:'Source Sans 3',system-ui,sans-serif;font-weight:700;letter-spacing:-.4px}
+#category-sheet{--card-paper:#efe5d0;--card-ink:#302c24;--card-muted:#705c43;--card-rule:#baa588;--card-tile:#fffcf229;
+ padding:0 17px 15px;border:1px solid #b6a383;border-radius:12px;background:radial-gradient(ellipse at 81% 0%,#fff3d5b5,transparent 74%),linear-gradient(135deg,#d4c7ad30,transparent 40%),var(--card-paper);color:var(--card-ink);
+ box-shadow:0 18px 55px #0c0907ae,inset 0 1px 0 #fff9,inset 0 0 28px #9b79501c;
+ font-family:'Source Serif 4',Georgia,serif;scroll-padding-top:98px;overscroll-behavior:contain}
+#category-sheet header{position:sticky;top:0;z-index:1;margin:0 -17px 13px;padding:15px 17px 13px;background:linear-gradient(110deg,#efe3cb,#fbefd6);border-bottom:1px solid var(--card-rule);box-shadow:inset 0 4px 0 var(--section-color),0 2px 5px #3e2d1510}
+#category-sheet header h2{font:700 23px/1.15 'Source Serif 4',Georgia,serif}
+#category-sheet :is(small,.category-count){font-family:'Source Sans 3',system-ui,sans-serif;color:var(--card-muted)}
+#category-sheet header button{flex:none;min-width:62px;padding:0 13px;border-radius:24px;background:#252321;border:1px solid #453c2f;color:#f5eee4;font:600 14px 'Source Sans 3',system-ui,sans-serif;box-shadow:0 2px 4px #0003}
+#category-sheet .category-overview{font:400 16px/1.55 'Source Serif 4',Georgia,serif;color:var(--card-ink)}
+#category-sheet h3{font:600 15px 'Source Serif 4',Georgia,serif;color:var(--card-muted)}
+#category-sheet :is(.book-grid button,.verse-link){font-family:'Source Serif 4',Georgia,serif;background:var(--card-tile);color:var(--card-ink);border-color:#bcab8c8c;border-inline-start:3px solid var(--section-color);border-radius:5px;box-shadow:0 1px 1px #5c462b0b}
+#category-sheet button[aria-current=true]{background:#d4bd951f;border-color:#ab9064;border-inline-start:3px solid var(--section-color)}
+#category-sheet .category-key{border-color:var(--card-rule)}
+#category-sheet .verse-link strong{font:600 16px 'Source Serif 4',Georgia,serif}
+#category-sheet .verse-link span:not(.verse-quote){font:600 12px 'Source Sans 3',system-ui,sans-serif;color:var(--card-muted)}
+#category-sheet .verse-quote{font:400 15px/1.55 'Source Serif 4',Georgia,serif;color:var(--card-ink)}
+html[data-theme=dark] #category-sheet{--card-paper:#29241e;--card-ink:#ebdfcc;--card-muted:#d2bfa1;--card-rule:#6a5843;--card-tile:#fff5db08;background:radial-gradient(ellipse at 80% 0%,#59473144,transparent 74%),var(--card-paper);border-color:#75654f;color:var(--card-ink);box-shadow:0 18px 55px #080605bd,inset 0 1px 0 #fff1}
+html[data-theme=dark] #category-sheet header{background:linear-gradient(110deg,#332a21,#3d3024)}
+html[data-theme=dark] #category-sheet header button{background:#1f1c18;border-color:#625039;color:#f5eee4}
+html[data-theme=dark] #category-sheet :is(.book-grid button,.verse-link){background:var(--card-tile);color:var(--card-ink);border-color:#685a46;border-inline-start-color:var(--section-color)}
+html[data-theme=dark] #category-sheet button[aria-current=true]{background:#a5926740}

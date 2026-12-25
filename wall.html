@@ -32,7 +32,7 @@ html[data-theme=light] .reference-dialog{background:#fbf8f1;color:#2a2418;border
 <div id="root"><div id="msg">Loading the Wall…</div></div>
 <a id="backBtn" href="./?return=1" aria-label="Home">Home</a><div data-theme-slot="wall-theme" style="position:fixed;right:14px;top:calc(env(safe-area-inset-top,0px) + 12px);z-index:9999;display:flex;gap:8px;align-items:center"><a href="wall-collection.html" style="color:#f0dca2;background:#0a0818cc;padding:10px;border:1px solid #d4b87888;border-radius:6px;font:12px system-ui;text-decoration:none">My Wall collection</a></div>
 <div id="verTag" style="position:fixed;left:6px;bottom:5px;z-index:99999;font:600 12px system-ui;color:rgba(255,215,140,.55);letter-spacing:.5px;pointer-events:none">KJV · Wall · 10</div>
-<script src="user-images.js?v=2"></script><script src="reference-cards.js?v=82"></script><script crossorigin src="vendor/react.production.min.js"></script>
+<script src="bible-categories.js?v=1"></script><script src="user-images.js?v=2"></script><script src="reference-cards.js?v=82"></script><script crossorigin src="vendor/react.production.min.js"></script>
 <script crossorigin src="vendor/react-dom.production.min.js"></script>
 <script>
   function showErr(t){ var r=document.getElementById("root"); if(r){r.textContent='';var d=document.createElement('div');d.id='msg';d.innerHTML=t+'<br><br><a href="wall.html?rev=9" style="color:#f0dca2">Reload latest Wall</a>';r.appendChild(d);} }
@@ -674,16 +674,7 @@ const WALL_H = ROW_H; // single row now
 const accent = t => t === "OT" ? "#b07dff" : "#48b4ff";
 
 // Atmospheric hue per book category — drives the room's mood as you travel
-const categoryColor = cat => ({
-  "Law": "#d9a441",
-  "History": "#3fb6a8",
-  "Wisdom": "#5fc06b",
-  "Major Prophets": "#9b6cff",
-  "Minor Prophets": "#7a78ff",
-  "Gospels": "#f2c14e",
-  "Epistles": "#4a9bff",
-  "Prophecy": "#e0556b"
-})[cat] || "#8a7dff";
+const categoryColor = book => window.BibleCategories?.byBook(book.number)?.light || "#8a7dff";
 
 // A unique engraved symbol for every book of the Bible
 // ---- Artwork system -----------------------------------------------------
@@ -754,7 +745,7 @@ function FlattenFx({
     return () => cancelAnimationFrame(r);
   }, []);
   const src = RESOLVED[book.number] || candidateSrcs(book)[0];
-  const cat = categoryColor(book.category);
+  const cat = categoryColor(book);
   return /*#__PURE__*/React.createElement("div", {
     style: {
       position: "fixed",
@@ -3160,7 +3151,7 @@ function Plaque({
   near = true
 }) {
   const ac = accent(book.testament);
-  const cat = categoryColor(book.category);
+  const cat = categoryColor(book);
   const artH = Math.round((ROW_H - 14) * 0.72); // artwork ~72% of the plate
   const [imgOk, setImgOk] = useState(false); // real image finished loading
   const [imgDead, setImgDead] = useState(false); // no image present yet
@@ -5753,7 +5744,7 @@ function FocusWordBibleWall() {
     setTimeout(() => setFlat(null), 440); // remove the transient (now hidden by the card)
   };
   const ac = accent(active.testament);
-  const atmos = categoryColor(active.category); // room mood shifts with the focused book
+  const atmos = categoryColor(active); // room mood shifts with the focused book
 
   const wallTransform = {
     position: "absolute",
